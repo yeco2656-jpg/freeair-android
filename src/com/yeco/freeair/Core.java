@@ -64,14 +64,25 @@ final class Core {
         in.close();
     }
 
-    /** 首次运行把 assets 里的配置/节点池/规则库释放到 files/mihomo */
+    /**
+     * 首次运行把 assets 里的配置/节点池/规则库释放到 files/mihomo。
+     * 注意：资源全部平铺在 assets 根目录 —— aapt2 在 Windows 上会把子目录资源写成
+     * "assets\providers\xx"（反斜杠），AssetManager.open("providers/xx") 会 FileNotFoundException。
+     * v1.1.0 就是栽在这（手机日志：✗ 失败: FileNotFoundException providers/v2rayfree.yaml）。
+     * 所以源名 v2rayfree.yaml 仍写到 files/mihomo/providers/v2rayfree.yaml，对得上 config.yaml 的 path。
+     */
     static void ensureAssets(Context c) throws Exception {
         File dir = mihomoDir(c);
         if (!dir.exists()) dir.mkdirs();
-        String[] files = { "config.yaml", "providers/v2rayfree.yaml", "geosite.dat", "country.mmdb" };
-        for (String f : files) {
-            File dst = new File(dir, f);
-            if (!dst.exists() || dst.length() == 0) copyAsset(c, f, dst);
+        String[][] files = {
+                { "config.yaml", "config.yaml" },
+                { "v2rayfree.yaml", "providers/v2rayfree.yaml" },
+                { "geosite.dat", "geosite.dat" },
+                { "country.mmdb", "country.mmdb" }
+        };
+        for (String[] f : files) {
+            File dst = new File(dir, f[1]);
+            if (!dst.exists() || dst.length() == 0) copyAsset(c, f[0], dst);
         }
     }
 
