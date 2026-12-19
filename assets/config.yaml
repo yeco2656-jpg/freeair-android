@@ -4,33 +4,44 @@ mode: rule
 log-level: warning
 ipv6: true
 external-controller: 127.0.0.1:9097
+unified-delay: true
+tcp-concurrent: true
+find-process-mode: off
+sniffer:
+  enable: true
+  sniff:
+    HTTP:
+      ports: [80, 8080-8880]
+      override-destination: true
+    TLS:
+      ports: [443, 8443]
 proxy-providers:
   clashnodefree:
     type: file
     path: ./providers/clashnodefree.yaml
     health-check:
-      enable: true
+      enable: false
       url: https://www.gstatic.com/generate_204
       interval: 600
   leidahub:
     type: file
     path: ./providers/leidahub.yaml
     health-check:
-      enable: true
+      enable: false
       url: https://www.gstatic.com/generate_204
       interval: 600
   nodetoolbox:
     type: file
     path: ./providers/nodetoolbox.yaml
     health-check:
-      enable: true
+      enable: false
       url: https://www.gstatic.com/generate_204
       interval: 600
   v2rayfree:
     type: file
     path: ./providers/v2rayfree.yaml
     health-check:
-      enable: true
+      enable: false
       url: https://www.gstatic.com/generate_204
       interval: 600
 proxies:
@@ -151,10 +162,10 @@ proxy-groups:
   - name: FreeAir
     type: url-test
     url: https://www.gstatic.com/generate_204
-    interval: 180
-    tolerance: 50
+    interval: 300
+    tolerance: 80
     timeout: 5
-    lazy: false
+    lazy: true
     use:
       - clashnodefree
       - leidahub
