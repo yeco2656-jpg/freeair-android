@@ -258,7 +258,7 @@ public class MainActivity extends Activity {
             tvStatus.setTextColor(Color.parseColor("#0F172A"));
             btnToggle.setText("启动");
             btnRetest.setEnabled(false);
-            if (tvNode.getText().toString().startsWith("节点")) tvNode.setText("点下面的按钮开始");
+            tvNode.setText("点下面的按钮开始");
         }
         String lt = Core.logText();
         if (lt.length() == 0) lt = tailLogFile();

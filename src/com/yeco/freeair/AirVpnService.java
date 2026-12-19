@@ -147,20 +147,19 @@ public class AirVpnService extends VpnService {
             fo.close();
 
             setStage("④ 启动 hev-socks5-tunnel（SOCKS5 → 127.0.0.1:10808）");
+            // 注意：TProxyStartService 是「启动后立即返回」的（隧道在 native 线程里跑），不是阻塞调用。
+            // 1.2.0 误以为它阻塞，返回后就把 state 置回 STOPPED + cleanup 杀掉内核和 TUN，
+            // 于是日志走到「已连接」却马上变回「未连接」（用户截图 22:39）。
+            boolean ok = TProxyService.TProxyStartService(hev.getAbsolutePath(), pfd.getFd());
+            if (!ok) throw new Exception("hev-socks5-tunnel 启动失败（TProxyStartService=false）");
             state = STATE_RUNNING;
             setStage("已连接");
 
-            // 阻塞运行，直到 stop 或出错
-            boolean ok = TProxyService.TProxyStartService(hev.getAbsolutePath(), pfd.getFd());
-            if (!ok && state == STATE_RUNNING) {
-                state = STATE_ERROR;
-                message = "hev-socks5-tunnel 启动失败";
-                Core.log(this, "✗ " + message);
-                notifyError();
+            // 守到 stopVpn()/onRevoke() 把 state 改成 STOPPED 为止（清理由它们负责）
+            while (state == STATE_RUNNING) {
+                try { Thread.sleep(400); } catch (InterruptedException ignored) { }
             }
-            if (state == STATE_RUNNING) state = STATE_STOPPED;
-            cleanup();
-            stopSelf();
+            return;
         } catch (Throwable t) {
             state = STATE_ERROR;
             message = (t.getMessage() != null) ? t.getMessage() : t.toString();
