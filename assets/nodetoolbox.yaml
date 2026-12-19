@@ -176,13 +176,6 @@ proxies:
       udp: true
       name: "NB|加拿大_安大略_01"
     - type: ss
-      server: 178.93.212.45
-      port: 19999
-      cipher: aes-256-gcm
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      udp: true
-      name: "NB|加拿大_安大略_02"
-    - type: ss
       server: 82.153.233.81
       port: 19999
       cipher: aes-256-gcm
@@ -289,6 +282,13 @@ proxies:
       tls: true
       servername: xmfhlpy.com
       name: "NB|英国_英格兰_21"
+    - type: ss
+      server: 185.155.103.9
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      udp: true
+      name: "NB|美国_纽约州_01"
     - type: vless
       server: 173.232.182.115
       port: 52014
@@ -302,6 +302,13 @@ proxies:
       client-fingerprint: random
       servername: cloudflare.com
       name: "NB|美国_得克萨斯州_01"
+    - type: ss
+      server: 158.173.6.209
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      udp: true
+      name: "NB|美国_得克萨斯州_02"
     - type: vless
       server: 151.247.88.61
       port: 52014

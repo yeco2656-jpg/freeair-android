@@ -52,6 +52,15 @@
             android:text="点下面的按钮开始"
             android:textColor="@color/sub"
             android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvSpeed"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text=""
+            android:textColor="@color/sub"
+            android:textSize="13sp" />
     </LinearLayout>
 
     <Button
@@ -81,6 +90,13 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:text="更新节点" />
+
+        <Button
+            android:id="@+id/btnMode"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="模式:规则" />
 
         <Button
             android:id="@+id/btnImport"

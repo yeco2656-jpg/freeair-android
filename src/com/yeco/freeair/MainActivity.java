@@ -4,6 +4,7 @@ import android.app.Activity;
 import android.content.Intent;
 import android.graphics.Color;
 import android.net.Uri;
+import android.net.TrafficStats;
 import android.net.VpnService;
 import android.os.Build;
 import android.os.Bundle;
@@ -27,10 +28,12 @@ public class MainActivity extends Activity {
     private static final int REQ_VPN = 100;
     private static final int REQ_IMPORT = 101;
 
-    private TextView tvStatus, tvNode, tvHint, tvLog;
-    private Button btnToggle, btnRetest, btnUpdate, btnImport;
+    private TextView tvStatus, tvNode, tvSpeed, tvHint, tvLog;
+    private Button btnToggle, btnRetest, btnUpdate, btnMode, btnImport;
     private final Handler ui = new Handler(Looper.getMainLooper());
     private boolean updating = false;
+    private String modeNow = "rule";
+    private long lastRx = -1, lastTx = -1, lastT = 0;
 
     private String nodeNow = "";
     private int nodeDelay = -1;
@@ -52,14 +55,17 @@ public class MainActivity extends Activity {
         tvNode = (TextView) findViewById(R.id.tvNode);
         tvHint = (TextView) findViewById(R.id.tvHint);
         tvLog = (TextView) findViewById(R.id.tvLog);
+        tvSpeed = (TextView) findViewById(R.id.tvSpeed);
         btnToggle = (Button) findViewById(R.id.btnToggle);
         btnRetest = (Button) findViewById(R.id.btnRetest);
         btnUpdate = (Button) findViewById(R.id.btnUpdate);
+        btnMode = (Button) findViewById(R.id.btnMode);
         btnImport = (Button) findViewById(R.id.btnImport);
 
         btnToggle.setOnClickListener(v -> onToggle());
         btnRetest.setOnClickListener(v -> onRetest());
         btnUpdate.setOnClickListener(v -> onUpdate());
+        btnMode.setOnClickListener(v -> onMode());
         btnImport.setOnClickListener(v -> onImport());
 
         if (Build.VERSION.SDK_INT >= 33) {
@@ -67,7 +73,7 @@ public class MainActivity extends Activity {
         }
         tvHint.setText("第一次启动：点「启动」→ 系统弹「连接请求」→ 点「确定」。\n"
                 + "界面最下面会一步一步显示当前阶段，出错也会显示原因（截图发我就行）。\n"
-                + "连上后状态栏会出现一个「钥匙」形状的 VPN 图标，通知栏也会有一条常驻通知。");
+                + "连上后状态栏会出现「VPN」标识，通知栏也会有一条常驻通知。");
         tvLog.setText(tailLogFile());
     }
 
@@ -80,6 +86,7 @@ public class MainActivity extends Activity {
     private void onToggle() {
         int st = AirVpnService.state;
         if (st == AirVpnService.STATE_RUNNING || st == AirVpnService.STATE_CONNECTING) {
+            getSharedPreferences("fa", 0).edit().putBoolean("enabled", false).apply();
             Intent i = new Intent(this, AirVpnService.class);
             i.setAction("stop");
             startService(i);
@@ -94,6 +101,7 @@ public class MainActivity extends Activity {
     }
 
     private void startVpn() {
+        getSharedPreferences("fa", 0).edit().putBoolean("enabled", true).apply();
         Intent i = new Intent(this, AirVpnService.class);
         i.setAction("start");
         startForegroundService(i);
@@ -236,6 +244,8 @@ public class MainActivity extends Activity {
                     String d = Core.httpGet(u, 4000);
                     if (d != null) dl = new JSONObject(d).optInt("delay", -1);
                 }
+                String cf = Core.httpGet(Core.API + "/configs", 1200);
+                if (cf != null) modeNow = new JSONObject(cf).optString("mode", modeNow);
             } catch (Throwable ignored) { }
             nodeNow = nm == null ? "" : nm;
             nodeDelay = dl;
@@ -276,6 +286,31 @@ public class MainActivity extends Activity {
         }
     }
 
+    /** 切分流模式：rule（国内直连/国外走节点） ↔ global（全部流量走节点） */
+    private void onMode() {
+        if (AirVpnService.state != AirVpnService.STATE_RUNNING) { tvHint.setText("先启动 VPN 再切换模式。"); return; }
+        new Thread(() -> {
+            String note;
+            try {
+                String cf = Core.httpGet(Core.API + "/configs", 2000);
+                String cur = "rule";
+                if (cf != null) cur = new JSONObject(cf).optString("mode", "rule");
+                String tgt = "rule".equals(cur) ? "global" : "rule";
+                Core.httpPatch(Core.API + "/configs", "{\"mode\":\"" + tgt + "\"}", 2500);
+                modeNow = tgt;
+                note = "global".equals(tgt) ? "已切到【全局代理】：所有流量都走节点（国内网站也绕路）" : "已切到【规则模式】：国内直连、国外走节点";
+            } catch (Throwable t) { note = "切换模式失败：" + t; }
+            final String fn = note;
+            ui.post(() -> tvHint.setText(fn));
+        }).start();
+    }
+
+    private static String fmtRate(double bps) {
+        if (bps < 1024) return String.format("%.0f B/s", bps);
+        if (bps < 1048576) return String.format("%.1f KB/s", bps / 1024.0);
+        return String.format("%.2f MB/s", bps / 1048576.0);
+    }
+
     private void updateUi() {
         int st = AirVpnService.state;
         if (st == AirVpnService.STATE_RUNNING) {
@@ -309,5 +344,16 @@ public class MainActivity extends Activity {
         String lt = Core.logText();
         if (lt.length() == 0) lt = tailLogFile();
         if (!lt.equals(tvLog.getText().toString())) tvLog.setText(lt);
+        btnMode.setText("global".equals(modeNow) ? "模式:全局" : "模式:规则");
+        if (st == AirVpnService.STATE_RUNNING) {
+            long rx = TrafficStats.getTotalRxBytes();
+            long tx = TrafficStats.getTotalTxBytes();
+            long nowT = System.currentTimeMillis();
+            if (lastT > 0 && nowT > lastT && rx >= lastRx && tx >= lastTx) {
+                double dt = (nowT - lastT) / 1000.0;
+                tvSpeed.setText("↑ " + fmtRate((tx - lastTx) / dt) + "   ↓ " + fmtRate((rx - lastRx) / dt));
+            }
+            lastRx = rx; lastTx = tx; lastT = nowT;
+        } else { lastT = 0; tvSpeed.setText(""); }
     }
 }

@@ -158,4 +158,28 @@ final class Core {
             if (conn != null) conn.disconnect();
         }
     }
+
+    /** PATCH JSON（用于 mihomo API 切 mode：rule / global） */
+    static String httpPatch(String url, String json, int timeoutMs) {
+        HttpURLConnection conn = null;
+        try {
+            conn = (HttpURLConnection) new URL(url).openConnection();
+            conn.setRequestMethod("PATCH");
+            conn.setDoOutput(true);
+            conn.setConnectTimeout(timeoutMs);
+            conn.setReadTimeout(timeoutMs);
+            conn.setRequestProperty("Content-Type", "application/json");
+            byte[] b = json.getBytes("UTF-8");
+            conn.setFixedLengthStreamingMode(b.length);
+            java.io.OutputStream os = conn.getOutputStream();
+            os.write(b);
+            os.flush();
+            os.close();
+            return "HTTP " + conn.getResponseCode();
+        } catch (Exception e) {
+            return null;
+        } finally {
+            if (conn != null) conn.disconnect();
+        }
+    }
 }

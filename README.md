@@ -73,3 +73,9 @@ Android debug 证书（SHA-256 `6f27f525eb026205a7a7914b576c609ac200ed7c2c103a1c
 - **1.2.0**（2026-12-19）：修致命启动失败 —— 1.0/1.1 把 `v2rayfree.yaml` 放在 assets 子目录，aapt2 在 Windows 上会把子目录资源写成反斜杠（`assets\providers\...`），手机上 `AssetManager.open("providers/v2rayfree.yaml")` 抛 FileNotFoundException，卡死在「① 准备配置文件」。现把节点池资源平铺到 assets 根（`assets/v2rayfree.yaml`），代码里再写到 `files/mihomo/providers/v2rayfree.yaml`（与 config.yaml 的 path 对应）。同时校验 APK zip 里 local/central 名字一致、无反斜杠。
 - **1.1.0**：界面底部阶段日志 + 阶段通知。
 - **1.0.0**：首个版本。
+## v1.7.0（2026-12-19 深夜）
+- 修正提示文案：不再说「钥匙形状图标」，改为「连上后状态栏会出现「VPN」标识」。
+- 状态卡片新增实时网速（↑ 上行 / ↓ 下行）。
+- 新增「模式」按钮：规则（国内直连、国外走节点） ↔ 全局（所有流量走节点），通过 mihomo API PATCH /configs 切换。
+- 新增开机自启：上次是开着的话，重启手机后自动拉起 VPN（BootReceiver + RECEIVE_BOOT_COMPLETED）。
+- 节点池刷新为当日最新（4 源：v2rayfree / nodetoolbox / leidahub / clashnodefree）。
