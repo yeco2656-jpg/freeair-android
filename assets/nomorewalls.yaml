@@ -1,0 +1,528 @@
+proxies:
+  - name: "NMW|🇸🇬[www.v2nodes.com] vless-SG-2... #1"
+    network: ws
+    port: 2052
+    server: 104.18.109.147
+    tls: false
+    type: vless
+    uuid: c29d39bd-92a4-45db-bb61-56013998617c
+    ws-opts:
+      headers:
+        Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+      path: /Telegram-XV2ry2?ed=2048
+  - name: "NMW|🇸🇬[www.v2nodes.com] vless-SG-2... #3"
+    network: ws
+    port: 8080
+    server: 104.26.13.31
+    servername: ip.sb
+    tls: false
+    type: vless
+    uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+    ws-opts:
+      headers:
+        Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+      path: /
+  - name: "NMW|🇸🇬[www.v2nodes.com] vless-SG #2"
+    network: ws
+    port: 8080
+    server: www.gov.se
+    servername: www.gov.se
+    tls: false
+    type: vless
+    uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+    ws-opts:
+      headers:
+        Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+      path: /
+  - client-fingerprint: qq
+    grpc-opts:
+      grpc-service-name: lqf494l6wg00q71y
+    name: "NMW|🏳[www.v2nodes.com] vless-"
+    network: grpc
+    port: 443
+    server: 187.55.160.179
+    servername: alder-fen.cdn.cachefleet.com
+    tls: true
+    type: vless
+    uuid: 7335723e-8a3e-450e-a192-8c6164c10b97
+  - name: "NMW|🇱🇰[www.v2nodes.com] vless-LK-7..."
+    network: ws
+    port: 8080
+    server: 104.16.148.244
+    tls: false
+    type: vless
+    uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+    ws-opts:
+      headers:
+        Host: free.nadun.store
+      path: /
+  - encryption: none
+    name: "NMW|🇱🇰[www.v2nodes.com] vless-LK-6..."
+    network: ws
+    port: 8080
+    server: 172.67.68.157
+    tls: false
+    type: vless
+    uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+    ws-opts:
+      headers:
+        Host: free.nadun.store
+      path: /
+  - name: "NMW|🇸🇬[www.v2nodes.com] vless-SG-2... #2"
+    network: ws
+    port: 2096
+    server: 104.26.14.111
+    servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+    tls: true
+    type: vless
+    uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
+    ws-opts:
+      headers:
+        Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+      path: /novels/torrent/teacher/pasargadcofp=firefox
+  - name: "NMW|🏳[www.v2nodes.com] vless- #4"
+    network: ws
+    port: 80
+    server: aisplay.ais.co.th
+    tls: false
+    type: vless
+    uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+    ws-opts:
+      headers:
+        Host: ds6fb3q8fg3nh.cloudfront.net
+      path: /put
+  - cipher: aes-256-gcm
+    name: "NMW|🇨🇦[www.v2nodes.com] ss-CA-1625..."
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 178.93.212.72
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇨🇦[www.v2nodes.com] ss-CA-1625... #1"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 178.93.212.189
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🏳[www.v2nodes.com] ss- #2"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.233.81
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇩🇪[www.v2nodes.com] ss-DE-1626..."
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 64.204.147.63
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇩🇪[www.v2nodes.com] ss-DE-1626... #1"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 151.242.31.189
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇩🇪[www.v2nodes.com] ss-DE-1626... #2"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 64.204.147.153
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🏳[www.v2nodes.com] ss- #6"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 151.242.31.36
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇩🇪[www.v2nodes.com] ss-DE-1626... #3"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.62.190
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇩🇪[www.v2nodes.com] ss-DE-1626... #4"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.62.108
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇩🇪[www.v2nodes.com] ss-DE-1625..."
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 151.242.31.171
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇩🇪 德国 | DEU #2"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.62.154
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇩🇪[www.v2nodes.com] ss-DE-1625... #3"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 64.204.147.117
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇬🇧[www.v2nodes.com] ss-GB-1626..."
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 185.122.130.9
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🏳[www.v2nodes.com] ss- #11"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 158.173.134.9
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇮🇹[www.v2nodes.com] ss-IT-1625..."
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 2999
+    server: 202.50.253.108
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇮🇹[www.v2nodes.com] ss-IT-1625... #1"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.119
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇮🇹[www.v2nodes.com] ss-IT-1619... #6"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 2999
+    server: 202.50.253.54
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🏳[www.v2nodes.com] ss- #20"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 151.242.20.36
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🏳[www.v2nodes.com] ss- #25"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 151.247.88.27
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇸🇬 新加坡 | SGP #2"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 158.173.142.9
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇺🇸[www.v2nodes.com] ss-US-1626..."
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 185.155.103.209
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇺🇸[www.v2nodes.com] ss-US-1626... #1"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 158.173.6.209
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇺🇸[www.v2nodes.com] ss-US-1626... #2"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 76.9.109.45
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇺🇸[www.v2nodes.com] ss-US-1626... #3"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 40.27.216.27
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇺🇸[www.v2nodes.com] ss-US-1626... #6"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 158.173.4.209
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇺🇸 美国 | USA #9"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 76.9.109.63
+    type: ss
+  - name: "NMW|🇸🇬[www.v2nodes.com] trojan-SG-... #1"
+    network: ws
+    password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+    port: 8443
+    server: www.wto.org
+    skip-cert-verify: true
+    sni: jiangjc.pages.dev
+    type: trojan
+    ws-opts:
+      headers:
+        Host: jiangjc.pages.dev
+      path: /
+  - name: "NMW|台湾1|@ripaojiedian"
+    network: tcp
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    port: 443
+    server: zhilegelian444.bpca2026.top
+    skip-cert-verify: true
+    sni: zhilegelian444.bpca2026.top
+    type: trojan
+    udp: true
+  - alpn:
+    - h2
+    client-fingerprint: firefox
+    grpc-opts:
+      grpc-service-name: ajv
+    name: "NMW|🇪🇪EE_1|2.2MB/s"
+    network: grpc
+    password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
+    port: 443
+    server: 31.77.138.59
+    skip-cert-verify: false
+    sni: fl.global-cdn.org
+    type: trojan
+    udp: true
+  - cipher: aes-256-gcm
+    name: "NMW|🇨🇦 加拿大 | CAN #1"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 178.93.212.117
+    type: ss
+    udp: true
+  - alterId: 0
+    cipher: auto
+    name: "NMW|🇨🇦 加拿大 | CAN 2"
+    port: 11371
+    server: 178.93.212.159
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: aes-256-gcm
+    name: "NMW|🇨🇦 加拿大 | CAN #4"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 178.93.212.216
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇨🇦 加拿大 | CAN #5"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 178.93.212.36
+    type: ss
+  - alterId: 0
+    cipher: auto
+    name: "NMW|🇨🇭 瑞士 | CHE 3"
+    port: 11371
+    server: 82.153.233.60
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: "NMW|🇨🇭 瑞士 | CHE 4"
+    port: 11371
+    server: 82.153.233.42
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: "NMW|🇨🇭 瑞士 | CHE 5"
+    port: 1270
+    server: 82.153.233.35
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: aes-256-gcm
+    name: "NMW|🇨🇭 瑞士 | CHE #6"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.233.27
+    type: ss
+  - alterId: 0
+    cipher: auto
+    name: "NMW|🇨🇭 瑞士 | CHE 7"
+    port: 11371
+    server: 82.153.233.33
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: "NMW|🇩🇪 德国 | DEU"
+    port: 11371
+    server: 151.242.31.195
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: aes-256-gcm
+    name: "NMW|🇩🇪 德国 | DEU #4"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 151.242.31.63
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇩🇪 德国 | DEU #5"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.62.117
+    type: ss
+  - alterId: 0
+    cipher: auto
+    name: "NMW|🇩🇪 德国 | DEU 8"
+    port: 11371
+    server: 64.204.147.33
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: "NMW|🇩🇪 德国 | DEU 9"
+    port: 1270
+    server: 64.204.147.242
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: aes-256-gcm
+    name: "NMW|🇩🇪 德国 | DEU #10"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.62.90
+    type: ss
+    udp: true
+  - alterId: 0
+    cipher: auto
+    name: "NMW|🇩🇪 德国 | DEU 11"
+    port: 1270
+    server: 82.153.62.116
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: aes-256-gcm
+    name: "NMW|🇩🇪 德国 | DEU #12"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 64.204.147.99
+    type: ss
+  - cipher: aes-256-gcm
+    name: "NMW|🇪🇸 西班牙 | ESP #2"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 151.247.78.45
+    type: ss
+    udp: true
+  - alterId: 0
+    cipher: auto
+    name: "NMW|🇪🇸 西班牙 | ESP 4"
+    port: 11371
+    server: 93.177.115.60
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: "NMW|🇮🇹 意大利 | ITA 7"
+    port: 11371
+    server: 202.50.253.42
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: aes-256-gcm
+    name: "NMW|🇸🇪 瑞典 | SWE #1"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 151.247.88.81
+    type: ss
+    udp: true
+  - alterId: 0
+    cipher: auto
+    name: "NMW|🇸🇪 瑞典 | SWE 2"
+    port: 1270
+    server: 151.247.88.35
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: "NMW|🇺🇸 美国 | USA 4"
+    port: 11371
+    server: 82.153.62.178
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: "NMW|🇺🇸 美国 | USA 7"
+    port: 1270
+    server: 62.169.132.8
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: "NMW|🇺🇸 美国 | USA 8"
+    port: 1270
+    server: 76.9.109.53
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: "NMW|🇺🇸 美国 | USA 9"
+    port: 11371
+    server: 173.232.182.159
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: aes-256-gcm
+    name: "NMW|🇺🇸 美国 | USA #10"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 76.9.109.54
+    type: ss
+  - alterId: 0
+    cipher: auto
+    name: "NMW|🇺🇸 美国 | USA 14"
+    port: 1270
+    server: 173.232.182.179
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

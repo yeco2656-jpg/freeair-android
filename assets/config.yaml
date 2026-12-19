@@ -16,9 +16,51 @@ sniffer:
     TLS:
       ports: [443, 8443]
 proxy-providers:
+  anaer:
+    type: file
+    path: ./providers/anaer.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
+  awesomevpn:
+    type: file
+    path: ./providers/awesomevpn.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
+  chengaopan:
+    type: file
+    path: ./providers/chengaopan.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
   clashnodefree:
     type: file
     path: ./providers/clashnodefree.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
+  ermaozi:
+    type: file
+    path: ./providers/ermaozi.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
+  free18:
+    type: file
+    path: ./providers/free18.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
+  haiwanai:
+    type: file
+    path: ./providers/haiwanai.yaml
     health-check:
       enable: false
       url: https://www.gstatic.com/generate_204
@@ -30,6 +72,13 @@ proxy-providers:
       enable: false
       url: https://www.gstatic.com/generate_204
       interval: 600
+  mahdibland:
+    type: file
+    path: ./providers/mahdibland.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
   nodetoolbox:
     type: file
     path: ./providers/nodetoolbox.yaml
@@ -37,9 +86,23 @@ proxy-providers:
       enable: false
       url: https://www.gstatic.com/generate_204
       interval: 600
+  nomorewalls:
+    type: file
+    path: ./providers/nomorewalls.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
   proxypool:
     type: file
     path: ./providers/proxypool.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
+  ripaojiedian:
+    type: file
+    path: ./providers/ripaojiedian.yaml
     health-check:
       enable: false
       url: https://www.gstatic.com/generate_204
@@ -191,10 +254,19 @@ proxy-groups:
     max-failed-times: 3
     lazy: true
     use:
+      - anaer
+      - awesomevpn
+      - chengaopan
       - clashnodefree
+      - ermaozi
+      - free18
+      - haiwanai
       - leidahub
+      - mahdibland
       - nodetoolbox
+      - nomorewalls
       - proxypool
+      - ripaojiedian
       - v2rayfree
       - xfxssr
       - zhuhai

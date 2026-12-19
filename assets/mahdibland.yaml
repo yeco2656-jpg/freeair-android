@@ -1,0 +1,43 @@
+proxies:
+  - name: "MB|🇺🇸US-62.169.132.9-0158 | 319.307MB"
+    server: 62.169.132.9
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "MB|🇺🇸US-40.27.216.45-0663 | 298.707MB"
+    server: 40.27.216.45
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "MB|🇨🇦CA-178.93.212.72-0256 | 145.322MB"
+    server: 178.93.212.72
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "MB|🇩🇪DE-151.242.31.36-0253 | 112.925MB"
+    server: 151.242.31.36
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "MB|🇬🇧GB-158.173.134.9-0167 | 112.377MB"
+    server: 158.173.134.9
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "MB|🇩🇪DE-64.204.147.117-0273 | 106.631MB"
+    server: 64.204.147.117
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "MB|🇪🇸ES-93.177.115.81-0515 | 73.235MB"
+    server: 93.177.115.81
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=

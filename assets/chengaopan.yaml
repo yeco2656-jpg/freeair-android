@@ -1,0 +1,274 @@
+proxies:
+  - cipher: aes-256-gcm
+    name: "CGP|🇨🇦[www.v2nodes.com] ss-CA-1625..."
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 178.93.212.72
+    type: ss
+  - cipher: aes-256-gcm
+    name: "CGP|🇨🇦[www.v2nodes.com] ss-CA-1625... #1"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 178.93.212.189
+    type: ss
+  - cipher: aes-256-gcm
+    name: "CGP|🏳[www.v2nodes.com] ss- #2"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.233.81
+    type: ss
+  - cipher: aes-256-gcm
+    name: "CGP|🇩🇪[www.v2nodes.com] ss-DE-1626..."
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 64.204.147.63
+    type: ss
+  - cipher: aes-256-gcm
+    name: "CGP|🇩🇪[www.v2nodes.com] ss-DE-1626... #1"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 151.242.31.189
+    type: ss
+  - cipher: aes-256-gcm
+    name: "CGP|🇩🇪[www.v2nodes.com] ss-DE-1626... #2"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 64.204.147.153
+    type: ss
+  - cipher: aes-256-gcm
+    name: "CGP|🏳[www.v2nodes.com] ss- #6"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 151.242.31.36
+    type: ss
+  - cipher: aes-256-gcm
+    name: "CGP|🇩🇪DE_3|1.9MB/s"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.62.190
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: "CGP|🇩🇪[www.v2nodes.com] ss-DE-1626... #4"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.62.108
+    type: ss
+  - cipher: aes-256-gcm
+    name: "CGP|🇩🇪[www.v2nodes.com] ss-DE-1625..."
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 151.242.31.171
+    type: ss
+  - cipher: aes-256-gcm
+    name: "CGP|🇩🇪 德国 | DEU #2"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.62.154
+    type: ss
+  - cipher: aes-256-gcm
+    name: "CGP|🇩🇪[www.v2nodes.com] ss-DE-1625... #3"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 64.204.147.117
+    type: ss
+  - cipher: aes-256-gcm
+    name: "CGP|🇪🇸[www.v2nodes.com] ss-ES-1625..."
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 93.177.115.45
+    type: ss
+  - cipher: aes-256-gcm
+    name: "CGP|🇪🇸[www.v2nodes.com] ss-ES-1625... #1"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 93.177.115.18
+    type: ss
+  - cipher: aes-256-gcm
+    name: "CGP|🇬🇧[www.v2nodes.com] ss-GB-1626..."
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 185.122.130.9
+    type: ss
+  - cipher: aes-256-gcm
+    name: "CGP|🏳[www.v2nodes.com] ss- #11"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 158.173.134.9
+    type: ss
+  - name: "CGP|台湾1|@ripaojiedian"
+    network: tcp
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    port: 443
+    server: zhilegelian444.bpca2026.top
+    skip-cert-verify: true
+    sni: zhilegelian444.bpca2026.top
+    type: trojan
+    udp: true
+  - alterId: 0
+    cipher: auto
+    name: "CGP|🇩🇪DE_12|1.8MB/s"
+    port: 1270
+    server: 158.173.140.8
+    servername: xmfhlpy.com
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: aes-256-gcm
+    name: "CGP|🇨🇦 加拿大 | CAN #5"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 178.93.212.36
+    type: ss
+  - alterId: 0
+    cipher: auto
+    name: "CGP|🇨🇭 瑞士 | CHE 3"
+    port: 11371
+    server: 82.153.233.60
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: "CGP|🇨🇭 瑞士 | CHE 4"
+    port: 11371
+    server: 82.153.233.42
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: "CGP|🇨🇭 瑞士 | CHE 5"
+    port: 1270
+    server: 82.153.233.35
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: aes-256-gcm
+    name: "CGP|🇨🇭 瑞士 | CHE #6"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.233.27
+    type: ss
+  - alterId: 0
+    cipher: auto
+    name: "CGP|🇩🇪 德国 | DEU"
+    port: 11371
+    server: 151.242.31.195
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: aes-256-gcm
+    name: "CGP|🇩🇪 德国 | DEU #4"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 151.242.31.63
+    type: ss
+  - alterId: 0
+    cipher: auto
+    name: "CGP|🇩🇪 德国 | DEU 9"
+    port: 1270
+    server: 64.204.147.242
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: aes-256-gcm
+    name: "CGP|🇩🇪 德国 | DEU #10"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.62.90
+    type: ss
+    udp: true
+  - alterId: 0
+    cipher: auto
+    name: "CGP|🇩🇪 德国 | DEU 11"
+    port: 1270
+    server: 82.153.62.116
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: aes-256-gcm
+    name: "CGP|🇩🇪 德国 | DEU #12"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 64.204.147.99
+    type: ss
+  - cipher: aes-256-gcm
+    name: "CGP|🇸🇪 瑞典 | SWE #1"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 151.247.88.81
+    type: ss
+    udp: true
+  - alterId: 0
+    cipher: auto
+    name: "CGP|🇸🇪 瑞典 | SWE 2"
+    port: 1270
+    server: 151.247.88.35
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: "CGP|🇺🇸 美国 | USA 4"
+    port: 11371
+    server: 82.153.62.178
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: "CGP|🇺🇸 美国 | USA 7"
+    port: 1270
+    server: 62.169.132.8
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: "CGP|🇺🇸 美国 | USA 8"
+    port: 1270
+    server: 76.9.109.53
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: aes-256-gcm
+    name: "CGP|🇺🇸 美国 | USA #10"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 76.9.109.54
+    type: ss
+  - alterId: 0
+    cipher: auto
+    name: "CGP|🇺🇸 美国 | USA 14"
+    port: 1270
+    server: 173.232.182.179
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

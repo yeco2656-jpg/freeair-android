@@ -102,6 +102,16 @@ final class Core {
                 { "proxypool.yaml", "providers/proxypool.yaml" },
                 { "xfxssr.yaml", "providers/xfxssr.yaml" },
                 { "zhuhai.yaml", "providers/zhuhai.yaml" },
+                // 2026-12-20 v1.8.1：节点源扩容到 16 家（+9 源），这 9 个也要释放，否则 config 里 use 的 provider 找不到文件
+                { "awesomevpn.yaml", "providers/awesomevpn.yaml" },
+                { "free18.yaml", "providers/free18.yaml" },
+                { "haiwanai.yaml", "providers/haiwanai.yaml" },
+                { "nomorewalls.yaml", "providers/nomorewalls.yaml" },
+                { "mahdibland.yaml", "providers/mahdibland.yaml" },
+                { "ermaozi.yaml", "providers/ermaozi.yaml" },
+                { "ripaojiedian.yaml", "providers/ripaojiedian.yaml" },
+                { "anaer.yaml", "providers/anaer.yaml" },
+                { "chengaopan.yaml", "providers/chengaopan.yaml" },
                 { "countries.json", "countries.json" },
                 { "geosite.dat", "geosite.dat" },
                 { "country.mmdb", "country.mmdb" }

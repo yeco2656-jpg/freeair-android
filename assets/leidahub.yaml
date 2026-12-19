@@ -13,44 +13,67 @@ proxies:
     password: dongtaiwang.com
     sni: www.microsoft.com
     skip-cert-verify: true
-  - name: "LD|🇮🇹 意大利 05"
-    type: ss
-    server: 202.50.253.90
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: "LD|🇮🇹 意大利 07"
-    type: ss
-    server: 202.50.253.99
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: "LD|🇯🇵 日本 28"
+  - name: "LD|🇯🇵 日本 24"
     type: vless
-    server: 188.114.98.0
+    server: 104.16.10.104
     port: 443
     uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
     udp: true
     tls: true
     servername: jp3.yohototo.top
     client-fingerprint: chrome
-    alpn:
-  - name: "LD|🇮🇹 意大利 08"
+    network: ws
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - name: "LD|🇯🇵 日本 25"
+    type: vless
+    server: 104.21.70.21
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    client-fingerprint: android
+    network: ws
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - name: "LD|🇮🇹 意大利 03"
     type: ss
-    server: 202.50.253.18
+    server: 202.50.253.36
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-  - name: "LD|🇮🇹 意大利 11"
-    type: ss
-    server: 202.50.253.45
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "LD|🇯🇵 日本 30"
+    type: vless
+    server: 104.19.9.47
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
     udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    network: ws
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - name: "LD|🇯🇵 日本 31"
+    type: vless
+    server: 104.16.111.195
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    network: ws
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
   - name: "LD|🇫🇷 法国 23"
     type: hysteria2
     server: 2001:bc8:32d7:17b::14
@@ -58,6 +81,46 @@ proxies:
     password: dongtaiwang.com
     sni: www.microsoft.com
     skip-cert-verify: true
+  - name: "LD|🇯🇵 日本 34"
+    type: vless
+    server: 104.17.50.227
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    network: ws
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - name: "LD|🇯🇵 日本 35"
+    type: vless
+    server: 104.19.33.25
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    network: ws
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - name: "LD|🇯🇵 日本 37"
+    type: vless
+    server: 104.21.0.87
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    client-fingerprint: android
+    network: ws
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
   - name: "LD|🇯🇵 日本 39"
     type: vless
     server: 104.16.10.185
@@ -111,6 +174,19 @@ proxies:
       path: /tyxyws
       headers:
         Host: jp3.yohototo.top
+  - name: "LD|🇯🇵 日本 44"
+    type: vless
+    server: 104.16.10.63
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    network: ws
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
   - name: "LD|🇯🇵 日本 45"
     type: vless
     server: 172.67.217.240
@@ -122,53 +198,6 @@ proxies:
     network: ws
     ws-opts:
       path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-  - name: "LD|🇫🇷 法国 27"
-    type: hysteria2
-    server: 2001:bc8:32d7:17b::6
-    port: 22000
-    password: dongtaiwang.com
-    sni: www.microsoft.com
-    skip-cert-verify: true
-  - name: "LD|🇯🇵 日本 47"
-    type: vless
-    server: 104.21.33.59
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    client-fingerprint: android
-    network: ws
-    ws-opts:
-      path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-  - name: "LD|🇩🇪 德国 21"
-    type: vless
-    server: 104.24.9.103
-    port: 2083
-    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-    udp: true
-    tls: true
-    servername: site.check-looks.space
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: site.check-looks.space
-  - name: "LD|🇯🇵 日本 49"
-    type: vless
-    server: 104.16.10.2
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    network: ws
-    ws-opts:
-      path: /tyxyws#telegram--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI
       headers:
         Host: jp3.yohototo.top
   - name: "LD|🇫🇷 法国 29"
@@ -188,6 +217,12 @@ proxies:
     servername: jp3.yohototo.top
     client-fingerprint: chrome
     alpn:
+    - http/1.1
+    network: ws
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
   - name: "LD|🇯🇵 日本 55"
     type: vless
     server: 104.16.10.84
@@ -196,34 +231,6 @@ proxies:
     udp: true
     tls: true
     servername: jp3.yohototo.top
-    network: ws
-    ws-opts:
-      path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-  - name: "LD|🇯🇵 日本 57"
-    type: vless
-    server: 162.159.128.113
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    client-fingerprint: firefox
-    network: ws
-    ws-opts:
-      path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-  - name: "LD|🇯🇵 日本 71"
-    type: vless
-    server: 104.16.111.202
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    client-fingerprint: chrome
     network: ws
     ws-opts:
       path: /tyxyws

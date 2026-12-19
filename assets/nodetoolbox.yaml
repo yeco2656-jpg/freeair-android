@@ -26,8 +26,8 @@ proxies:
       servername: 15b171g.nl7.h1clayd.click
       network: grpc
       grpc-opts:
-        grpc-service-name: "NB|以色列_特拉维夫区_01"
-      name: 以色列_特拉维夫区_01
+        grpc-service-name: 5b79e8a94241
+      name: "NB|以色列_特拉维夫区_01"
     - type: ss
       server: 82.153.233.27
       port: 19999
@@ -259,6 +259,13 @@ proxies:
       servername: cloudflare.com
       name: "NB|英国_英格兰_20"
     - type: ss
+      server: 178.93.212.234
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      udp: true
+      name: "NB|加拿大_安大略_08"
+    - type: ss
       server: 151.247.88.27
       port: 19999
       cipher: aes-256-gcm
@@ -282,6 +289,13 @@ proxies:
       tls: true
       servername: xmfhlpy.com
       name: "NB|英国_英格兰_21"
+    - type: ss
+      server: 202.50.253.72
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      udp: true
+      name: "NB|意大利_Lombardy_01"
     - type: ss
       server: 185.155.103.9
       port: 19999
