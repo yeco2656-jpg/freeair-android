@@ -1,0 +1,159 @@
+mixed-port: 10808
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: true
+external-controller: 127.0.0.1:9097
+proxy-providers:
+  v2rayfree:
+    type: file
+    path: ./providers/v2rayfree.yaml
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 300
+proxies:
+  - name: node-01
+    type: hysteria
+    server: 137.175.82.41
+    port: 45678
+    auth-str: "dongtaiwang.com"
+    sni: bing.com
+    skip-cert-verify: true
+    alpn: [h3]
+    protocol: udp
+    up: "11 Mbps"
+    down: "55 Mbps"
+  - name: node-02
+    type: hysteria
+    server: 137.175.82.42
+    port: 25671
+    auth-str: "dongtaiwang.com"
+    sni: bing.com
+    skip-cert-verify: true
+    alpn: [h3]
+    protocol: udp
+    up: "11 Mbps"
+    down: "55 Mbps"
+  - name: node-03
+    type: hysteria
+    server: 137.175.82.43
+    port: 25672
+    auth-str: "dongtaiwang.com"
+    sni: bing.com
+    skip-cert-verify: true
+    alpn: [h3]
+    protocol: udp
+    up: "11 Mbps"
+    down: "55 Mbps"
+  - name: node-04
+    type: hysteria
+    server: 137.175.82.44
+    port: 25673
+    auth-str: "dongtaiwang.com"
+    sni: bing.com
+    skip-cert-verify: true
+    alpn: [h3]
+    protocol: udp
+    up: "11 Mbps"
+    down: "55 Mbps"
+  - name: node-05
+    type: hysteria2
+    server: "2001:bc8:32d7:17b::4"
+    port: 22000
+    password: "dongtaiwang.com"
+    sni: www.microsoft.com
+    skip-cert-verify: true
+    up: "11 Mbps"
+    down: "55 Mbps"
+  - name: node-06
+    type: hysteria2
+    server: "2001:bc8:32d7:17b::6"
+    port: 22000
+    password: "dongtaiwang.com"
+    sni: www.microsoft.com
+    skip-cert-verify: true
+    up: "11 Mbps"
+    down: "55 Mbps"
+  - name: node-07
+    type: hysteria2
+    server: "2001:bc8:32d7:17b::7"
+    port: 22000
+    password: "dongtaiwang.com"
+    sni: www.microsoft.com
+    skip-cert-verify: true
+    up: "11 Mbps"
+    down: "55 Mbps"
+  - name: node-08
+    type: hysteria2
+    server: "2001:bc8:32d7:17b::8"
+    port: 22000
+    password: "dongtaiwang.com"
+    sni: www.microsoft.com
+    skip-cert-verify: true
+    up: "11 Mbps"
+    down: "55 Mbps"
+  - name: node-09
+    type: hysteria
+    server: 38.174.184.194
+    port: 20022
+    auth-str: "dongtaiwang.com"
+    sni: bing.com
+    skip-cert-verify: true
+    alpn: [h3]
+    protocol: udp
+    up: "20 Mbps"
+    down: "20 Mbps"
+  - name: node-10
+    type: hysteria
+    server: 38.174.184.195
+    port: 25674
+    auth-str: "dongtaiwang.com"
+    sni: bing.com
+    skip-cert-verify: true
+    alpn: [h3]
+    protocol: udp
+    up: "20 Mbps"
+    down: "20 Mbps"
+  - name: node-11
+    type: hysteria
+    server: 62.210.70.191
+    port: 33221
+    auth-str: "dongtaiwang.com"
+    sni: bing.com
+    skip-cert-verify: true
+    alpn: [h3]
+    protocol: udp
+    up: "11 Mbps"
+    down: "55 Mbps"
+proxy-groups:
+  - name: FreeAir
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+    interval: 180
+    tolerance: 50
+    timeout: 5
+    lazy: false
+    use:
+      - v2rayfree
+    proxies:
+      - node-01
+      - node-02
+      - node-03
+      - node-04
+      - node-05
+      - node-06
+      - node-07
+      - node-08
+      - node-09
+      - node-10
+      - node-11
+rules:
+  - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+  - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+  - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+  - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+  - IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
+  - GEOSITE,cn,DIRECT
+  - GEOIP,CN,DIRECT,no-resolve
+  - MATCH,FreeAir

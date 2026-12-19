@@ -1,0 +1,123 @@
+package com.yeco.freeair;
+
+import android.content.Context;
+
+import java.io.ByteArrayOutputStream;
+import java.io.File;
+import java.io.FileOutputStream;
+import java.io.InputStream;
+import java.net.HttpURLConnection;
+import java.net.InetSocketAddress;
+import java.net.Socket;
+import java.net.URL;
+import java.text.SimpleDateFormat;
+import java.util.ArrayList;
+import java.util.Date;
+import java.util.List;
+import java.util.Locale;
+
+/** 内核与资源配置（mihomo + hev-socks5-tunnel）+ 运行日志 */
+final class Core {
+    static final int SOCKS_PORT = 10808;
+    static final int API_PORT = 9097;
+    static final String API = "http://127.0.0.1:" + API_PORT;
+
+    /** 进程内最近 40 条阶段日志（服务与界面同进程，共享） */
+    static final List<String> LOG = new ArrayList<String>();
+    private static final int LOG_MAX = 40;
+
+    private Core() { }
+
+    static File mihomoDir(Context c) { return new File(c.getFilesDir(), "mihomo"); }
+
+    static synchronized void log(Context c, String s) {
+        String line = new SimpleDateFormat("HH:mm:ss", Locale.US).format(new Date()) + "  " + s;
+        LOG.add(line);
+        while (LOG.size() > LOG_MAX) LOG.remove(0);
+        try {
+            FileOutputStream fo = new FileOutputStream(new File(c.getFilesDir(), "freeair.log"), true);
+            fo.write((line + "\n").getBytes("UTF-8"));
+            fo.close();
+        } catch (Throwable ignored) { }
+    }
+
+    static synchronized String logText() {
+        StringBuilder sb = new StringBuilder();
+        int from = Math.max(0, LOG.size() - 10);
+        for (int i = from; i < LOG.size(); i++) {
+            if (sb.length() > 0) sb.append('\n');
+            sb.append(LOG.get(i));
+        }
+        return sb.toString();
+    }
+
+    static void copyAsset(Context c, String name, File dst) throws Exception {
+        File parent = dst.getParentFile();
+        if (parent != null && !parent.exists()) parent.mkdirs();
+        InputStream in = c.getAssets().open(name);
+        FileOutputStream out = new FileOutputStream(dst);
+        byte[] buf = new byte[65536];
+        int n;
+        while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
+        out.flush();
+        out.close();
+        in.close();
+    }
+
+    /** 首次运行把 assets 里的配置/节点池/规则库释放到 files/mihomo */
+    static void ensureAssets(Context c) throws Exception {
+        File dir = mihomoDir(c);
+        if (!dir.exists()) dir.mkdirs();
+        String[] files = { "config.yaml", "providers/v2rayfree.yaml", "geosite.dat", "country.mmdb" };
+        for (String f : files) {
+            File dst = new File(dir, f);
+            if (!dst.exists() || dst.length() == 0) copyAsset(c, f, dst);
+        }
+    }
+
+    static Process startCore(Context c) throws Exception {
+        File dir = mihomoDir(c);
+        String exe = c.getApplicationInfo().nativeLibraryDir + "/libmihomo.so";
+        ProcessBuilder pb = new ProcessBuilder(exe, "-d", dir.getAbsolutePath());
+        pb.directory(dir);
+        pb.redirectErrorStream(true);
+        pb.redirectOutput(ProcessBuilder.Redirect.appendTo(new File(dir, "core.log")));
+        return pb.start();
+    }
+
+    static boolean waitPort(int port, int timeoutMs) {
+        long end = System.currentTimeMillis() + timeoutMs;
+        while (System.currentTimeMillis() < end) {
+            Socket s = new Socket();
+            try {
+                s.connect(new InetSocketAddress("127.0.0.1", port), 300);
+                s.close();
+                return true;
+            } catch (Exception e) {
+                try { s.close(); } catch (Exception ignored) { }
+                try { Thread.sleep(200); } catch (InterruptedException ie) { return false; }
+            }
+        }
+        return false;
+    }
+
+    static String httpGet(String url, int timeoutMs) {
+        HttpURLConnection conn = null;
+        try {
+            conn = (HttpURLConnection) new URL(url).openConnection();
+            conn.setConnectTimeout(timeoutMs);
+            conn.setReadTimeout(timeoutMs);
+            InputStream in = conn.getInputStream();
+            ByteArrayOutputStream bo = new ByteArrayOutputStream();
+            byte[] buf = new byte[8192];
+            int n;
+            while ((n = in.read(buf)) > 0) bo.write(buf, 0, n);
+            in.close();
+            return new String(bo.toByteArray(), "UTF-8");
+        } catch (Exception e) {
+            return null;
+        } finally {
+            if (conn != null) conn.disconnect();
+        }
+    }
+}

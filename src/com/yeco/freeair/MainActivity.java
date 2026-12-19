@@ -1,0 +1,267 @@
+package com.yeco.freeair;
+
+import android.app.Activity;
+import android.content.Intent;
+import android.graphics.Color;
+import android.net.Uri;
+import android.net.VpnService;
+import android.os.Build;
+import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
+import android.view.View;
+import android.widget.Button;
+import android.widget.TextView;
+import android.widget.Toast;
+
+import org.json.JSONObject;
+
+import java.io.ByteArrayOutputStream;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
+import java.io.InputStream;
+
+/** FreeAir 手机端主界面：状态卡 + 开关 + 阶段日志（v1.1） */
+public class MainActivity extends Activity {
+    private static final int REQ_VPN = 100;
+    private static final int REQ_IMPORT = 101;
+
+    private TextView tvStatus, tvNode, tvHint, tvLog;
+    private Button btnToggle, btnRetest, btnImport;
+    private final Handler ui = new Handler(Looper.getMainLooper());
+
+    private String nodeNow = "";
+    private int nodeDelay = -1;
+    private long lastProbe = 0;
+    private boolean probing = false;
+    private boolean testing = false;
+
+    private final Runnable poll = () -> {
+        updateUi();
+        if (AirVpnService.state == AirVpnService.STATE_RUNNING) probeAsync();
+        ui.postDelayed(this.poll, 1000);
+    };
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+        tvStatus = (TextView) findViewById(R.id.tvStatus);
+        tvNode = (TextView) findViewById(R.id.tvNode);
+        tvHint = (TextView) findViewById(R.id.tvHint);
+        tvLog = (TextView) findViewById(R.id.tvLog);
+        btnToggle = (Button) findViewById(R.id.btnToggle);
+        btnRetest = (Button) findViewById(R.id.btnRetest);
+        btnImport = (Button) findViewById(R.id.btnImport);
+
+        btnToggle.setOnClickListener(v -> onToggle());
+        btnRetest.setOnClickListener(v -> onRetest());
+        btnImport.setOnClickListener(v -> onImport());
+
+        if (Build.VERSION.SDK_INT >= 33) {
+            try { requestPermissions(new String[]{ "android.permission.POST_NOTIFICATIONS" }, 9); } catch (Throwable ignored) { }
+        }
+        tvHint.setText("第一次启动：点「启动」→ 系统弹「连接请求」→ 点「确定」。\n"
+                + "界面最下面会一步一步显示当前阶段，出错也会显示原因（截图发我就行）。\n"
+                + "连上后状态栏会出现一个「钥匙」形状的 VPN 图标，通知栏也会有一条常驻通知。");
+        tvLog.setText(tailLogFile());
+    }
+
+    @Override
+    protected void onResume() { super.onResume(); ui.post(poll); }
+
+    @Override
+    protected void onPause() { super.onPause(); ui.removeCallbacks(poll); }
+
+    private void onToggle() {
+        int st = AirVpnService.state;
+        if (st == AirVpnService.STATE_RUNNING || st == AirVpnService.STATE_CONNECTING) {
+            Intent i = new Intent(this, AirVpnService.class);
+            i.setAction("stop");
+            startService(i);
+            return;
+        }
+        Intent p = VpnService.prepare(this);
+        if (p != null) {
+            startActivityForResult(p, REQ_VPN);
+        } else {
+            startVpn();
+        }
+    }
+
+    private void startVpn() {
+        Intent i = new Intent(this, AirVpnService.class);
+        i.setAction("start");
+        startForegroundService(i);
+    }
+
+    @Override
+    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
+        if (requestCode == REQ_VPN) {
+            if (resultCode == RESULT_OK) startVpn();
+            else tvHint.setText("没有拿到 VPN 授权（系统弹窗里要点「确定」）。再点一次「启动」重试。");
+        } else if (requestCode == REQ_IMPORT) {
+            if (resultCode == RESULT_OK && data != null && data.getData() != null) importConfig(data.getData());
+        }
+    }
+
+    private void onImport() {
+        try {
+            Intent i = new Intent(Intent.ACTION_OPEN_DOCUMENT);
+            i.addCategory(Intent.CATEGORY_OPENABLE);
+            i.setType("*/*");
+            startActivityForResult(i, REQ_IMPORT);
+        } catch (Throwable t) {
+            Toast.makeText(this, "打不开文件选择器：" + t, Toast.LENGTH_SHORT).show();
+        }
+    }
+
+    /** 导入一份 mihomo config.yaml（电脑端 FreeAir 的 core\\config.yaml 就行），端口自动改成 10808 */
+    private void importConfig(Uri uri) {
+        try {
+            InputStream in = getContentResolver().openInputStream(uri);
+            ByteArrayOutputStream bo = new ByteArrayOutputStream();
+            byte[] buf = new byte[8192];
+            int n;
+            while ((n = in.read(buf)) > 0) bo.write(buf, 0, n);
+            in.close();
+            String text = new String(bo.toByteArray(), "UTF-8");
+            if (!text.contains("proxies:") || text.contains("mixed-port") == false) {
+                Toast.makeText(this, "这不是 mihomo 的 config.yaml（缺 proxies:/mixed-port）", Toast.LENGTH_LONG).show();
+                return;
+            }
+            text = text.replaceAll("(?m)^mixed-port:.*$", "mixed-port: 10808");
+            File dir = Core.mihomoDir(this);
+            if (!dir.exists()) dir.mkdirs();
+            FileOutputStream fo = new FileOutputStream(new File(dir, "config.yaml"));
+            fo.write(text.getBytes("UTF-8"));
+            fo.close();
+            Toast.makeText(this, "已导入新配置，重启 VPN 后生效", Toast.LENGTH_LONG).show();
+            tvHint.setText("已导入新配置。如果 VPN 正在运行，先点「停止」再点「启动」就生效。");
+        } catch (Throwable t) {
+            Toast.makeText(this, "导入失败：" + t, Toast.LENGTH_LONG).show();
+        }
+    }
+
+    private void onRetest() {
+        if (testing || AirVpnService.state != AirVpnService.STATE_RUNNING) return;
+        testing = true;
+        tvHint.setText("正在给全部节点重新测速…");
+        new Thread(() -> {
+            String note = "测速失败：代理没响应";
+            try {
+                String u = Core.API + "/group/FreeAir/delay?timeout=5000&url=" + Uri.encode("http://www.gstatic.com/generate_204");
+                String r = Core.httpGet(u, 15000);
+                if (r != null) {
+                    JSONObject j = new JSONObject(r);
+                    int alive = j.length();
+                    String now = "";
+                    String t = Core.httpGet(Core.API + "/proxies/FreeAir", 1500);
+                    if (t != null) now = new JSONObject(t).optString("now", "");
+                    note = "重新测速完成：" + alive + " 个节点有响应" + (now.length() > 0 ? "，当前用 " + now : "");
+                }
+            } catch (Throwable t) {
+                note = "测速失败：" + t;
+            }
+            final String fnote = note;
+            testing = false;
+            ui.post(() -> tvHint.setText(fnote));
+        }).start();
+    }
+
+    /** 后台向 mihomo API 询问当前节点与延迟 */
+    private void probeAsync() {
+        if (probing) return;
+        long now = System.currentTimeMillis();
+        if (now - lastProbe < 1500) return;
+        lastProbe = now;
+        probing = true;
+        new Thread(() -> {
+            String nm = nodeNow;
+            int dl = -1;
+            try {
+                String t = Core.httpGet(Core.API + "/proxies/FreeAir", 1500);
+                if (t != null) nm = new JSONObject(t).optString("now", nm);
+                if (nm != null && nm.length() > 0) {
+                    String u = Core.API + "/proxies/" + Uri.encode(nm) + "/delay?timeout=3000&url="
+                            + Uri.encode("http://www.gstatic.com/generate_204");
+                    String d = Core.httpGet(u, 4000);
+                    if (d != null) dl = new JSONObject(d).optInt("delay", -1);
+                }
+            } catch (Throwable ignored) { }
+            nodeNow = nm == null ? "" : nm;
+            nodeDelay = dl;
+            probing = false;
+        }).start();
+    }
+
+    /** 进程被杀后重开时，从文件里读上次日志尾巴 */
+    private String tailLogFile() {
+        try {
+            File f = new File(getFilesDir(), "freeair.log");
+            if (!f.exists()) return "";
+            long len = f.length();
+            FileInputStream in = new FileInputStream(f);
+            long skip = Math.max(0, len - 1600);
+            long skipped = 0;
+            while (skipped < skip) {
+                long s = in.skip(skip - skipped);
+                if (s <= 0) break;
+                skipped += s;
+            }
+            ByteArrayOutputStream bo = new ByteArrayOutputStream();
+            byte[] buf = new byte[4096];
+            int n;
+            while ((n = in.read(buf)) > 0) bo.write(buf, 0, n);
+            in.close();
+            String s = new String(bo.toByteArray(), "UTF-8");
+            String[] lines = s.split("\n");
+            StringBuilder sb = new StringBuilder();
+            int from = Math.max(0, lines.length - 8);
+            for (int i = from; i < lines.length; i++) {
+                if (sb.length() > 0) sb.append('\n');
+                sb.append(lines[i]);
+            }
+            return sb.toString();
+        } catch (Throwable t) {
+            return "";
+        }
+    }
+
+    private void updateUi() {
+        int st = AirVpnService.state;
+        if (st == AirVpnService.STATE_RUNNING) {
+            tvStatus.setText("已连接");
+            tvStatus.setTextColor(Color.parseColor("#16A34A"));
+            btnToggle.setText("停止");
+            btnRetest.setEnabled(true);
+            String s = "节点 " + (nodeNow.length() > 0 ? nodeNow : "…");
+            if (nodeDelay > 0) s += " · " + nodeDelay + " ms";
+            s += "\n国内直连 · 国外走节点 · 全部流量已接管";
+            tvNode.setText(s);
+        } else if (st == AirVpnService.STATE_CONNECTING) {
+            tvStatus.setText("正在连接…");
+            tvStatus.setTextColor(Color.parseColor("#0F172A"));
+            btnToggle.setText("取消");
+            btnRetest.setEnabled(false);
+            tvNode.setText(AirVpnService.stage.length() > 0 ? AirVpnService.stage : "准备中…");
+        } else if (st == AirVpnService.STATE_ERROR) {
+            tvStatus.setText("连接失败");
+            tvStatus.setTextColor(Color.parseColor("#DC2626"));
+            btnToggle.setText("重试");
+            btnRetest.setEnabled(false);
+            tvNode.setText("失败原因：" + AirVpnService.message + "\n把下面几行日志截图发我");
+        } else {
+            tvStatus.setText("未连接");
+            tvStatus.setTextColor(Color.parseColor("#0F172A"));
+            btnToggle.setText("启动");
+            btnRetest.setEnabled(false);
+            if (tvNode.getText().toString().startsWith("节点")) tvNode.setText("点下面的按钮开始");
+        }
+        String lt = Core.logText();
+        if (lt.length() == 0) lt = tailLogFile();
+        if (!lt.equals(tvLog.getText().toString())) tvLog.setText(lt);
+    }
+}

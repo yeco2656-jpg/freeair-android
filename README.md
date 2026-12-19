@@ -1,0 +1,66 @@
+# FreeAir 手机版（Android）
+
+自研 Android VPN 客户端：`VpnService` 壳（纯 Java，无 AndroidX/Kotlin）+ [hev-socks5-tunnel](https://github.com/heiher/hev-socks5-tunnel) + [mihomo](https://github.com/MetaCubeX/mihomo) v1.19.35 官方 Android 内核。
+
+## 下载
+
+- 最新版：[Releases](../../releases/latest) → `FreeAir-1.1.0-arm64.apk`
+- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.1.0-arm64.apk`
+
+装法：传到手机 → 点 APK → 允许「安装未知应用」→ 打开 → 点「启动」→ 系统弹「连接请求」时点**确定**。
+
+## 特性（v1.1.0）
+
+- 整机 VPN 接管：`VpnService` 建 TUN → `hev-socks5-tunnel 2.21.0` 转 SOCKS5 → mihomo `10808` 端口 → 规则分流
+- 内置 **71 个节点**：Free Air（hysteria ×7、hysteria2 ×4）+ v2rayfree.cc 每日订阅（trojan/ss/vmess 60 个）
+- url-test 每 180 秒自动选最快节点
+- **国内直连**（`GEOSITE,cn` + `GEOIP,CN`），其余走节点
+- DNS 1.1.1.1 / 8.8.8.8 走隧道
+- 界面：状态卡 + 启动/停止 + 重新测速 + 导入新节点 + **阶段日志**（① 准备配置 → ② 启动内核 → ③ 建隧道 → ④ 启动 hev → 已连接 / ✗ 原因）
+- 常驻通知每个阶段更新；失败另留一条「连接失败 + 原因」通知
+- 权限只要 INTERNET / FOREGROUND_SERVICE(+SPECIAL_USE) / POST_NOTIFICATIONS
+- 体积 24.9 MB（内核 64 MB 以 `libmihomo.so` 压进 APK；dex 约 20 KB）
+- minSdk 26（Android 8），targetSdk 34，仅 arm64-v8a
+
+## 架构
+
+```
+MainActivity.java    界面：状态、节点/延迟、启动/停止、重新测速、导入新节点、阶段日志
+AirVpnService.java   VpnService：TUN 198.18.0.1/30 + fc00::1/126，路由 0.0.0.0/0、::/0
+                     → 起 mihomo（nativeLibraryDir/libmihomo.so -d files/mihomo）
+                     → 等 10808/9097 → 写 hev.yaml → TProxyService.TProxyStartService(cfg, fd)
+Core.java            资源释放、端口等待、httpGet、日志
+assets/              config.yaml（mixed-port 10808、11 节点 + v2rayfree provider + 直连规则）
+                     providers/v2rayfree.yaml（60 节点）、geosite.dat、country.mmdb
+```
+
+## 构建（不用 Gradle / Android Studio）
+
+需要：Android SDK build-tools 34.0.0、platforms/android-34、JDK 17–21。
+
+```
+# 目录（aapt2 在 Windows 下不认中文路径，所以放纯英文路径）
+D:\_apkbuild\src  ← 本仓库内容
+D:\_apkbuild\dl   ← mihomo-android-arm64-v8 (解压 mihomo-android-arm64-v8-v1.19.35.gz，64,060,568 B)
+D:\_apkbuild\hov  ← 解压 hev-socks5-tunnel.aar（含 classes.jar 与 jni/）
+pwsh -NoProfile -File D:\_apkbuild\src\build-apk.ps1 -Root D:\_apkbuild
+```
+
+组件来源：
+- mihomo: <https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.35> → `mihomo-android-arm64-v8-v1.19.35.gz`
+- hev-socks5-tunnel: <https://github.com/heiher/hev-socks5-tunnel/releases/tag/2.21.0> → `hev-socks5-tunnel.aar`
+
+构建里绕过的两个坑：
+1. JDK 21 的 javac 编匿名内部类，build-tools 34 的 d8 会 NPE → 回调全部改 lambda，并把 `core-lambda-stubs.jar` 加进 `-bootclasspath`。
+2. aapt2 在 Windows 会把子目录 asset 写成反斜杠路径（`assets\providers\...`）→ 打包脚本里自动改成 `/`。
+
+## 已知限制
+
+- 仅 arm64-v8a（2017 年后的手机基本都是）。
+- 「导入新节点」是手工选一个 mihomo 的 `config.yaml`（会自动改 `mixed-port: 10808`），没有做在线自动更新。
+- 公开免费节点会波动，失效时在电脑上 refresh 后重新导入，或换内置配置（卸载重装）。
+- 状态栏「钥匙」图标：Android 只在 VPN 隧道真正建立后显示；没出现说明没建起来——看界面底部阶段日志。
+
+## 签名
+
+Android debug 证书（SHA-256 `6f27f525eb026205a7a7914b576c609ac200ed7c2c103a1caf2e33f66ec8a911`）。后续版本必须同签名才能覆盖安装，或者先卸载旧版。
