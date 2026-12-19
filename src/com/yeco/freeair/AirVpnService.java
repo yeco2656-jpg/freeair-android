@@ -155,9 +155,22 @@ public class AirVpnService extends VpnService {
             state = STATE_RUNNING;
             setStage("已连接");
 
-            // 守到 stopVpn()/onRevoke() 把 state 改成 STOPPED 为止（清理由它们负责）
+            // 守到 stopVpn()/onRevoke() 把 state 改成 STOPPED 为止（清理由它们负责）；
+            // 顺带看门狗：native 隧道线程自己退出了（TProxyIsRunning=false）就报错，别假装已连接。
             while (state == STATE_RUNNING) {
                 try { Thread.sleep(400); } catch (InterruptedException ignored) { }
+                boolean alive = true;
+                try { alive = TProxyService.TProxyIsRunning(); } catch (Throwable ignored) { }
+                if (!alive && state == STATE_RUNNING) {
+                    state = STATE_ERROR;
+                    message = "hev 隧道线程已退出";
+                    stage = "失败";
+                    Core.log(this, "✗ " + message);
+                    notifyError();
+                    cleanup();
+                    stopSelf();
+                    break;
+                }
             }
             return;
         } catch (Throwable t) {
