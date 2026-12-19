@@ -1,0 +1,958 @@
+{
+ "version": 1,
+ "updated": "2026-12-20",
+ "note": "FreeAir 节点国家/地区识别表（PC freeair-global.ps1 与手机 App 共用）",
+ "node_fixed": {
+  "node-01": "US",
+  "node-02": "US",
+  "node-03": "US",
+  "node-04": "US",
+  "node-05": "FR",
+  "node-06": "FR",
+  "node-07": "FR",
+  "node-08": "FR",
+  "node-09": "US",
+  "node-10": "US",
+  "node-11": "FR"
+ },
+ "countries": [
+  {
+   "key": "HK",
+   "zh": "香港",
+   "en": "hong kong",
+   "iso3": "HKG",
+   "flag": "🇭🇰",
+   "alt": [
+    "HK",
+    "港",
+    "中国香港"
+   ]
+  },
+  {
+   "key": "TW",
+   "zh": "台湾",
+   "en": "taiwan",
+   "iso3": "TWN",
+   "flag": "🇹🇼",
+   "alt": [
+    "TW",
+    "台",
+    "台灣",
+    "中国台湾"
+   ]
+  },
+  {
+   "key": "MO",
+   "zh": "澳门",
+   "en": "macau",
+   "iso3": "MAC",
+   "flag": "🇲🇴",
+   "alt": [
+    "MO",
+    "澳門"
+   ]
+  },
+  {
+   "key": "JP",
+   "zh": "日本",
+   "en": "japan",
+   "iso3": "JPN",
+   "flag": "🇯🇵",
+   "alt": [
+    "JP",
+    "日本",
+    "东京",
+    "大阪"
+   ]
+  },
+  {
+   "key": "SG",
+   "zh": "新加坡",
+   "en": "singapore",
+   "iso3": "SGP",
+   "flag": "🇸🇬",
+   "alt": [
+    "SG",
+    "狮城",
+    "獅城"
+   ]
+  },
+  {
+   "key": "KR",
+   "zh": "韩国",
+   "en": "south korea",
+   "iso3": "KOR",
+   "flag": "🇰🇷",
+   "alt": [
+    "KR",
+    "南韩",
+    "韩国",
+    "韓國",
+    "首尔"
+   ]
+  },
+  {
+   "key": "US",
+   "zh": "美国",
+   "en": "united states",
+   "iso3": "USA",
+   "flag": "🇺🇸",
+   "alt": [
+    "US",
+    "USA",
+    "America",
+    "美",
+    "美國",
+    "United States of America"
+   ]
+  },
+  {
+   "key": "GB",
+   "zh": "英国",
+   "en": "united kingdom",
+   "iso3": "GBR",
+   "flag": "🇬🇧",
+   "alt": [
+    "GB",
+    "UK",
+    "England",
+    "Britain",
+    "英格兰",
+    "英國"
+   ]
+  },
+  {
+   "key": "DE",
+   "zh": "德国",
+   "en": "germany",
+   "iso3": "DEU",
+   "flag": "🇩🇪",
+   "alt": [
+    "DE",
+    "德國",
+    "法兰克福"
+   ]
+  },
+  {
+   "key": "FR",
+   "zh": "法国",
+   "en": "france",
+   "iso3": "FRA",
+   "flag": "🇫🇷",
+   "alt": [
+    "FR",
+    "法國",
+    "巴黎"
+   ]
+  },
+  {
+   "key": "NL",
+   "zh": "荷兰",
+   "en": "netherlands",
+   "iso3": "NLD",
+   "flag": "🇳🇱",
+   "alt": [
+    "NL",
+    "Holland",
+    "荷蘭",
+    "阿姆斯特丹"
+   ]
+  },
+  {
+   "key": "CA",
+   "zh": "加拿大",
+   "en": "canada",
+   "iso3": "CAN",
+   "flag": "🇨🇦",
+   "alt": [
+    "CA",
+    "加拿大"
+   ]
+  },
+  {
+   "key": "AU",
+   "zh": "澳大利亚",
+   "en": "australia",
+   "iso3": "AUS",
+   "flag": "🇦🇺",
+   "alt": [
+    "AU",
+    "澳洲",
+    "澳大利亞"
+   ]
+  },
+  {
+   "key": "IT",
+   "zh": "意大利",
+   "en": "italy",
+   "iso3": "ITA",
+   "flag": "🇮🇹",
+   "alt": [
+    "IT",
+    "義大利",
+    "意大利",
+    "米兰"
+   ]
+  },
+  {
+   "key": "ES",
+   "zh": "西班牙",
+   "en": "spain",
+   "iso3": "ESP",
+   "flag": "🇪🇸",
+   "alt": [
+    "ES",
+    "西班牙",
+    "马德里"
+   ]
+  },
+  {
+   "key": "PT",
+   "zh": "葡萄牙",
+   "en": "portugal",
+   "iso3": "PRT",
+   "flag": "🇵🇹",
+   "alt": [
+    "PT",
+    "葡萄牙"
+   ]
+  },
+  {
+   "key": "CH",
+   "zh": "瑞士",
+   "en": "switzerland",
+   "iso3": "CHE",
+   "flag": "🇨🇭",
+   "alt": [
+    "CH",
+    "瑞士",
+    "苏黎世"
+   ]
+  },
+  {
+   "key": "AT",
+   "zh": "奥地利",
+   "en": "austria",
+   "iso3": "AUT",
+   "flag": "🇦🇹",
+   "alt": [
+    "AT",
+    "奧地利"
+   ]
+  },
+  {
+   "key": "SE",
+   "zh": "瑞典",
+   "en": "sweden",
+   "iso3": "SWE",
+   "flag": "🇸🇪",
+   "alt": [
+    "SE",
+    "瑞典",
+    "斯德哥尔摩"
+   ]
+  },
+  {
+   "key": "NO",
+   "zh": "挪威",
+   "en": "norway",
+   "iso3": "NOR",
+   "flag": "🇳🇴",
+   "alt": [
+    "NO",
+    "挪威"
+   ]
+  },
+  {
+   "key": "DK",
+   "zh": "丹麦",
+   "en": "denmark",
+   "iso3": "DNK",
+   "flag": "🇩🇰",
+   "alt": [
+    "DK",
+    "丹麥"
+   ]
+  },
+  {
+   "key": "FI",
+   "zh": "芬兰",
+   "en": "finland",
+   "iso3": "FIN",
+   "flag": "🇫🇮",
+   "alt": [
+    "FI",
+    "芬蘭"
+   ]
+  },
+  {
+   "key": "IE",
+   "zh": "爱尔兰",
+   "en": "ireland",
+   "iso3": "IRL",
+   "flag": "🇮🇪",
+   "alt": [
+    "IE",
+    "愛爾蘭"
+   ]
+  },
+  {
+   "key": "BE",
+   "zh": "比利时",
+   "en": "belgium",
+   "iso3": "BEL",
+   "flag": "🇧🇪",
+   "alt": [
+    "BE",
+    "比利時"
+   ]
+  },
+  {
+   "key": "LU",
+   "zh": "卢森堡",
+   "en": "luxembourg",
+   "iso3": "LUX",
+   "flag": "🇱🇺",
+   "alt": [
+    "LU"
+   ]
+  },
+  {
+   "key": "PL",
+   "zh": "波兰",
+   "en": "poland",
+   "iso3": "POL",
+   "flag": "🇵🇱",
+   "alt": [
+    "PL",
+    "波蘭"
+   ]
+  },
+  {
+   "key": "CZ",
+   "zh": "捷克",
+   "en": "czechia",
+   "iso3": "CZE",
+   "flag": "🇨🇿",
+   "alt": [
+    "CZ",
+    "Czech Republic",
+    "捷克"
+   ]
+  },
+  {
+   "key": "SK",
+   "zh": "斯洛伐克",
+   "en": "slovakia",
+   "iso3": "SVK",
+   "flag": "🇸🇰",
+   "alt": [
+    "SK"
+   ]
+  },
+  {
+   "key": "HU",
+   "zh": "匈牙利",
+   "en": "hungary",
+   "iso3": "HUN",
+   "flag": "🇭🇺",
+   "alt": [
+    "HU",
+    "匈牙利"
+   ]
+  },
+  {
+   "key": "RO",
+   "zh": "罗马尼亚",
+   "en": "romania",
+   "iso3": "ROU",
+   "flag": "🇷🇴",
+   "alt": [
+    "RO",
+    "羅馬尼亞"
+   ]
+  },
+  {
+   "key": "BG",
+   "zh": "保加利亚",
+   "en": "bulgaria",
+   "iso3": "BGR",
+   "flag": "🇧🇬",
+   "alt": [
+    "BG",
+    "保加利亞"
+   ]
+  },
+  {
+   "key": "GR",
+   "zh": "希腊",
+   "en": "greece",
+   "iso3": "GRC",
+   "flag": "🇬🇷",
+   "alt": [
+    "GR",
+    "希臘"
+   ]
+  },
+  {
+   "key": "HR",
+   "zh": "克罗地亚",
+   "en": "croatia",
+   "iso3": "HRV",
+   "flag": "🇭🇷",
+   "alt": [
+    "HR",
+    "克羅地亞"
+   ]
+  },
+  {
+   "key": "RS",
+   "zh": "塞尔维亚",
+   "en": "serbia",
+   "iso3": "SRB",
+   "flag": "🇷🇸",
+   "alt": [
+    "RS",
+    "塞爾維亞"
+   ]
+  },
+  {
+   "key": "SI",
+   "zh": "斯洛文尼亚",
+   "en": "slovenia",
+   "iso3": "SVN",
+   "flag": "🇸🇮",
+   "alt": [
+    "SI"
+   ]
+  },
+  {
+   "key": "EE",
+   "zh": "爱沙尼亚",
+   "en": "estonia",
+   "iso3": "EST",
+   "flag": "🇪🇪",
+   "alt": [
+    "EE"
+   ]
+  },
+  {
+   "key": "LV",
+   "zh": "拉脱维亚",
+   "en": "latvia",
+   "iso3": "LVA",
+   "flag": "🇱🇻",
+   "alt": [
+    "LV"
+   ]
+  },
+  {
+   "key": "LT",
+   "zh": "立陶宛",
+   "en": "lithuania",
+   "iso3": "LTU",
+   "flag": "🇱🇹",
+   "alt": [
+    "LT",
+    "立陶宛"
+   ]
+  },
+  {
+   "key": "UA",
+   "zh": "乌克兰",
+   "en": "ukraine",
+   "iso3": "UKR",
+   "flag": "🇺🇦",
+   "alt": [
+    "UA",
+    "烏克蘭"
+   ]
+  },
+  {
+   "key": "RU",
+   "zh": "俄罗斯",
+   "en": "russia",
+   "iso3": "RUS",
+   "flag": "🇷🇺",
+   "alt": [
+    "RU",
+    "俄羅斯",
+    "莫斯科"
+   ]
+  },
+  {
+   "key": "TR",
+   "zh": "土耳其",
+   "en": "turkey",
+   "iso3": "TUR",
+   "flag": "🇹🇷",
+   "alt": [
+    "TR",
+    "turkiye"
+   ]
+  },
+  {
+   "key": "IL",
+   "zh": "以色列",
+   "en": "israel",
+   "iso3": "ISR",
+   "flag": "🇮🇱",
+   "alt": [
+    "IL",
+    "以色列"
+   ]
+  },
+  {
+   "key": "AE",
+   "zh": "阿联酋",
+   "en": "united arab emirates",
+   "iso3": "ARE",
+   "flag": "🇦🇪",
+   "alt": [
+    "AE",
+    "UAE",
+    "迪拜",
+    "Dubai"
+   ]
+  },
+  {
+   "key": "SA",
+   "zh": "沙特阿拉伯",
+   "en": "saudi arabia",
+   "iso3": "SAU",
+   "flag": "🇸🇦",
+   "alt": [
+    "SA"
+   ]
+  },
+  {
+   "key": "QA",
+   "zh": "卡塔尔",
+   "en": "qatar",
+   "iso3": "QAT",
+   "flag": "🇶🇦",
+   "alt": [
+    "QA"
+   ]
+  },
+  {
+   "key": "KW",
+   "zh": "科威特",
+   "en": "kuwait",
+   "iso3": "KWT",
+   "flag": "🇰🇼",
+   "alt": [
+    "KW"
+   ]
+  },
+  {
+   "key": "JO",
+   "zh": "约旦",
+   "en": "jordan",
+   "iso3": "JOR",
+   "flag": "🇯🇴",
+   "alt": [
+    "JO"
+   ]
+  },
+  {
+   "key": "EG",
+   "zh": "埃及",
+   "en": "egypt",
+   "iso3": "EGY",
+   "flag": "🇪🇬",
+   "alt": [
+    "EG",
+    "埃及"
+   ]
+  },
+  {
+   "key": "ZA",
+   "zh": "南非",
+   "en": "south africa",
+   "iso3": "ZAF",
+   "flag": "🇿🇦",
+   "alt": [
+    "ZA"
+   ]
+  },
+  {
+   "key": "NG",
+   "zh": "尼日利亚",
+   "en": "nigeria",
+   "iso3": "NGA",
+   "flag": "🇳🇬",
+   "alt": [
+    "NG"
+   ]
+  },
+  {
+   "key": "KE",
+   "zh": "肯尼亚",
+   "en": "kenya",
+   "iso3": "KEN",
+   "flag": "🇰🇪",
+   "alt": [
+    "KE"
+   ]
+  },
+  {
+   "key": "MA",
+   "zh": "摩洛哥",
+   "en": "morocco",
+   "iso3": "MAR",
+   "flag": "🇲🇦",
+   "alt": [
+    "MA"
+   ]
+  },
+  {
+   "key": "IN",
+   "zh": "印度",
+   "en": "india",
+   "iso3": "IND",
+   "flag": "🇮🇳",
+   "alt": [
+    "IN",
+    "印度",
+    "孟买"
+   ]
+  },
+  {
+   "key": "PK",
+   "zh": "巴基斯坦",
+   "en": "pakistan",
+   "iso3": "PAK",
+   "flag": "🇵🇰",
+   "alt": [
+    "PK"
+   ]
+  },
+  {
+   "key": "BD",
+   "zh": "孟加拉国",
+   "en": "bangladesh",
+   "iso3": "BGD",
+   "flag": "🇧🇩",
+   "alt": [
+    "BD",
+    "孟加拉"
+   ]
+  },
+  {
+   "key": "LK",
+   "zh": "斯里兰卡",
+   "en": "sri lanka",
+   "iso3": "LKA",
+   "flag": "🇱🇰",
+   "alt": [
+    "LK"
+   ]
+  },
+  {
+   "key": "NP",
+   "zh": "尼泊尔",
+   "en": "nepal",
+   "iso3": "NPL",
+   "flag": "🇳🇵",
+   "alt": [
+    "NP"
+   ]
+  },
+  {
+   "key": "TH",
+   "zh": "泰国",
+   "en": "thailand",
+   "iso3": "THA",
+   "flag": "🇹🇭",
+   "alt": [
+    "TH",
+    "泰國",
+    "曼谷"
+   ]
+  },
+  {
+   "key": "VN",
+   "zh": "越南",
+   "en": "vietnam",
+   "iso3": "VNM",
+   "flag": "🇻🇳",
+   "alt": [
+    "VN",
+    "越南"
+   ]
+  },
+  {
+   "key": "MY",
+   "zh": "马来西亚",
+   "en": "malaysia",
+   "iso3": "MYS",
+   "flag": "🇲🇾",
+   "alt": [
+    "MY",
+    "馬來西亞",
+    "马来"
+   ]
+  },
+  {
+   "key": "ID",
+   "zh": "印度尼西亚",
+   "en": "indonesia",
+   "iso3": "IDN",
+   "flag": "🇮🇩",
+   "alt": [
+    "ID",
+    "印尼",
+    "印尼西亞"
+   ]
+  },
+  {
+   "key": "PH",
+   "zh": "菲律宾",
+   "en": "philippines",
+   "iso3": "PHL",
+   "flag": "🇵🇭",
+   "alt": [
+    "PH",
+    "菲律賓"
+   ]
+  },
+  {
+   "key": "MM",
+   "zh": "缅甸",
+   "en": "myanmar",
+   "iso3": "MMR",
+   "flag": "🇲🇲",
+   "alt": [
+    "MM",
+    "緬甸"
+   ]
+  },
+  {
+   "key": "KH",
+   "zh": "柬埔寨",
+   "en": "cambodia",
+   "iso3": "KHM",
+   "flag": "🇰🇭",
+   "alt": [
+    "KH"
+   ]
+  },
+  {
+   "key": "MN",
+   "zh": "蒙古",
+   "en": "mongolia",
+   "iso3": "MNG",
+   "flag": "🇲🇳",
+   "alt": [
+    "MN"
+   ]
+  },
+  {
+   "key": "KZ",
+   "zh": "哈萨克斯坦",
+   "en": "kazakhstan",
+   "iso3": "KAZ",
+   "flag": "🇰🇿",
+   "alt": [
+    "KZ"
+   ]
+  },
+  {
+   "key": "GE",
+   "zh": "格鲁吉亚",
+   "en": "georgia",
+   "iso3": "GEO",
+   "flag": "🇬🇪",
+   "alt": [
+    "GE"
+   ]
+  },
+  {
+   "key": "AM",
+   "zh": "亚美尼亚",
+   "en": "armenia",
+   "iso3": "ARM",
+   "flag": "🇦🇲",
+   "alt": [
+    "AM"
+   ]
+  },
+  {
+   "key": "AZ",
+   "zh": "阿塞拜疆",
+   "en": "azerbaijan",
+   "iso3": "AZE",
+   "flag": "🇦🇿",
+   "alt": [
+    "AZ"
+   ]
+  },
+  {
+   "key": "BR",
+   "zh": "巴西",
+   "en": "brazil",
+   "iso3": "BRA",
+   "flag": "🇧🇷",
+   "alt": [
+    "BR",
+    "巴西",
+    "圣保罗"
+   ]
+  },
+  {
+   "key": "AR",
+   "zh": "阿根廷",
+   "en": "argentina",
+   "iso3": "ARG",
+   "flag": "🇦🇷",
+   "alt": [
+    "AR",
+    "阿根廷"
+   ]
+  },
+  {
+   "key": "CL",
+   "zh": "智利",
+   "en": "chile",
+   "iso3": "CHL",
+   "flag": "🇨🇱",
+   "alt": [
+    "CL",
+    "智利"
+   ]
+  },
+  {
+   "key": "CO",
+   "zh": "哥伦比亚",
+   "en": "colombia",
+   "iso3": "COL",
+   "flag": "🇨🇴",
+   "alt": [
+    "CO"
+   ]
+  },
+  {
+   "key": "PE",
+   "zh": "秘鲁",
+   "en": "peru",
+   "iso3": "PER",
+   "flag": "🇵🇪",
+   "alt": [
+    "PE"
+   ]
+  },
+  {
+   "key": "MX",
+   "zh": "墨西哥",
+   "en": "mexico",
+   "iso3": "MEX",
+   "flag": "🇲🇽",
+   "alt": [
+    "MX",
+    "墨西哥"
+   ]
+  },
+  {
+   "key": "NZ",
+   "zh": "新西兰",
+   "en": "new zealand",
+   "iso3": "NZL",
+   "flag": "🇳🇿",
+   "alt": [
+    "NZ",
+    "紐西蘭"
+   ]
+  },
+  {
+   "key": "IR",
+   "zh": "伊朗",
+   "en": "iran",
+   "iso3": "IRN",
+   "flag": "🇮🇷",
+   "alt": [
+    "IR"
+   ]
+  },
+  {
+   "key": "CY",
+   "zh": "塞浦路斯",
+   "en": "cyprus",
+   "iso3": "CYP",
+   "flag": "🇨🇾",
+   "alt": [
+    "CY"
+   ]
+  },
+  {
+   "key": "IS",
+   "zh": "冰岛",
+   "en": "iceland",
+   "iso3": "ISL",
+   "flag": "🇮🇸",
+   "alt": [
+    "IS"
+   ]
+  },
+  {
+   "key": "MD",
+   "zh": "摩尔多瓦",
+   "en": "moldova",
+   "iso3": "MDA",
+   "flag": "🇲🇩",
+   "alt": [
+    "MD"
+   ]
+  },
+  {
+   "key": "AL",
+   "zh": "阿尔巴尼亚",
+   "en": "albania",
+   "iso3": "ALB",
+   "flag": "🇦🇱",
+   "alt": [
+    "AL"
+   ]
+  },
+  {
+   "key": "UY",
+   "zh": "乌拉圭",
+   "en": "uruguay",
+   "iso3": "URY",
+   "flag": "🇺🇾",
+   "alt": [
+    "UY"
+   ]
+  },
+  {
+   "key": "PA",
+   "zh": "巴拿马",
+   "en": "panama",
+   "iso3": "PAN",
+   "flag": "🇵🇦",
+   "alt": [
+    "PA"
+   ]
+  },
+  {
+   "key": "PR",
+   "zh": "波多黎各",
+   "en": "puerto rico",
+   "iso3": "PRI",
+   "flag": "🇵🇷",
+   "alt": [
+    "PR"
+   ]
+  },
+  {
+   "key": "CR",
+   "zh": "哥斯达黎加",
+   "en": "costa rica",
+   "iso3": "CRI",
+   "flag": "🇨🇷",
+   "alt": [
+    "CR"
+   ]
+  }
+ ]
+}

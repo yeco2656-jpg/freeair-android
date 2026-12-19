@@ -29,10 +29,11 @@ public class MainActivity extends Activity {
     private static final int REQ_IMPORT = 101;
 
     private TextView tvStatus, tvNode, tvSpeed, tvHint, tvLog;
-    private Button btnToggle, btnRetest, btnUpdate, btnMode, btnImport;
+    private Button btnToggle, btnRetest, btnUpdate, btnMode, btnImport, btnCountry;
     private final Handler ui = new Handler(Looper.getMainLooper());
     private boolean updating = false;
     private String modeNow = "rule";
+    private String pinnedNow = "";
     private long lastRx = -1, lastTx = -1, lastT = 0;
 
     private String nodeNow = "";
@@ -61,12 +62,14 @@ public class MainActivity extends Activity {
         btnUpdate = (Button) findViewById(R.id.btnUpdate);
         btnMode = (Button) findViewById(R.id.btnMode);
         btnImport = (Button) findViewById(R.id.btnImport);
+        btnCountry = (Button) findViewById(R.id.btnCountry);
 
         btnToggle.setOnClickListener(v -> onToggle());
         btnRetest.setOnClickListener(v -> onRetest());
         btnUpdate.setOnClickListener(v -> onUpdate());
         btnMode.setOnClickListener(v -> onMode());
         btnImport.setOnClickListener(v -> onImport());
+        btnCountry.setOnClickListener(v -> onCountry());
 
         if (Build.VERSION.SDK_INT >= 33) {
             try { requestPermissions(new String[]{ "android.permission.POST_NOTIFICATIONS" }, 9); } catch (Throwable ignored) { }
@@ -235,7 +238,11 @@ public class MainActivity extends Activity {
             int dl = -1;
             try {
                 String t = Core.httpGet(Core.API + "/proxies/FreeAir", 1500);
-                if (t != null) nm = new JSONObject(t).optString("now", nm);
+                if (t != null) {
+                    JSONObject pj = new JSONObject(t);
+                    nm = pj.optString("now", nm);
+                    pinnedNow = pj.optString("fixed", "");
+                }
                 if (nm != null && nm.length() > 0) {
                     String u = Core.API + "/proxies/" + Uri.encode(nm) + "/delay?timeout=3000&url="
                             + Uri.encode("http://www.gstatic.com/generate_204");
@@ -303,6 +310,117 @@ public class MainActivity extends Activity {
         }).start();
     }
 
+    /** 选国家/地区（2026-12-20 v1.8.0）：输入国家名 → 只列该国节点（按最近测速延迟）→ 点一条固定切换 */
+    private void onCountry() {
+        if (AirVpnService.state != AirVpnService.STATE_RUNNING) {
+            tvHint.setText("先启动 VPN，再按国家选节点。");
+            return;
+        }
+        final android.widget.EditText et = new android.widget.EditText(this);
+        et.setHint("如 日本 / JP / 美国 / US / 英国 / GB");
+        new android.app.AlertDialog.Builder(this)
+                .setTitle("输入国家/地区")
+                .setView(et)
+                .setPositiveButton("查最快节点", (d, w) -> showCountry(et.getText().toString()))
+                .setNegativeButton("取消", null)
+                .show();
+    }
+
+    private void showCountry(String q) {
+        final Country.Info ci = Country.normalize(this, q);
+        if (ci == null) {
+            tvHint.setText("没认出「" + q + "」。试试：日本 / JP / 美国 / US / 英国 / GB");
+            return;
+        }
+        tvHint.setText("正在查 " + ci.zh + " 的节点并测速（最多约 15 秒）…");
+        new Thread(() -> {
+            final java.util.List<String> labels = new java.util.ArrayList<>();
+            final java.util.List<String> names = new java.util.ArrayList<>();
+            String note = "";
+            try {
+                String gRaw = Core.httpGet(Core.API + "/proxies/FreeAir", 3000);
+                if (gRaw == null) {
+                    note = "读不到内核（VPN 没在跑？）";
+                } else {
+                    org.json.JSONArray all = new JSONObject(gRaw).optJSONArray("all");
+                    final java.util.List<String> mine = new java.util.ArrayList<>();
+                    if (all != null) {
+                        for (int i = 0; i < all.length(); i++) {
+                            String nm = all.optString(i, "");
+                            Country.Info x = Country.ofNode(this, nm);
+                            if (x != null && x.key.equals(ci.key)) mine.add(nm);
+                        }
+                    }
+                    if (mine.isEmpty()) {
+                        note = "当前节点池里没有 " + ci.zh + " 的节点";
+                    } else {
+                        // 触发这些节点所属 provider 的后台健康检查，再读最近测速快照
+                        java.util.Map<String, String> pm = Guard.providerMap();
+                        java.util.List<String> fired = new java.util.ArrayList<>();
+                        for (String nm : mine) {
+                            String pv = pm.get(nm);
+                            if (pv != null && !fired.contains(pv)) { fired.add(pv); Guard.triggerProviderHealthcheck(pv); }
+                        }
+                        java.util.Map<String, Integer> snap = Guard.snapshotMap();
+                        int aliveN = 0;
+                        for (String nm : mine) if (snap.get(nm) != null) aliveN++;
+                        for (int round = 0; round < 3 && aliveN == 0; round++) {
+                            try { Thread.sleep(3000); } catch (InterruptedException ignored) { break; }
+                            snap = Guard.snapshotMap();
+                            aliveN = 0;
+                            for (String nm : mine) if (snap.get(nm) != null) aliveN++;
+                        }
+                        java.util.List<String> alive = new java.util.ArrayList<>();
+                        java.util.List<String> dead = new java.util.ArrayList<>();
+                        for (String nm : mine) {
+                            Integer d = snap.get(nm);
+                            if (d != null && d > 0) alive.add(String.format(java.util.Locale.ROOT, "%06d", d) + "\t" + nm);
+                            else dead.add(nm);
+                        }
+                        java.util.Collections.sort(alive);
+                        labels.add("★ 自动（全局最快）");
+                        names.add("");
+                        for (String s : alive) {
+                            labels.add(Integer.parseInt(s.substring(0, 6)) + " ms · " + s.substring(7));
+                            names.add(s.substring(7));
+                        }
+                        for (String nm : dead) {
+                            labels.add("超时 · " + nm);
+                            names.add(nm);
+                        }
+                        note = ci.flag + " " + ci.zh + "：" + alive.size() + " 个有响应 / 共 " + mine.size() + " 个 —— 点一条切换（★=恢复自动）";
+                    }
+                }
+            } catch (Throwable t) {
+                note = "查询失败：" + t;
+            }
+            final String fnote = note;
+            final String[] items = labels.toArray(new String[0]);
+            final String[] nmArr = names.toArray(new String[0]);
+            ui.post(() -> {
+                tvHint.setText(fnote);
+                if (items.length == 0) return;
+                new android.app.AlertDialog.Builder(MainActivity.this)
+                        .setTitle(ci.flag + " " + ci.zh + " · 选节点")
+                        .setItems(items, (d, which) -> {
+                            final String pick = nmArr[which];
+                            new Thread(() -> {
+                                final String msg;
+                                if (pick.length() == 0) {
+                                    Guard.clearPinned();
+                                    msg = "已恢复自动（全局最快）。";
+                                } else {
+                                    Guard.setPinned(pick);
+                                    msg = "已固定：" + pick + " —— 慢了会自动换 " + ci.zh + " 里最快的";
+                                }
+                                ui.post(() -> tvHint.setText(msg));
+                            }).start();
+                        })
+                        .show();
+            });
+        }).start();
+    }
+
     private static String fmtRate(double bps) {
         if (bps < 1024) return String.format("%.0f B/s", bps);
         if (bps < 1048576) return String.format("%.1f KB/s", bps / 1024.0);
@@ -318,6 +436,7 @@ public class MainActivity extends Activity {
             btnRetest.setEnabled(true);
             String s = "节点 " + (nodeNow.length() > 0 ? nodeNow : "…");
             if (nodeDelay > 0) s += " · " + nodeDelay + " ms";
+            if (pinnedNow.length() > 0) s += " · 已固定";
             s += "\n国内直连 · 国外走节点 · 全部流量已接管";
             tvNode.setText(s);
         } else if (st == AirVpnService.STATE_CONNECTING) {

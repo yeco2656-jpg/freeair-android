@@ -97,6 +97,12 @@ final class Core {
                 { "nodetoolbox.yaml", "providers/nodetoolbox.yaml" },
                 { "leidahub.yaml", "providers/leidahub.yaml" },
                 { "clashnodefree.yaml", "providers/clashnodefree.yaml" },
+                // 2026-12-20 v1.8.0 修：1.7.1 的 assets 里加了这 3 个源，但这里的释放清单漏了，
+                // 全新安装/升级后 providers 目录只有 4 个文件，config 里 use 的其余 3 个源找不到 → 1.7.1 的隐患，这里补上。
+                { "proxypool.yaml", "providers/proxypool.yaml" },
+                { "xfxssr.yaml", "providers/xfxssr.yaml" },
+                { "zhuhai.yaml", "providers/zhuhai.yaml" },
+                { "countries.json", "countries.json" },
                 { "geosite.dat", "geosite.dat" },
                 { "country.mmdb", "country.mmdb" }
         };
@@ -178,8 +184,42 @@ final class Core {
             return "HTTP " + conn.getResponseCode();
         } catch (Exception e) {
             return null;
+        }
+    }
+
+    /** 通用 JSON 请求（PUT / DELETE） */
+    private static String httpSendJson(String method, String url, String json, int timeoutMs) {
+        HttpURLConnection conn = null;
+        try {
+            conn = (HttpURLConnection) new URL(url).openConnection();
+            conn.setRequestMethod(method);
+            conn.setConnectTimeout(timeoutMs);
+            conn.setReadTimeout(timeoutMs);
+            if (json != null) {
+                conn.setDoOutput(true);
+                conn.setRequestProperty("Content-Type", "application/json");
+                byte[] b = json.getBytes("UTF-8");
+                conn.setFixedLengthStreamingMode(b.length);
+                java.io.OutputStream os = conn.getOutputStream();
+                os.write(b);
+                os.flush();
+                os.close();
+            }
+            return "HTTP " + conn.getResponseCode();
+        } catch (Exception e) {
+            return null;
         } finally {
             if (conn != null) conn.disconnect();
         }
+    }
+
+    /** PUT JSON：固定节点 /proxies/FreeAir {"name":"..."}（2026-12-20 v1.8.0） */
+    static String httpPutJson(String url, String json, int timeoutMs) {
+        return httpSendJson("PUT", url, json, timeoutMs);
+    }
+
+    /** DELETE：清掉固定选择 /proxies/FreeAir（2026-12-20 v1.8.0） */
+    static String httpDelete(String url, int timeoutMs) {
+        return httpSendJson("DELETE", url, null, timeoutMs);
     }
 }

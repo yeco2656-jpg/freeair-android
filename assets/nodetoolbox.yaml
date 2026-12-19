@@ -259,13 +259,6 @@ proxies:
       servername: cloudflare.com
       name: "NB|英国_英格兰_20"
     - type: ss
-      server: 178.93.212.234
-      port: 19999
-      cipher: aes-256-gcm
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      udp: true
-      name: "NB|加拿大_安大略_08"
-    - type: ss
       server: 151.247.88.27
       port: 19999
       cipher: aes-256-gcm
@@ -309,6 +302,13 @@ proxies:
       client-fingerprint: random
       servername: cloudflare.com
       name: "NB|美国_得克萨斯州_01"
+    - type: ss
+      server: 158.173.6.209
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      udp: true
+      name: "NB|美国_得克萨斯州_02"
     - type: vless
       server: 151.247.88.61
       port: 52014

@@ -1,76 +1,85 @@
 proxies:
-  - name: "ZH|IT - zhuhai.uk"
-    type: ss
-    server: 202.50.253.45
-    port: 2999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "ZH|DE - zhuhai.uk"
-    type: ss
-    server: 158.173.140.9
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "ZH|IT - zhuhai.uk 02"
-    type: ss
-    server: 202.50.253.119
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "ZH|DE - zhuhai.uk 02"
-    type: ss
-    server: 82.153.62.63
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "ZH|LT - zhuhai.uk"
+  - name: "ZH|GB - zhuhai.uk"
     type: vless
-    server: 45.15.179.54
-    port: 443
-    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+    server: 176.126.194.16
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
     tls: true
-    servername: bdc5a0t.lt4.h1clayd.click
+    servername: cloudflare.com
     client-fingerprint: firefox
     reality-opts:
-      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-      short-id: 0b7a02ad3ef5b4e3
-  - name: "ZH|US - zhuhai.uk 04"
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: "ZH|DE - zhuhai.uk 02"
     type: ss
-    server: 40.27.216.27
+    server: 82.153.62.117
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  - name: "ZH|CA - zhuhai.uk"
+  - name: "ZH|ES - zhuhai.uk"
+    type: ss
+    server: 93.177.115.36
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "ZH|GB - zhuhai.uk 02"
     type: vmess
-    server: 178.93.212.159
+    server: 176.126.194.24
     port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     tls: true
     servername: xmfhlpy.com
-  - name: "ZH|JP - zhuhai.uk 03"
-    type: vless
-    server: 172.105.197.24
-    port: 443
-    uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  - name: "ZH|GB - zhuhai.uk 03"
+    type: vmess
+    server: 176.126.194.26
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
     tls: true
-    servername: itunes.apple.com
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: itunes.apple.com
-    reality-opts:
-      public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-      short-id: 772bef67
-  - name: "ZH|CA - zhuhai.uk 02"
+    servername: xmfhlpy.com
+  - name: "ZH|DE - zhuhai.uk 03"
     type: ss
-    server: 178.93.212.162
+    server: 82.153.62.72
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "ZH|CA - zhuhai.uk"
+    type: vless
+    server: 178.93.212.142
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: "ZH|CH - zhuhai.uk"
+    type: vless
+    server: 82.153.233.25
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: "ZH|US - zhuhai.uk 05"
+    type: vmess
+    server: 76.9.109.33
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
   - name: "ZH|DE - zhuhai.uk 01"
     type: vless
     server: 170.62.194.104
@@ -88,20 +97,6 @@ proxies:
   - name: "ZH|CH - zhuhai.uk 01"
     type: vless
     server: 82.153.233.70
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    network: tcp
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-  - name: "ZH|CH - zhuhai.uk 02"
-    type: vless
-    server: 82.153.233.25
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     udp: true

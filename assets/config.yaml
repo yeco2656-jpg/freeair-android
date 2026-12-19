@@ -37,6 +37,13 @@ proxy-providers:
       enable: false
       url: https://www.gstatic.com/generate_204
       interval: 600
+  proxypool:
+    type: file
+    path: ./providers/proxypool.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
   v2rayfree:
     type: file
     path: ./providers/v2rayfree.yaml
@@ -54,13 +61,6 @@ proxy-providers:
   zhuhai:
     type: file
     path: ./providers/zhuhai.yaml
-    health-check:
-      enable: false
-      url: https://www.gstatic.com/generate_204
-      interval: 600
-  proxypool:
-    type: file
-    path: ./providers/proxypool.yaml
     health-check:
       enable: false
       url: https://www.gstatic.com/generate_204
@@ -179,22 +179,25 @@ proxies:
     protocol: udp
     up: "11 Mbps"
     down: "55 Mbps"
+profile:
+  store-selected: true
 proxy-groups:
   - name: FreeAir
     type: url-test
     url: https://www.gstatic.com/generate_204
-    interval: 90
-    tolerance: 50
-    timeout: 5
+    interval: 300
+    tolerance: 30
+    timeout: 3000
+    max-failed-times: 3
     lazy: true
     use:
       - clashnodefree
       - leidahub
       - nodetoolbox
-      - v2rayfree
       - proxypool
-      - zhuhai
+      - v2rayfree
       - xfxssr
+      - zhuhai
     proxies:
       - node-01
       - node-02

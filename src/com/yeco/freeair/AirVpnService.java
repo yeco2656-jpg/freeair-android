@@ -171,6 +171,8 @@ public class AirVpnService extends VpnService {
                     stopSelf();
                     break;
                 }
+                // 2026-12-20 v1.8.0：守卫（每 30 秒一次）——当前节点慢/超时就换，定时测速；见 Guard.java
+                try { Guard.maybeTick(this); } catch (Throwable ignored) { }
             }
             return;
         } catch (Throwable t) {

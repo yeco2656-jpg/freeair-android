@@ -66,6 +66,11 @@ pwsh -NoProfile -File D:\_apkbuild\src\build-apk.ps1 -Root D:\_apkbuild
 Android debug 证书（SHA-256 `6f27f525eb026205a7a7914b576c609ac200ed7c2c103a1caf2e33f66ec8a911`）。后续版本必须同签名才能覆盖安装，或者先卸载旧版。
 ## 更新记录
 
+- **1.8.0**（2026-12-20）：与电脑端同步的三大升级 ——
+  ① **修 url-test timeout 单位 bug**（	imeout: 3000 毫秒；1.7.1 是 	imeout: 5 毫秒，健康检查全超时，节点卡了也不会换）；
+  ② **守卫（Guard.java）**：VPN 运行期间每 30 秒检查当前节点，延迟 > 800 ms 或超时就自动换最快（固定了国家只在同国里换），每 10 分钟触发一次全量健康检查测速；
+  ③ **选国家 / 地区按钮**：输入国家（中文/代码/英文，如 日本 / JP / 英国 / GB）→ 列该国节点按延迟排序 → 点一条固定切换，第一项「★ 自动（全局最快）」恢复自动；国家识别表 assets/countries.json（85 个国家和地区，与电脑端共用）；
+  ④ 修 1.7.1 漏拷贝：Core.ensureAssets 补上 proxypool / xfxssr / zhuhai 三个 provider 与 countries.json（否则升级安装只释放 4 个源）。
 - **1.6.0**（2026-12-19）：配置性能优化（与电脑版同步）—— unified-delay / tcp-concurrent / sniffer / find-process-mode off；provider health-check 关（避免双份探测）；url-test interval 300、tolerance 80、lazy true。
 - **1.5.0**（2026-12-19）：多源节点池 —— 新增 nodetoolbox / leidahub(节点雷达) / clashnodefree 三个 provider（加上 v2rayfree 共 4 源，TPC 预筛后 ~200 条）；升级安装时按 versionCode 强制重刷 assets。
 - **1.4.0**（2026-12-19）：界面加「更新节点」按钮 —— 直接拉 https://v2rayfree.cc/sub/clash.yaml（每日更新），抽出 proxies 写到 providers/v2rayfree.yaml，停止再启动即生效。`n- **1.3.1**（2026-12-19）：+ TProxyIsRunning 看门狗（native 隧道线程退出会报错，不再假装已连接）。
