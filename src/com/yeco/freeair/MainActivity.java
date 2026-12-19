@@ -28,8 +28,9 @@ public class MainActivity extends Activity {
     private static final int REQ_IMPORT = 101;
 
     private TextView tvStatus, tvNode, tvHint, tvLog;
-    private Button btnToggle, btnRetest, btnImport;
+    private Button btnToggle, btnRetest, btnUpdate, btnImport;
     private final Handler ui = new Handler(Looper.getMainLooper());
+    private boolean updating = false;
 
     private String nodeNow = "";
     private int nodeDelay = -1;
@@ -53,10 +54,12 @@ public class MainActivity extends Activity {
         tvLog = (TextView) findViewById(R.id.tvLog);
         btnToggle = (Button) findViewById(R.id.btnToggle);
         btnRetest = (Button) findViewById(R.id.btnRetest);
+        btnUpdate = (Button) findViewById(R.id.btnUpdate);
         btnImport = (Button) findViewById(R.id.btnImport);
 
         btnToggle.setOnClickListener(v -> onToggle());
         btnRetest.setOnClickListener(v -> onRetest());
+        btnUpdate.setOnClickListener(v -> onUpdate());
         btnImport.setOnClickListener(v -> onImport());
 
         if (Build.VERSION.SDK_INT >= 33) {
@@ -143,6 +146,49 @@ public class MainActivity extends Activity {
         } catch (Throwable t) {
             Toast.makeText(this, "导入失败：" + t, Toast.LENGTH_LONG).show();
         }
+    }
+
+    /** 从 v2rayfree.cc 拉当天最新的 clash 订阅，抽出 proxies 列表写进 files/mihomo/providers/v2rayfree.yaml */
+    private void onUpdate() {
+        if (updating) return;
+        updating = true;
+        tvHint.setText("正在从 v2rayfree.cc 拉取今日节点…（最多 15 秒）");
+        new Thread(() -> {
+            String note;
+            try {
+                String body = Core.httpGet("https://v2rayfree.cc/sub/clash.yaml", 15000);
+                if (body == null) {
+                    note = "更新失败：连不上 v2rayfree.cc（确认手机现在能上网；或改用「导入新节点」）";
+                } else {
+                    StringBuilder sb = new StringBuilder("proxies:\n");
+                    int n = 0;
+                    boolean in = false;
+                    for (String ln : body.split("\r?\n")) {
+                        if (!in) { if (ln.startsWith("proxies:")) in = true; continue; }
+                        String tr = ln.trim();
+                        if (tr.length() == 0) continue;
+                        if (!ln.startsWith(" ") && !ln.startsWith("\t")) break;
+                        if (tr.startsWith("- {")) { sb.append("  - ").append(tr.substring(2).trim()).append('\n'); n++; }
+                    }
+                    if (n >= 5) {
+                        File dst = new File(Core.mihomoDir(this), "providers/v2rayfree.yaml");
+                        if (dst.getParentFile() != null) dst.getParentFile().mkdirs();
+                        FileOutputStream fo = new FileOutputStream(dst);
+                        fo.write(sb.toString().getBytes("UTF-8"));
+                        fo.close();
+                        Core.log(this, "节点已更新 " + n + " 条（v2rayfree.cc）");
+                        note = "节点已更新 " + n + " 条！如果 VPN 正开着：点「停止」再点「启动」生效。";
+                    } else {
+                        note = "更新失败：拿到的内容里没有节点（源格式变了？）";
+                    }
+                }
+            } catch (Throwable t) {
+                note = "更新失败：" + t;
+            }
+            updating = false;
+            final String fn = note;
+            ui.post(() -> tvHint.setText(fn));
+        }).start();
     }
 
     private void onRetest() {

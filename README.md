@@ -4,12 +4,12 @@
 
 ## 下载
 
-- 最新版：[Releases](../../releases/latest) → `FreeAir-1.3.1-arm64.apk`
-- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.3.1-arm64.apk`
+- 最新版：[Releases](../../releases/latest) → `FreeAir-1.4.0-arm64.apk`
+- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.4.0-arm64.apk`
 
 装法：传到手机 → 点 APK → 允许「安装未知应用」→ 打开 → 点「启动」→ 系统弹「连接请求」时点**确定**。
 
-## 特性（v1.3.1）
+## 特性（v1.4.0）
 
 - 整机 VPN 接管：`VpnService` 建 TUN → `hev-socks5-tunnel 2.21.0` 转 SOCKS5 → mihomo `10808` 端口 → 规则分流
 - 内置 **71 个节点**：Free Air（hysteria ×7、hysteria2 ×4）+ v2rayfree.cc 每日订阅（trojan/ss/vmess 60 个）
@@ -66,7 +66,7 @@ pwsh -NoProfile -File D:\_apkbuild\src\build-apk.ps1 -Root D:\_apkbuild
 Android debug 证书（SHA-256 `6f27f525eb026205a7a7914b576c609ac200ed7c2c103a1caf2e33f66ec8a911`）。后续版本必须同签名才能覆盖安装，或者先卸载旧版。
 ## 更新记录
 
-- **1.3.1**（2026-12-19）：+ TProxyIsRunning 看门狗（native 隧道线程退出会报错，不再假装已连接）。
+- **1.4.0**（2026-12-19）：界面加「更新节点」按钮 —— 直接拉 https://v2rayfree.cc/sub/clash.yaml（每日更新），抽出 proxies 写到 providers/v2rayfree.yaml，停止再启动即生效。`n- **1.3.1**（2026-12-19）：+ TProxyIsRunning 看门狗（native 隧道线程退出会报错，不再假装已连接）。
 - **1.3.0**（2026-12-19）：修「日志走到 已连接 又立刻变回未连接」—— TProxyStartService 是立即返回的（隧道在 native 线程跑），1.2.0 误以为阻塞，返回后把 state 置 STOPPED 并 cleanup 杀掉内核/TUN。现改为启动成功后 state=RUNNING 并守住等 stop。
 - **1.2.0**（2026-12-19）：修致命启动失败 —— 1.0/1.1 把 `v2rayfree.yaml` 放在 assets 子目录，aapt2 在 Windows 上会把子目录资源写成反斜杠（`assets\providers\...`），手机上 `AssetManager.open("providers/v2rayfree.yaml")` 抛 FileNotFoundException，卡死在「① 准备配置文件」。现把节点池资源平铺到 assets 根（`assets/v2rayfree.yaml`），代码里再写到 `files/mihomo/providers/v2rayfree.yaml`（与 config.yaml 的 path 对应）。同时校验 APK zip 里 local/central 名字一致、无反斜杠。
 - **1.1.0**：界面底部阶段日志 + 阶段通知。

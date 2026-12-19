@@ -76,6 +76,13 @@
             android:text="重新测速" />
 
         <Button
+            android:id="@+id/btnUpdate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="更新节点" />
+
+        <Button
             android:id="@+id/btnImport"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
