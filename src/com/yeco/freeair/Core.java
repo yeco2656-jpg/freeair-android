@@ -74,15 +74,42 @@ final class Core {
     static void ensureAssets(Context c) throws Exception {
         File dir = mihomoDir(c);
         if (!dir.exists()) dir.mkdirs();
+        // 版本标记：升级安装（如 1.4.0→1.5.0 多了 3 个 provider）时强制重刷一遍 assets，
+        // 否则旧的 files/mihomo/config.yaml 已存在会被跳过，新节点池永远不生效。
+        int vc = 0;
+        try { vc = c.getPackageManager().getPackageInfo(c.getPackageName(), 0).versionCode; } catch (Throwable ignored) { }
+        File mark = new File(dir, ".assets_v");
+        String old = "";
+        if (mark.exists()) {
+            try {
+                java.io.FileInputStream in = new java.io.FileInputStream(mark);
+                byte[] b = new byte[(int) mark.length()];
+                int n = in.read(b);
+                in.close();
+                if (n > 0) old = new String(b, 0, n, "UTF-8").trim();
+            } catch (Throwable ignored) { }
+        }
+        boolean upgraded = !String.valueOf(vc).equals(old);
+
         String[][] files = {
                 { "config.yaml", "config.yaml" },
                 { "v2rayfree.yaml", "providers/v2rayfree.yaml" },
+                { "nodetoolbox.yaml", "providers/nodetoolbox.yaml" },
+                { "leidahub.yaml", "providers/leidahub.yaml" },
+                { "clashnodefree.yaml", "providers/clashnodefree.yaml" },
                 { "geosite.dat", "geosite.dat" },
                 { "country.mmdb", "country.mmdb" }
         };
         for (String[] f : files) {
             File dst = new File(dir, f[1]);
-            if (!dst.exists() || dst.length() == 0) copyAsset(c, f[0], dst);
+            if (upgraded || !dst.exists() || dst.length() == 0) copyAsset(c, f[0], dst);
+        }
+        if (upgraded) {
+            try {
+                FileOutputStream fo = new FileOutputStream(mark);
+                fo.write(String.valueOf(vc).getBytes("UTF-8"));
+                fo.close();
+            } catch (Throwable ignored) { }
         }
     }
 

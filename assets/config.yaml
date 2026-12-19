@@ -5,13 +5,34 @@ log-level: warning
 ipv6: true
 external-controller: 127.0.0.1:9097
 proxy-providers:
+  clashnodefree:
+    type: file
+    path: ./providers/clashnodefree.yaml
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 600
+  leidahub:
+    type: file
+    path: ./providers/leidahub.yaml
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 600
+  nodetoolbox:
+    type: file
+    path: ./providers/nodetoolbox.yaml
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 600
   v2rayfree:
     type: file
     path: ./providers/v2rayfree.yaml
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
-      interval: 300
+      interval: 600
 proxies:
   - name: node-01
     type: hysteria
@@ -135,6 +156,9 @@ proxy-groups:
     timeout: 5
     lazy: false
     use:
+      - clashnodefree
+      - leidahub
+      - nodetoolbox
       - v2rayfree
     proxies:
       - node-01
