@@ -86,8 +86,7 @@ public class MainActivity extends Activity {
     private void onToggle() {
         int st = AirVpnService.state;
         if (st == AirVpnService.STATE_RUNNING || st == AirVpnService.STATE_CONNECTING) {
-            getSharedPreferences("fa", 0).edit().putBoolean("enabled", false).apply();
-            Intent i = new Intent(this, AirVpnService.class);
+                Intent i = new Intent(this, AirVpnService.class);
             i.setAction("stop");
             startService(i);
             return;
@@ -101,7 +100,6 @@ public class MainActivity extends Activity {
     }
 
     private void startVpn() {
-        getSharedPreferences("fa", 0).edit().putBoolean("enabled", true).apply();
         Intent i = new Intent(this, AirVpnService.class);
         i.setAction("start");
         startForegroundService(i);

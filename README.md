@@ -79,3 +79,8 @@ Android debug 证书（SHA-256 `6f27f525eb026205a7a7914b576c609ac200ed7c2c103a1c
 - 新增「模式」按钮：规则（国内直连、国外走节点） ↔ 全局（所有流量走节点），通过 mihomo API PATCH /configs 切换。
 - 新增开机自启：上次是开着的话，重启手机后自动拉起 VPN（BootReceiver + RECEIVE_BOOT_COMPLETED）。
 - 节点池刷新为当日最新（4 源：v2rayfree / nodetoolbox / leidahub / clashnodefree）。
+
+## v1.7.1（2026-12-19 23:55）
+- 撤销开机自启（用户要求：必须手动点才启动；删 BootReceiver 与 RECEIVE_BOOT_COMPLETED）。
+- url-test 测速频率加快：interval 300→90 秒、tolerance 80→50（更快切到更快的节点）。
+- 节点源扩到 7 个：v2rayfree / nodetoolbox / leidahub / clashnodefree / xfxssr / zhuhai / proxypool（后两个走本机代理抓 github raw）。

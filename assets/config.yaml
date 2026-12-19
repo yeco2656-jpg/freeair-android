@@ -44,6 +44,27 @@ proxy-providers:
       enable: false
       url: https://www.gstatic.com/generate_204
       interval: 600
+  xfxssr:
+    type: file
+    path: ./providers/xfxssr.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
+  zhuhai:
+    type: file
+    path: ./providers/zhuhai.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
+  proxypool:
+    type: file
+    path: ./providers/proxypool.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
 proxies:
   - name: node-01
     type: hysteria
@@ -162,8 +183,8 @@ proxy-groups:
   - name: FreeAir
     type: url-test
     url: https://www.gstatic.com/generate_204
-    interval: 300
-    tolerance: 80
+    interval: 90
+    tolerance: 50
     timeout: 5
     lazy: true
     use:
@@ -171,6 +192,9 @@ proxy-groups:
       - leidahub
       - nodetoolbox
       - v2rayfree
+      - proxypool
+      - zhuhai
+      - xfxssr
     proxies:
       - node-01
       - node-02
