@@ -65,6 +65,8 @@ public class AirVpnService extends VpnService {
         if (state == STATE_CONNECTING || state == STATE_RUNNING) {
             try { nm.notify(NOTIF_ID, buildNotification(s)); } catch (Throwable ignored) { }
         }
+        // v1.8.2：状态变了通知快捷设置磁贴刷新（连接中→已连接/失败）
+        FreeAirTile.requestRefresh(this);
     }
 
     private void notifyError() {
@@ -87,6 +89,8 @@ public class AirVpnService extends VpnService {
     public int onStartCommand(Intent intent, int flags, int startId) {
         String action = intent != null ? intent.getAction() : null;
         if ("stop".equals(action)) {
+            // v1.8.2：磁贴可能用 startForegroundService 发 stop —— 先 startForeground 满足契约再停
+            try { startForeground(NOTIF_ID, buildNotification("正在停止…")); } catch (Throwable ignored) { }
             stopVpn();
             return START_NOT_STICKY;
         }
@@ -94,6 +98,7 @@ public class AirVpnService extends VpnService {
         if (state == STATE_RUNNING || state == STATE_CONNECTING) return START_NOT_STICKY;
         state = STATE_CONNECTING;
         message = "";
+        FreeAirTile.requestRefresh(this);
         new Thread(this::doStart, "freeair-start").start();
         return START_NOT_STICKY;
     }
@@ -213,6 +218,7 @@ public class AirVpnService extends VpnService {
         try { TProxyService.TProxyStopService(); } catch (Throwable ignored) { }
         cleanup();
         if (state == STATE_RUNNING || state == STATE_CONNECTING) state = STATE_STOPPED;
+        FreeAirTile.requestRefresh(this);
         super.onDestroy();
     }
 }
