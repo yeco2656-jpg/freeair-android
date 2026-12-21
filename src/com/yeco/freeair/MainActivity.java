@@ -1,6 +1,7 @@
 package com.yeco.freeair;
 
 import android.app.Activity;
+import android.app.AlertDialog;
 import android.content.Intent;
 import android.graphics.Color;
 import android.net.Uri;
@@ -11,7 +12,10 @@ import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
 import android.view.View;
+import android.view.ViewGroup;
 import android.widget.Button;
+import android.widget.LinearLayout;
+import android.widget.ProgressBar;
 import android.widget.TextView;
 import android.widget.Toast;
 
@@ -22,6 +26,7 @@ import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.InputStream;
+import java.util.Locale;
 
 /** FreeAir 手机端主界面：状态卡 + 开关 + 阶段日志（v1.1） */
 public class MainActivity extends Activity {
@@ -30,6 +35,13 @@ public class MainActivity extends Activity {
 
     private TextView tvStatus, tvNode, tvSpeed, tvHint, tvLog;
     private Button btnToggle, btnRetest, btnUpdate, btnMode, btnImport, btnCountry;
+    private TextView tvUpdateChip;
+    private View updateDot;
+    private AlertDialog dlProgress;
+    private ProgressBar pbProgress;
+    private TextView tvProgress;
+    private int lastUpdState = -1;
+    private boolean updRenderedOnce = false;
     private final Handler ui = new Handler(Looper.getMainLooper());
     private boolean updating = false;
     private String modeNow = "rule";
@@ -71,6 +83,14 @@ public class MainActivity extends Activity {
         btnImport.setOnClickListener(v -> onImport());
         btnCountry.setOnClickListener(v -> onCountry());
 
+        // v1.10.0：右下角「检查更新」小胶囊 + 红点（有新版才亮）
+        tvUpdateChip = (TextView) findViewById(R.id.tvUpdateChip);
+        updateDot = findViewById(R.id.updateDot);
+        tvUpdateChip.setOnClickListener(v -> onUpdateChip());
+        Updater.init(this);
+        Updater.setListener(this::renderUpdater);
+        renderUpdater();
+
         if (Build.VERSION.SDK_INT >= 33) {
             try { requestPermissions(new String[]{ "android.permission.POST_NOTIFICATIONS" }, 9); } catch (Throwable ignored) { }
         }
@@ -81,10 +101,122 @@ public class MainActivity extends Activity {
     }
 
     @Override
-    protected void onResume() { super.onResume(); ui.post(poll); }
+    protected void onResume() { super.onResume(); ui.post(poll); Updater.check(this, false, false); renderUpdater(); }
 
     @Override
     protected void onPause() { super.onPause(); ui.removeCallbacks(poll); }
+
+    @Override
+    protected void onDestroy() {
+        Updater.setListener(null);
+        if (dlProgress != null && dlProgress.isShowing()) { try { dlProgress.dismiss(); } catch (Throwable ignored) { } }
+        super.onDestroy();
+    }
+
+    // ---------------- v1.10.0 应用内更新 UI ----------------
+    private void renderUpdater() {
+        if (isFinishing() || isDestroyed() || tvUpdateChip == null) return;
+        int st = Updater.state;
+        boolean dot = (st == Updater.S_HAS_UPDATE || st == Updater.S_DOWNLOADED);
+        updateDot.setVisibility(dot ? View.VISIBLE : View.GONE);
+        String label;
+        if (st == Updater.S_CHECKING) label = "检查中…";
+        else if (st == Updater.S_HAS_UPDATE) label = "发现新版本 " + Updater.stripV(Updater.latestTag);
+        else if (st == Updater.S_DOWNLOADING) label = "下载中 " + Updater.progress + "%";
+        else if (st == Updater.S_DOWNLOADED) label = "待安装 v" + Updater.stripV(Updater.latestTag);
+        else if (st == Updater.S_UP_TO_DATE) label = "已是最新";
+        else label = "检查更新";
+        if (!label.contentEquals(tvUpdateChip.getText())) tvUpdateChip.setText(label);
+        tvUpdateChip.setTextColor(Color.parseColor(dot ? "#0F172A" : "#64748B"));
+
+        if (dlProgress != null && dlProgress.isShowing()) {
+            if (st == Updater.S_DOWNLOADING) {
+                pbProgress.setProgress(Math.max(1, Updater.progress));
+                tvProgress.setText(progressText());
+            } else {
+                try { dlProgress.dismiss(); } catch (Throwable ignored) { }
+            }
+        }
+        String note = Updater.takeNotice();
+        if (note.length() > 0) Toast.makeText(this, note, Toast.LENGTH_LONG).show();
+        // 下载刚完成（本次前台渲染里 DOWNLOADING → DOWNLOADED）→ 直接调起系统安装器
+        if (updRenderedOnce && lastUpdState == Updater.S_DOWNLOADING && st == Updater.S_DOWNLOADED) {
+            Updater.install(this);
+        }
+        lastUpdState = st;
+        updRenderedOnce = true;
+    }
+
+    private String progressText() {
+        int p = Math.max(0, Math.min(100, Updater.progress));
+        long total = Updater.apkSize;
+        if (total <= 0) return p + "%";
+        long done = total * p / 100;
+        return String.format(Locale.ROOT, "%d%%（%.1f / %.1f MB）", p, done / 1048576.0, total / 1048576.0);
+    }
+
+    private void onUpdateChip() {
+        int st = Updater.state;
+        if (st == Updater.S_CHECKING) return;
+        if (st == Updater.S_DOWNLOADING) { showProgressDialog(); return; }
+        if (st == Updater.S_DOWNLOADED) {
+            new AlertDialog.Builder(this)
+                    .setTitle("安装更新 v" + Updater.stripV(Updater.latestTag))
+                    .setMessage("安装包已下载并校验通过（大小、SHA-256、包名、签名、版本号）。\n点「立即安装」会调起系统安装器，按提示点「安装」即可覆盖升级，数据不会丢。")
+                    .setPositiveButton("立即安装", (d, w) -> Updater.install(this))
+                    .setNegativeButton("稍后", null)
+                    .show();
+            return;
+        }
+        if (st == Updater.S_HAS_UPDATE) { showUpdateDialog(); return; }
+        Updater.check(this, true, true);
+    }
+
+    private void showUpdateDialog() {
+        String ver = Updater.stripV(Updater.latestTag);
+        String notes = Updater.latestNotes == null ? "" : Updater.latestNotes.trim();
+        if (notes.length() > 1500) notes = notes.substring(0, 1500) + "\n…";
+        String size = Updater.apkSize > 0 ? String.format(Locale.ROOT, "%.1f MB", Updater.apkSize / 1048576.0) : "";
+        String msg = "当前版本 v" + Updater.versionName(this) + " → 新版本 v" + ver
+                + (size.length() > 0 ? "（安装包 " + size + "）" : "") + "\n\n" + notes;
+        AlertDialog.Builder b = new AlertDialog.Builder(this)
+                .setTitle("发现新版本 v" + ver)
+                .setMessage(msg);
+        if (Updater.apkUrl.length() > 0) {
+            b.setPositiveButton("立即更新", (d, w) -> { Updater.download(this); showProgressDialog(); });
+            b.setNegativeButton("暂不更新", null);
+        } else {
+            msg = msg + "\n\n（这个 Release 没有附带 APK 附件，请到 Release 页面查看）";
+            b.setMessage(msg);
+            b.setNegativeButton("知道了", null);
+        }
+        b.show();
+    }
+
+    private void showProgressDialog() {
+        if (dlProgress != null && dlProgress.isShowing()) return;
+        int pad = Math.max(16, (int) (20 * getResources().getDisplayMetrics().density));
+        LinearLayout box = new LinearLayout(this);
+        box.setOrientation(LinearLayout.VERTICAL);
+        box.setPadding(pad, pad / 2, pad, 0);
+        tvProgress = new TextView(this);
+        tvProgress.setTextSize(13);
+        tvProgress.setTextColor(Color.parseColor("#64748B"));
+        tvProgress.setText(progressText());
+        pbProgress = new ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal);
+        pbProgress.setMax(100);
+        pbProgress.setProgress(Math.max(1, Updater.progress));
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        lp.topMargin = pad / 3;
+        box.addView(tvProgress);
+        box.addView(pbProgress, lp);
+        dlProgress = new AlertDialog.Builder(this)
+                .setTitle("正在下载 v" + Updater.stripV(Updater.latestTag))
+                .setView(box)
+                .setNegativeButton("取消下载", (d, w) -> Updater.cancelDownload())
+                .setOnCancelListener(d -> Updater.cancelDownload())
+                .show();
+    }
 
     private void onToggle() {
         int st = AirVpnService.state;

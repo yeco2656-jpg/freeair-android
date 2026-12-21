@@ -1,0 +1,7 @@
+# 二进制安装包走 GitHub Releases，不进 git 历史（仓库瘦身，2026-12-21 v1.10.0）
+*.apk
+*.apk.idsig
+build/
+.gradle/
+*.iml
+.idea/

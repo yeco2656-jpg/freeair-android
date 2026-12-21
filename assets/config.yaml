@@ -16,9 +16,23 @@ sniffer:
     TLS:
       ports: [443, 8443]
 proxy-providers:
+  alvinwiki:
+    type: file
+    path: ./providers/alvinwiki.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
   anaer:
     type: file
     path: ./providers/anaer.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
+  au1rxx:
+    type: file
+    path: ./providers/au1rxx.yaml
     health-check:
       enable: false
       url: https://www.gstatic.com/generate_204
@@ -30,9 +44,23 @@ proxy-providers:
       enable: false
       url: https://www.gstatic.com/generate_204
       interval: 600
+  barabama:
+    type: file
+    path: ./providers/barabama.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
   chengaopan:
     type: file
     path: ./providers/chengaopan.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
+  clashnode:
+    type: file
+    path: ./providers/clashnode.yaml
     health-check:
       enable: false
       url: https://www.gstatic.com/generate_204
@@ -65,6 +93,13 @@ proxy-providers:
       enable: false
       url: https://www.gstatic.com/generate_204
       interval: 600
+  ip43:
+    type: file
+    path: ./providers/ip43.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
   leidahub:
     type: file
     path: ./providers/leidahub.yaml
@@ -79,6 +114,13 @@ proxy-providers:
       enable: false
       url: https://www.gstatic.com/generate_204
       interval: 600
+  mfuu:
+    type: file
+    path: ./providers/mfuu.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
   nodetoolbox:
     type: file
     path: ./providers/nodetoolbox.yaml
@@ -89,6 +131,13 @@ proxy-providers:
   nomorewalls:
     type: file
     path: ./providers/nomorewalls.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
+  pawdroid:
+    type: file
+    path: ./providers/pawdroid.yaml
     health-check:
       enable: false
       url: https://www.gstatic.com/generate_204
@@ -110,6 +159,27 @@ proxy-providers:
   v2rayfree:
     type: file
     path: ./providers/v2rayfree.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
+  v2rayng:
+    type: file
+    path: ./providers/v2rayng.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
+  vpnchina:
+    type: file
+    path: ./providers/vpnchina.yaml
+    health-check:
+      enable: false
+      url: https://www.gstatic.com/generate_204
+      interval: 600
+  wg-us-01:
+    type: file
+    path: ./providers/wg-us-01.yaml
     health-check:
       enable: false
       url: https://www.gstatic.com/generate_204
@@ -242,6 +312,20 @@ proxies:
     protocol: udp
     up: "11 Mbps"
     down: "55 Mbps"
+  - name: "WG|WARP"
+    type: wireguard
+    server: engage.cloudflareclient.com
+    port: 2408
+    ip: 172.16.0.2
+    ipv6: "2606:4700:110:8ae4:775:1971:844d:610"
+    private-key: "MA3crOhdgW2LAr4L4cgOAJNbQAeP4/HThgWS+poIn1g="
+    public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
+    allowed-ips: ['0.0.0.0/0', '::/0']
+    udp: true
+    mtu: 1280
+    persistent-keepalive: 25
+    remote-dns-resolve: true
+    dns: ["1.1.1.1", "1.0.0.1", "2606:4700:4700::1111", "2606:4700:4700::1001"]
 profile:
   store-selected: true
 proxy-groups:
@@ -254,20 +338,30 @@ proxy-groups:
     max-failed-times: 3
     lazy: true
     use:
+      - alvinwiki
       - anaer
+      - au1rxx
       - awesomevpn
+      - barabama
       - chengaopan
+      - clashnode
       - clashnodefree
       - ermaozi
       - free18
       - haiwanai
+      - ip43
       - leidahub
       - mahdibland
+      - mfuu
       - nodetoolbox
       - nomorewalls
+      - pawdroid
       - proxypool
       - ripaojiedian
       - v2rayfree
+      - v2rayng
+      - vpnchina
+      - wg-us-01
       - xfxssr
       - zhuhai
     proxies:
@@ -288,6 +382,15 @@ rules:
   - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
   - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
   - IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
+  # v1.10.0：补 IPv6 私网/链路本地/组播 + IPv4 链路本地/组播 + .local，别把局域网流量塞进代理
+  - IP-CIDR,169.254.0.0/16,DIRECT,no-resolve
+  - IP-CIDR,224.0.0.0/4,DIRECT,no-resolve
+  - IP-CIDR,255.255.255.255/32,DIRECT,no-resolve
+  - IP-CIDR6,::1/128,DIRECT,no-resolve
+  - IP-CIDR6,fc00::/7,DIRECT,no-resolve
+  - IP-CIDR6,fe80::/10,DIRECT,no-resolve
+  - IP-CIDR6,ff00::/8,DIRECT,no-resolve
+  - DOMAIN-SUFFIX,local,DIRECT
   - GEOSITE,cn,DIRECT
   - GEOIP,CN,DIRECT,no-resolve
   - MATCH,FreeAir

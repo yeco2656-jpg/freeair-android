@@ -35,7 +35,14 @@ final class Core {
         LOG.add(line);
         while (LOG.size() > LOG_MAX) LOG.remove(0);
         try {
-            FileOutputStream fo = new FileOutputStream(new File(c.getFilesDir(), "freeair.log"), true);
+            File lf = new File(c.getFilesDir(), "freeair.log");
+            // v1.10.0：日志文件超过 128 KB 就滚成 freeair.log.1，旧日志不会无限长下去
+            if (lf.exists() && lf.length() > 128 * 1024) {
+                File old = new File(c.getFilesDir(), "freeair.log.1");
+                if (old.exists()) old.delete();
+                lf.renameTo(old);
+            }
+            FileOutputStream fo = new FileOutputStream(lf, true);
             fo.write((line + "\n").getBytes("UTF-8"));
             fo.close();
         } catch (Throwable ignored) { }
@@ -93,28 +100,35 @@ final class Core {
 
         String[][] files = {
                 { "config.yaml", "config.yaml" },
-                { "v2rayfree.yaml", "providers/v2rayfree.yaml" },
-                { "nodetoolbox.yaml", "providers/nodetoolbox.yaml" },
-                { "leidahub.yaml", "providers/leidahub.yaml" },
-                { "clashnodefree.yaml", "providers/clashnodefree.yaml" },
-                // 2026-12-20 v1.8.0 修：1.7.1 的 assets 里加了这 3 个源，但这里的释放清单漏了，
-                // 全新安装/升级后 providers 目录只有 4 个文件，config 里 use 的其余 3 个源找不到 → 1.7.1 的隐患，这里补上。
-                { "proxypool.yaml", "providers/proxypool.yaml" },
-                { "xfxssr.yaml", "providers/xfxssr.yaml" },
-                { "zhuhai.yaml", "providers/zhuhai.yaml" },
-                // 2026-12-20 v1.8.1：节点源扩容到 16 家（+9 源），这 9 个也要释放，否则 config 里 use 的 provider 找不到文件
+                { "alvinwiki.yaml", "providers/alvinwiki.yaml" },
+                { "anaer.yaml", "providers/anaer.yaml" },
+                { "au1rxx.yaml", "providers/au1rxx.yaml" },
                 { "awesomevpn.yaml", "providers/awesomevpn.yaml" },
+                { "barabama.yaml", "providers/barabama.yaml" },
+                { "chengaopan.yaml", "providers/chengaopan.yaml" },
+                { "clashnode.yaml", "providers/clashnode.yaml" },
+                { "clashnodefree.yaml", "providers/clashnodefree.yaml" },
+                { "ermaozi.yaml", "providers/ermaozi.yaml" },
                 { "free18.yaml", "providers/free18.yaml" },
                 { "haiwanai.yaml", "providers/haiwanai.yaml" },
-                { "nomorewalls.yaml", "providers/nomorewalls.yaml" },
+                { "ip43.yaml", "providers/ip43.yaml" },
+                { "leidahub.yaml", "providers/leidahub.yaml" },
                 { "mahdibland.yaml", "providers/mahdibland.yaml" },
-                { "ermaozi.yaml", "providers/ermaozi.yaml" },
+                { "mfuu.yaml", "providers/mfuu.yaml" },
+                { "nodetoolbox.yaml", "providers/nodetoolbox.yaml" },
+                { "nomorewalls.yaml", "providers/nomorewalls.yaml" },
+                { "pawdroid.yaml", "providers/pawdroid.yaml" },
+                { "proxypool.yaml", "providers/proxypool.yaml" },
                 { "ripaojiedian.yaml", "providers/ripaojiedian.yaml" },
-                { "anaer.yaml", "providers/anaer.yaml" },
-                { "chengaopan.yaml", "providers/chengaopan.yaml" },
+                { "v2rayfree.yaml", "providers/v2rayfree.yaml" },
+                { "v2rayng.yaml", "providers/v2rayng.yaml" },
+                { "vpnchina.yaml", "providers/vpnchina.yaml" },
+                { "wg-us-01.yaml", "providers/wg-us-01.yaml" },
+                { "xfxssr.yaml", "providers/xfxssr.yaml" },
+                { "zhuhai.yaml", "providers/zhuhai.yaml" },
                 { "countries.json", "countries.json" },
                 { "geosite.dat", "geosite.dat" },
-                { "country.mmdb", "country.mmdb" }
+                { "country.mmdb", "country.mmdb" },
         };
         for (String[] f : files) {
             File dst = new File(dir, f[1]);
@@ -140,8 +154,14 @@ final class Core {
     }
 
     static boolean waitPort(int port, int timeoutMs) {
+        return waitPort(port, timeoutMs, null);
+    }
+
+    /** v1.10.0：proc 非空时如果内核进程提前退出就立刻返回 false，不再干等满 20 秒 */
+    static boolean waitPort(int port, int timeoutMs, Process proc) {
         long end = System.currentTimeMillis() + timeoutMs;
         while (System.currentTimeMillis() < end) {
+            if (proc != null && !proc.isAlive()) return false;
             Socket s = new Socket();
             try {
                 s.connect(new InetSocketAddress("127.0.0.1", port), 300);
@@ -161,6 +181,7 @@ final class Core {
             conn = (HttpURLConnection) new URL(url).openConnection();
             conn.setConnectTimeout(timeoutMs);
             conn.setReadTimeout(timeoutMs);
+            conn.setRequestProperty("User-Agent", "FreeAir-Android");
             InputStream in = conn.getInputStream();
             ByteArrayOutputStream bo = new ByteArrayOutputStream();
             byte[] buf = new byte[8192];

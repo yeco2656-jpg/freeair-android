@@ -18,6 +18,12 @@ $classes= Join-Path $out 'classes'
 $dex    = Join-Path $out 'dex'
 $jdk    = $env:JAVA_HOME
 
+# v1.10.0：版本号从 AndroidManifest.xml 读（单一事实源），产物名跟着版本走 FreeAir-<version>-arm64.apk
+$manifestText = Get-Content -LiteralPath (Join-Path $here 'AndroidManifest.xml') -Raw -Encoding UTF8
+$verMatch = [regex]::Match($manifestText, 'android:versionName="([^"]+)"')
+$ver = if ($verMatch.Success) { $verMatch.Groups[1].Value } else { '0.0.0' }
+Write-Host "versionName = $ver"
+
 if (Test-Path $out) { Remove-Item -Recurse -Force $out }
 New-Item -ItemType Directory -Path $gen, $classes, $dex -Force | Out-Null
 
@@ -64,10 +70,12 @@ if ($LASTEXITCODE -ne 0) { throw 'zipalign failed' }
 
 Write-Host '[6/7] apksigner sign'
 $ks = Join-Path $env:USERPROFILE '.android\debug.keystore'
-$final = Join-Path $out 'FreeAir-1.0.0.apk'
+$final = Join-Path $out "FreeAir-$ver-arm64.apk"
 & "$bt\apksigner.bat" sign --ks $ks --ks-pass pass:android --key-pass pass:android --ks-key-alias androiddebugkey --v1-signing-enabled true --v2-signing-enabled true --out $final (Join-Path $out 'aligned.apk') 2>&1
 if ($LASTEXITCODE -ne 0) { throw 'apksigner sign failed' }
 
 Write-Host '[7/7] verify'
 & "$bt\apksigner.bat" verify --print-certs $final 2>&1 | Select-Object -First 6
 Get-Item $final | Select-Object FullName, @{n='MB';e={[math]::Round($_.Length/1MB,2)}} | Format-List
+Write-Host ("SHA256 " + (Get-FileHash -LiteralPath $final -Algorithm SHA256).Hash.ToLower())
+Write-Host ("SIZE   " + (Get-Item -LiteralPath $final).Length)

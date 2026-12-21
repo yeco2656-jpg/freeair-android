@@ -110,7 +110,7 @@ public class AirVpnService extends VpnService {
 
             setStage("② 启动 mihomo 内核");
             coreProc = Core.startCore(this);
-            if (!Core.waitPort(Core.SOCKS_PORT, 20000) || !Core.waitPort(Core.API_PORT, 3000)) {
+            if (!Core.waitPort(Core.SOCKS_PORT, 20000, coreProc) || !Core.waitPort(Core.API_PORT, 3000, coreProc)) {
                 throw new Exception("内核端口 10808/9097 没等到（看看 core.log）");
             }
             setStage("② 内核就绪（10808 / 9097 在听）");
@@ -204,7 +204,17 @@ public class AirVpnService extends VpnService {
 
     private void cleanup() {
         try { if (tunPfd != null) { tunPfd.close(); tunPfd = null; } } catch (Throwable ignored) { }
-        try { if (coreProc != null) { coreProc.destroy(); coreProc = null; } } catch (Throwable ignored) { }
+        // v1.10.0：先 destroy 等 1.5 秒，还没退就 destroyForcibly，避免内核进程残留占端口
+        try {
+            Process p = coreProc;
+            coreProc = null;
+            if (p != null) {
+                p.destroy();
+                try {
+                    if (!p.waitFor(1500, java.util.concurrent.TimeUnit.MILLISECONDS)) p.destroyForcibly();
+                } catch (Throwable ignored) { }
+            }
+        } catch (Throwable ignored) { }
     }
 
     @Override

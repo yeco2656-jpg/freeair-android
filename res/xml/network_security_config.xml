@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v1.10.0：不再全局 usesCleartextTraffic="true"。
+     默认禁明文，只给本机回环开明文（mihomo API 127.0.0.1:9097、SOCKS 127.0.0.1:10808）。
+     更新（GitHub API / Release 下载）、节点订阅（v2rayfree.cc）本来就都是 https。 -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">127.0.0.1</domain>
+        <domain includeSubdomains="false">localhost</domain>
+    </domain-config>
+</network-security-config>

@@ -4,34 +4,60 @@
 
 ## 下载
 
-- 最新版：[Releases](../../releases/latest) → `FreeAir-1.6.0-arm64.apk`
-- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.6.0-arm64.apk`
+- 最新版：[Releases](../../releases/latest) → `FreeAir-1.10.0-arm64.apk`
+- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.10.0-arm64.apk`
 
 装法：传到手机 → 点 APK → 允许「安装未知应用」→ 打开 → 点「启动」→ 系统弹「连接请求」时点**确定**。
 
-## 特性（v1.6.0）
+## 特性（v1.10.0）
 
 - 整机 VPN 接管：`VpnService` 建 TUN → `hev-socks5-tunnel 2.21.0` 转 SOCKS5 → mihomo `10808` 端口 → 规则分流
-- 内置 **71 个节点**：Free Air（hysteria ×7、hysteria2 ×4）+ v2rayfree.cc 每日订阅（trojan/ss/vmess 60 个）
-- url-test 每 180 秒自动选最快节点
-- **国内直连**（`GEOSITE,cn` + `GEOIP,CN`），其余走节点
-- DNS 1.1.1.1 / 8.8.8.8 走隧道
-- 界面：状态卡 + 启动/停止 + 重新测速 + 导入新节点 + **阶段日志**（① 准备配置 → ② 启动内核 → ③ 建隧道 → ④ 启动 hev → 已连接 / ✗ 原因）
-- 常驻通知每个阶段更新；失败另留一条「连接失败 + 原因」通知
-- 权限只要 INTERNET / FOREGROUND_SERVICE(+SPECIAL_USE) / POST_NOTIFICATIONS
-- 体积 24.9 MB（内核 64 MB 以 `libmihomo.so` 压进 APK；dex 约 20 KB）
-- minSdk 26（Android 8），targetSdk 34，仅 arm64-v8a
+- 内置 **26 家节点源 + 11 个官方节点**（1.9.0 起，与电脑端同一批 provider）；url-test 自动选最快
+- **规则模式**（`GEOSITE,cn` + `GEOIP,CN` 国内直连，其余走节点；私网 / IPv6 私网 / 组播 / `.local` 直连）与**全局模式**一键切换
+- 守卫（Guard.java）：每 30 秒看当前节点，延迟 > 800 ms 或超时就换最快；每 10 分钟一次全量测速；可按国家/地区固定节点
+- **应用内自动更新**（v1.10.0）：启动时静默检查 GitHub Releases，有新版本时右下角「检查更新」小胶囊亮**红点** → 点开看更新说明 →「立即更新 / 暂不更新」→ 下载 → 校验 → 调系统安装器
+- 下拉通知栏**快捷设置磁贴**（v1.8.2）
+- 界面：状态卡 + 启动/停止 + 重新测速 + 更新节点 + 模式 + 导入新节点 + 选国家/地区 + 阶段日志
+- 权限只要 INTERNET / FOREGROUND_SERVICE(+SPECIAL_USE) / POST_NOTIFICATIONS / REQUEST_INSTALL_PACKAGES
+- 体积 23.8 MB（内核以 `libmihomo.so` 压进 APK）；minSdk 26（Android 8），targetSdk 34，仅 arm64-v8a
+
+## 自动更新怎么工作
+
+```
+App 启动 / 回到前台（最多每 6 小时一次，只在前台，无常驻、无定时器）
+   └─ GET api.github.com/repos/yeco2656-jpg/freeair-android/releases/latest
+        网络三路回退：VPN 开着 → 本机 mihomo SOCKS5 127.0.0.1:10808 → 直连 GitHub → gh-proxy.org 镜像
+   └─ 版本比较：release 正文里的 versionCode 优先；没写就比 tag 的 semver（v1.10.0 > v1.9.0）
+        有新版本 → 右下角小胶囊变「发现新版本 x.y.z」+ 右上角红点亮起（状态缓存在 SharedPreferences，重启仍在）
+        点小胶囊 → 弹窗：更新说明（release 正文）+ 安装包大小 → [立即更新] [暂不更新]
+          [暂不更新] 只关弹窗，红点保留；之后随时可再点
+          [立即更新] 后台下载到 files/update/（断点续传，进度弹窗可取消）
+              → 校验：文件大小 + GitHub 资产自带的 sha256 digest
+              → 校验 APK：包名 com.yeco.freeair、签名证书与本机一致、versionCode 比当前大
+              → 调系统安装器（content:// 经自写 UpdateProvider 只读授权）→ 覆盖安装，数据不丢
+```
+
+- 没更新时点小胶囊 = 立即手动检查一次（不受 6 小时限制）；「已是最新 / 检查更新」。
+- 第一次更新需要用户在系统页里允许一次「FreeAir 安装未知应用」（Android 8+ 限制，任何侧载自更新都要）。
+- 发新版只要：改 `AndroidManifest.xml` 的 `versionCode`/`versionName` → `build-apk.ps1` → `git commit/tag` → `gh release create vX.Y.Z FreeAir-X.Y.Z-arm64.apk`，并在 release 正文写一行 `versionCode NN / X.Y.Z`。已装用户下次打开 App 就会亮红点。
 
 ## 架构
 
 ```
-MainActivity.java    界面：状态、节点/延迟、启动/停止、重新测速、导入新节点、阶段日志
-AirVpnService.java   VpnService：TUN 198.18.0.1/30 + fc00::1/126，路由 0.0.0.0/0、::/0
-                     → 起 mihomo（nativeLibraryDir/libmihomo.so -d files/mihomo）
-                     → 等 10808/9097 → 写 hev.yaml → TProxyService.TProxyStartService(cfg, fd)
-Core.java            资源释放、端口等待、httpGet、日志
-assets/              config.yaml（mixed-port 10808、11 节点 + v2rayfree provider + 直连规则）
-                     providers/v2rayfree.yaml（60 节点）、geosite.dat、country.mmdb
+src/com/yeco/freeair/
+  MainActivity.java    界面：状态、节点/延迟、启动/停止、重新测速、导入新节点、阶段日志、更新胶囊/对话框
+  AirVpnService.java   VpnService：TUN 198.18.0.1/30 + fc00::1/126，路由 0.0.0.0/0、::/0
+                       → 起 mihomo（nativeLibraryDir/libmihomo.so -d files/mihomo）
+                       → 等 10808/9097 → 写 hev.yaml → TProxyService.TProxyStartService(cfg, fd)
+  Core.java            资源释放（versionCode 变化时重刷 assets）、端口等待、httpGet/Patch/Put/Delete、日志滚动
+  Guard.java           守卫：慢/超时自动换节点、定时全量测速、固定国家/节点
+  Country.java         国家/地区识别（assets/countries.json，与电脑端同表）
+  FreeAirTile.java     通知栏快捷设置磁贴
+  Updater.java         自动更新状态机：查 GitHub Releases、下载（断点续传）、sha256/包名/签名校验、调安装器
+  UpdateProvider.java  content:// 只读共享安装包给系统安装器（替代 AndroidX FileProvider）
+assets/              config.yaml（mixed-port 10808、26 provider + 11 官方节点、直连规则）、26 个 provider、countries.json、geosite.dat、country.mmdb
+res/xml/             network_security_config.xml（默认禁明文，只放行 127.0.0.1/localhost）、backup_rules.xml、data_extraction_rules.xml
+res/layout/          activity_main.xml（含右下角更新胶囊 + 红点，纯 XML，无 AndroidX）
 ```
 
 ## 构建（不用 Gradle / Android Studio）
@@ -43,7 +69,9 @@ assets/              config.yaml（mixed-port 10808、11 节点 + v2rayfree prov
 D:\_apkbuild\src  ← 本仓库内容
 D:\_apkbuild\dl   ← mihomo-android-arm64-v8 (解压 mihomo-android-arm64-v8-v1.19.35.gz，64,060,568 B)
 D:\_apkbuild\hov  ← 解压 hev-socks5-tunnel.aar（含 classes.jar 与 jni/）
+$env:JAVA_HOME='C:\Program Files\Microsoft\jdk-21.0.13.103-hotspot'
 pwsh -NoProfile -File D:\_apkbuild\src\build-apk.ps1 -Root D:\_apkbuild
+# 产物：D:\_apkbuild\build\FreeAir-<versionName>-arm64.apk（版本号从 AndroidManifest.xml 读，并打印 SHA256）
 ```
 
 组件来源：
@@ -54,38 +82,47 @@ pwsh -NoProfile -File D:\_apkbuild\src\build-apk.ps1 -Root D:\_apkbuild
 1. JDK 21 的 javac 编匿名内部类，build-tools 34 的 d8 会 NPE → 回调全部改 lambda，并把 `core-lambda-stubs.jar` 加进 `-bootclasspath`。
 2. aapt2 在 Windows 会把子目录 asset 写成反斜杠路径（`assets\providers\...`）→ 打包脚本里自动改成 `/`。
 
-## 已知限制
+## 隐私与合规
 
-- 仅 arm64-v8a（2017 年后的手机基本都是）。
-- 「导入新节点」是手工选一个 mihomo 的 `config.yaml`（会自动改 `mixed-port: 10808`），没有做在线自动更新。
-- 公开免费节点会波动，失效时在电脑上 refresh 后重新导入，或换内置配置（卸载重装）。
-- 状态栏「钥匙」图标：Android 只在 VPN 隧道真正建立后显示；没出现说明没建起来——看界面底部阶段日志。
+- 不收集、不上传统计/崩溃/设备标识；没有第三方 SDK、没有广告。
+- `allowBackup=false` + `dataExtractionRules`/`fullBackupContent` 全排除：`files/mihomo`（节点配置）、`shared_prefs` 不会被云备份或换机迁移带走。
+- 默认禁止明文 HTTP，只对 `127.0.0.1` / `localhost`（mihomo 本机 API 与 SOCKS）放行；更新与订阅全部走 HTTPS。
+- 更新包必须通过 SHA-256 + 包名 + 签名证书 + versionCode 四重校验才会交给系统安装器，且只从本仓库 Releases（或 gh-proxy 镜像）获取。
+- 内置节点均为公开免费订阅源，不保证可用性与安全性；请遵守当地法律法规，仅用于合法用途。免费节点会波动，失效时点「更新节点」或到电脑端 refresh。
+
+## 常见问题
+
+- **状态栏/设置里显示「网络连接受限」或 Wi-Fi 带感叹号？** 这是 Android 的 Captive Portal 检测（系统去访问 Google 的 generate_204 地址）在国内本来就不通，与 VPN 无关；可用 adb 改成国内 204 地址：`adb shell settings put global captive_portal_http_url http://connect.rom.miui.com/generate_204`（https_url 同理）。
+- **怎么知道有新版本？** 打开 App 时自动查（6 小时一次）；有新版右下角小胶囊亮红点，写「发现新版本 x.y.z」。也可以随时点「检查更新」手动查。
+- **不想更新行不行？** 行。点「暂不更新」只是关掉弹窗，不影响使用；红点会留着提醒。
+- **更新失败？** 先看 Toast 提示；VPN 开着时更新走隧道，没开时直连 GitHub，都不通会自动试 gh-proxy 镜像。仍失败可在电脑上下载 Release 的 APK 传手机手动装（同签名可直接覆盖）。
+- **为什么第一次更新要允许「安装未知应用」？** Android 8+ 对侧载安装器的强制要求，只放给 FreeAir 即可。
+- **为什么更新节点有时全显示超时？** 免费公开节点本身波动，不是脚本/App 错。
+- **手机端没真机测过**：编译/签名/结构校验、PC 内核 `-t` 校验都过；装完看界面底部日志。
 
 ## 签名
 
-Android debug 证书（SHA-256 `6f27f525eb026205a7a7914b576c609ac200ed7c2c103a1caf2e33f66ec8a911`）。后续版本必须同签名才能覆盖安装，或者先卸载旧版。
+Android debug 证书（SHA-256 `6f27f525eb026205a7a7914b576c609ac200ed7c2c103a1caf2e33f66ec8a911`）。后续版本必须同签名才能覆盖安装，或者先卸载旧版；`Updater.verifyApk` 也会拒绝签名不一致的包。
+
 ## 更新记录
 
-- **1.8.0**（2026-12-20）：与电脑端同步的三大升级 ——
-  ① **修 url-test timeout 单位 bug**（	imeout: 3000 毫秒；1.7.1 是 	imeout: 5 毫秒，健康检查全超时，节点卡了也不会换）；
-  ② **守卫（Guard.java）**：VPN 运行期间每 30 秒检查当前节点，延迟 > 800 ms 或超时就自动换最快（固定了国家只在同国里换），每 10 分钟触发一次全量健康检查测速；
-  ③ **选国家 / 地区按钮**：输入国家（中文/代码/英文，如 日本 / JP / 英国 / GB）→ 列该国节点按延迟排序 → 点一条固定切换，第一项「★ 自动（全局最快）」恢复自动；国家识别表 assets/countries.json（85 个国家和地区，与电脑端共用）；
-  ④ 修 1.7.1 漏拷贝：Core.ensureAssets 补上 proxypool / xfxssr / zhuhai 三个 provider 与 countries.json（否则升级安装只释放 4 个源）。
-- **1.6.0**（2026-12-19）：配置性能优化（与电脑版同步）—— unified-delay / tcp-concurrent / sniffer / find-process-mode off；provider health-check 关（避免双份探测）；url-test interval 300、tolerance 80、lazy true。
-- **1.5.0**（2026-12-19）：多源节点池 —— 新增 nodetoolbox / leidahub(节点雷达) / clashnodefree 三个 provider（加上 v2rayfree 共 4 源，TPC 预筛后 ~200 条）；升级安装时按 versionCode 强制重刷 assets。
-- **1.4.0**（2026-12-19）：界面加「更新节点」按钮 —— 直接拉 https://v2rayfree.cc/sub/clash.yaml（每日更新），抽出 proxies 写到 providers/v2rayfree.yaml，停止再启动即生效。`n- **1.3.1**（2026-12-19）：+ TProxyIsRunning 看门狗（native 隧道线程退出会报错，不再假装已连接）。
-- **1.3.0**（2026-12-19）：修「日志走到 已连接 又立刻变回未连接」—— TProxyStartService 是立即返回的（隧道在 native 线程跑），1.2.0 误以为阻塞，返回后把 state 置 STOPPED 并 cleanup 杀掉内核/TUN。现改为启动成功后 state=RUNNING 并守住等 stop。
-- **1.2.0**（2026-12-19）：修致命启动失败 —— 1.0/1.1 把 `v2rayfree.yaml` 放在 assets 子目录，aapt2 在 Windows 上会把子目录资源写成反斜杠（`assets\providers\...`），手机上 `AssetManager.open("providers/v2rayfree.yaml")` 抛 FileNotFoundException，卡死在「① 准备配置文件」。现把节点池资源平铺到 assets 根（`assets/v2rayfree.yaml`），代码里再写到 `files/mihomo/providers/v2rayfree.yaml`（与 config.yaml 的 path 对应）。同时校验 APK zip 里 local/central 名字一致、无反斜杠。
-- **1.1.0**：界面底部阶段日志 + 阶段通知。
+- **1.10.0**（2026-12-21）：
+  ① **应用内自动更新**：`Updater.java` + `UpdateProvider.java`，右下角「检查更新」小胶囊 + 有新版亮红点；「立即更新 / 暂不更新」；断点续传下载；大小 + GitHub sha256 digest + 包名 + 签名证书 + versionCode 五重校验后调系统安装器；网络三路回退（本机 SOCKS → 直连 → gh-proxy 镜像）。
+  ② 安全加固：去掉全局 `usesCleartextTraffic="true"`，改 `network_security_config`（只放行 127.0.0.1/localhost 明文）；新增 `dataExtractionRules` / `fullBackupContent` 全排除。
+  ③ 分流规则补齐：IPv6 私网 `fc00::/7`、链路本地 `fe80::/10`、`::1/128`、IPv6 组播 `ff00::/8`、IPv4 链路本地 `169.254.0.0/16`、组播 `224.0.0.0/4`、`255.255.255.255/32`、`DOMAIN-SUFFIX,local` 直连（之前 IPv6 局域网会走代理）。
+  ④ 健壮性：内核进程提前退出时端口等待立即失败（不再干等 20 秒）；清理时 `destroy → waitFor(1.5s) → destroyForcibly` 防残留；`freeair.log` 超 128 KB 自动滚动；HTTP 请求带 `User-Agent`。
+  ⑤ 构建脚本：版本号从 manifest 读，产物名 `FreeAir-<ver>-arm64.apk`，打印 SHA256；仓库不再跟踪 APK（改由 Releases 托管）。
+  ⑥ 沿用 1.9.0 的 26 家节点源 + 11 官方节点（未单独发过 Release）。
+- **1.9.0**（2026-12-20）：节点源扩到 26 家（+vpnchina/clashnode/ip43/pawdroid/mfuu/barabama/au1rxx/v2rayng/wg-us-01 等），assets 30 项；versionCode 14。
+- **1.8.2**（2026-12-20）：通知栏快捷设置磁贴 `FreeAirTile`（Android 14+ 用 PendingIntent 版 `startActivityAndCollapse`）。
+- **1.8.1**：节点源 16 家（~822 节点）。
+- **1.8.0**：守卫自动换节点 + 选国家/地区 + url-test timeout 单位修复（5 毫秒→3000 毫秒）。
+- **1.7.1**：撤销开机自启（必须手动点启动）；节点源 7 家。
+- **1.7.0**：实时网速、规则/全局模式切换、提示文案。
+- **1.6.0**：配置性能优化（unified-delay / tcp-concurrent / sniffer / find-process-mode off）。
+- **1.5.0**：多源节点池；升级安装按 versionCode 强制重刷 assets。
+- **1.4.0**：「更新节点」按钮（在线拉 v2rayfree.cc 订阅）。
+- **1.3.x**：TProxy 看门狗（隧道线程退出报错）；修「连上即掉」。
+- **1.2.0**：assets 平铺，修 Windows aapt2 反斜杠路径导致 FileNotFoundException。
+- **1.1.0**：阶段日志 + 阶段通知。
 - **1.0.0**：首个版本。
-## v1.7.0（2026-12-19 深夜）
-- 修正提示文案：不再说「钥匙形状图标」，改为「连上后状态栏会出现「VPN」标识」。
-- 状态卡片新增实时网速（↑ 上行 / ↓ 下行）。
-- 新增「模式」按钮：规则（国内直连、国外走节点） ↔ 全局（所有流量走节点），通过 mihomo API PATCH /configs 切换。
-- 新增开机自启：上次是开着的话，重启手机后自动拉起 VPN（BootReceiver + RECEIVE_BOOT_COMPLETED）。
-- 节点池刷新为当日最新（4 源：v2rayfree / nodetoolbox / leidahub / clashnodefree）。
-
-## v1.7.1（2026-12-19 23:55）
-- 撤销开机自启（用户要求：必须手动点才启动；删 BootReceiver 与 RECEIVE_BOOT_COMPLETED）。
-- url-test 测速频率加快：interval 300→90 秒、tolerance 80→50（更快切到更快的节点）。
-- 节点源扩到 7 个：v2rayfree / nodetoolbox / leidahub / clashnodefree / xfxssr / zhuhai / proxypool（后两个走本机代理抓 github raw）。
