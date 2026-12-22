@@ -6,15 +6,19 @@ ipv6: true
 external-controller: 127.0.0.1:9097
 unified-delay: true
 tcp-concurrent: true
-find-process-mode: off
+find-process-mode: "off"
 sniffer:
   enable: true
   sniff:
     HTTP:
-      ports: [80, 8080-8880]
+      ports:
+      - 80
+      - 8080-8880
       override-destination: true
     TLS:
-      ports: [443, 8443]
+      ports:
+      - 443
+      - 8443
 proxy-providers:
   alvinwiki:
     type: file
@@ -23,51 +27,9 @@ proxy-providers:
       enable: false
       url: https://www.gstatic.com/generate_204
       interval: 600
-  anaer:
+  clashsuburl:
     type: file
-    path: ./providers/anaer.yaml
-    health-check:
-      enable: false
-      url: https://www.gstatic.com/generate_204
-      interval: 600
-  au1rxx:
-    type: file
-    path: ./providers/au1rxx.yaml
-    health-check:
-      enable: false
-      url: https://www.gstatic.com/generate_204
-      interval: 600
-  awesomevpn:
-    type: file
-    path: ./providers/awesomevpn.yaml
-    health-check:
-      enable: false
-      url: https://www.gstatic.com/generate_204
-      interval: 600
-  barabama:
-    type: file
-    path: ./providers/barabama.yaml
-    health-check:
-      enable: false
-      url: https://www.gstatic.com/generate_204
-      interval: 600
-  chengaopan:
-    type: file
-    path: ./providers/chengaopan.yaml
-    health-check:
-      enable: false
-      url: https://www.gstatic.com/generate_204
-      interval: 600
-  clashnode:
-    type: file
-    path: ./providers/clashnode.yaml
-    health-check:
-      enable: false
-      url: https://www.gstatic.com/generate_204
-      interval: 600
-  clashnodefree:
-    type: file
-    path: ./providers/clashnodefree.yaml
+    path: ./providers/clashsuburl.yaml
     health-check:
       enable: false
       url: https://www.gstatic.com/generate_204
@@ -75,48 +37,6 @@ proxy-providers:
   ermaozi:
     type: file
     path: ./providers/ermaozi.yaml
-    health-check:
-      enable: false
-      url: https://www.gstatic.com/generate_204
-      interval: 600
-  free18:
-    type: file
-    path: ./providers/free18.yaml
-    health-check:
-      enable: false
-      url: https://www.gstatic.com/generate_204
-      interval: 600
-  haiwanai:
-    type: file
-    path: ./providers/haiwanai.yaml
-    health-check:
-      enable: false
-      url: https://www.gstatic.com/generate_204
-      interval: 600
-  ip43:
-    type: file
-    path: ./providers/ip43.yaml
-    health-check:
-      enable: false
-      url: https://www.gstatic.com/generate_204
-      interval: 600
-  leidahub:
-    type: file
-    path: ./providers/leidahub.yaml
-    health-check:
-      enable: false
-      url: https://www.gstatic.com/generate_204
-      interval: 600
-  mahdibland:
-    type: file
-    path: ./providers/mahdibland.yaml
-    health-check:
-      enable: false
-      url: https://www.gstatic.com/generate_204
-      interval: 600
-  mfuu:
-    type: file
-    path: ./providers/mfuu.yaml
     health-check:
       enable: false
       url: https://www.gstatic.com/generate_204
@@ -135,9 +55,9 @@ proxy-providers:
       enable: false
       url: https://www.gstatic.com/generate_204
       interval: 600
-  pawdroid:
+  official:
     type: file
-    path: ./providers/pawdroid.yaml
+    path: ./providers/official.yaml
     health-check:
       enable: false
       url: https://www.gstatic.com/generate_204
@@ -156,37 +76,9 @@ proxy-providers:
       enable: false
       url: https://www.gstatic.com/generate_204
       interval: 600
-  v2rayfree:
+  xyfqzy:
     type: file
-    path: ./providers/v2rayfree.yaml
-    health-check:
-      enable: false
-      url: https://www.gstatic.com/generate_204
-      interval: 600
-  v2rayng:
-    type: file
-    path: ./providers/v2rayng.yaml
-    health-check:
-      enable: false
-      url: https://www.gstatic.com/generate_204
-      interval: 600
-  vpnchina:
-    type: file
-    path: ./providers/vpnchina.yaml
-    health-check:
-      enable: false
-      url: https://www.gstatic.com/generate_204
-      interval: 600
-  wg-us-01:
-    type: file
-    path: ./providers/wg-us-01.yaml
-    health-check:
-      enable: false
-      url: https://www.gstatic.com/generate_204
-      interval: 600
-  xfxssr:
-    type: file
-    path: ./providers/xfxssr.yaml
+    path: ./providers/xyfqzy.yaml
     health-check:
       enable: false
       url: https://www.gstatic.com/generate_204
@@ -198,199 +90,44 @@ proxy-providers:
       enable: false
       url: https://www.gstatic.com/generate_204
       interval: 600
-proxies:
-  - name: node-01
-    type: hysteria
-    server: 137.175.82.41
-    port: 45678
-    auth-str: "dongtaiwang.com"
-    sni: bing.com
-    skip-cert-verify: true
-    alpn: [h3]
-    protocol: udp
-    up: "11 Mbps"
-    down: "55 Mbps"
-  - name: node-02
-    type: hysteria
-    server: 137.175.82.42
-    port: 25671
-    auth-str: "dongtaiwang.com"
-    sni: bing.com
-    skip-cert-verify: true
-    alpn: [h3]
-    protocol: udp
-    up: "11 Mbps"
-    down: "55 Mbps"
-  - name: node-03
-    type: hysteria
-    server: 137.175.82.43
-    port: 25672
-    auth-str: "dongtaiwang.com"
-    sni: bing.com
-    skip-cert-verify: true
-    alpn: [h3]
-    protocol: udp
-    up: "11 Mbps"
-    down: "55 Mbps"
-  - name: node-04
-    type: hysteria
-    server: 137.175.82.44
-    port: 25673
-    auth-str: "dongtaiwang.com"
-    sni: bing.com
-    skip-cert-verify: true
-    alpn: [h3]
-    protocol: udp
-    up: "11 Mbps"
-    down: "55 Mbps"
-  - name: node-05
-    type: hysteria2
-    server: "2001:bc8:32d7:17b::4"
-    port: 22000
-    password: "dongtaiwang.com"
-    sni: www.microsoft.com
-    skip-cert-verify: true
-    up: "11 Mbps"
-    down: "55 Mbps"
-  - name: node-06
-    type: hysteria2
-    server: "2001:bc8:32d7:17b::6"
-    port: 22000
-    password: "dongtaiwang.com"
-    sni: www.microsoft.com
-    skip-cert-verify: true
-    up: "11 Mbps"
-    down: "55 Mbps"
-  - name: node-07
-    type: hysteria2
-    server: "2001:bc8:32d7:17b::7"
-    port: 22000
-    password: "dongtaiwang.com"
-    sni: www.microsoft.com
-    skip-cert-verify: true
-    up: "11 Mbps"
-    down: "55 Mbps"
-  - name: node-08
-    type: hysteria2
-    server: "2001:bc8:32d7:17b::8"
-    port: 22000
-    password: "dongtaiwang.com"
-    sni: www.microsoft.com
-    skip-cert-verify: true
-    up: "11 Mbps"
-    down: "55 Mbps"
-  - name: node-09
-    type: hysteria
-    server: 38.174.184.194
-    port: 20022
-    auth-str: "dongtaiwang.com"
-    sni: bing.com
-    skip-cert-verify: true
-    alpn: [h3]
-    protocol: udp
-    up: "20 Mbps"
-    down: "20 Mbps"
-  - name: node-10
-    type: hysteria
-    server: 38.174.184.195
-    port: 25674
-    auth-str: "dongtaiwang.com"
-    sni: bing.com
-    skip-cert-verify: true
-    alpn: [h3]
-    protocol: udp
-    up: "20 Mbps"
-    down: "20 Mbps"
-  - name: node-11
-    type: hysteria
-    server: 62.210.70.191
-    port: 33221
-    auth-str: "dongtaiwang.com"
-    sni: bing.com
-    skip-cert-verify: true
-    alpn: [h3]
-    protocol: udp
-    up: "11 Mbps"
-    down: "55 Mbps"
-  - name: "WG|WARP"
-    type: wireguard
-    server: engage.cloudflareclient.com
-    port: 2408
-    ip: 172.16.0.2
-    ipv6: "2606:4700:110:8ae4:775:1971:844d:610"
-    private-key: "MA3crOhdgW2LAr4L4cgOAJNbQAeP4/HThgWS+poIn1g="
-    public-key: "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo="
-    allowed-ips: ['0.0.0.0/0', '::/0']
-    udp: true
-    mtu: 1280
-    persistent-keepalive: 25
-    remote-dns-resolve: true
-    dns: ["1.1.1.1", "1.0.0.1", "2606:4700:4700::1111", "2606:4700:4700::1001"]
+proxies: []
 profile:
   store-selected: true
 proxy-groups:
-  - name: FreeAir
-    type: url-test
-    url: https://www.gstatic.com/generate_204
-    interval: 300
-    tolerance: 30
-    timeout: 3000
-    max-failed-times: 3
-    lazy: true
-    use:
-      - alvinwiki
-      - anaer
-      - au1rxx
-      - awesomevpn
-      - barabama
-      - chengaopan
-      - clashnode
-      - clashnodefree
-      - ermaozi
-      - free18
-      - haiwanai
-      - ip43
-      - leidahub
-      - mahdibland
-      - mfuu
-      - nodetoolbox
-      - nomorewalls
-      - pawdroid
-      - proxypool
-      - ripaojiedian
-      - v2rayfree
-      - v2rayng
-      - vpnchina
-      - wg-us-01
-      - xfxssr
-      - zhuhai
-    proxies:
-      - node-01
-      - node-02
-      - node-03
-      - node-04
-      - node-05
-      - node-06
-      - node-07
-      - node-08
-      - node-09
-      - node-10
-      - node-11
+- name: FreeAir
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 30
+  timeout: 3000
+  max-failed-times: 3
+  lazy: true
+  use:
+  - alvinwiki
+  - clashsuburl
+  - ermaozi
+  - nodetoolbox
+  - nomorewalls
+  - official
+  - proxypool
+  - ripaojiedian
+  - xyfqzy
+  - zhuhai
+  proxies: []
 rules:
-  - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
-  - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
-  - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
-  - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
-  - IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
-  # v1.10.0：补 IPv6 私网/链路本地/组播 + IPv4 链路本地/组播 + .local，别把局域网流量塞进代理
-  - IP-CIDR,169.254.0.0/16,DIRECT,no-resolve
-  - IP-CIDR,224.0.0.0/4,DIRECT,no-resolve
-  - IP-CIDR,255.255.255.255/32,DIRECT,no-resolve
-  - IP-CIDR6,::1/128,DIRECT,no-resolve
-  - IP-CIDR6,fc00::/7,DIRECT,no-resolve
-  - IP-CIDR6,fe80::/10,DIRECT,no-resolve
-  - IP-CIDR6,ff00::/8,DIRECT,no-resolve
-  - DOMAIN-SUFFIX,local,DIRECT
-  - GEOSITE,cn,DIRECT
-  - GEOIP,CN,DIRECT,no-resolve
-  - MATCH,FreeAir
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
+- IP-CIDR,169.254.0.0/16,DIRECT,no-resolve
+- IP-CIDR,224.0.0.0/4,DIRECT,no-resolve
+- "IP-CIDR,255.255.255.255/32,DIRECT,no-resolve"
+- IP-CIDR6,::1/128,DIRECT,no-resolve
+- IP-CIDR6,fc00::/7,DIRECT,no-resolve
+- IP-CIDR6,fe80::/10,DIRECT,no-resolve
+- IP-CIDR6,ff00::/8,DIRECT,no-resolve
+- DOMAIN-SUFFIX,local,DIRECT
+- GEOSITE,cn,DIRECT
+- GEOIP,CN,DIRECT,no-resolve
+- MATCH,FreeAir

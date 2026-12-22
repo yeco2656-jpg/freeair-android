@@ -11,14 +11,20 @@ import android.os.Build;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
+import android.text.Editable;
+import android.text.TextWatcher;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.ArrayAdapter;
 import android.widget.Button;
+import android.widget.EditText;
 import android.widget.LinearLayout;
+import android.widget.ListView;
 import android.widget.ProgressBar;
 import android.widget.TextView;
 import android.widget.Toast;
 
+import org.json.JSONArray;
 import org.json.JSONObject;
 
 import java.io.ByteArrayOutputStream;
@@ -26,7 +32,11 @@ import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.InputStream;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
 import java.util.Locale;
+import java.util.Map;
 
 /** FreeAir 手机端主界面：状态卡 + 开关 + 阶段日志（v1.1） */
 public class MainActivity extends Activity {
@@ -34,7 +44,7 @@ public class MainActivity extends Activity {
     private static final int REQ_IMPORT = 101;
 
     private TextView tvStatus, tvNode, tvSpeed, tvHint, tvLog;
-    private Button btnToggle, btnRetest, btnUpdate, btnMode, btnImport, btnCountry;
+    private Button btnToggle, btnRetest, btnUpdate, btnMode, btnImport, btnCountry, btnAllNodes;
     private TextView tvUpdateChip;
     private View updateDot;
     private AlertDialog dlProgress;
@@ -75,6 +85,7 @@ public class MainActivity extends Activity {
         btnMode = (Button) findViewById(R.id.btnMode);
         btnImport = (Button) findViewById(R.id.btnImport);
         btnCountry = (Button) findViewById(R.id.btnCountry);
+        btnAllNodes = (Button) findViewById(R.id.btnAllNodes);
 
         btnToggle.setOnClickListener(v -> onToggle());
         btnRetest.setOnClickListener(v -> onRetest());
@@ -82,6 +93,7 @@ public class MainActivity extends Activity {
         btnMode.setOnClickListener(v -> onMode());
         btnImport.setOnClickListener(v -> onImport());
         btnCountry.setOnClickListener(v -> onCountry());
+        btnAllNodes.setOnClickListener(v -> onAllNodes());
 
         // v1.10.0：右下角「检查更新」小胶囊 + 红点（有新版才亮）
         tvUpdateChip = (TextView) findViewById(R.id.tvUpdateChip);
@@ -513,11 +525,11 @@ public class MainActivity extends Activity {
                         labels.add("★ 自动（全局最快）");
                         names.add("");
                         for (String s : alive) {
-                            labels.add(Integer.parseInt(s.substring(0, 6)) + " ms · " + s.substring(7));
+                            labels.add(Integer.parseInt(s.substring(0, 6)) + " ms · " + displayName(s.substring(7)));
                             names.add(s.substring(7));
                         }
                         for (String nm : dead) {
-                            labels.add("超时 · " + nm);
+                            labels.add("超时 · " + displayName(nm));
                             names.add(nm);
                         }
                         note = ci.flag + " " + ci.zh + "：" + alive.size() + " 个有响应 / 共 " + mine.size() + " 个 —— 点一条切换（★=恢复自动）";
@@ -553,6 +565,147 @@ public class MainActivity extends Activity {
         }).start();
     }
 
+    /** 2026-12-22 v1.11.0：把节点名里的 "|" 换成 " · "，让来源/地区/名称一眼认得 */
+    private static String displayName(String nm) {
+        if (nm == null) return "";
+        return nm.replace("|", " · ");
+    }
+
+    /** 全部节点：列当前节点池所有节点（有响应按延迟排前，超时排后），带搜索框；点一条固定，★ 恢复自动 */
+    private void onAllNodes() {
+        if (AirVpnService.state != AirVpnService.STATE_RUNNING) {
+            tvHint.setText("先启动 VPN，再看全部节点。");
+            return;
+        }
+        tvHint.setText("正在读取全部节点…");
+        new Thread(() -> {
+            final List<String> labels = new ArrayList<>();
+            final List<String> names = new ArrayList<>();
+            String note = "";
+            try {
+                String gRaw = Core.httpGet(Core.API + "/proxies/FreeAir", 4000);
+                if (gRaw == null) {
+                    note = "读不到内核（VPN 没在跑？）";
+                } else {
+                    JSONArray all = new JSONObject(gRaw).optJSONArray("all");
+                    Map<String, Integer> snap = Guard.snapshotMap();
+                    List<String[]> ok = new ArrayList<>();
+                    List<String[]> dead = new ArrayList<>();
+                    if (all != null) {
+                        for (int i = 0; i < all.length(); i++) {
+                            String nm = all.optString(i, "");
+                            if (nm.length() == 0) continue;
+                            Integer d = snap.get(nm);
+                            String lab = displayName(nm);
+                            if (d != null && d > 0) {
+                                ok.add(new String[]{ String.format(Locale.ROOT, "%06d", d), String.valueOf(d), lab, nm });
+                            } else {
+                                dead.add(new String[]{ "999999", "", lab, nm });
+                            }
+                        }
+                    }
+                    Collections.sort(ok, (a, b) -> a[0].compareTo(b[0]));
+                    Collections.sort(dead, (a, b) -> a[2].compareTo(b[2]));
+                    labels.add("★ 自动（全局最快）");
+                    names.add("");
+                    for (String[] x : ok) { labels.add(x[1] + " ms · " + x[2]); names.add(x[3]); }
+                    for (String[] x : dead) { labels.add("超时 · " + x[2]); names.add(x[3]); }
+                    note = "共 " + (ok.size() + dead.size()) + " 个节点，有响应 " + ok.size() + " 个 —— 点一条固定（★ = 恢复自动）";
+                }
+            } catch (Throwable t) {
+                note = "读取失败：" + t;
+            }
+            final String fnote = note;
+            final String[] labelsArr = labels.toArray(new String[0]);
+            final String[] namesArr = names.toArray(new String[0]);
+            ui.post(() -> {
+                tvHint.setText(fnote);
+                if (labelsArr.length == 0) return;
+                showAllNodesDialog(labelsArr, namesArr);
+            });
+        }).start();
+    }
+
+    private void showAllNodesDialog(final String[] labels, final String[] names) {
+        final LinearLayout box = new LinearLayout(this);
+        box.setOrientation(LinearLayout.VERTICAL);
+        int pad = Math.max(12, (int) (14 * getResources().getDisplayMetrics().density));
+        box.setPadding(pad, pad / 2, pad, 0);
+        final EditText et = new EditText(this);
+        et.setHint("筛选：日本 / 香港 / 官方 / ClashSubURL");
+        box.addView(et);
+        final ListView lv = new ListView(this);
+        final ArrayAdapter<String> ad = new ArrayAdapter<>(this, android.R.layout.simple_list_item_1, new ArrayList<String>());
+        lv.setAdapter(ad);
+        box.addView(lv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
+                (int) (420 * getResources().getDisplayMetrics().density)));
+        final List<String> fl = new ArrayList<>();
+        final List<String> fn = new ArrayList<>();
+        final NodeFilterWatcher fw = new NodeFilterWatcher(et, ad, fl, fn, labels, names);
+        et.addTextChangedListener(fw);
+        fw.refill();
+        final AlertDialog dlg = new AlertDialog.Builder(this)
+                .setTitle("全部节点 · 点一条固定")
+                .setView(box)
+                .setNegativeButton("关闭", null)
+                .create();
+        lv.setOnItemClickListener((parent, view, pos, id) -> {
+            final String pick = fn.get(pos);
+            new Thread(() -> {
+                final String msg;
+                if (pick.length() == 0) {
+                    Guard.clearPinned();
+                    msg = "已恢复自动（全局最快）。";
+                } else {
+                    Guard.setPinned(pick);
+                    msg = "已固定：" + displayName(pick) + " —— 慢了会自动换同国最快的";
+                }
+                ui.post(() -> tvHint.setText(msg));
+            }).start();
+            dlg.dismiss();
+        });
+        dlg.show();
+    }
+
+    /** 全部节点弹窗的搜索框监听（命名内部类，避免 d8 对匿名内部类的 internal error） */
+    private static final class NodeFilterWatcher implements TextWatcher {
+        private final EditText et;
+        private final ArrayAdapter<String> ad;
+        private final List<String> fl;
+        private final List<String> fn;
+        private final String[] labels;
+        private final String[] names;
+
+        NodeFilterWatcher(EditText et, ArrayAdapter<String> ad, List<String> fl, List<String> fn,
+                          String[] labels, String[] names) {
+            this.et = et;
+            this.ad = ad;
+            this.fl = fl;
+            this.fn = fn;
+            this.labels = labels;
+            this.names = names;
+        }
+
+        void refill() {
+            String q = et.getText().toString().trim().toLowerCase(Locale.ROOT);
+            fl.clear();
+            fn.clear();
+            ad.clear();
+            for (int i = 0; i < labels.length; i++) {
+                if (q.length() == 0 || labels[i].toLowerCase(Locale.ROOT).contains(q)) {
+                    fl.add(labels[i]);
+                    fn.add(names[i]);
+                }
+            }
+            ad.addAll(fl);
+            ad.notifyDataSetChanged();
+        }
+
+        @Override public void beforeTextChanged(CharSequence s, int start, int count, int after) { }
+        @Override public void onTextChanged(CharSequence s, int start, int before, int count) { refill(); }
+        @Override public void afterTextChanged(Editable s) { }
+    }
+
     private static String fmtRate(double bps) {
         if (bps < 1024) return String.format("%.0f B/s", bps);
         if (bps < 1048576) return String.format("%.1f KB/s", bps / 1024.0);
@@ -566,7 +719,7 @@ public class MainActivity extends Activity {
             tvStatus.setTextColor(Color.parseColor("#16A34A"));
             btnToggle.setText("停止");
             btnRetest.setEnabled(true);
-            String s = "节点 " + (nodeNow.length() > 0 ? nodeNow : "…");
+            String s = "节点 " + (nodeNow.length() > 0 ? displayName(nodeNow) : "…");
             if (nodeDelay > 0) s += " · " + nodeDelay + " ms";
             if (pinnedNow.length() > 0) s += " · 已固定";
             s += "\n国内直连 · 国外走节点 · 全部流量已接管";

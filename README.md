@@ -4,20 +4,22 @@
 
 ## 下载
 
-- 最新版：[Releases](../../releases/latest) → `FreeAir-1.10.0-arm64.apk`
-- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.10.0-arm64.apk`
+- 最新版：[Releases](../../releases/latest) → `FreeAir-1.11.0-arm64.apk`
+- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.11.0-arm64.apk`
 
 装法：传到手机 → 点 APK → 允许「安装未知应用」→ 打开 → 点「启动」→ 系统弹「连接请求」时点**确定**。
 
-## 特性（v1.10.0）
+## 特性（v1.11.0）
 
 - 整机 VPN 接管：`VpnService` 建 TUN → `hev-socks5-tunnel 2.21.0` 转 SOCKS5 → mihomo `10808` 端口 → 规则分流
-- 内置 **26 家节点源 + 11 个官方节点**（1.9.0 起，与电脑端同一批 provider）；url-test 自动选最快
+- 内置 **10 家健康节点源**（`official` 官方包全槽位 22 条 + `alvinwiki` + 8 家实测存活第三方，共 88 节点，2026-12-22 全池健康检查后修剪，与电脑端同一批 provider）；url-test 自动选最快
+- **全部节点**（v1.11.0）：主界面「全部节点」→ 弹窗列出节点池里每一个节点（`延迟 ms · 显示名`，有响应按延迟排前、超时排后），带搜索筛选框；点一条即固定，点「★ 自动（全局最快）」恢复自动
+- **可读节点名**（v1.11.0）：节点名一律 `来源 · 国家/地区 · 协议 · 端口`（如 `官方 · 🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.21`、`ClashSubURL · 美国_加州_01`），不再出现看不懂的原始 ID
 - **规则模式**（`GEOSITE,cn` + `GEOIP,CN` 国内直连，其余走节点；私网 / IPv6 私网 / 组播 / `.local` 直连）与**全局模式**一键切换
-- 守卫（Guard.java）：每 30 秒看当前节点，延迟 > 800 ms 或超时就换最快；每 10 分钟一次全量测速；可按国家/地区固定节点
+- 守卫（Guard.java）：每 30 秒看当前节点，延迟 > 800 ms 或超时就换最快；每 10 分钟一次全量测速；可按国家/地区或单个节点固定
 - **应用内自动更新**（v1.10.0）：启动时静默检查 GitHub Releases，有新版本时右下角「检查更新」小胶囊亮**红点** → 点开看更新说明 →「立即更新 / 暂不更新」→ 下载 → 校验 → 调系统安装器
 - 下拉通知栏**快捷设置磁贴**（v1.8.2）
-- 界面：状态卡 + 启动/停止 + 重新测速 + 更新节点 + 模式 + 导入新节点 + 选国家/地区 + 阶段日志
+- 界面：状态卡 + 启动/停止 + 重新测速 + 更新节点 + 模式 + 导入新节点 + 选国家/地区 + 全部节点 + 阶段日志
 - 权限只要 INTERNET / FOREGROUND_SERVICE(+SPECIAL_USE) / POST_NOTIFICATIONS / REQUEST_INSTALL_PACKAGES
 - 体积 23.8 MB（内核以 `libmihomo.so` 压进 APK）；minSdk 26（Android 8），targetSdk 34，仅 arm64-v8a
 
@@ -55,7 +57,7 @@ src/com/yeco/freeair/
   FreeAirTile.java     通知栏快捷设置磁贴
   Updater.java         自动更新状态机：查 GitHub Releases、下载（断点续传）、sha256/包名/签名校验、调安装器
   UpdateProvider.java  content:// 只读共享安装包给系统安装器（替代 AndroidX FileProvider）
-assets/              config.yaml（mixed-port 10808、26 provider + 11 官方节点、直连规则）、26 个 provider、countries.json、geosite.dat、country.mmdb
+assets/              config.yaml（mixed-port 10808、10 provider、直连规则）、10 个 provider（official/alvinwiki/clashsuburl/ermaozi/nodetoolbox/nomorewalls/proxypool/ripaojiedian/xyfqzy/zhuhai）、countries.json、geosite.dat、country.mmdb（共 14 个文件）
 res/xml/             network_security_config.xml（默认禁明文，只放行 127.0.0.1/localhost）、backup_rules.xml、data_extraction_rules.xml
 res/layout/          activity_main.xml（含右下角更新胶囊 + 红点，纯 XML，无 AndroidX）
 ```

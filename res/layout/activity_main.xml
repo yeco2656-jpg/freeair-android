@@ -118,9 +118,17 @@
 
             <Button
                 android:id="@+id/btnCountry"
-                android:layout_width="match_parent"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:text="选国家 / 地区（选最快节点）" />
+                android:layout_weight="1"
+                android:text="选国家 / 地区" />
+
+            <Button
+                android:id="@+id/btnAllNodes"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="全部节点" />
         </LinearLayout>
 
         <TextView

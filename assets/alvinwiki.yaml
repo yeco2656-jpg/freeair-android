@@ -1,5 +1,5 @@
 proxies:
-  - name: "AW|v2ray-AnyTLS"
+  - name: "Wiki官方|🇫🇷 法国 · AnyTLS · 45550"
     type: anytls
     server: ip5.934618.xyz
     port: 45550
@@ -8,7 +8,7 @@ proxies:
     alpn: [h3]
     skip-cert-verify: false
     udp: true
-  - name: "AW|ss-SSR"
+  - name: "Wiki官方|🇺🇸 美国 · SSR · 55008"
     type: ssr
     server: ssr2.762988.xyz
     port: 55008
@@ -19,7 +19,7 @@ proxies:
     protocol-param: ""
     obfs-param: ""
     udp: true
-  - name: "AW|v2ray-VMess-IPv6"
+  - name: "Wiki官方|🇫🇷 法国 · VMess · 38657"
     type: vmess
     server: "2001:bc8:32d7:1a9::12"
     port: 38657
@@ -29,7 +29,7 @@ proxies:
     network: ws
     ws-opts:
       path: /alvin9999.com
-  - name: "AW|ss-IPv6"
+  - name: "Wiki官方|🇫🇷 法国 · SS · 22222"
     type: ss
     server: "2001:bc8:32d7:17b::100"
     port: 22222

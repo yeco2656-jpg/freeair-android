@@ -1,66 +1,62 @@
 proxies:
-  - name: "EMZ|🇹🇭[www.v2nodes.com] vless-TH-1..."
-    network: ws
-    port: 80
-    server: aisplay.ais.co.th
-    tls: false
-    type: vless
-    uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-    ws-opts:
-      headers:
-        Host: ds6fb3q8fg3nh.cloudfront.net
-      path: /put
-  - cipher: aes-256-gcm
-    name: "EMZ|🇬🇧[www.v2nodes.com] ss-GB-1626..."
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 185.122.130.9
-    type: ss
-  - name: "EMZ|🇸🇬[www.v2nodes.com] trojan-SG-... #1"
-    network: ws
-    password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-    port: 8443
-    server: www.wto.org
-    skip-cert-verify: true
-    sni: jiangjc.pages.dev
-    type: trojan
-    ws-opts:
-      headers:
-        Host: jiangjc.pages.dev
-      path: /
-  - alpn:
-    - h2
-    client-fingerprint: chrome
-    encryption: none
-    name: "EMZ|🇺🇸US_24|1.2MB/s"
-    network: xhttp
-    port: 443
-    server: u5.000000805.kdns.fr
-    servername: u5.000000805.kdns.fr
-    tls: true
-    type: vless
-    udp: true
-    uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
-    xhttp-opts:
-      host: u5.000000805.kdns.fr
-      mode: auto
-      path: /ZDHKVKJ11njw4WRzm
-    xudp: true
-  - alpn:
-    - h2
-    client-fingerprint: chrome
-    encryption: none
-    name: "EMZ|🇺🇸US_25|1.6MB/s"
-    network: xhttp
-    port: 443
-    server: u9.000000805.kdns.fr
-    servername: u9.000000805.kdns.fr
-    tls: true
-    type: vless
-    udp: true
-    uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
-    xhttp-opts:
-      host: u9.000000805.kdns.fr
-      mode: auto
-      path: /ZDHKVKJ11njw4WRzm
-    xudp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc
+  name: 'Ermaozi|🇺🇸 美国 | USA #1'
+  network: xhttp
+  port: 443
+  server: usir.vgs.net.tr
+  servername: digikala.vgs.net.tr
+  tls: true
+  type: vless
+  udp: true
+  uuid: b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7
+  xhttp-opts:
+    host: usir.vgs.net.tr
+    mode: auto
+    path: /requestdatasources
+    x-padding-bytes: 100-1000
+- name: Ermaozi|🇧🇪 比利时 | BEL
+  server: 82.152.192.177
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: Ermaozi|🇨🇦 加拿大 | CAN 3
+  server: 178.93.212.169
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
+- name: Ermaozi|🇷🇺 俄罗斯 | RUS 2
+  server: r7.pythonmakemigreat.wiki
+  port: 8443
+  type: vless
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  tls: true
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: 40a4b9403abe554c
+  servername: cdn.study.golangwikito.cfd
+  client-fingerprint: safari
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: cdn.study.golangwikito.cfd
+    mode: packet-up
+    x-padding-bytes: 100-500
+  udp: true
