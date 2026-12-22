@@ -4,14 +4,15 @@
 
 ## 下载
 
-- 最新版：[Releases](../../releases/latest) → `FreeAir-1.11.1-arm64.apk`
-- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.11.1-arm64.apk`
+- 最新版：[Releases](../../releases/latest) → `FreeAir-1.11.2-arm64.apk`
+- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.11.2-arm64.apk`
 
 装法：传到手机 → 点 APK → 允许「安装未知应用」→ 打开 → 点「启动」→ 系统弹「连接请求」时点**确定**。
 
-## 特性（v1.11.1）
+## 特性（v1.11.2）
 
 - 整机 VPN 接管：`VpnService` 建 TUN → `hev-socks5-tunnel 2.21.0` 转 SOCKS5 → mihomo `10808` 端口 → 规则分流
+- **「更新节点」按钮修复**（v1.11.2）：旧版点它仍去拉已停用的 `v2rayfree.cc`（写进不再被引用的 `providers/v2rayfree.yaml`，等于没更新）。现在改成从 GitHub 仓库最新 `assets/` 同步 10 个 provider（先走 `gh-proxy.org` 镜像，再直连），**手机端不用等新 APK 也能拿到电脑端最新节点池**；同步完点「停止」再「启动」生效
 - 内置 **10 家健康节点源**（`official` 官方包 10 类工具 × ip/ipp 两套全槽位 + legacy singbox 共 26 条，健康修剪后 20 条；另有 `alvinwiki` + 8 家实测存活第三方，共 **75 节点**，2026-12-22 深夜全池健康检查后修剪，与电脑端同一批 provider）；url-test 自动选最快
 - **修复应用内更新校验失败**（v1.11.1）：1.10.0/1.11.0 里读签名只传了 `GET_SIGNING_CERTIFICATES`（且读本机包传了 0），Android 系统的 `getPackageArchiveInfo` 只在 flags 含 `GET_SIGNATURES` 时才去收集证书 → 拿到的签名永远为空 → 下载完 1.11.0 就报「安装包校验不通过（包名/签名/版本）」。现改为 `GET_SIGNATURES | GET_SIGNING_CERTIFICATES` 双 flag + 多路兜底，失败会写明具体原因（包名不符/版本号未升/签名证书不一致/安装包签名读不到…）。**注意：1.10.0/1.11.0 的旧版校验本身有 bug，请手动装一次 1.11.1；之后应用内更新就能用了**
 - **全部节点**（v1.11.0）：主界面「全部节点」→ 弹窗列出节点池里每一个节点（`延迟 ms · 显示名`，有响应按延迟排前、超时排后），带搜索筛选框；点一条即固定，点「★ 自动（全局最快）」恢复自动

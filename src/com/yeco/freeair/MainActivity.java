@@ -302,38 +302,45 @@ public class MainActivity extends Activity {
     }
 
     /** 从 v2rayfree.cc 拉当天最新的 clash 订阅，抽出 proxies 列表写进 files/mihomo/providers/v2rayfree.yaml */
+    private static final String[] PROVIDER_NAMES = {
+            "official", "alvinwiki", "clashsuburl", "ermaozi", "nodetoolbox",
+            "nomorewalls", "proxypool", "ripaojiedian", "xyfqzy", "zhuhai"
+    };
+
     private void onUpdate() {
         if (updating) return;
         updating = true;
-        tvHint.setText("正在从 v2rayfree.cc 拉取今日节点…（最多 15 秒）");
+        tvHint.setText("正在同步最新节点（GitHub 最新 assets，最多 30 秒）…");
         new Thread(() -> {
             String note;
             try {
-                String body = Core.httpGet("https://v2rayfree.cc/sub/clash.yaml", 15000);
-                if (body == null) {
-                    note = "更新失败：连不上 v2rayfree.cc（确认手机现在能上网；或改用「导入新节点」）";
-                } else {
-                    StringBuilder sb = new StringBuilder("proxies:\n");
-                    int n = 0;
-                    boolean in = false;
-                    for (String ln : body.split("\r?\n")) {
-                        if (!in) { if (ln.startsWith("proxies:")) in = true; continue; }
-                        String tr = ln.trim();
-                        if (tr.length() == 0) continue;
-                        if (!ln.startsWith(" ") && !ln.startsWith("\t")) break;
-                        if (tr.startsWith("- {")) { sb.append("  - ").append(tr.substring(2).trim()).append('\n'); n++; }
-                    }
-                    if (n >= 5) {
-                        File dst = new File(Core.mihomoDir(this), "providers/v2rayfree.yaml");
-                        if (dst.getParentFile() != null) dst.getParentFile().mkdirs();
+                int okProv = 0, totalNodes = 0;
+                File pvDir = new File(Core.mihomoDir(this), "providers");
+                if (pvDir.exists() || pvDir.mkdirs()) {
+                    for (String pn : PROVIDER_NAMES) {
+                        String raw = "https://raw.githubusercontent.com/yeco2656-jpg/freeair-android/main/assets/" + pn + ".yaml";
+                        String body = Core.httpGet("https://gh-proxy.org/" + raw, 12000);
+                        if (body == null || !body.contains("proxies:")) body = Core.httpGet(raw, 12000);
+                        if (body == null || !body.contains("proxies:")) continue;
+                        int cnt = 0;
+                        for (String ln : body.split("\r?\n")) {
+                            String tr = ln.trim();
+                            if (tr.startsWith("name:") || tr.startsWith("- name:") || tr.startsWith("- {name:") || tr.startsWith("- { name:")) cnt++;
+                        }
+                        if (cnt <= 0) continue;
+                        File dst = new File(pvDir, pn + ".yaml");
                         FileOutputStream fo = new FileOutputStream(dst);
-                        fo.write(sb.toString().getBytes("UTF-8"));
+                        fo.write(body.getBytes("UTF-8"));
                         fo.close();
-                        Core.log(this, "节点已更新 " + n + " 条（v2rayfree.cc）");
-                        note = "节点已更新 " + n + " 条！如果 VPN 正开着：点「停止」再点「启动」生效。";
-                    } else {
-                        note = "更新失败：拿到的内容里没有节点（源格式变了？）";
+                        okProv++;
+                        totalNodes += cnt;
                     }
+                }
+                if (okProv > 0) {
+                    Core.log(this, "节点已从 GitHub 同步 " + okProv + " 源 / " + totalNodes + " 条");
+                    note = "节点已同步：来自电脑端最新池 " + okProv + " 个源 / " + totalNodes + " 条。VPN 正开着的话：点「停止」再点「启动」生效。";
+                } else {
+                    note = "更新失败：拉不到最新节点（先点「启动」连上 VPN 再试一次，或等下次 APK 更新）";
                 }
             } catch (Throwable t) {
                 note = "更新失败：" + t;
