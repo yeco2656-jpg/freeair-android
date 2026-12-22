@@ -394,7 +394,8 @@ final class Updater {
                 dst.delete();
                 downloading = false;
                 state = S_HAS_UPDATE;
-                notice = "下载更新失败：安装包校验不通过（包名/签名/版本）";
+                String why = verifyFail;
+                notice = "下载更新失败：安装包校验不通过（" + (why != null && why.length() > 0 ? why : "包名/签名/版本") + "）";
                 return;
             }
             apkPath = dst.getAbsolutePath();
@@ -549,34 +550,58 @@ final class Updater {
     }
 
     // ---------------- APK 校验（包名 + 签名 + versionCode） ----------------
+    /** 上一次 verifyApk 失败的具体原因（给用户提示/日志排查用；成功时清空） */
+    static volatile String verifyFail = "";
+
     static boolean verifyApk(Context c, File apk) {
+        verifyFail = "";
         try {
             PackageManager pm = c.getPackageManager();
-            PackageInfo arc;
-            PackageInfo self = pm.getPackageInfo(c.getPackageName(), 0);
+            // 2026-12-22：读"已安装包"和"APK 文件"都必须同时带 GET_SIGNATURES！
+            // 系统 getPackageArchiveInfo 只在 flags 含 GET_SIGNATURES 时才去 collectCertificates；
+            // 只传 GET_SIGNING_CERTIFICATES 会拿到空签名 → 永远"校验不通过（包名/签名/版本）"。
+            PackageInfo self = pm.getPackageInfo(c.getPackageName(),
+                    PackageManager.GET_SIGNING_CERTIFICATES | PackageManager.GET_SIGNATURES);
             byte[] own = signerDigest(self);
-            if (own == null) return false;
-            if (Build.VERSION.SDK_INT >= 28) {
-                arc = Api28.archiveInfo(pm, apk);
-            } else {
-                arc = pm.getPackageArchiveInfo(apk.getAbsolutePath(), PackageManager.GET_SIGNATURES);
-            }
-            if (arc == null || !c.getPackageName().equals(arc.packageName)) return false;
+            if (own == null) { verifyFail = "本机应用签名读不到"; return false; }
+            PackageInfo arc = archiveInfoCompat(pm, apk);
+            if (arc == null) { verifyFail = "安装包解析失败"; return false; }
+            if (!c.getPackageName().equals(arc.packageName)) { verifyFail = "包名不符"; return false; }
             long arcCode = Build.VERSION.SDK_INT >= 28 ? Api28.longCode(arc) : arc.versionCode;
-            if (arcCode <= versionCode(c)) return false;
+            if (arcCode <= versionCode(c)) { verifyFail = "版本号未升（安装包 " + arcCode + " ≤ 本机）"; return false; }
             byte[] other = signerDigest(arc);
-            if (other == null) return false;
-            return MessageDigest.isEqual(own, other);
+            if (other == null) { verifyFail = "安装包签名读不到"; return false; }
+            if (!MessageDigest.isEqual(own, other)) { verifyFail = "签名证书不一致"; return false; }
+            return true;
         } catch (Throwable t) {
+            verifyFail = "校验异常 " + t.getClass().getSimpleName();
             return false;
         }
     }
 
+    /** 解析 APK 文件：先试 新+旧 双 flag；拿不到签名再用纯 GET_SIGNATURES 兜底（覆盖各版本 ROM 的差异） */
+    private static PackageInfo archiveInfoCompat(PackageManager pm, File apk) {
+        PackageInfo best = null;
+        if (Build.VERSION.SDK_INT >= 28) {
+            try {
+                PackageInfo p = Api28.archiveInfo(pm, apk);
+                if (p != null) { best = p; if (signerDigest(p) != null) return p; }
+            } catch (Throwable t) { /* fallthrough */ }
+        }
+        try {
+            @SuppressWarnings("deprecation")
+            PackageInfo q = pm.getPackageArchiveInfo(apk.getAbsolutePath(), PackageManager.GET_SIGNATURES);
+            if (q != null && (best == null || signerDigest(q) != null)) return q;
+        } catch (Throwable t) { /* ignore */ }
+        return best;
+    }
+
     private static byte[] signerDigest(PackageInfo pi) {
         try {
+            if (pi == null) return null;
             Signature[] sigs = null;
             if (Build.VERSION.SDK_INT >= 28) sigs = Api28.signers(pi);
-            else sigs = pi.signatures;
+            if (sigs == null || sigs.length == 0) sigs = pi.signatures;   // 旧字段兜底（需请求 GET_SIGNATURES）
             if (sigs == null || sigs.length == 0) return null;
             return MessageDigest.getInstance("SHA-256").digest(sigs[0].toByteArray());
         } catch (Throwable t) { return null; }
@@ -589,13 +614,18 @@ final class Updater {
         static Signature[] signers(PackageInfo pi) {
             SigningInfo si = pi.signingInfo;
             if (si == null) return pi.signatures;
-            Signature[] s = si.getApkContentsSigners();
-            if (s == null || s.length == 0) s = si.getSigningCertificateHistory();
-            return s;
+            Signature[] s = null;
+            try { s = si.getApkContentsSigners(); } catch (Throwable t) { /* ignore */ }
+            if (s == null || s.length == 0) {
+                try { s = si.getSigningCertificateHistory(); } catch (Throwable t) { /* ignore */ }
+            }
+            return (s != null && s.length > 0) ? s : pi.signatures;
         }
 
         static PackageInfo archiveInfo(PackageManager pm, File apk) {
-            return pm.getPackageArchiveInfo(apk.getAbsolutePath(), PackageManager.GET_SIGNING_CERTIFICATES);
+            // 关键：GET_SIGNATURES 触发系统真正去校验/收集证书；只传 GET_SIGNING_CERTIFICATES 会拿到空签名
+            return pm.getPackageArchiveInfo(apk.getAbsolutePath(),
+                    PackageManager.GET_SIGNING_CERTIFICATES | PackageManager.GET_SIGNATURES);
         }
     }
 }

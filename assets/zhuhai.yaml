@@ -11,15 +11,6 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: Zhuhai|US - zhuhai.uk
-  type: vmess
-  server: 188.221.171.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
 - name: Zhuhai|TW - zhuhai.uk
   type: anytls
   server: rtifgjdr.df6h451rh.xin
@@ -27,29 +18,6 @@ proxies:
   password: 2902c46c8493
   udp: true
   skip-cert-verify: true
-- name: Zhuhai|NL - zhuhai.uk 04
-  type: vless
-  server: nl.bridge1.volkswagenman.ru
-  port: 30005
-  uuid: ad002f6c-5290-4545-8384-219375a33fcf
-  tls: true
-  servername: bridge1.volkswagenman.ru
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: brnl
-- name: Zhuhai|NL - zhuhai.uk 06
-  type: vless
-  server: 164.5.225.144
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  tls: true
-  servername: 55661dt.nl9.hopnode.icu
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
 - name: Zhuhai|TW - zhuhai.uk 02
   type: anytls
   server: er8u54dh.df6h451rh.xin
@@ -67,15 +35,6 @@ proxies:
   cipher: auto
   network: ws
   ws-opts: null
-- name: Zhuhai|US - zhuhai.uk 03
-  type: vmess
-  server: 68.67.199.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
 - name: Zhuhai|DE - zhuhai.uk 02
   type: vless
   server: 170.62.194.103

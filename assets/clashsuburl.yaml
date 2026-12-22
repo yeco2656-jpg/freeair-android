@@ -35,18 +35,6 @@ proxies:
   sni: px.ads.linkedin.com
   skip-cert-verify: true
   name: ClashSubURL|台湾_彰化县_02
-- type: anytls
-  server: a54ge.df6h451rh.xin
-  port: 443
-  password: 0324fbc29561
-  udp: true
-  client-fingerprint: chrome
-  idle-session-check-interval: 30
-  idle-session-timeout: 30
-  min-idle-session: 1
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-  name: ClashSubURL|台湾_彰化县_03
 - type: hysteria
   server: 137.175.82.41
   port: 25674
@@ -226,30 +214,6 @@ proxies:
   alpn:
   - h3
   name: ClashSubURL|美国_加州_13
-- type: hysteria
-  server: 198.200.57.142
-  port: 22335
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: ClashSubURL|美国_加州_14
-- type: hysteria
-  server: 38.6.222.132
-  port: 11008
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-  auth-str: dongtaiwang.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  name: ClashSubURL|美国_加州_15
 - type: hysteria
   server: 62.210.70.191
   port: 33221

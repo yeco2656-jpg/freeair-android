@@ -1,13 +1,4 @@
 proxies:
-- name: Ripaozhijian|🇹🇼 台湾2|@ripaojiedian
-  server: a54ge.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 0324fbc29561
-  client-fingerprint: chrome
-  udp: true
-  sni: docs.microsoft.com
-  skip-cert-verify: true
 - name: Ripaozhijian|🇹🇼 台湾3|@ripaojiedian
   server: er8u54dh.df6h451rh.xin
   port: 443

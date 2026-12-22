@@ -17,17 +17,3 @@ proxies:
   sni: noded13.gykisjdcth.top
   type: anytls
   udp: true
-- client-fingerprint: unsafe
-  name: 'NoMoreWalls|🇺🇸 美国 | USA #7'
-  network: ws
-  port: 443
-  server: 188.114.99.0
-  servername: umz3pte9u7ns.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 50414e45-4c5f-5a45-5553-15bc2fc3cc9d
-  ws-opts:
-    headers:
-      Host: umz3pte9u7ns.pages.dev
-    path: /stream/PANEL_ZEUS/15bc2fc3cc9d

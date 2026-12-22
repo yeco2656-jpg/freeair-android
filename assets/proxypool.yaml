@@ -118,20 +118,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: ProxyPool|🇷🇺 俄罗斯 | RUS
-  server: es1.efv.me
-  port: 443
-  type: vless
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  tls: true
-  servername: es1.efv.me
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
-    host: es1.efv.me
-    mode: stream-one
-  udp: true
 - name: ProxyPool|🇺🇸 美国 | USA 10
   server: noded14.gykisjdcth.top
   port: 10022
@@ -140,17 +126,6 @@ proxies:
   udp: true
   sni: noded14.gykisjdcth.top
   skip-cert-verify: true
-- name: ProxyPool|🇺🇸 美国 | USA 14
-  server: 188.221.171.8
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
 - name: ProxyPool|🇺🇸 美国 | USA 15
   server: noded13.gykisjdcth.top
   port: 10022

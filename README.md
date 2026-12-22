@@ -4,17 +4,18 @@
 
 ## 下载
 
-- 最新版：[Releases](../../releases/latest) → `FreeAir-1.11.0-arm64.apk`
-- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.11.0-arm64.apk`
+- 最新版：[Releases](../../releases/latest) → `FreeAir-1.11.1-arm64.apk`
+- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.11.1-arm64.apk`
 
 装法：传到手机 → 点 APK → 允许「安装未知应用」→ 打开 → 点「启动」→ 系统弹「连接请求」时点**确定**。
 
-## 特性（v1.11.0）
+## 特性（v1.11.1）
 
 - 整机 VPN 接管：`VpnService` 建 TUN → `hev-socks5-tunnel 2.21.0` 转 SOCKS5 → mihomo `10808` 端口 → 规则分流
-- 内置 **10 家健康节点源**（`official` 官方包全槽位 22 条 + `alvinwiki` + 8 家实测存活第三方，共 88 节点，2026-12-22 全池健康检查后修剪，与电脑端同一批 provider）；url-test 自动选最快
+- 内置 **10 家健康节点源**（`official` 官方包 10 类工具 × ip/ipp 两套全槽位 + legacy singbox 共 26 条，健康修剪后 20 条；另有 `alvinwiki` + 8 家实测存活第三方，共 **75 节点**，2026-12-22 深夜全池健康检查后修剪，与电脑端同一批 provider）；url-test 自动选最快
+- **修复应用内更新校验失败**（v1.11.1）：1.10.0/1.11.0 里读签名只传了 `GET_SIGNING_CERTIFICATES`（且读本机包传了 0），Android 系统的 `getPackageArchiveInfo` 只在 flags 含 `GET_SIGNATURES` 时才去收集证书 → 拿到的签名永远为空 → 下载完 1.11.0 就报「安装包校验不通过（包名/签名/版本）」。现改为 `GET_SIGNATURES | GET_SIGNING_CERTIFICATES` 双 flag + 多路兜底，失败会写明具体原因（包名不符/版本号未升/签名证书不一致/安装包签名读不到…）。**注意：1.10.0/1.11.0 的旧版校验本身有 bug，请手动装一次 1.11.1；之后应用内更新就能用了**
 - **全部节点**（v1.11.0）：主界面「全部节点」→ 弹窗列出节点池里每一个节点（`延迟 ms · 显示名`，有响应按延迟排前、超时排后），带搜索筛选框；点一条即固定，点「★ 自动（全局最快）」恢复自动
-- **可读节点名**（v1.11.0）：节点名一律 `来源 · 国家/地区 · 协议 · 端口`（如 `官方 · 🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.21`、`ClashSubURL · 美国_加州_01`），不再出现看不懂的原始 ID
+- **可读节点名**（v1.11.0）：节点名一律 `来源 · 国家/地区 · 协议 · 端口`（如 `官方 · 🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.21`、`官方 · 🇺🇸 美国 圣何塞 · ShadowQUIC · 25443 · 0.165`、`ClashSubURL · 美国_加州_01`），不再出现看不懂的原始 ID
 - **规则模式**（`GEOSITE,cn` + `GEOIP,CN` 国内直连，其余走节点；私网 / IPv6 私网 / 组播 / `.local` 直连）与**全局模式**一键切换
 - 守卫（Guard.java）：每 30 秒看当前节点，延迟 > 800 ms 或超时就换最快；每 10 分钟一次全量测速；可按国家/地区或单个节点固定
 - **应用内自动更新**（v1.10.0）：启动时静默检查 GitHub Releases，有新版本时右下角「检查更新」小胶囊亮**红点** → 点开看更新说明 →「立即更新 / 暂不更新」→ 下载 → 校验 → 调系统安装器
