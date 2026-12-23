@@ -4,15 +4,16 @@
 
 ## 下载
 
-- 最新版：[Releases](../../releases/latest) → `FreeAir-1.12.0-arm64.apk`
-- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.12.0-arm64.apk`
+- 最新版：[Releases](../../releases/latest) → `FreeAir-1.13.0-arm64.apk`
+- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.13.0-arm64.apk`
 
 装法：传到手机 → 点 APK → 允许「安装未知应用」→ 打开 → 点「启动」→ 系统弹「连接请求」时点**确定**。
 
 > **v1.12.0 换正式签名了：1.11.x 及更早版本不能覆盖安装** → 先在手机上卸载旧版，再手动装一次 `FreeAir-1.12.0-arm64.apk`（旧版里的固定节点/设置会清空，重新选即可）；从 1.12.0 起后续版本应用内更新可正常覆盖。
 
-## 特性（v1.12.0）
+## 特性（v1.13.0）
 
+- **健康检查地址修正**（v1.13.0）：url-test / 守卫 / 重测速 / 延迟探测的测试地址由 `www.gstatic.com/generate_204` 改为 `https://www.google.com/generate_204`（与电脑端 12-23 修复同步）。旧地址国内可直连，国内落地节点也能通过检查并以「最快」被选中 → 外网全挂；新地址国内节点必超时被淘汰。同时节点池刷新（11 源 / 163 节点）。
 - **独立 release 签名 + 离线验签**（v1.12.0）：APK 改用本地独立 RSA-4096 release 密钥签名（不再是 debug 证书）；App 内置 ECDSA P-256 公钥，下载后对 APK 全文件做 `SHA256withECDSA` 离线验签（签名来自 Release 正文 `apkSig=...`，私钥只在电脑本地、不进仓库）。这样即便 GitHub 发布内容被改，没有私钥也换不了 APK
 - **系统设置引导**（v1.12.0）：主界面新增「系统设置：始终开启 VPN · 电池优化」→ 一键打开系统 VPN 设置（开「始终开启的 VPN」+「屏蔽未使用 VPN 的连接/锁定」）和电池优化白名单
 - **全部节点空态**（v1.12.0）：节点池为空时不再弹空列表，直接提示先去「更新节点」或「导入新节点」
@@ -129,6 +130,7 @@ pwsh -NoProfile -File D:\_apkbuild\src\build-apk.ps1 -Root D:\_apkbuild
   ④ 健壮性：内核进程提前退出时端口等待立即失败（不再干等 20 秒）；清理时 `destroy → waitFor(1.5s) → destroyForcibly` 防残留；`freeair.log` 超 128 KB 自动滚动；HTTP 请求带 `User-Agent`。
   ⑤ 构建脚本：版本号从 manifest 读，产物名 `FreeAir-<ver>-arm64.apk`，打印 SHA256；仓库不再跟踪 APK（改由 Releases 托管）。
   ⑥ 沿用 1.9.0 的 26 家节点源 + 11 官方节点（未单独发过 Release）。
+- **1.13.0**（2026-12-23）：健康检查地址 gstatic → `google.com/generate_204`（国内直连的 gstatic 会让国内节点拿「最快」被选中 → 外网全挂）；url-test tolerance 30→60；节点池 11 源/163 节点；versionCode 20。同 1.12.0 签名，可直接覆盖升级。
 - **1.12.0**（2026-12-23）：独立 release 签名 + App 内置 EC 公钥离线验签（apkSig）；系统设置引导按钮（始终开启 VPN / 锁定 / 电池优化）；全部节点空态文案；versionCode 19。⚠️ 1.11.x 不可覆盖，先卸旧版再装一次。
 - **1.9.0**（2026-12-20）：节点源扩到 26 家（+vpnchina/clashnode/ip43/pawdroid/mfuu/barabama/au1rxx/v2rayng/wg-us-01 等），assets 30 项；versionCode 14。
 - **1.8.2**（2026-12-20）：通知栏快捷设置磁贴 `FreeAirTile`（Android 14+ 用 PendingIntent 版 `startActivityAndCollapse`）。

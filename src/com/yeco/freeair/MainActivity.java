@@ -361,7 +361,7 @@ public class MainActivity extends Activity {
         new Thread(() -> {
             String note = "测速失败：代理没响应";
             try {
-                String u = Core.API + "/group/FreeAir/delay?timeout=5000&url=" + Uri.encode("http://www.gstatic.com/generate_204");
+                String u = Core.API + "/group/FreeAir/delay?timeout=5000&url=" + Uri.encode("https://www.google.com/generate_204");
                 String r = Core.httpGet(u, 15000);
                 if (r != null) {
                     JSONObject j = new JSONObject(r);
@@ -399,7 +399,7 @@ public class MainActivity extends Activity {
                 }
                 if (nm != null && nm.length() > 0) {
                     String u = Core.API + "/proxies/" + Uri.encode(nm) + "/delay?timeout=3000&url="
-                            + Uri.encode("http://www.gstatic.com/generate_204");
+                            + Uri.encode("https://www.google.com/generate_204");
                     String d = Core.httpGet(u, 4000);
                     if (d != null) dl = new JSONObject(d).optInt("delay", -1);
                 }

@@ -26,7 +26,9 @@ final class Guard {
     static final int SLOW_MS = 800;                        // 当前节点延迟超过它就换
     static final long FULL_TEST_MS = 10 * 60 * 1000L;      // 每 10 分钟触发一次全量测速
     static final long TICK_GAP_MS = 30 * 1000L;            // 最短 30 秒一次
-    static final String TEST_URL = "https://www.gstatic.com/generate_204";
+    // 2026-12-23 v1.13.0：健康检查地址必须是「国内直连打不开」的（与电脑端同步）——
+    // 旧值 gstatic.com/generate_204 国内可直连 → 国内落地节点也会通过检查并被 url-test 当最快选中 → 外网全挂。
+    static final String TEST_URL = "https://www.google.com/generate_204";
 
     private static long lastFull = 0;
     private static long lastTick = 0;
