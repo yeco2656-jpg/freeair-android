@@ -118,6 +118,52 @@ proxies:
       headers:
         Host: jiangjc.pages.dev
       path: /
+  - alpn:
+    - h2
+    client-fingerprint: chrome
+    name: "Ermaozi|🇷🇺RU_1|1.0MB/s"
+    network: xhttp
+    port: 443
+    server: 82.147.74.6
+    servername: cdn-3.musicboss.eu
+    tls: true
+    type: vless
+    udp: true
+    uuid: 126e2c5f-20ab-4d85-8255-0dc90a39a08d
+    xhttp-opts:
+      host: cdn-3.musicboss.eu
+      mode: packet-up
+      path: /api/media/8f2945f2e3ff
+      sc-max-each-post-bytes: 8193
+      uplink-data-key: x-edge-data
+      uplink-data-placement: header
+      uplink-http-method: GET
+      x-padding-bytes: 100-1000
+      x-padding-header: X-Cache
+      x-padding-key: _dc
+      x-padding-method: tokenish
+      x-padding-obfs-mode: true
+      x-padding-placement: queryInHeader
+  - alpn:
+    - http/1.1
+    client-fingerprint: chrome
+    encryption: none
+    name: "Ermaozi|🇫🇮FI_1|2.2MB/s"
+    network: ws
+    port: 2096
+    server: moadab-bash-lashi.dunnexa.ir
+    servername: pdjg2-yns-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
+    tls: true
+    type: vless
+    udp: true
+    uuid: 76603821-674f-4381-9cac-6c1d69d01d76
+    ws-opts:
+      headers:
+        Host: pdjg2-yns-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
+        User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/68.0.3440.106 Safari/537.36
+      path: /
+    xudp: true
   - client-fingerprint: chrome
     encryption: mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4
     name: "Ermaozi|🇩🇪DE_7|1.1MB/s"
@@ -189,6 +235,23 @@ proxies:
       mode: auto
       path: /NgInAz8EvgxBHueA9ne8tqLzLX
   - alpn:
+    - http/1.1
+    client-fingerprint: android
+    name: "Ermaozi|🇺🇸US_21|1.5MB/s"
+    network: xhttp
+    port: 443
+    server: 104.21.62.185
+    servername: bb.1111-08.ccwu.cc
+    tls: true
+    type: vless
+    udp: true
+    uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
+    xhttp-opts:
+      host: bb.1111-08.ccwu.cc
+      mode: auto
+      path: /NgInAz8EvgxBHueA9ne8tqLzLX
+    xudp: true
+  - alpn:
     - h2
     client-fingerprint: chrome
     encryption: none
@@ -224,6 +287,40 @@ proxies:
       mode: auto
       path: /lvKbz0Hvz8bNnHQaCDd
     xudp: true
+  - alpn:
+    - h2
+    client-fingerprint: chrome
+    encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
+    name: "Ermaozi|🇩🇪 德国 | DEU #7"
+    network: xhttp
+    port: 443
+    server: vpnosiris-id-2.avngshop.ir
+    servername: office.net
+    tls: true
+    type: vless
+    udp: true
+    uuid: 9008de31-e247-6e77-b540-0adbcffcc3a4
+    xhttp-opts:
+      host: ulvqimer.global.ssl.fastly.net
+      mode: auto
+      path: /
+      sc-max-each-post-bytes: 32768
+      sc-min-posts-interval-ms: 5
+      x-padding-bytes: 32-256
+  - client-fingerprint: chrome
+    name: "Ermaozi|🇷🇺 俄罗斯 | RUS #1"
+    network: xhttp
+    port: 443
+    server: es1.efv.me
+    servername: es1.efv.me
+    tls: true
+    type: vless
+    udp: true
+    uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
+    xhttp-opts:
+      host: es1.efv.me
+      mode: stream-one
+      path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
   - name: "Ermaozi|🇦🇹 奥地利 | AUT"
     server: 189.74.115.10
     port: 443
@@ -296,21 +393,6 @@ proxies:
       path: /
       headers:
         Host: uk.safebridge.ir
-    udp: true
-  - name: "Ermaozi|🇩🇪 德国 | DEU 12"
-    server: 65.109.210.149
-    port: 8080
-    type: vless
-    uuid: e103ec4c-8ce5-4ba4-b511-cd05008b9249
-    tls: false
-    network: http
-    http-opts:
-      method: GET
-      path:
-      - /digikala
-      headers:
-        Host:
-        - newde2.setmedia.ir
     udp: true
   - name: "Ermaozi|🇩🇪 德国 | DEU 13"
     server: 162.159.128.248
