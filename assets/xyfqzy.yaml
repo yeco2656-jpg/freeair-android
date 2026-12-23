@@ -1,58 +1,149 @@
 proxies:
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: XYFQZY|🇩🇪DE - udptoos.com
-  network: tcp
-  packet-encoding: xudp
-  port: 443
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  server: 170.62.194.103
-  servername: anytype.io
-  tls: true
-  type: vless
-  udp: true
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  xudp: true
-- alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  down: '20'
-  name: XYFQZY|🇫🇷FR - udptoos.com
-  port: 55668
-  server: 195.154.44.227
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: '20'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '100'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #3'
-  password: dongtaiwang.com
-  port: 35678
-  server: 204.202.24.20
-  servername: www.bing.com
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria
-  udp: true
-  up: '100'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55 Mbps
-  name: 'XYFQZY|🇺🇸US - udptoos.com #5'
-  port: 25673
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: 11 Mbps
+  - client-fingerprint: chrome
+    encryption: none
+    flow: xtls-rprx-vision
+    name: "XYFQZY|🇩🇪DE - udptoos.com"
+    network: tcp
+    port: '443'
+    reality-opts:
+      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+      short-id: eb3f70d5c2adb308
+    server: 170.62.194.103
+    servername: anytype.io
+    tls: true
+    type: vless
+    udp: true
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    xudp: true
+  - client-fingerprint: chrome
+    name: "XYFQZY|🇫🇮FI - udptoos.com"
+    network: tcp
+    port: '443'
+    reality-opts:
+      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+      short-id: e1fe01eaac657173
+    server: 164.5.225.144
+    servername: 55661dt.nl9.hopnode.icu
+    tls: true
+    type: vless
+    udp: true
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  - client-fingerprint: firefox
+    encryption: none
+    name: "XYFQZY|🇳🇱NL - udptoos.com"
+    network: tcp
+    port: '443'
+    reality-opts:
+      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+      short-id: e1fe01eaac657173
+    server: 13.141.51.162
+    servername: 55661dt.nl9.hopnode.icu
+    tls: true
+    type: vless
+    udp: true
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    xudp: true
+  - client-fingerprint: chrome
+    encryption: none
+    name: "XYFQZY|🇺🇸US - udptoos.com"
+    network: ws
+    port: '2087'
+    server: 104.17.136.102
+    tls: true
+    type: vless
+    udp: true
+    uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+    ws-opts:
+      headers:
+        Host: rezanoori4295.pages.dev
+        User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/53.0.2785.143 Safari/537.36
+      path: /
+    xudp: true
+  - alpn:
+    - http/1.1
+    client-fingerprint: chrome
+    encryption: none
+    name: "XYFQZY|🇫🇷FR - udptoos.com"
+    network: ws
+    port: '443'
+    server: 147.90.14.132
+    servername: app-base-njw3ky.pages.dev
+    tls: true
+    type: vless
+    udp: true
+    uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+    ws-opts:
+      headers:
+        Host: app-base-njw3ky.pages.dev
+        User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/66.0.3359.139 Safari/537.36
+      path: /ws?ip=147.90.14.132:443
+    xudp: true
+  - alpn:
+    - http/1.1
+    client-fingerprint: chrome
+    name: "XYFQZY|🇺🇸US - udptoos.com #2"
+    network: ws
+    password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+    port: '8443'
+    server: 108.62.160.192
+    skip-cert-verify: true
+    sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+    type: trojan
+    udp: true
+    ws-opts:
+      headers:
+        User-Agent: Mozilla/5.0 (Windows NT 5.1) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/46.0.2490.71 Safari/537.36
+      path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+  - client-fingerprint: chrome
+    name: "XYFQZY|🇺🇸US - udptoos.com #3"
+    network: ws
+    password: e7TTceggMwUMg+aFN:F4
+    port: '443'
+    server: 172.66.47.18
+    skip-cert-verify: false
+    sni: APkD964o1oghlTghHt0L0Of.pAgeS.Dev
+    type: trojan
+    udp: true
+    ws-opts:
+      headers:
+        User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/58.0.3029.110 Safari/537.36
+      path: /tr/SIeRkg2QvR2Zcpu0SeEMow?ed=2560
+  - client-fingerprint: chrome
+    encryption: none
+    name: "XYFQZY|🇦🇹AT - udptoos.com"
+    network: ws
+    port: '443'
+    server: 159.195.248.130
+    servername: tvvtvtv.pages.dev
+    tls: true
+    type: vless
+    udp: true
+    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+    ws-opts:
+      headers:
+        Host: tvvtvtv.pages.dev
+        User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/35.0.1916.153 Safari/537.36
+      path: /
+    xudp: true
+  - client-fingerprint: edge
+    name: "XYFQZY|🇺🇸US - udptoos.com #8"
+    network: ws
+    port: '2083'
+    server: www.shopify.com
+    servername: v2-eh2.pages.dev
+    tls: true
+    type: vless
+    udp: true
+    uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+    ws-opts:
+      headers:
+        Host: v2-eh2.pages.dev
+        User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/59.0.3071.115 Safari/537.36
+      path: /
+    xudp: true

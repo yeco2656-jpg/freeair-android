@@ -25,70 +25,77 @@ proxy-providers:
     path: ./providers/alvinwiki.yaml
     health-check:
       enable: false
-      url: https://www.gstatic.com/generate_204
+      url: https://www.google.com/generate_204
       interval: 600
   clashsuburl:
     type: file
     path: ./providers/clashsuburl.yaml
     health-check:
       enable: false
-      url: https://www.gstatic.com/generate_204
+      url: https://www.google.com/generate_204
       interval: 600
   ermaozi:
     type: file
     path: ./providers/ermaozi.yaml
     health-check:
       enable: false
-      url: https://www.gstatic.com/generate_204
+      url: https://www.google.com/generate_204
       interval: 600
   nodetoolbox:
     type: file
     path: ./providers/nodetoolbox.yaml
     health-check:
       enable: false
-      url: https://www.gstatic.com/generate_204
+      url: https://www.google.com/generate_204
       interval: 600
   nomorewalls:
     type: file
     path: ./providers/nomorewalls.yaml
     health-check:
       enable: false
-      url: https://www.gstatic.com/generate_204
+      url: https://www.google.com/generate_204
       interval: 600
   official:
     type: file
     path: ./providers/official.yaml
     health-check:
       enable: false
-      url: https://www.gstatic.com/generate_204
+      url: https://www.google.com/generate_204
+      interval: 600
+  pawdroid:
+    type: file
+    path: ./providers/pawdroid.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
       interval: 600
   proxypool:
     type: file
     path: ./providers/proxypool.yaml
     health-check:
       enable: false
-      url: https://www.gstatic.com/generate_204
+      url: https://www.google.com/generate_204
       interval: 600
   ripaojiedian:
     type: file
     path: ./providers/ripaojiedian.yaml
     health-check:
       enable: false
-      url: https://www.gstatic.com/generate_204
+      url: https://www.google.com/generate_204
       interval: 600
   xyfqzy:
     type: file
     path: ./providers/xyfqzy.yaml
     health-check:
       enable: false
-      url: https://www.gstatic.com/generate_204
+      url: https://www.google.com/generate_204
       interval: 600
   zhuhai:
     type: file
     path: ./providers/zhuhai.yaml
     health-check:
       enable: false
-      url: https://www.gstatic.com/generate_204
+      url: https://www.google.com/generate_204
       interval: 600
 proxies: []
 profile:
@@ -96,9 +103,9 @@ profile:
 proxy-groups:
 - name: FreeAir
   type: url-test
-  url: https://www.gstatic.com/generate_204
+  url: https://www.google.com/generate_204
   interval: 300
-  tolerance: 30
+  tolerance: 60
   timeout: 3000
   max-failed-times: 3
   lazy: true
@@ -109,6 +116,7 @@ proxy-groups:
   - nodetoolbox
   - nomorewalls
   - official
+  - pawdroid
   - proxypool
   - ripaojiedian
   - xyfqzy

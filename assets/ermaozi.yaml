@@ -1,48 +1,510 @@
 proxies:
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  encryption: mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc
-  name: 'Ermaozi|🇺🇸 美国 | USA #1'
-  network: xhttp
-  port: 443
-  server: usir.vgs.net.tr
-  servername: digikala.vgs.net.tr
-  tls: true
-  type: vless
-  udp: true
-  uuid: b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7
-  xhttp-opts:
-    host: usir.vgs.net.tr
-    mode: auto
-    path: /requestdatasources
-    x-padding-bytes: 100-1000
-- name: Ermaozi|🇧🇪 比利时 | BEL
-  server: 82.152.192.177
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: Ermaozi|🇷🇺 俄罗斯 | RUS 2
-  server: r7.pythonmakemigreat.wiki
-  port: 8443
-  type: vless
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  tls: true
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: 40a4b9403abe554c
-  servername: cdn.study.golangwikito.cfd
-  client-fingerprint: safari
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: cdn.study.golangwikito.cfd
-    mode: packet-up
-    x-padding-bytes: 100-500
-  udp: true
+  - client-fingerprint: chrome
+    name: "Ermaozi|🇨🇦[www.v2nodes.com] vless-CA-1..."
+    network: ws
+    port: 8443
+    server: 104.26.14.111
+    servername: lfk45ky1.zibayeman.com
+    tls: true
+    type: vless
+    uuid: 75689fde-9424-4005-aece-5718bb202b8a
+    ws-opts:
+      headers:
+        Host: lfk45ky1.zibayeman.com
+      path: /
+  - name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG"
+    network: ws
+    port: 8080
+    server: 104.26.13.31
+    servername: ip.sb
+    tls: false
+    type: vless
+    uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+    ws-opts:
+      headers:
+        Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+      path: /
+  - client-fingerprint: chrome
+    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG #1"
+    network: ws
+    port: 443
+    server: www.getlucky.com
+    servername: vp60.cc.cd
+    tls: true
+    type: vless
+    uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+    ws-opts:
+      headers:
+        Host: vp60.cc.cd
+      path: /Telegram🇨🇳+@WangCai2
+  - client-fingerprint: qq
+    grpc-opts:
+      grpc-service-name: lqf494l6wg00q71y
+    name: "Ermaozi|🇫🇮[www.v2nodes.com] vless-FI-1..."
+    network: grpc
+    port: 443
+    server: 187.55.160.9
+    servername: alder-fen.cdn.cachefleet.com
+    tls: true
+    type: vless
+    uuid: 25b55b5a-e100-4b46-a77d-7ce4af6fb721
+  - name: "Ermaozi|🇱🇰[www.v2nodes.com] vless-LK-7..."
+    network: ws
+    port: 8080
+    server: 104.16.148.244
+    tls: false
+    type: vless
+    uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+    ws-opts:
+      headers:
+        Host: free.nadun.store
+      path: /
+  - name: "Ermaozi|🇱🇰[www.v2nodes.com] vless-LK-6..."
+    network: ws
+    port: 8080
+    server: 172.67.68.157
+    tls: false
+    type: vless
+    uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+    ws-opts:
+      headers:
+        Host: free.nadun.store
+      path: /
+  - alpn:
+    - h2
+    client-fingerprint: ios
+    grpc-opts:
+      grpc-service-name: 3e99d50d5740985d
+    name: "Ermaozi|🇳🇱[www.v2nodes.com] vless-NL-1... #1"
+    network: grpc
+    port: 443
+    server: 189.74.114.126
+    servername: portal.noordeno.space
+    tls: true
+    type: vless
+    uuid: 6b27a65e-7f63-44d4-8da0-4aadfca939ac
+  - name: "Ermaozi|🏳[www.v2nodes.com] vless- #4"
+    network: ws
+    port: 2052
+    server: 104.18.109.147
+    tls: false
+    type: vless
+    uuid: c29d39bd-92a4-45db-bb61-56013998617c
+    ws-opts:
+      headers:
+        Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+      path: /Telegram-XV2ry2?ed=2048
+  - name: "Ermaozi|🇹🇭[www.v2nodes.com] vless-TH-1..."
+    network: ws
+    port: 80
+    server: aisplay.ais.co.th
+    servername: aisplay.ais.co.th
+    tls: false
+    type: vless
+    uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+    ws-opts:
+      headers:
+        Host: ds6fb3q8fg3nh.cloudfront.net
+      path: /put
+  - name: "Ermaozi|🇸🇬[www.v2nodes.com] trojan-SG-... #1"
+    network: ws
+    password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+    port: 8443
+    server: www.wto.org
+    skip-cert-verify: true
+    sni: jiangjc.pages.dev
+    type: trojan
+    ws-opts:
+      headers:
+        Host: jiangjc.pages.dev
+      path: /
+  - client-fingerprint: chrome
+    encryption: mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4
+    name: "Ermaozi|🇩🇪DE_7|1.1MB/s"
+    network: ws
+    port: 443
+    server: bsay.de
+    servername: bsay.de
+    tls: true
+    type: vless
+    udp: true
+    uuid: f40009f7-6cd8-41a7-86cd-d7f59509c05e
+    ws-opts:
+      headers:
+        Host: botw.ircloud.space
+        User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/56.0.2924.87 Safari/537.36
+      path: /ss
+    xudp: true
+  - alpn:
+    - h2
+    client-fingerprint: ios
+    encryption: mlkem768x25519plus.native.0rtt.nFN0tR3H3nIOnnWJapWAc3PolHPJ3Jfj7vQJGBhy9Hw
+    fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
+    name: "Ermaozi|🇩🇪DE_8|1.1MB/s"
+    network: xhttp
+    port: 443
+    server: fastly2.mobilekiyani.ir
+    servername: cdn.akamai.steamstatic.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: ff0c673b-fffc-4c11-bfbb-76c17ae8b5f6
+    xhttp-opts:
+      host: gage.global.ssl.fastly.net
+      mode: auto
+      path: /
+    xudp: true
+  - alpn:
+    - http/1.1
+    client-fingerprint: android
+    encryption: none
+    name: "Ermaozi|🇺🇸US_18|1.1MB/s"
+    network: xhttp
+    port: 443
+    server: rrrrrrrr.260920-006.ccwu.cc
+    servername: rrrrrrrr.260920-006.ccwu.cc
+    tls: true
+    type: vless
+    udp: true
+    uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
+    xhttp-opts:
+      mode: auto
+      path: /NgInAz8EvgxBHueA9ne8tqLzLX
+    xudp: true
+  - alpn:
+    - http/1.1
+    client-fingerprint: android
+    name: "Ermaozi|🇺🇸US_19|2.5MB/s"
+    network: xhttp
+    port: 443
+    server: r.r0-4.cc.cd
+    servername: r.r0-4.cc.cd
+    tls: true
+    type: vless
+    udp: true
+    uuid: da988d4c-540f-4719-896e-a878812bad69
+    xhttp-opts:
+      host: r.r0-4.cc.cd
+      mode: auto
+      path: /NgInAz8EvgxBHueA9ne8tqLzLX
+  - alpn:
+    - h2
+    client-fingerprint: chrome
+    encryption: none
+    name: "Ermaozi|🇺🇸US_24|2.8MB/s"
+    network: xhttp
+    port: 443
+    server: sssssss.qw14.kdns.fr
+    servername: sssssss.qw14.kdns.fr
+    tls: true
+    type: vless
+    udp: true
+    uuid: 467277d6-839f-42d0-8916-f5494524b68f
+    xhttp-opts:
+      host: sssssss.qw14.kdns.fr
+      mode: auto
+      path: /0eKnWgE6daSzKsF8HiqLbm
+    xudp: true
+  - alpn:
+    - h2
+    client-fingerprint: chrome
+    encryption: none
+    name: "Ermaozi|🇺🇸US_25|4.0MB/s"
+    network: xhttp
+    port: 443
+    server: sssss.qw14.kdns.fr
+    servername: sssss.qw14.kdns.fr
+    tls: true
+    type: vless
+    udp: true
+    uuid: 467277d6-839f-42d0-8916-f5494524b68f
+    xhttp-opts:
+      host: sssss.qw14.kdns.fr
+      mode: auto
+      path: /lvKbz0Hvz8bNnHQaCDd
+    xudp: true
+  - name: "Ermaozi|🇦🇹 奥地利 | AUT"
+    server: 189.74.115.10
+    port: 443
+    type: vless
+    uuid: 7b874035-5cb5-4942-9998-5789ff17462e
+    tls: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+      short-id: a8
+    servername: api.erlenwiese.top
+    client-fingerprint: firefox
+    network: tcp
+    udp: true
+  - name: "Ermaozi|🇨🇦 加拿大 | CAN"
+    server: 178.93.212.214
+    port: 52014
+    type: vless
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    tls: true
+    packet-encoding: xudp
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    servername: cloudflare.com
+    client-fingerprint: random
+    network: tcp
+    udp: true
+  - name: "Ermaozi|🇨🇦 加拿大 | CAN 4"
+    server: 178.93.212.169
+    port: 52014
+    type: vless
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    tls: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    servername: cloudflare.com
+    client-fingerprint: random
+    network: tcp
+    udp: true
+  - name: "Ermaozi|ProxyPool | 🇨🇿 捷克 | CZE"
+    server: 189.74.118.19
+    port: 443
+    type: vless
+    uuid: 7b874035-5cb5-4942-9998-5789ff17462e
+    tls: true
+    servername: api.visteno.site
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-mode: gun
+      grpc-service-name: r7Kp4mN9tQ2v
+    udp: true
+  - name: "Ermaozi|ProxyPool | 🇩🇪 德国 | DEU 4"
+    server: 104.17.129.181
+    port: 8443
+    type: vless
+    uuid: 9955847f-fa71-4179-8123-1a30c275f51a
+    tls: true
+    alpn:
+    - http/1.1
+    packet-encoding: xudp
+    servername: uk.safebridge.ir
+    client-fingerprint: random
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: uk.safebridge.ir
+    udp: true
+  - name: "Ermaozi|🇩🇪 德国 | DEU 12"
+    server: 65.109.210.149
+    port: 8080
+    type: vless
+    uuid: e103ec4c-8ce5-4ba4-b511-cd05008b9249
+    tls: false
+    network: http
+    http-opts:
+      method: GET
+      path:
+      - /digikala
+      headers:
+        Host:
+        - newde2.setmedia.ir
+    udp: true
+  - name: "Ermaozi|🇩🇪 德国 | DEU 13"
+    server: 162.159.128.248
+    port: 8443
+    type: vless
+    uuid: 9955847f-fa71-4179-8123-1a30c275f51a
+    tls: true
+    alpn:
+    - http/1.1
+    packet-encoding: xudp
+    servername: uk.safebridge.ir
+    client-fingerprint: random
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: uk.safebridge.ir
+    udp: true
+  - name: "Ermaozi|🇩🇪 德国 | DEU 14"
+    server: 151.242.31.105
+    port: 11371
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+  - name: "Ermaozi|🇩🇪 德国 | DEU 15"
+    server: 64.204.147.71
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+  - name: "Ermaozi|🇩🇪 德国 | DEU 16"
+    server: 104.17.145.43
+    port: 8443
+    type: vless
+    uuid: 9955847f-fa71-4179-8123-1a30c275f51a
+    tls: true
+    alpn:
+    - http/1.1
+    packet-encoding: xudp
+    servername: uk.safebridge.ir
+    client-fingerprint: random
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: uk.safebridge.ir
+    udp: true
+  - name: "Ermaozi|ProxyPool | 🇬🇧 英国 | GBR 2"
+    server: 2.56.178.236
+    port: 443
+    type: vless
+    uuid: e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e
+    tls: true
+    reality-opts:
+      public-key: mlguasfrierTwG3SeIz6Jnn9FR78FxFEJI_3GGlxQQ4
+      short-id: c14c927f
+    servername: coveo.com
+    client-fingerprint: firefox
+    network: tcp
+    udp: true
+  - name: "Ermaozi|🇮🇱 以色列 | ISR"
+    server: daa92e0e9a3f276b529e6a07.excloud.fun
+    port: 25012
+    type: vless
+    uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
+    tls: true
+    alpn:
+    - h2
+    servername: daa92e0e9a3f276b529e6a07.excloud.fun
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-mode: gun
+      grpc-service-name: grpc
+    udp: true
+  - name: "Ermaozi|ProxyPool | 🇲🇽 墨西哥 | MEX"
+    server: 151.242.20.8
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+    udp: true
+  - name: "Ermaozi|🇳🇱 荷兰 | NLD"
+    server: 201.34.142.108
+    port: 443
+    type: vless
+    uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+    tls: true
+    servername: 201.34.142.108
+    client-fingerprint: chrome
+    network: xhttp
+    xhttp-opts:
+      path: /assets/nlrelay01/
+      mode: auto
+    udp: true
+  - name: "Ermaozi|🇳🇱 荷兰 | NLD 3"
+    server: 717252g.nl8.h1clayd.click
+    port: 443
+    type: vless
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    tls: true
+    reality-opts:
+      public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+      short-id: d3bd772514c87d28
+    servername: 717252g.nl8.h1clayd.click
+    client-fingerprint: firefox
+    network: grpc
+    grpc-opts:
+      grpc-mode: gun
+      grpc-service-name: 204adda7e3da
+    udp: true
+  - name: "Ermaozi|🇵🇱 波兰 | POL"
+    server: 5852aax.pl7.fernpath.top
+    port: 443
+    type: vless
+    uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+    tls: true
+    reality-opts:
+      public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
+      short-id: c03a3603d7c73b68
+    servername: 5852aax.pl7.fernpath.top
+    client-fingerprint: firefox
+    network: xhttp
+    xhttp-opts:
+      path: /6f05d6ead046
+      host: 5852aax.pl7.fernpath.top
+      mode: auto
+    udp: true
+  - name: "Ermaozi|🇷🇺 俄罗斯 | RUS"
+    server: 48.102.218.208
+    port: 2086
+    type: vless
+    uuid: e15cf973-ea3f-4414-8872-47e886354356
+    tls: true
+    reality-opts:
+      public-key: JFs_ZCfxsdAEyOk86u0eGaPwqZYOTnKsejirT5oxA3E
+      short-id: 9a4c71e82b50d36f
+    servername: www.abb.com
+    client-fingerprint: ios
+    network: xhttp
+    xhttp-opts:
+      path: /
+      host: www.abb.com
+      mode: auto
+    udp: true
+  - name: "Ermaozi|🇸🇪 瑞典 | SWE"
+    server: vpnosiris-id-3.avngshop.ir
+    port: 443
+    type: vless
+    uuid: 9008de31-e247-6e77-b540-0adbcffcc3a4
+    tls: true
+    alpn:
+    - h2
+    encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
+    servername: office.net
+    client-fingerprint: chrome
+    network: xhttp
+    xhttp-opts:
+      path: /
+      host: ulvazoren.global.ssl.fastly.net
+      mode: auto
+      sc-max-each-post-bytes: 32768
+      sc-min-posts-interval-ms: 5
+      x-padding-bytes: 32-256
+    udp: true
+  - name: "Ermaozi|🇻🇳 越南 | VNM"
+    server: 103.162.14.250
+    port: 25272
+    type: vless
+    uuid: f592a058-bfb6-447e-b849-fd169b65b301
+    tls: true
+    reality-opts:
+      public-key: G5fbtso9OktJfpHqg7demmUt8zfjnnEAL_QDRqvOzEU
+      short-id: f3a10622fe
+    servername: www.cloudflare.com
+    client-fingerprint: chrome
+    network: http
+    http-opts:
+      method: GET
+      path:
+      - /
+      headers:
+        Host:
+        - www.cloudflare.com
+    udp: true
