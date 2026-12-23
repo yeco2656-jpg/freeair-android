@@ -4,12 +4,18 @@
 
 ## 下载
 
-- 最新版：[Releases](../../releases/latest) → `FreeAir-1.11.2-arm64.apk`
-- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.11.2-arm64.apk`
+- 最新版：[Releases](../../releases/latest) → `FreeAir-1.12.0-arm64.apk`
+- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.12.0-arm64.apk`
 
 装法：传到手机 → 点 APK → 允许「安装未知应用」→ 打开 → 点「启动」→ 系统弹「连接请求」时点**确定**。
 
-## 特性（v1.11.2）
+> **v1.12.0 换正式签名了：1.11.x 及更早版本不能覆盖安装** → 先在手机上卸载旧版，再手动装一次 `FreeAir-1.12.0-arm64.apk`（旧版里的固定节点/设置会清空，重新选即可）；从 1.12.0 起后续版本应用内更新可正常覆盖。
+
+## 特性（v1.12.0）
+
+- **独立 release 签名 + 离线验签**（v1.12.0）：APK 改用本地独立 RSA-4096 release 密钥签名（不再是 debug 证书）；App 内置 ECDSA P-256 公钥，下载后对 APK 全文件做 `SHA256withECDSA` 离线验签（签名来自 Release 正文 `apkSig=...`，私钥只在电脑本地、不进仓库）。这样即便 GitHub 发布内容被改，没有私钥也换不了 APK
+- **系统设置引导**（v1.12.0）：主界面新增「系统设置：始终开启 VPN · 电池优化」→ 一键打开系统 VPN 设置（开「始终开启的 VPN」+「屏蔽未使用 VPN 的连接/锁定」）和电池优化白名单
+- **全部节点空态**（v1.12.0）：节点池为空时不再弹空列表，直接提示先去「更新节点」或「导入新节点」
 
 - 整机 VPN 接管：`VpnService` 建 TUN → `hev-socks5-tunnel 2.21.0` 转 SOCKS5 → mihomo `10808` 端口 → 规则分流
 - **「更新节点」按钮修复**（v1.11.2）：旧版点它仍去拉已停用的 `v2rayfree.cc`（写进不再被引用的 `providers/v2rayfree.yaml`，等于没更新）。现在改成从 GitHub 仓库最新 `assets/` 同步 10 个 provider（先走 `gh-proxy.org` 镜像，再直连），**手机端不用等新 APK 也能拿到电脑端最新节点池**；同步完点「停止」再「启动」生效
@@ -38,12 +44,13 @@ App 启动 / 回到前台（最多每 6 小时一次，只在前台，无常驻�
           [立即更新] 后台下载到 files/update/（断点续传，进度弹窗可取消）
               → 校验：文件大小 + GitHub 资产自带的 sha256 digest
               → 校验 APK：包名 com.yeco.freeair、签名证书与本机一致、versionCode 比当前大
+              → 离线验签：APK 全文件 SHA256withECDSA 对上内置公钥（apkSig=...）
               → 调系统安装器（content:// 经自写 UpdateProvider 只读授权）→ 覆盖安装，数据不丢
 ```
 
 - 没更新时点小胶囊 = 立即手动检查一次（不受 6 小时限制）；「已是最新 / 检查更新」。
 - 第一次更新需要用户在系统页里允许一次「FreeAir 安装未知应用」（Android 8+ 限制，任何侧载自更新都要）。
-- 发新版只要：改 `AndroidManifest.xml` 的 `versionCode`/`versionName` → `build-apk.ps1` → `git commit/tag` → `gh release create vX.Y.Z FreeAir-X.Y.Z-arm64.apk`，并在 release 正文写一行 `versionCode NN / X.Y.Z`。已装用户下次打开 App 就会亮红点。
+- 发新版只要：改 `AndroidManifest.xml` 的 `versionCode`/`versionName` → `build-apk.ps1`（读本地 `D:\Tools\FreeAir\keys\freeair-release.p12` 正式签名）→ 用 `ReleaseSigTool sign` 对 APK 生成离线签名 → `git commit/tag` → `gh release create vX.Y.Z FreeAir-X.Y.Z-arm64.apk`，正文写 `versionCode NN / X.Y.Z` 和 `apkSig=<base64>`。已装用户下次打开 App 就会亮红点。
 
 ## 架构
 
@@ -57,7 +64,7 @@ src/com/yeco/freeair/
   Guard.java           守卫：慢/超时自动换节点、定时全量测速、固定国家/节点
   Country.java         国家/地区识别（assets/countries.json，与电脑端同表）
   FreeAirTile.java     通知栏快捷设置磁贴
-  Updater.java         自动更新状态机：查 GitHub Releases、下载（断点续传）、sha256/包名/签名校验、调安装器
+  Updater.java         自动更新状态机：查 GitHub Releases、下载（断点续传）、sha256/包名/签名校验 + 离线验签（ECDSA P-256）、调安装器
   UpdateProvider.java  content:// 只读共享安装包给系统安装器（替代 AndroidX FileProvider）
 assets/              config.yaml（mixed-port 10808、10 provider、直连规则）、10 个 provider（official/alvinwiki/clashsuburl/ermaozi/nodetoolbox/nomorewalls/proxypool/ripaojiedian/xyfqzy/zhuhai）、countries.json、geosite.dat、country.mmdb（共 14 个文件）
 res/xml/             network_security_config.xml（默认禁明文，只放行 127.0.0.1/localhost）、backup_rules.xml、data_extraction_rules.xml
@@ -91,7 +98,7 @@ pwsh -NoProfile -File D:\_apkbuild\src\build-apk.ps1 -Root D:\_apkbuild
 - 不收集、不上传统计/崩溃/设备标识；没有第三方 SDK、没有广告。
 - `allowBackup=false` + `dataExtractionRules`/`fullBackupContent` 全排除：`files/mihomo`（节点配置）、`shared_prefs` 不会被云备份或换机迁移带走。
 - 默认禁止明文 HTTP，只对 `127.0.0.1` / `localhost`（mihomo 本机 API 与 SOCKS）放行；更新与订阅全部走 HTTPS。
-- 更新包必须通过 SHA-256 + 包名 + 签名证书 + versionCode 四重校验才会交给系统安装器，且只从本仓库 Releases（或 gh-proxy 镜像）获取。
+- 更新包必须通过 SHA-256 + 包名 + APK 签名证书 + versionCode + 离线签名（内置 EC 公钥）五重校验才会交给系统安装器，且只从本仓库 Releases（或 gh-proxy 镜像）获取。
 - 内置节点均为公开免费订阅源，不保证可用性与安全性；请遵守当地法律法规，仅用于合法用途。免费节点会波动，失效时点「更新节点」或到电脑端 refresh。
 
 ## 常见问题
@@ -99,14 +106,19 @@ pwsh -NoProfile -File D:\_apkbuild\src\build-apk.ps1 -Root D:\_apkbuild
 - **状态栏/设置里显示「网络连接受限」或 Wi-Fi 带感叹号？** 这是 Android 的 Captive Portal 检测（系统去访问 Google 的 generate_204 地址）在国内本来就不通，与 VPN 无关；可用 adb 改成国内 204 地址：`adb shell settings put global captive_portal_http_url http://connect.rom.miui.com/generate_204`（https_url 同理）。
 - **怎么知道有新版本？** 打开 App 时自动查（6 小时一次）；有新版右下角小胶囊亮红点，写「发现新版本 x.y.z」。也可以随时点「检查更新」手动查。
 - **不想更新行不行？** 行。点「暂不更新」只是关掉弹窗，不影响使用；红点会留着提醒。
-- **更新失败？** 先看 Toast 提示；VPN 开着时更新走隧道，没开时直连 GitHub，都不通会自动试 gh-proxy 镜像。仍失败可在电脑上下载 Release 的 APK 传手机手动装（同签名可直接覆盖）。
+- **更新失败？** 先看 Toast 提示（会写明原因：签名证书不一致 / 离线签名不符 / 版本号未升 / 缺 apkSig 等）；VPN 开着时更新走隧道，没开时直连 GitHub，都不通会自动试 gh-proxy 镜像。仍失败可在电脑上下载 Release 的 APK 传手机手动装（同签名可直接覆盖）。
+- **v1.11.x → v1.12.0 提示签名证书不一致？** 这是预期的：v1.12.0 起改用独立 release 签名，先卸载旧版再手动装一次 v1.12.0（之后应用内更新正常）。
 - **为什么第一次更新要允许「安装未知应用」？** Android 8+ 对侧载安装器的强制要求，只放给 FreeAir 即可。
 - **为什么更新节点有时全显示超时？** 免费公开节点本身波动，不是脚本/App 错。
 - **手机端没真机测过**：编译/签名/结构校验、PC 内核 `-t` 校验都过；装完看界面底部日志。
 
 ## 签名
 
-Android debug 证书（SHA-256 `6f27f525eb026205a7a7914b576c609ac200ed7c2c103a1caf2e33f66ec8a911`）。后续版本必须同签名才能覆盖安装，或者先卸载旧版；`Updater.verifyApk` 也会拒绝签名不一致的包。
+**v1.12.0 起用独立 release 证书**（RSA-4096，`CN=FreeAir, OU=FreeAir, O=FreeAir, L=Zhangjiakou, ST=Hebei, C=CN`，SHA-256 `6bb91e312f8ff603f1c9e253db81eefb7d2fe3ce427269727927aadb566b3cee`）。keystore 与密码只在电脑本地 `D:\Tools\FreeAir\keys\`（不进 git）；`build-apk.ps1` 默认用它签名，`-UseDebug` 才回退 debug 证书（仅调试用）。
+
+另有一把 **ECDSA P-256 离线验签密钥**：私钥同样只在 `D:\Tools\FreeAir\keys\release-ec-private.b64`，公钥硬编码在 `Updater.RELEASE_PUB_KEY_B64`；每次发版用 `D:\Tools\FreeAir\tools\ReleaseSigTool` 对 APK 全文件签名，把 base64 写进 Release 正文 `apkSig: ...`。App 下载完会离线验签。
+
+旧版（≤1.11.2）用的是 Android debug 证书（SHA-256 `6f27f525eb026205a7a7914b576c609ac200ed7c2c103a1caf2e33f66ec8a911`），与 v1.12.0 不通用 → 旧版需先卸载再装一次 v1.12.0。
 
 ## 更新记录
 
@@ -117,6 +129,7 @@ Android debug 证书（SHA-256 `6f27f525eb026205a7a7914b576c609ac200ed7c2c103a1c
   ④ 健壮性：内核进程提前退出时端口等待立即失败（不再干等 20 秒）；清理时 `destroy → waitFor(1.5s) → destroyForcibly` 防残留；`freeair.log` 超 128 KB 自动滚动；HTTP 请求带 `User-Agent`。
   ⑤ 构建脚本：版本号从 manifest 读，产物名 `FreeAir-<ver>-arm64.apk`，打印 SHA256；仓库不再跟踪 APK（改由 Releases 托管）。
   ⑥ 沿用 1.9.0 的 26 家节点源 + 11 官方节点（未单独发过 Release）。
+- **1.12.0**（2026-12-23）：独立 release 签名 + App 内置 EC 公钥离线验签（apkSig）；系统设置引导按钮（始终开启 VPN / 锁定 / 电池优化）；全部节点空态文案；versionCode 19。⚠️ 1.11.x 不可覆盖，先卸旧版再装一次。
 - **1.9.0**（2026-12-20）：节点源扩到 26 家（+vpnchina/clashnode/ip43/pawdroid/mfuu/barabama/au1rxx/v2rayng/wg-us-01 等），assets 30 项；versionCode 14。
 - **1.8.2**（2026-12-20）：通知栏快捷设置磁贴 `FreeAirTile`（Android 14+ 用 PendingIntent 版 `startActivityAndCollapse`）。
 - **1.8.1**：节点源 16 家（~822 节点）。

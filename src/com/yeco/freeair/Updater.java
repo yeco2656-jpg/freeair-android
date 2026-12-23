@@ -12,6 +12,7 @@ import android.os.Build;
 import android.os.Handler;
 import android.os.Looper;
 import android.provider.Settings;
+import android.util.Base64;
 
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -25,7 +26,10 @@ import java.net.HttpURLConnection;
 import java.net.InetSocketAddress;
 import java.net.Proxy;
 import java.net.URL;
+import java.security.KeyFactory;
 import java.security.MessageDigest;
+import java.security.PublicKey;
+import java.security.spec.X509EncodedKeySpec;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
@@ -54,6 +58,12 @@ final class Updater {
     /** 自动检查最小间隔：6 小时（只在前台触发，无常驻、无定时器） */
     static final long AUTO_GAP_MS = 6L * 3600L * 1000L;
     static final String PREFS = "updater";
+    /**
+     * v1.12.0：内置 Release 离线验签公钥（ECDSA P-256 / SHA256withECDSA，X.509 SubjectPublicKeyInfo base64）。
+     * 私钥只在电脑 D:\Tools\FreeAir\keys\ 本地保存，绝不进仓库；每次发布用 ReleaseSigTool 对 APK 全文件签名，
+     * 签名写进 Release 正文的 apkSig=...；App 下载完成后用本公钥离线验签（即使 GitHub 被篡改 digest 也换不了 APK）。
+     */
+    static final String RELEASE_PUB_KEY_B64 = "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEVYsZvxR5JAASSEWn9wJAdmpIw+id3DDoCiOJodbiLNlQFfs2RhHsnZuMfjUKYWWJFiT9Qe/BTtLfRGIog2mJYw==";
 
     static final int S_IDLE = 0;        // 还没查过 / 查失败
     static final int S_CHECKING = 1;
@@ -71,6 +81,7 @@ final class Updater {
     static volatile String apkUrl = "";
     static volatile String apkName = "";
     static volatile String sha256 = "";
+    static volatile String apkSig = "";
     static volatile long apkSize = 0;
     static volatile int progress = 0;          // 0..100
     static volatile String apkPath = "";
@@ -98,12 +109,13 @@ final class Updater {
         apkUrl = sp.getString("url", "");
         apkName = sp.getString("apk_name", "");
         sha256 = sp.getString("sha256", "");
+        apkSig = sp.getString("apk_sig", "");
         apkSize = sp.getLong("apk_size", 0);
 
         boolean pending = latestTag.length() > 0 && newerThanLocal(app);
         if (pending) {
             File apk = new File(updateDir(app), sanitize(apkName));
-            if (apk.exists() && verifyApk(app, apk)) {
+            if (apk.exists() && verifyApk(app, apk) && verifyReleaseSig(apk)) {
                 apkPath = apk.getAbsolutePath();
                 state = S_DOWNLOADED;
             } else {
@@ -286,20 +298,23 @@ final class Updater {
                 String dg = pick.optString("digest", "");
                 sha256 = dg.startsWith("sha256:") ? dg.substring(7) : "";
             } else {
-                apkName = ""; apkUrl = ""; apkSize = 0; sha256 = "";
+                apkName = ""; apkUrl = ""; apkSize = 0; sha256 = ""; apkSig = "";
             }
+            Matcher sm = Pattern.compile("(?i)apkSig\\s*[:=]\\s*([A-Za-z0-9+/=]+)").matcher(notes == null ? "" : notes);
+            apkSig = sm.find() ? sm.group(1) : "";
             lastCheckAt = System.currentTimeMillis();
             SharedPreferences.Editor ed = app.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit();
             ed.putLong("last_check", lastCheckAt)
               .putString("tag", latestTag).putString("name", latestName).putString("notes", latestNotes)
               .putString("url", apkUrl).putString("apk_name", apkName).putString("sha256", sha256)
+              .putString("apk_sig", apkSig)
               .putLong("apk_size", apkSize).apply();
             cleanupOld(apkName);
 
             boolean newer = newerThanLocal(app);
             if (newer) {
                 File apk = new File(updateDir(app), sanitize(apkName));
-                if (apk.exists() && verifyApk(app, apk)) {
+                if (apk.exists() && verifyApk(app, apk) && verifyReleaseSig(apk)) {
                     apkPath = apk.getAbsolutePath();
                     state = S_DOWNLOADED;
                     if (manual) notice = "新版本 " + tag + " 已下载，点「安装」";
@@ -396,6 +411,14 @@ final class Updater {
                 state = S_HAS_UPDATE;
                 String why = verifyFail;
                 notice = "下载更新失败：安装包校验不通过（" + (why != null && why.length() > 0 ? why : "包名/签名/版本") + "）";
+                return;
+            }
+            if (!verifyReleaseSig(dst)) {
+                dst.delete();
+                downloading = false;
+                state = S_HAS_UPDATE;
+                String why2 = sigFail;
+                notice = "下载更新失败：离线签名校验不通过（" + (why2 != null && why2.length() > 0 ? why2 : "apkSig") + "）";
                 return;
             }
             apkPath = dst.getAbsolutePath();
@@ -546,6 +569,33 @@ final class Updater {
         } catch (Throwable t) {
             notice = "调起系统安装器失败：" + t;
             notifyChanged();
+        }
+    }
+
+    // ---------------- 离线签名校验（v1.12.0：内置 EC 公钥验 Release 正文的 apkSig） ----------------
+    static volatile String sigFail = "";
+
+    static boolean verifyReleaseSig(File apk) {
+        sigFail = "";
+        try {
+            if (apk == null || !apk.exists()) { sigFail = "安装包不在"; return false; }
+            String sigTxt = apkSig == null ? "" : apkSig.trim();
+            if (sigTxt.length() == 0) { sigFail = "Release 正文缺少 apkSig 离线签名"; return false; }
+            byte[] sigBytes = Base64.decode(sigTxt, Base64.DEFAULT);
+            byte[] pubBytes = Base64.decode(RELEASE_PUB_KEY_B64, Base64.DEFAULT);
+            PublicKey pk = KeyFactory.getInstance("EC").generatePublic(new X509EncodedKeySpec(pubBytes));
+            java.security.Signature s = java.security.Signature.getInstance("SHA256withECDSA");
+            s.initVerify(pk);
+            FileInputStream in = new FileInputStream(apk);
+            byte[] buf = new byte[65536];
+            int n;
+            while ((n = in.read(buf)) > 0) s.update(buf, 0, n);
+            in.close();
+            if (!s.verify(sigBytes)) { sigFail = "离线签名不符（APK 未通过内置公钥验签，可能被篡改）"; return false; }
+            return true;
+        } catch (Throwable t) {
+            sigFail = "离线签名校验异常 " + t.getClass().getSimpleName();
+            return false;
         }
     }
 

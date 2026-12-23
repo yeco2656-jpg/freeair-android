@@ -3,7 +3,7 @@
 # 注意：aapt2 在 Windows 下不认含中文的路径 → 工程必须放在纯英文路径（如 D:\_apkbuild）下构建。
 # 目录： <Root>\src（=本项目）、<Root>\dl、<Root>\hov、<Root>\build（输出 FreeAir-1.0.0.apk）
 
-param([string]$Root = 'D:\_apkbuild')
+param([string]$Root = 'D:\_apkbuild', [switch]$UseDebug)
 
 $ErrorActionPreference = 'Stop'
 $here   = Join-Path $Root 'src'
@@ -69,9 +69,22 @@ Write-Host '[5/7] zipalign'
 if ($LASTEXITCODE -ne 0) { throw 'zipalign failed' }
 
 Write-Host '[6/7] apksigner sign'
-$ks = Join-Path $env:USERPROFILE '.android\debug.keystore'
 $final = Join-Path $out "FreeAir-$ver-arm64.apk"
-& "$bt\apksigner.bat" sign --ks $ks --ks-pass pass:android --key-pass pass:android --ks-key-alias androiddebugkey --v1-signing-enabled true --v2-signing-enabled true --out $final (Join-Path $out 'aligned.apk') 2>&1
+if ($UseDebug) {
+  # 仅开发调试用（debug.keystore，不可发布：与正式签名不一致会导致无法覆盖安装）
+  $ks = Join-Path $env:USERPROFILE '.android\debug.keystore'
+  & "$bt\apksigner.bat" sign --ks $ks --ks-pass pass:android --key-pass pass:android --ks-key-alias androiddebugkey --v1-signing-enabled true --v2-signing-enabled true --out $final (Join-Path $out 'aligned.apk') 2>&1
+} else {
+  # v1.12.0：独立 release 签名密钥（本地 D:\Tools\FreeAir\keys\，绝不进 git；密码来自 env 或 keys\release.pass）
+  $ks = 'D:\Tools\FreeAir\keys\freeair-release.p12'
+  if (-not (Test-Path -LiteralPath $ks)) { throw "正式签名 keystore 不存在：$ks" }
+  if (-not $env:FREEAIR_KS_PASS) {
+    $pf = 'D:\Tools\FreeAir\keys\release.pass'
+    if (Test-Path -LiteralPath $pf) { $env:FREEAIR_KS_PASS = (Get-Content -LiteralPath $pf -Raw -Encoding UTF8).Trim() }
+  }
+  if (-not $env:FREEAIR_KS_PASS) { throw '缺 keystore 密码：设置 env FREEAIR_KS_PASS 或放 D:\Tools\FreeAir\keys\release.pass' }
+  & "$bt\apksigner.bat" sign --ks $ks --ks-type PKCS12 --ks-key-alias freeair --ks-pass env:FREEAIR_KS_PASS --key-pass env:FREEAIR_KS_PASS --v1-signing-enabled true --v2-signing-enabled true --v3-signing-enabled true --out $final (Join-Path $out 'aligned.apk') 2>&1
+}
 if ($LASTEXITCODE -ne 0) { throw 'apksigner sign failed' }
 
 Write-Host '[7/7] verify'

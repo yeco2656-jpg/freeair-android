@@ -131,6 +131,19 @@
                 android:text="全部节点" />
         </LinearLayout>
 
+        <!-- v1.12.0：始终开启 VPN / 电池优化 系统设置引导（低干扰文字按钮） -->
+        <Button
+            android:id="@+id/btnSys"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:minHeight="36dp"
+            android:stateListAnimator="@null"
+            android:text="系统设置：始终开启 VPN · 电池优化"
+            android:textColor="@color/sub"
+            android:textSize="12sp" />
+
         <TextView
             android:id="@+id/tvHint"
             android:layout_width="match_parent"

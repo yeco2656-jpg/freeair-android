@@ -11,6 +11,7 @@ import android.os.Build;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
+import android.provider.Settings;
 import android.text.Editable;
 import android.text.TextWatcher;
 import android.view.View;
@@ -44,7 +45,7 @@ public class MainActivity extends Activity {
     private static final int REQ_IMPORT = 101;
 
     private TextView tvStatus, tvNode, tvSpeed, tvHint, tvLog;
-    private Button btnToggle, btnRetest, btnUpdate, btnMode, btnImport, btnCountry, btnAllNodes;
+    private Button btnToggle, btnRetest, btnUpdate, btnMode, btnImport, btnCountry, btnAllNodes, btnSys;
     private TextView tvUpdateChip;
     private View updateDot;
     private AlertDialog dlProgress;
@@ -86,6 +87,7 @@ public class MainActivity extends Activity {
         btnImport = (Button) findViewById(R.id.btnImport);
         btnCountry = (Button) findViewById(R.id.btnCountry);
         btnAllNodes = (Button) findViewById(R.id.btnAllNodes);
+        btnSys = (Button) findViewById(R.id.btnSys);
 
         btnToggle.setOnClickListener(v -> onToggle());
         btnRetest.setOnClickListener(v -> onRetest());
@@ -94,6 +96,7 @@ public class MainActivity extends Activity {
         btnImport.setOnClickListener(v -> onImport());
         btnCountry.setOnClickListener(v -> onCountry());
         btnAllNodes.setOnClickListener(v -> onAllNodes());
+        btnSys.setOnClickListener(v -> onSysGuide());
 
         // v1.10.0：右下角「检查更新」小胶囊 + 红点（有新版才亮）
         tvUpdateChip = (TextView) findViewById(R.id.tvUpdateChip);
@@ -174,7 +177,7 @@ public class MainActivity extends Activity {
         if (st == Updater.S_DOWNLOADED) {
             new AlertDialog.Builder(this)
                     .setTitle("安装更新 v" + Updater.stripV(Updater.latestTag))
-                    .setMessage("安装包已下载并校验通过（大小、SHA-256、包名、签名、版本号）。\n点「立即安装」会调起系统安装器，按提示点「安装」即可覆盖升级，数据不会丢。")
+                    .setMessage("安装包已下载并校验通过（大小、SHA-256、包名、签名、版本号、离线签名）。\n点「立即安装」会调起系统安装器，按提示点「安装」即可覆盖升级，数据不会丢。")
                     .setPositiveButton("立即安装", (d, w) -> Updater.install(this))
                     .setNegativeButton("稍后", null)
                     .show();
@@ -613,11 +616,17 @@ public class MainActivity extends Activity {
                     }
                     Collections.sort(ok, (a, b) -> a[0].compareTo(b[0]));
                     Collections.sort(dead, (a, b) -> a[2].compareTo(b[2]));
-                    labels.add("★ 自动（全局最快）");
-                    names.add("");
-                    for (String[] x : ok) { labels.add(x[1] + " ms · " + x[2]); names.add(x[3]); }
-                    for (String[] x : dead) { labels.add("超时 · " + x[2]); names.add(x[3]); }
-                    note = "共 " + (ok.size() + dead.size()) + " 个节点，有响应 " + ok.size() + " 个 —— 点一条固定（★ = 恢复自动）";
+                    int total = ok.size() + dead.size();
+                    if (total == 0) {
+                        // v1.12.0 空态文案：节点池为空时明确告诉用户下一步，不弹空列表
+                        note = "节点池是空的：先点「更新节点」从电脑端同步，或点「导入新节点」；都没有就等电脑端下次刷新后再同步。";
+                    } else {
+                        labels.add("★ 自动（全局最快）");
+                        names.add("");
+                        for (String[] x : ok) { labels.add(x[1] + " ms · " + x[2]); names.add(x[3]); }
+                        for (String[] x : dead) { labels.add("超时 · " + x[2]); names.add(x[3]); }
+                        note = "共 " + total + " 个节点，有响应 " + ok.size() + " 个 —— 点一条固定（★ = 恢复自动）";
+                    }
                 }
             } catch (Throwable t) {
                 note = "读取失败：" + t;
@@ -627,10 +636,52 @@ public class MainActivity extends Activity {
             final String[] namesArr = names.toArray(new String[0]);
             ui.post(() -> {
                 tvHint.setText(fnote);
-                if (labelsArr.length == 0) return;
+                if (labelsArr.length == 0) {
+                    Toast.makeText(this, fnote, Toast.LENGTH_LONG).show();
+                    return;
+                }
                 showAllNodesDialog(labelsArr, namesArr);
             });
         }).start();
+    }
+
+    /** v1.12.0：系统设置引导 —— 始终开启 VPN / 锁定（屏蔽非 VPN 连接）+ 电池优化白名单 */
+    private void onSysGuide() {
+        String msg = "想长期挂着不断线，建议开这三项：\n\n"
+                + "① 始终开启的 VPN：设置 → 网络和互联网 → VPN → FreeAir 右边的齿轮 → 打开「始终开启的 VPN」\n"
+                + "   （Android 12+ 可能叫「常驻 VPN」）\n"
+                + "② 锁定：同一页打开「屏蔽未使用 VPN 的连接」（部分机型叫「锁定」）——VPN 掉线时自动断网，防流量裸奔\n"
+                + "③ 电池：电池优化里把 FreeAir 设为「不受限制 / 允许后台运行」，并在最近任务里点锁定\n\n"
+                + "点下面按钮会直接打开对应系统页面（各品牌 ROM 文案略有差异）。";
+        AlertDialog.Builder b = new AlertDialog.Builder(this)
+                .setTitle("保持连接 · 系统设置")
+                .setMessage(msg)
+                .setPositiveButton("打开 VPN 设置", (d, w) -> openSystemPage(new Intent(Settings.ACTION_VPN_SETTINGS), new Intent(Settings.ACTION_WIRELESS_SETTINGS)))
+                .setNeutralButton("电池优化设置", (d, w) -> {
+                    try {
+                        Intent i = new Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, Uri.parse("package:" + getPackageName()));
+                        i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                        startActivity(i);
+                    } catch (Throwable t) {
+                        openSystemPage(new Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS), new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + getPackageName())));
+                    }
+                })
+                .setNegativeButton("关闭", null);
+        b.show();
+    }
+
+    private void openSystemPage(Intent first, Intent fallback) {
+        try {
+            first.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+            startActivity(first);
+        } catch (Throwable t) {
+            try {
+                fallback.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                startActivity(fallback);
+            } catch (Throwable t2) {
+                Toast.makeText(this, "打不开系统设置，请手动到系统「设置 → VPN」里找 FreeAir。", Toast.LENGTH_LONG).show();
+            }
+        }
     }
 
     private void showAllNodesDialog(final String[] labels, final String[] names) {
