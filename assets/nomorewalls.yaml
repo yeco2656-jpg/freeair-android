@@ -96,6 +96,19 @@ proxies:
     tls: true
     type: vless
     uuid: 6b27a65e-7f63-44d4-8da0-4aadfca939ac
+  - client-fingerprint: chrome
+    name: "NoMoreWalls|🏳[www.v2nodes.com] vless- #4"
+    network: ws
+    port: 443
+    server: 104.21.84.217
+    servername: ws.holograms.media
+    tls: true
+    type: vless
+    uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+    ws-opts:
+      headers:
+        Host: ws.holograms.media
+      path: /ws
   - name: "NoMoreWalls|🇸🇬[www.v2nodes.com] vless-SG-1... #2"
     network: ws
     port: 443
@@ -226,6 +239,16 @@ proxies:
       mode: auto
       path: /
     xudp: true
+  - alpn:
+    - h2
+    - http/1.1
+    name: "NoMoreWalls|🇯🇵JP_1|1.5MB/s"
+    password: 1aec6745-e793-4326-9b0a-486175a8adb8
+    port: 51299
+    server: taiji.lol
+    skip-cert-verify: true
+    type: anytls
+    udp: true
   - alpn:
     - http/1.1
     client-fingerprint: android
