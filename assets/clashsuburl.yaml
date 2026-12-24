@@ -1,6 +1,31 @@
 proxies:
+    - type: anytls
+      server: 5641sdds.df6h451rh.xin
+      port: 443
+      password: 0324fbc29561
+      udp: true
+      client-fingerprint: chrome
+      idle-session-check-interval: 30
+      idle-session-timeout: 30
+      min-idle-session: 1
+      sni: images.ctfassets.net
+      skip-cert-verify: true
+      name: "ClashSubURL|8元老牌专线机场：cczzuu.top"
     - type: vless
       server: 170.62.194.102
+      port: 443
+      udp: true
+      uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+      flow: xtls-rprx-vision
+      tls: true
+      reality-opts:
+        public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+        short-id: eb3f70d5c2adb308
+      client-fingerprint: firefox
+      servername: anytype.io
+      name: "ClashSubURL|德国_黑森州_01"
+    - type: vless
+      server: 170.62.194.104
       port: 443
       udp: true
       uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
@@ -12,7 +37,7 @@ proxies:
         short-id: eb3f70d5c2adb308
       client-fingerprint: chrome
       servername: anytype.io
-      name: "ClashSubURL|德国_黑森州_01"
+      name: "ClashSubURL|德国_黑森州_02"
     - type: vless
       server: 170.62.194.103
       port: 443
@@ -25,21 +50,7 @@ proxies:
         short-id: eb3f70d5c2adb308
       client-fingerprint: firefox
       servername: anytype.io
-      name: "ClashSubURL|德国_黑森州_02"
-    - type: vless
-      server: 138.16.185.27
-      port: 443
-      udp: true
-      uuid: Fluffy_VPN-31IiMnqX
-      flow: xtls-rprx-vision
-      packet-encoding: xudp
-      tls: true
-      reality-opts:
-        public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
-        short-id: ""
-      client-fingerprint: chrome
-      servername: ya.ru
-      name: "ClashSubURL|俄罗斯联邦_Moscow_01"
+      name: "ClashSubURL|德国_黑森州_03"
     - type: vless
       server: 138.16.160.132
       port: 443
@@ -53,4 +64,156 @@ proxies:
         short-id: ""
       client-fingerprint: chrome
       servername: ya.ru
+      name: "ClashSubURL|俄罗斯联邦_Moscow_01"
+    - type: vmess
+      server: 64.204.147.71
+      port: 1270
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      name: "ClashSubURL|德国_黑森州_05"
+    - type: vmess
+      server: 151.242.20.8
+      port: 1270
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      name: "ClashSubURL|墨西哥_墨西哥城市_01"
+    - type: vless
+      server: 202.50.253.97
+      port: 52014
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      flow: xtls-rprx-vision
+      tls: true
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      client-fingerprint: random
+      servername: cloudflare.com
+      name: "ClashSubURL|意大利_Lombardy_01"
+    - type: vless
+      server: 202.50.253.70
+      port: 52014
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      flow: xtls-rprx-vision
+      tls: true
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      client-fingerprint: random
+      servername: cloudflare.com
+      name: "ClashSubURL|意大利_Lombardy_02"
+    - type: vmess
+      server: 151.242.31.105
+      port: 11371
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      name: "ClashSubURL|德国_黑森州_06"
+    - type: vless
+      server: 170.62.194.101
+      port: 443
+      udp: true
+      uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+      flow: xtls-rprx-vision
+      tls: true
+      reality-opts:
+        public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+        short-id: eb3f70d5c2adb308
+      client-fingerprint: firefox
+      servername: anytype.io
+      name: "ClashSubURL|德国_黑森州_07"
+    - type: vmess
+      server: 40.27.216.51
+      port: 11371
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      name: "ClashSubURL|美国_伊利诺伊州_01"
+    - type: vless
+      server: r7.pythonmakemigreat.wiki
+      port: 8443
+      udp: true
+      uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+      packet-encoding: none
+      tls: true
+      reality-opts:
+        public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+        short-id: 40a4b9403abe554c
+      client-fingerprint: safari
+      servername: cdn.study.golangwikito.cfd
+      network: xhttp
+      xhttp-opts:
+        path: /
+        host: cdn.study.golangwikito.cfd
+        mode: packet-up
       name: "ClashSubURL|俄罗斯联邦_Moscow_02"
+    - type: vless
+      server: 6d0d3ct.se5.h1clayd.shop
+      port: 443
+      udp: true
+      uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+      tls: true
+      reality-opts:
+        public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+        short-id: 5d790b096b251cd7
+      client-fingerprint: firefox
+      servername: 6d0d3ct.se5.h1clayd.shop
+      name: "ClashSubURL|以色列_特拉维夫区_01"
+    - type: vless
+      server: 196.196.148.227
+      port: 443
+      udp: true
+      uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+      packet-encoding: none
+      tls: true
+      reality-opts:
+        public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+        short-id: 5d790b096b251cd7
+      client-fingerprint: firefox
+      servername: 6d0d3ct.se5.h1clayd.shop
+      name: "ClashSubURL|尼日尔_Niamey_01"
+    - type: vless
+      server: leviko-de3481.shopingggg.ir
+      port: 443
+      udp: true
+      uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+      flow: xtls-rprx-vision
+      packet-encoding: xudp
+      tls: true
+      reality-opts:
+        public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+        short-id: eb3f70d5c2adb308
+      client-fingerprint: chrome
+      servername: anytype.io
+      name: "ClashSubURL|德国_黑森州_08"
+    - type: vless
+      server: 76574ct.nl8.h1clayd.click
+      port: 443
+      udp: true
+      uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+      tls: true
+      reality-opts:
+        public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
+        short-id: 2ca59bdc5121f921
+      client-fingerprint: random
+      servername: 76574ct.nl8.h1clayd.click
+      name: "ClashSubURL|以色列_特拉维夫区_02"

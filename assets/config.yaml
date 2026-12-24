@@ -83,13 +83,6 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
-  xyfqzy:
-    type: file
-    path: ./providers/xyfqzy.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
   zhuhai:
     type: file
     path: ./providers/zhuhai.yaml
@@ -119,7 +112,6 @@ proxy-groups:
   - pawdroid
   - proxypool
   - ripaojiedian
-  - xyfqzy
   - zhuhai
   proxies: []
 rules:
