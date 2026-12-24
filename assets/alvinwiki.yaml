@@ -1,38 +1,29 @@
 proxies:
-  - name: "Wiki官方|🇫🇷 法国 · AnyTLS · 45550"
-    type: anytls
-    server: ip5.934618.xyz
-    port: 45550
-    password: "dongtaiwang.com"
-    sni: ip5.934618.xyz
-    alpn: [h3]
-    skip-cert-verify: false
-    udp: true
-  - name: "Wiki官方|🇺🇸 美国 · SSR · 55008"
-    type: ssr
-    server: ssr2.762988.xyz
-    port: 55008
-    cipher: chacha20-ietf
-    password: "dongtaiwang.com"
-    protocol: auth_chain_a
-    obfs: tls1.2_ticket_auth
-    protocol-param: ""
-    obfs-param: ""
-    udp: true
-  - name: "Wiki官方|🇫🇷 法国 · VMess · 38657"
-    type: vmess
-    server: "2001:bc8:32d7:1a9::12"
-    port: 38657
-    uuid: 3a966d20-7b9d-48cc-ba2c-8d38161b6d3a
-    alterId: 0
-    cipher: auto
-    network: ws
-    ws-opts:
-      path: /alvin9999.com
-  - name: "Wiki官方|🇫🇷 法国 · SS · 22222"
-    type: ss
-    server: "2001:bc8:32d7:17b::100"
-    port: 22222
-    cipher: aes-256-gcm
-    password: "github.com/Alvin9999-newpac/fanqiang"
-    udp: true
+- name: Wiki官方|🇺🇸 美国 · SSR · 55008
+  type: ssr
+  server: ssr2.762988.xyz
+  port: 55008
+  cipher: chacha20-ietf
+  password: dongtaiwang.com
+  protocol: auth_chain_a
+  obfs: tls1.2_ticket_auth
+  protocol-param: ''
+  obfs-param: ''
+  udp: true
+- name: Wiki官方|🇫🇷 法国 · VMess · 38657
+  type: vmess
+  server: 2001:bc8:32d7:1a9::12
+  port: 38657
+  uuid: 3a966d20-7b9d-48cc-ba2c-8d38161b6d3a
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /alvin9999.com
+- name: Wiki官方|🇫🇷 法国 · SS · 22222
+  type: ss
+  server: 2001:bc8:32d7:17b::100
+  port: 22222
+  cipher: aes-256-gcm
+  password: github.com/Alvin9999-newpac/fanqiang
+  udp: true

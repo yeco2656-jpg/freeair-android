@@ -90,6 +90,13 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
+  sec_alvinwiki:
+    type: file
+    path: ./providers_secondary/alvinwiki.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
   sec_clashsuburl:
     type: file
     path: ./providers_secondary/clashsuburl.yaml
@@ -114,6 +121,20 @@ proxy-providers:
   sec_nomorewalls:
     type: file
     path: ./providers_secondary/nomorewalls.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  sec_official:
+    type: file
+    path: ./providers_secondary/official.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  sec_pawdroid:
+    type: file
+    path: ./providers_secondary/pawdroid.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -174,10 +195,13 @@ proxy-groups:
   lazy: true
   expected-status: 204
   use:
+  - sec_alvinwiki
   - sec_clashsuburl
   - sec_ermaozi
   - sec_nodetoolbox
   - sec_nomorewalls
+  - sec_official
+  - sec_pawdroid
   - sec_proxypool
   - sec_ripaojiedian
   - sec_zhuhai

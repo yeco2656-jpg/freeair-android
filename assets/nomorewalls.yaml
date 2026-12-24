@@ -1,30 +1,5 @@
 proxies:
-  - client-fingerprint: chrome
-    name: "NoMoreWalls|🇨🇦[www.v2nodes.com] vless-CA-1..."
-    network: ws
-    port: 8443
-    server: 104.26.14.111
-    servername: lfk45ky1.zibayeman.com
-    tls: true
-    type: vless
-    uuid: 75689fde-9424-4005-aece-5718bb202b8a
-    ws-opts:
-      headers:
-        Host: lfk45ky1.zibayeman.com
-      path: /
-  - name: "NoMoreWalls|🇸🇬[www.v2nodes.com] vless-SG-3..."
-    network: ws
-    port: 8080
-    server: 104.26.13.31
-    servername: ip.sb
-    tls: false
-    type: vless
-    uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-    ws-opts:
-      headers:
-        Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-      path: /
-  - name: "NoMoreWalls|🇸🇬[www.v2nodes.com] vless-SG #1"
+  - name: "NoMoreWalls|🇸🇬[www.v2nodes.com] vless-SG"
     network: ws
     port: 443
     server: www.getlucky.com
@@ -69,17 +44,6 @@ proxies:
     tls: true
     type: vless
     uuid: 25b55b5a-e100-4b46-a77d-7ce4af6fb721
-  - name: "NoMoreWalls|🇱🇰[www.v2nodes.com] vless-LK-7..."
-    network: ws
-    port: 8080
-    server: 104.16.148.244
-    tls: false
-    type: vless
-    uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-    ws-opts:
-      headers:
-        Host: free.nadun.store
-      path: /
   - name: "NoMoreWalls|🇱🇰[www.v2nodes.com] vless-LK-6..."
     network: ws
     port: 8080
@@ -104,19 +68,6 @@ proxies:
     tls: true
     type: vless
     uuid: 6b27a65e-7f63-44d4-8da0-4aadfca939ac
-  - client-fingerprint: chrome
-    name: "NoMoreWalls|🏳[www.v2nodes.com] vless- #3"
-    network: ws
-    port: 443
-    server: 104.21.84.217
-    servername: ws.holograms.media
-    tls: true
-    type: vless
-    uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-    ws-opts:
-      headers:
-        Host: ws.holograms.media
-      path: /ws
   - name: "NoMoreWalls|🇸🇬[www.v2nodes.com] vless-SG-1... #2"
     network: ws
     port: 443
@@ -129,6 +80,18 @@ proxies:
       headers:
         Host: orc.a56.me
       path: /cdnws
+  - name: "NoMoreWalls|🇸🇬[www.v2nodes.com] vless-SG-3..."
+    network: ws
+    port: 8080
+    server: 104.26.13.31
+    servername: ip.sb
+    tls: false
+    type: vless
+    uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+    ws-opts:
+      headers:
+        Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+      path: /
   - name: "NoMoreWalls|🏳[www.v2nodes.com] vless- #6"
     network: ws
     port: 80
@@ -141,7 +104,7 @@ proxies:
       headers:
         Host: ds6fb3q8fg3nh.cloudfront.net
       path: /put
-  - name: "NoMoreWalls|🇸🇬[www.v2nodes.com] trojan-SG-... #3"
+  - name: "NoMoreWalls|🇸🇬[www.v2nodes.com] trojan-SG-... #2"
     network: ws
     password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
     port: 8443
@@ -153,78 +116,28 @@ proxies:
       headers:
         Host: jiangjc.pages.dev
       path: /
-  - alterId: '0'
-    cipher: auto
-    name: "NoMoreWalls|🇲🇽MX_1|1.2MB/s"
-    network: tcp
-    port: 1270
-    server: 151.242.20.8
-    servername: xmfhlpy.com
-    skip-cert-verify: false
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-  - alpn:
-    - h2
-    client-fingerprint: chrome
-    encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
-    name: "NoMoreWalls|🇩🇪 德国 | DEU #4"
-    network: xhttp
-    port: 443
-    server: vpnosiris-id-2.avngshop.ir
-    servername: office.net
-    tls: true
-    type: vless
-    udp: true
-    uuid: 9008de31-e247-6e77-b540-0adbcffcc3a4
-    xhttp-opts:
-      host: ulvqimer.global.ssl.fastly.net
-      mode: auto
-      path: /
-      sc-max-each-post-bytes: 32768
-      sc-min-posts-interval-ms: 5
-      x-padding-bytes: 32-256
   - alpn:
     - h2
     - http/1.1
     client-fingerprint: chrome
-    name: "NoMoreWalls|🇩🇪 德国 | DEU #5"
+    name: "NoMoreWalls|BV_31 #1"
     network: xhttp
     port: 8443
-    server: de1.relaysurf.icu
-    servername: de1.relaysurf.icu
+    server: ee1.relayhub.icu
+    servername: ee1.relayhub.icu
     tls: true
     type: vless
     udp: true
     uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
     xhttp-opts:
-      host: de1.relaysurf.icu
+      host: ee1.relayhub.icu
       mode: packet-up
       path: /connect
   - alpn:
     - h2
     - http/1.1
     client-fingerprint: chrome
-    name: "NoMoreWalls|🇩🇪 德国 | DEU #6"
-    network: xhttp
-    port: 8443
-    server: de3.relaysurf.icu
-    servername: de3.relaysurf.icu
-    tls: true
-    type: vless
-    udp: true
-    uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-    xhttp-opts:
-      host: de3.relaysurf.icu
-      mode: packet-up
-      path: /connect
-  - alpn:
-    - h2
-    - http/1.1
-    client-fingerprint: chrome
-    name: "NoMoreWalls|🇩🇪 德国 | DEU #7"
+    name: "NoMoreWalls|🇩🇪 德国 | DEU #11"
     network: xhttp
     port: 8443
     server: fi2.relayhub.icu
@@ -237,11 +150,18 @@ proxies:
       host: fi2.relayhub.icu
       mode: packet-up
       path: /connect
+  - name: "NoMoreWalls|🇩🇪 德国 | DEU 12"
+    password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+    port: 443
+    server: de004.fjolskylduoryggisverndar.com
+    skip-cert-verify: true
+    type: anytls
+    udp: true
   - alpn:
     - h2
     - http/1.1
     client-fingerprint: chrome
-    name: "NoMoreWalls|🇩🇪 德国 | DEU #8"
+    name: "NoMoreWalls|🇩🇪 德国 | DEU #15"
     network: xhttp
     port: 8443
     server: fi1.relaysurf.icu
@@ -254,67 +174,45 @@ proxies:
       host: fi1.relaysurf.icu
       mode: packet-up
       path: /connect
-  - alterId: 0
-    cipher: auto
-    name: "NoMoreWalls|🇩🇪 德国 | DEU 9"
-    port: 11371
-    server: 151.242.31.105
-    servername: xmfhlpy.com
-    skip-cert-verify: true
-    tls: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  - alterId: 0
-    cipher: auto
-    name: "NoMoreWalls|🇮🇹 意大利 | ITA 5"
-    port: 11371
-    server: 202.50.253.69
-    servername: xmfhlpy.com
-    skip-cert-verify: true
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   - client-fingerprint: chrome
-    name: "NoMoreWalls|🇳🇱 荷兰 | NLD #1"
+    name: "NoMoreWalls|🇬🇧 英国 | GBR #1"
     network: xhttp
     port: 443
-    server: 201.34.142.108
-    servername: 201.34.142.108
+    server: ipviip.kingmna.com
+    servername: englnd-orng-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
     tls: true
     type: vless
     udp: true
-    uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+    uuid: 802a12fe-44f6-450e-91db-c1c796d6550e
     xhttp-opts:
-      mode: auto
-      path: /assets/nlrelay01/
-  - client-fingerprint: firefox
-    name: "NoMoreWalls|🇵🇱 波兰 | POL #1"
-    network: xhttp
-    port: 8443
-    server: 31.77.56.142
-    servername: pl1.relayhub.icu
-    tls: true
-    type: vless
-    udp: true
-    uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-    xhttp-opts:
-      mode: packet-up
-      path: /connect
+      host: ipviip.kingmna.com
+      mode: stream-one
+      path: /
   - alpn:
-    - h2
     - http/1.1
     client-fingerprint: chrome
-    name: "NoMoreWalls|🇵🇱 波兰 | POL #2"
-    network: xhttp
-    port: 8443
-    server: pl2.relaysurf.icu
-    servername: pl2.relaysurf.icu
+    name: "NoMoreWalls|🇷🇺 俄罗斯 | RUS #1"
+    network: ws
+    port: 443
+    server: cdn.dobrotogether.fun
+    servername: cdn.dobrotogether.fun
     tls: true
     type: vless
     udp: true
-    uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-    xhttp-opts:
-      host: pl2.relaysurf.icu
-      mode: packet-up
-      path: /connect
+    uuid: 00000000-0000-0001-0000-000000000000
+    ws-opts:
+      headers:
+        Host: cdn.dobrotogether.fun
+      path: /session-ws
+  - name: "NoMoreWalls|🇺🇸 美国 | USA #12"
+    network: ws
+    port: 2052
+    server: eu02.123450908.xyz
+    tls: false
+    type: vless
+    udp: true
+    uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+    ws-opts:
+      headers:
+        Host: eu02.123450908.xyz
+      path: /rain1226

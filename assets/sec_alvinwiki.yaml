@@ -1,0 +1,11 @@
+proxies:
+- name: Wiki官方|🇫🇷 法国 · AnyTLS · 45550
+  type: anytls
+  server: ip5.934618.xyz
+  port: 45550
+  password: dongtaiwang.com
+  sni: ip5.934618.xyz
+  alpn:
+  - h3
+  skip-cert-verify: false
+  udp: true
