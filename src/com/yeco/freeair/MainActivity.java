@@ -313,10 +313,10 @@ public class MainActivity extends Activity {
             "official", "alvinwiki", "clashsuburl", "ermaozi", "nodetoolbox",
             "nomorewalls", "pawdroid", "proxypool", "ripaojiedian", "zhuhai"
     };
-    /** 2026-12-24 v1.14.0：次等池（港澳台）源名 —— 与电脑端 providers_secondary 同步；GitHub assets 里叫 sec_<名>.yaml */
+    /** 2026-12-24 v1.14.0：次等池（港澳台 + v1.15.0 起含 Google 判港/中的误判节点）源名 —— 与电脑端 providers_secondary 同步；GitHub assets 里叫 sec_<名>.yaml */
     private static final String[] SECONDARY_NAMES = {
-            "clashsuburl", "ermaozi", "nodetoolbox", "nomorewalls",
-            "proxypool", "ripaojiedian", "zhuhai"
+            "alvinwiki", "official", "pawdroid", "clashsuburl", "ermaozi", "nodetoolbox",
+            "nomorewalls", "proxypool", "ripaojiedian", "zhuhai"
     };
 
     private void onUpdate() {
@@ -373,7 +373,7 @@ public class MainActivity extends Activity {
                 }
                 if (okProv > 0) {
                     Core.log(this, "节点已从 GitHub 同步 " + okProv + " 源 / " + totalNodes + " 条（次等池 " + okSec + " 源 / " + secNodes + " 条）");
-                    note = "节点已同步：正常池 " + okProv + " 源 / " + totalNodes + " 条，次等池（港澳台）" + okSec + " 源 / " + secNodes + " 条。VPN 正开着的话：点「停止」再点「启动」生效。";
+                    note = "节点已同步：正常池 " + okProv + " 源 / " + totalNodes + " 条，次等池（港澳台+Google误判）" + okSec + " 源 / " + secNodes + " 条。VPN 正开着的话：点「停止」再点「启动」生效。";
                 } else {
                     note = "更新失败：拉不到最新节点（先点「启动」连上 VPN 再试一次，或等下次 APK 更新）";
                 }
@@ -507,7 +507,7 @@ public class MainActivity extends Activity {
                 if (g != null) now = new JSONObject(g).optString("now", "");
                 secondaryOn = toSec;
                 note = toSec
-                        ? ("次等池已开：走港澳台节点 · " + (now.length() > 0 ? displayName(now) : "选节点中") + "（用完记得再点一下关回正常池）")
+                        ? ("次等池已开：走次等节点（港澳台/Google误判） · " + (now.length() > 0 ? displayName(now) : "选节点中") + "（用完记得再点一下关回正常池）")
                         : ("次等池已关：回正常池 · " + (now.length() > 0 ? displayName(now) : "选节点中"));
                 Core.log(this, note);
             } catch (Throwable t) { note = "切次等池失败：" + t; }
@@ -851,7 +851,7 @@ public class MainActivity extends Activity {
             String s = "节点 " + (nodeNow.length() > 0 ? displayName(nodeNow) : "…");
             if (nodeDelay > 0) s += " · " + nodeDelay + " ms";
             if (pinnedNow.length() > 0) s += " · 已固定";
-            if (secondaryOn) s += " · 次等池(港澳台)";
+            if (secondaryOn) s += " · 次等池(港澳台/误判)";
             s += "\n国内直连 · 国外走节点 · 全部流量已接管";
             tvNode.setText(s);
         } else if (st == AirVpnService.STATE_CONNECTING) {

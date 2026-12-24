@@ -104,8 +104,10 @@ final class Core {
         // 列表必须与 assets 里实际有的文件一致（之前写死 xyfqzy.yaml，assets 里没有它 → 全新安装会在 copyAsset 抛错）
         String[] provNames = { "official", "alvinwiki", "clashsuburl", "ermaozi", "nodetoolbox",
                 "nomorewalls", "pawdroid", "proxypool", "ripaojiedian", "zhuhai" };
-        String[] secNames = { "clashsuburl", "ermaozi", "nodetoolbox", "nomorewalls",
-                "proxypool", "ripaojiedian", "zhuhai" };
+        // 2026-12-24 v1.15.0：次等池多了 3 个源（alvinwiki / official / pawdroid）——
+        //   被 Google 判成港/中的节点（state/geo-demote.json）也降级进次等池，它们来自这几个源
+        String[] secNames = { "alvinwiki", "official", "pawdroid", "clashsuburl", "ermaozi", "nodetoolbox",
+                "nomorewalls", "proxypool", "ripaojiedian", "zhuhai" };
         java.util.List<String[]> fileList = new java.util.ArrayList<String[]>();
         fileList.add(new String[] { "config.yaml", "config.yaml" });
         for (String p : provNames) fileList.add(new String[] { p + ".yaml", "providers/" + p + ".yaml" });
