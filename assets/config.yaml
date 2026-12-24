@@ -90,6 +90,55 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
+  sec_clashsuburl:
+    type: file
+    path: ./providers_secondary/clashsuburl.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  sec_ermaozi:
+    type: file
+    path: ./providers_secondary/ermaozi.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  sec_nodetoolbox:
+    type: file
+    path: ./providers_secondary/nodetoolbox.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  sec_nomorewalls:
+    type: file
+    path: ./providers_secondary/nomorewalls.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  sec_proxypool:
+    type: file
+    path: ./providers_secondary/proxypool.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  sec_ripaojiedian:
+    type: file
+    path: ./providers_secondary/ripaojiedian.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  sec_zhuhai:
+    type: file
+    path: ./providers_secondary/zhuhai.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
 proxies: []
 profile:
   store-selected: true
@@ -98,10 +147,11 @@ proxy-groups:
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
-  tolerance: 60
-  timeout: 3000
+  tolerance: 80
+  timeout: 8000
   max-failed-times: 3
   lazy: true
+  expected-status: 204
   use:
   - alvinwiki
   - clashsuburl
@@ -114,6 +164,29 @@ proxy-groups:
   - ripaojiedian
   - zhuhai
   proxies: []
+- name: FreeAirSecondary
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  tolerance: 80
+  timeout: 8000
+  max-failed-times: 3
+  lazy: true
+  expected-status: 204
+  use:
+  - sec_clashsuburl
+  - sec_ermaozi
+  - sec_nodetoolbox
+  - sec_nomorewalls
+  - sec_proxypool
+  - sec_ripaojiedian
+  - sec_zhuhai
+  proxies: []
+- name: FreeAirOut
+  type: select
+  proxies:
+  - FreeAir
+  - FreeAirSecondary
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
@@ -130,4 +203,4 @@ rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - GEOSITE,cn,DIRECT
 - GEOIP,CN,DIRECT,no-resolve
-- MATCH,FreeAir
+- MATCH,FreeAirOut

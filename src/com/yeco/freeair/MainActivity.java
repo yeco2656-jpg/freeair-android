@@ -45,7 +45,7 @@ public class MainActivity extends Activity {
     private static final int REQ_IMPORT = 101;
 
     private TextView tvStatus, tvNode, tvSpeed, tvHint, tvLog;
-    private Button btnToggle, btnRetest, btnUpdate, btnMode, btnImport, btnCountry, btnAllNodes, btnSys;
+    private Button btnToggle, btnRetest, btnUpdate, btnMode, btnImport, btnCountry, btnAllNodes, btnSys, btnSecondary;
     private TextView tvUpdateChip;
     private View updateDot;
     private AlertDialog dlProgress;
@@ -57,6 +57,8 @@ public class MainActivity extends Activity {
     private boolean updating = false;
     private String modeNow = "rule";
     private String pinnedNow = "";
+    /** 2026-12-24 v1.14.0：次等池（港澳台节点）开关状态（FreeAirOut.now == FreeAirSecondary 即开） */
+    private boolean secondaryOn = false;
     private long lastRx = -1, lastTx = -1, lastT = 0;
 
     private String nodeNow = "";
@@ -88,6 +90,7 @@ public class MainActivity extends Activity {
         btnCountry = (Button) findViewById(R.id.btnCountry);
         btnAllNodes = (Button) findViewById(R.id.btnAllNodes);
         btnSys = (Button) findViewById(R.id.btnSys);
+        btnSecondary = (Button) findViewById(R.id.btnSecondary);
 
         btnToggle.setOnClickListener(v -> onToggle());
         btnRetest.setOnClickListener(v -> onRetest());
@@ -97,6 +100,7 @@ public class MainActivity extends Activity {
         btnCountry.setOnClickListener(v -> onCountry());
         btnAllNodes.setOnClickListener(v -> onAllNodes());
         btnSys.setOnClickListener(v -> onSysGuide());
+        btnSecondary.setOnClickListener(v -> onSecondary());
 
         // v1.10.0：右下角「检查更新」小胶囊 + 红点（有新版才亮）
         tvUpdateChip = (TextView) findViewById(R.id.tvUpdateChip);
@@ -307,7 +311,12 @@ public class MainActivity extends Activity {
     /** 从 v2rayfree.cc 拉当天最新的 clash 订阅，抽出 proxies 列表写进 files/mihomo/providers/v2rayfree.yaml */
     private static final String[] PROVIDER_NAMES = {
             "official", "alvinwiki", "clashsuburl", "ermaozi", "nodetoolbox",
-            "nomorewalls", "proxypool", "ripaojiedian", "xyfqzy", "zhuhai"
+            "nomorewalls", "pawdroid", "proxypool", "ripaojiedian", "zhuhai"
+    };
+    /** 2026-12-24 v1.14.0：次等池（港澳台）源名 —— 与电脑端 providers_secondary 同步；GitHub assets 里叫 sec_<名>.yaml */
+    private static final String[] SECONDARY_NAMES = {
+            "clashsuburl", "ermaozi", "nodetoolbox", "nomorewalls",
+            "proxypool", "ripaojiedian", "zhuhai"
     };
 
     private void onUpdate() {
@@ -339,9 +348,32 @@ public class MainActivity extends Activity {
                         totalNodes += cnt;
                     }
                 }
+                // 2026-12-24 v1.14.0：次等池（港澳台）也一起同步 —— 远端 assets/sec_<pn>.yaml → providers_secondary/<pn>.yaml
+                int okSec = 0, secNodes = 0;
+                File secDir = new File(Core.mihomoDir(this), "providers_secondary");
+                if (secDir.exists() || secDir.mkdirs()) {
+                    for (String pn : SECONDARY_NAMES) {
+                        String raw = "https://raw.githubusercontent.com/yeco2656-jpg/freeair-android/main/assets/sec_" + pn + ".yaml";
+                        String body = Core.httpGet("https://gh-proxy.org/" + raw, 12000);
+                        if (body == null || !body.contains("proxies:")) body = Core.httpGet(raw, 12000);
+                        if (body == null || !body.contains("proxies:")) continue;
+                        int cnt = 0;
+                        for (String ln : body.split("\r?\n")) {
+                            String tr = ln.trim();
+                            if (tr.startsWith("name:") || tr.startsWith("- name:") || tr.startsWith("- {name:") || tr.startsWith("- { name:")) cnt++;
+                        }
+                        if (cnt <= 0) continue;
+                        File dst = new File(secDir, pn + ".yaml");
+                        FileOutputStream fo = new FileOutputStream(dst);
+                        fo.write(body.getBytes("UTF-8"));
+                        fo.close();
+                        okSec++;
+                        secNodes += cnt;
+                    }
+                }
                 if (okProv > 0) {
-                    Core.log(this, "节点已从 GitHub 同步 " + okProv + " 源 / " + totalNodes + " 条");
-                    note = "节点已同步：来自电脑端最新池 " + okProv + " 个源 / " + totalNodes + " 条。VPN 正开着的话：点「停止」再点「启动」生效。";
+                    Core.log(this, "节点已从 GitHub 同步 " + okProv + " 源 / " + totalNodes + " 条（次等池 " + okSec + " 源 / " + secNodes + " 条）");
+                    note = "节点已同步：正常池 " + okProv + " 源 / " + totalNodes + " 条，次等池（港澳台）" + okSec + " 源 / " + secNodes + " 条。VPN 正开着的话：点「停止」再点「启动」生效。";
                 } else {
                     note = "更新失败：拉不到最新节点（先点「启动」连上 VPN 再试一次，或等下次 APK 更新）";
                 }
@@ -361,15 +393,16 @@ public class MainActivity extends Activity {
         new Thread(() -> {
             String note = "测速失败：代理没响应";
             try {
-                String u = Core.API + "/group/FreeAir/delay?timeout=5000&url=" + Uri.encode("https://www.google.com/generate_204");
-                String r = Core.httpGet(u, 15000);
+                String grp = secondaryOn ? "FreeAirSecondary" : "FreeAir";   // v1.14.0：测当前正在用的那一组
+                String u = Core.API + "/group/" + grp + "/delay?timeout=8000&url=" + Uri.encode("https://www.google.com/generate_204");
+                String r = Core.httpGet(u, 25000);
                 if (r != null) {
                     JSONObject j = new JSONObject(r);
                     int alive = j.length();
                     String now = "";
-                    String t = Core.httpGet(Core.API + "/proxies/FreeAir", 1500);
+                    String t = Core.httpGet(Core.API + "/proxies/" + grp, 1500);
                     if (t != null) now = new JSONObject(t).optString("now", "");
-                    note = "重新测速完成：" + alive + " 个节点有响应" + (now.length() > 0 ? "，当前用 " + now : "");
+                    note = "重新测速完成（" + (secondaryOn ? "次等池" : "正常池") + "）：" + alive + " 个节点有响应" + (now.length() > 0 ? "，当前用 " + displayName(now) : "");
                 }
             } catch (Throwable t) {
                 note = "测速失败：" + t;
@@ -391,7 +424,15 @@ public class MainActivity extends Activity {
             String nm = nodeNow;
             int dl = -1;
             try {
-                String t = Core.httpGet(Core.API + "/proxies/FreeAir", 1500);
+                // 2026-12-24 v1.14.0：先看外层 FreeAirOut 指的哪一组（FreeAir=正常池 / FreeAirSecondary=次等池）
+                String grp = "FreeAir";
+                String ot = Core.httpGet(Core.API + "/proxies/FreeAirOut", 1500);
+                if (ot != null) {
+                    String cur = new JSONObject(ot).optString("now", "");
+                    if ("FreeAirSecondary".equals(cur)) grp = "FreeAirSecondary";
+                }
+                secondaryOn = "FreeAirSecondary".equals(grp);
+                String t = Core.httpGet(Core.API + "/proxies/" + grp, 1500);
                 if (t != null) {
                     JSONObject pj = new JSONObject(t);
                     nm = pj.optString("now", nm);
@@ -443,6 +484,36 @@ public class MainActivity extends Activity {
         } catch (Throwable t) {
             return "";
         }
+    }
+
+    /**
+     * 2026-12-24 v1.14.0：次等池（港澳台节点）开关 —— 应急才开（轻量刷视频、能进就行），平时关走正常池。
+     * 实现：mihomo API PUT /proxies/FreeAirOut {"name":"FreeAirSecondary"} 切到次等池；{"name":"FreeAir"} 切回正常池；
+     * 切完给目标组测一轮速（/group/<组>/delay），url-test 立刻挑最快的活节点。
+     */
+    private void onSecondary() {
+        if (AirVpnService.state != AirVpnService.STATE_RUNNING) { tvHint.setText("先启动 VPN 再切次等池。"); return; }
+        final boolean toSec = !secondaryOn;
+        tvHint.setText(toSec ? "正在切到次等池（港澳台节点）并测速…" : "正在切回正常池并测速…");
+        new Thread(() -> {
+            String note;
+            try {
+                String tgt = toSec ? "FreeAirSecondary" : "FreeAir";
+                Core.httpPutJson(Core.API + "/proxies/FreeAirOut", "{\"name\":\"" + tgt + "\"}", 3000);
+                Core.httpGet(Core.API + "/group/" + tgt + "/delay?timeout=8000&url="
+                        + Uri.encode("https://www.google.com/generate_204"), 25000);
+                String now = "";
+                String g = Core.httpGet(Core.API + "/proxies/" + tgt, 1500);
+                if (g != null) now = new JSONObject(g).optString("now", "");
+                secondaryOn = toSec;
+                note = toSec
+                        ? ("次等池已开：走港澳台节点 · " + (now.length() > 0 ? displayName(now) : "选节点中") + "（用完记得再点一下关回正常池）")
+                        : ("次等池已关：回正常池 · " + (now.length() > 0 ? displayName(now) : "选节点中"));
+                Core.log(this, note);
+            } catch (Throwable t) { note = "切次等池失败：" + t; }
+            final String fn = note;
+            ui.post(() -> tvHint.setText(fn));
+        }).start();
     }
 
     /** 切分流模式：rule（国内直连/国外走节点） ↔ global（全部流量走节点） */
@@ -780,6 +851,7 @@ public class MainActivity extends Activity {
             String s = "节点 " + (nodeNow.length() > 0 ? displayName(nodeNow) : "…");
             if (nodeDelay > 0) s += " · " + nodeDelay + " ms";
             if (pinnedNow.length() > 0) s += " · 已固定";
+            if (secondaryOn) s += " · 次等池(港澳台)";
             s += "\n国内直连 · 国外走节点 · 全部流量已接管";
             tvNode.setText(s);
         } else if (st == AirVpnService.STATE_CONNECTING) {
@@ -805,6 +877,7 @@ public class MainActivity extends Activity {
         if (lt.length() == 0) lt = tailLogFile();
         if (!lt.equals(tvLog.getText().toString())) tvLog.setText(lt);
         btnMode.setText("global".equals(modeNow) ? "模式:全局" : "模式:规则");
+        btnSecondary.setText(secondaryOn ? "次等池:开" : "次等池:关");
         if (st == AirVpnService.STATE_RUNNING) {
             long rx = TrafficStats.getTotalRxBytes();
             long tx = TrafficStats.getTotalTxBytes();

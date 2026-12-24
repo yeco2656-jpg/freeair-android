@@ -1,25 +1,23 @@
 proxies:
-  - name: "Zhuhai|LV - zhuhai.uk"
+  - name: "Zhuhai|LT - zhuhai.uk"
     type: vless
-    server: 195.123.213.218
+    server: 45.15.179.54
     port: 443
-    uuid: d59ebc9b-7dbb-4794-a033-c6688b986d70
-    flow: xtls-rprx-vision
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
     tls: true
-    servername: www.cloudflare.com
+    servername: bdc5a0t.lt4.h1clayd.click
     client-fingerprint: firefox
     reality-opts:
-      public-key: yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw
-      short-id: 3893b2c91ed5b2e3
-  - name: "Zhuhai|US - zhuhai.uk 04"
-    type: vmess
-    server: 185.215.132.8
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    servername: xmfhlpy.com
+      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+      short-id: 0b7a02ad3ef5b4e3
+  - name: "Zhuhai|GB - zhuhai.uk"
+    type: anytls
+    server: gb011.fjolskylduoryggisverndar.com
+    port: 443
+    password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+    udp: true
+    sni: gb011.fjolskylduoryggisverndar.com
+    skip-cert-verify: true
   - name: "Zhuhai|DE - zhuhai.uk 01"
     type: vless
     server: 170.62.194.103

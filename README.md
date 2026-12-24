@@ -4,15 +4,17 @@
 
 ## 下载
 
-- 最新版：[Releases](../../releases/latest) → `FreeAir-1.13.0-arm64.apk`
-- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.13.0-arm64.apk`
+- 最新版：[Releases](../../releases/latest) → `FreeAir-1.14.0-arm64.apk`
+- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.14.0-arm64.apk`
 
 装法：传到手机 → 点 APK → 允许「安装未知应用」→ 打开 → 点「启动」→ 系统弹「连接请求」时点**确定**。
 
 > **v1.12.0 换正式签名了：1.11.x 及更早版本不能覆盖安装** → 先在手机上卸载旧版，再手动装一次 `FreeAir-1.12.0-arm64.apk`（旧版里的固定节点/设置会清空，重新选即可）；从 1.12.0 起后续版本应用内更新可正常覆盖。
 
-## 特性（v1.13.0）
+## 特性（v1.14.0）
 
+- **次等池（港澳台节点）**（v1.14.0，与电脑端 12-24 晚同一套）：台湾/香港/澳门节点不再丢弃，单独放 `providers_secondary/`（`sec_*` 源）+ 组 `FreeAirSecondary`；新增外层 `FreeAirOut`（select：`FreeAir` 正常池 → `FreeAirSecondary` 次等池，`MATCH,FreeAirOut`）。主界面新增按钮 **「次等池:关 / 次等池:开」**：点一下切到港澳台节点并测一轮速（`PUT /proxies/FreeAirOut`），再点切回正常池；状态卡显示「次等池(港澳台)」。「更新节点」现在把正常池 10 源 + 次等池 7 源一起从 GitHub assets 同步。url-test 参数与电脑端对齐：`expected-status: 204`、`tolerance: 80`、`timeout: 8000`。versionCode 21→22、versionName 1.13.1→1.14.0。
+- **修「全新安装缺资源」**（v1.14.0）：`Core.ensureAssets` 里写死的 `xyfqzy.yaml` 在 assets 里已不存在（PC 端该源已进冷宫）→ 全新安装会在 `copyAsset` 抛错；现在资源清单与实际 assets 一致（10 正常 + 7 次等池），且缺失资源改为跳过记日志不中断。
 - **健康检查地址修正**（v1.13.0）：url-test / 守卫 / 重测速 / 延迟探测的测试地址由 `www.gstatic.com/generate_204` 改为 `https://www.google.com/generate_204`（与电脑端 12-23 修复同步）。旧地址国内可直连，国内落地节点也能通过检查并以「最快」被选中 → 外网全挂；新地址国内节点必超时被淘汰。同时节点池刷新（11 源 / 163 节点）。
 - **独立 release 签名 + 离线验签**（v1.12.0）：APK 改用本地独立 RSA-4096 release 密钥签名（不再是 debug 证书）；App 内置 ECDSA P-256 公钥，下载后对 APK 全文件做 `SHA256withECDSA` 离线验签（签名来自 Release 正文 `apkSig=...`，私钥只在电脑本地、不进仓库）。这样即便 GitHub 发布内容被改，没有私钥也换不了 APK
 - **系统设置引导**（v1.12.0）：主界面新增「系统设置：始终开启 VPN · 电池优化」→ 一键打开系统 VPN 设置（开「始终开启的 VPN」+「屏蔽未使用 VPN 的连接/锁定」）和电池优化白名单

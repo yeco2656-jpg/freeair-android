@@ -98,26 +98,30 @@ final class Core {
         }
         boolean upgraded = !String.valueOf(vc).equals(old);
 
-        String[][] files = {
-                { "config.yaml", "config.yaml" },
-                // v1.11.0：按 2026-12-22 全池健康检查修剪后的 10 个源（官方 official + wiki 官方 + 8 家第三方）
-                { "official.yaml", "providers/official.yaml" },
-                { "alvinwiki.yaml", "providers/alvinwiki.yaml" },
-                { "clashsuburl.yaml", "providers/clashsuburl.yaml" },
-                { "ermaozi.yaml", "providers/ermaozi.yaml" },
-                { "nodetoolbox.yaml", "providers/nodetoolbox.yaml" },
-                { "nomorewalls.yaml", "providers/nomorewalls.yaml" },
-                { "proxypool.yaml", "providers/proxypool.yaml" },
-                { "ripaojiedian.yaml", "providers/ripaojiedian.yaml" },
-                { "xyfqzy.yaml", "providers/xyfqzy.yaml" },
-                { "zhuhai.yaml", "providers/zhuhai.yaml" },
-                { "countries.json", "countries.json" },
-                { "geosite.dat", "geosite.dat" },
-                { "country.mmdb", "country.mmdb" },
-        };
-        for (String[] f : files) {
+        // 2026-12-24 v1.14.0：加「次等池」（港澳台节点）——
+        //   assets/<key>.yaml      → files/mihomo/providers/<key>.yaml           （正常池）
+        //   assets/sec_<key>.yaml  → files/mihomo/providers_secondary/<key>.yaml （次等池，默认不走）
+        // 列表必须与 assets 里实际有的文件一致（之前写死 xyfqzy.yaml，assets 里没有它 → 全新安装会在 copyAsset 抛错）
+        String[] provNames = { "official", "alvinwiki", "clashsuburl", "ermaozi", "nodetoolbox",
+                "nomorewalls", "pawdroid", "proxypool", "ripaojiedian", "zhuhai" };
+        String[] secNames = { "clashsuburl", "ermaozi", "nodetoolbox", "nomorewalls",
+                "proxypool", "ripaojiedian", "zhuhai" };
+        java.util.List<String[]> fileList = new java.util.ArrayList<String[]>();
+        fileList.add(new String[] { "config.yaml", "config.yaml" });
+        for (String p : provNames) fileList.add(new String[] { p + ".yaml", "providers/" + p + ".yaml" });
+        for (String p : secNames) fileList.add(new String[] { "sec_" + p + ".yaml", "providers_secondary/" + p + ".yaml" });
+        fileList.add(new String[] { "countries.json", "countries.json" });
+        fileList.add(new String[] { "geosite.dat", "geosite.dat" });
+        fileList.add(new String[] { "country.mmdb", "country.mmdb" });
+        for (String[] f : fileList) {
             File dst = new File(dir, f[1]);
-            if (upgraded || !dst.exists() || dst.length() == 0) copyAsset(c, f[0], dst);
+            if (upgraded || !dst.exists() || dst.length() == 0) {
+                try {
+                    copyAsset(c, f[0], dst);
+                } catch (Throwable ig) {
+                    log(c, "跳过缺失资源 " + f[0]);
+                }
+            }
         }
         if (upgraded) {
             try {

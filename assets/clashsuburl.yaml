@@ -1,16 +1,4 @@
 proxies:
-    - type: anytls
-      server: 5641sdds.df6h451rh.xin
-      port: 443
-      password: 0324fbc29561
-      udp: true
-      client-fingerprint: chrome
-      idle-session-check-interval: 30
-      idle-session-timeout: 30
-      min-idle-session: 1
-      sni: images.ctfassets.net
-      skip-cert-verify: true
-      name: "ClashSubURL|8元老牌专线机场：cczzuu.top"
     - type: vless
       server: 170.62.194.102
       port: 443
@@ -66,17 +54,6 @@ proxies:
       servername: ya.ru
       name: "ClashSubURL|俄罗斯联邦_Moscow_01"
     - type: vmess
-      server: 64.204.147.71
-      port: 1270
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-      alterId: 0
-      cipher: auto
-      udp: true
-      tls: true
-      servername: xmfhlpy.com
-      skip-cert-verify: true
-      name: "ClashSubURL|德国_黑森州_05"
-    - type: vmess
       server: 151.242.20.8
       port: 1270
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -100,19 +77,6 @@ proxies:
       client-fingerprint: random
       servername: cloudflare.com
       name: "ClashSubURL|意大利_Lombardy_01"
-    - type: vless
-      server: 202.50.253.70
-      port: 52014
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      flow: xtls-rprx-vision
-      tls: true
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      client-fingerprint: random
-      servername: cloudflare.com
-      name: "ClashSubURL|意大利_Lombardy_02"
     - type: vmess
       server: 151.242.31.105
       port: 11371
@@ -148,6 +112,17 @@ proxies:
       servername: xmfhlpy.com
       skip-cert-verify: true
       name: "ClashSubURL|美国_伊利诺伊州_01"
+    - type: vmess
+      server: 202.50.253.69
+      port: 11371
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      name: "ClashSubURL|意大利_Lombardy_03"
     - type: vless
       server: r7.pythonmakemigreat.wiki
       port: 8443

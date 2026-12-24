@@ -266,13 +266,14 @@ proxies:
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   - alterId: 0
     cipher: auto
-    name: "NoMoreWalls|🇩🇪 德国 | DEU 10"
-    port: 1270
-    server: 64.204.147.71
+    name: "NoMoreWalls|🇮🇹 意大利 | ITA 5"
+    port: 11371
+    server: 202.50.253.69
     servername: xmfhlpy.com
     skip-cert-verify: true
     tls: true
     type: vmess
+    udp: true
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   - client-fingerprint: chrome
     name: "NoMoreWalls|🇳🇱 荷兰 | NLD #1"

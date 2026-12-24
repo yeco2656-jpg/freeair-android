@@ -129,6 +129,14 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:text="全部节点" />
+
+            <!-- 2026-12-24 v1.14.0：次等池（港澳台节点）开关：平时关，应急才开 -->
+            <Button
+                android:id="@+id/btnSecondary"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="次等池:关" />
         </LinearLayout>
 
         <!-- v1.12.0：始终开启 VPN / 电池优化 系统设置引导（低干扰文字按钮） -->

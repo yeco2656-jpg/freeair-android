@@ -1,29 +1,4 @@
 proxies:
-  - client-fingerprint: chrome
-    name: "Ermaozi|🇨🇦[www.v2nodes.com] vless-CA-1..."
-    network: ws
-    port: 8443
-    server: 104.26.14.111
-    servername: lfk45ky1.zibayeman.com
-    tls: true
-    type: vless
-    uuid: 75689fde-9424-4005-aece-5718bb202b8a
-    ws-opts:
-      headers:
-        Host: lfk45ky1.zibayeman.com
-      path: /
-  - name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-3..."
-    network: ws
-    port: 8080
-    server: 104.26.13.31
-    servername: ip.sb
-    tls: false
-    type: vless
-    uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-    ws-opts:
-      headers:
-        Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-      path: /
   - name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG #1"
     network: ws
     port: 443
@@ -36,101 +11,6 @@ proxies:
       headers:
         Host: vp60.cc.cd
       path: /Telegram🇨🇳+@WangCai2fp=chrome
-  - name: "Ermaozi|🏳[www.v2nodes.com] vless- #5"
-    network: ws
-    port: 2052
-    server: 104.18.109.147
-    tls: false
-    type: vless
-    uuid: c29d39bd-92a4-45db-bb61-56013998617c
-    ws-opts:
-      headers:
-        Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-      path: /Telegram-XV2ry2?ed=2048
-  - client-fingerprint: chrome
-    grpc-opts:
-      grpc-mode: gun
-      grpc-service-name: r7Kp4mN9tQ2v
-    name: "Ermaozi|🇨🇿 捷克 | CZE"
-    network: grpc
-    port: 443
-    server: 189.74.118.19
-    servername: api.visteno.site
-    tls: true
-    type: vless
-    udp: true
-    uuid: 7b874035-5cb5-4942-9998-5789ff17462e
-  - client-fingerprint: qq
-    grpc-opts:
-      grpc-service-name: lqf494l6wg00q71y
-    name: "Ermaozi|🇫🇮[www.v2nodes.com] vless-FI-1..."
-    network: grpc
-    port: 443
-    server: 187.55.160.9
-    servername: alder-fen.cdn.cachefleet.com
-    tls: true
-    type: vless
-    uuid: 25b55b5a-e100-4b46-a77d-7ce4af6fb721
-  - name: "Ermaozi|🇱🇰[www.v2nodes.com] vless-LK-7..."
-    network: ws
-    port: 8080
-    server: 104.16.148.244
-    tls: false
-    type: vless
-    uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-    ws-opts:
-      headers:
-        Host: free.nadun.store
-      path: /
-  - name: "Ermaozi|🇱🇰[www.v2nodes.com] vless-LK-6..."
-    network: ws
-    port: 8080
-    server: 172.67.68.157
-    tls: false
-    type: vless
-    uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-    ws-opts:
-      headers:
-        Host: free.nadun.store
-      path: /
-  - alpn:
-    - h2
-    client-fingerprint: ios
-    grpc-opts:
-      grpc-service-name: 3e99d50d5740985d
-    name: "Ermaozi|🇳🇱[www.v2nodes.com] vless-NL-1... #2"
-    network: grpc
-    port: 443
-    server: 189.74.114.126
-    servername: portal.noordeno.space
-    tls: true
-    type: vless
-    uuid: 6b27a65e-7f63-44d4-8da0-4aadfca939ac
-  - client-fingerprint: chrome
-    name: "Ermaozi|🏳[www.v2nodes.com] vless- #3"
-    network: ws
-    port: 443
-    server: 104.21.84.217
-    servername: ws.holograms.media
-    tls: true
-    type: vless
-    uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-    ws-opts:
-      headers:
-        Host: ws.holograms.media
-      path: /ws
-  - name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1... #2"
-    network: ws
-    port: 443
-    server: 104.19.0.1
-    servername: orc.a56.me
-    tls: true
-    type: vless
-    uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
-    ws-opts:
-      headers:
-        Host: orc.a56.me
-      path: /cdnws
   - name: "Ermaozi|🏳[www.v2nodes.com] vless- #6"
     network: ws
     port: 80
@@ -261,16 +141,6 @@ proxies:
     name: "Ermaozi|🇩🇪 德国 | DEU 13"
     port: 11371
     server: 151.242.31.105
-    servername: xmfhlpy.com
-    skip-cert-verify: true
-    tls: true
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  - alterId: 0
-    cipher: auto
-    name: "Ermaozi|🇩🇪 德国 | DEU 14"
-    port: 1270
-    server: 64.204.147.71
     servername: xmfhlpy.com
     skip-cert-verify: true
     tls: true
@@ -410,20 +280,6 @@ proxies:
       short-id: eb3f70d5c2adb308
     servername: anytype.io
     client-fingerprint: chrome
-    network: tcp
-    udp: true
-  - name: "Ermaozi|🇮🇹 意大利 | ITA 2"
-    server: 202.50.253.70
-    port: 52014
-    type: vless
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    tls: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    servername: cloudflare.com
-    client-fingerprint: random
     network: tcp
     udp: true
   - name: "Ermaozi|🇳🇱 荷兰 | NLD 2"
