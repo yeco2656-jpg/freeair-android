@@ -4,14 +4,16 @@
 
 ## 下载
 
-- 最新版：[Releases](../../releases/latest) → `FreeAir-1.15.0-arm64.apk`
-- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.15.0-arm64.apk`
+- 最新版：[Releases](../../releases/latest) → `FreeAir-1.16.0-arm64.apk`
+- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.16.0-arm64.apk`
 
 装法：传到手机 → 点 APK → 允许「安装未知应用」→ 打开 → 点「启动」→ 系统弹「连接请求」时点**确定**。
 
 > **v1.12.0 换正式签名了：1.11.x 及更早版本不能覆盖安装** → 先在手机上卸载旧版，再手动装一次 `FreeAir-1.12.0-arm64.apk`（旧版里的固定节点/设置会清空，重新选即可）；从 1.12.0 起后续版本应用内更新可正常覆盖。
 
-## 特性（v1.15.0）
+## 特性（v1.16.0）
+
+- **Zhuhai 源整源划入次等池**（v1.16.0，与电脑端 12-24 夜同一套）：源标记为 Zhuhai（`Zhuhai|...`，GitHub zhuhaiuk/free-nodes）的 7 个节点从正常池全部挪进次等池 `providers_secondary/zhuhai.yaml`，正常池（10 源 119 条）不含任何 Zhuhai 节点，只有点「次等池:开」才会用到（次等池 10 源 34 条）。电脑端 `update-providers.py` 加源级规则 `SECONDARY_SOURCES={'zhuhai'}`、`revive-providers.py` 复活也只写次等池。versionCode 23→24、versionName 1.15.0→1.16.0。
 
 - **被 Google 判错地区的节点降级进次等池**（v1.15.0，与电脑端 12-24 晚同一套）：电脑端实测全池节点（`curl google.com` 被 302 到 `google.com.hk` = Google 把该 IP 认成香港/中国大陆），把 5 个误判节点挪进次等池 `providers_secondary/`；手机端 assets 同步同一批数据（正常池 126 条 / 次等池 27 条）。次等池源 7→10 个（新增 `sec_alvinwiki` / `sec_official` / `sec_pawdroid`），`Core.ensureAssets` 与 `MainActivity.SECONDARY_NAMES` 清单、`更新节点` 拉取范围同步扩到 10 个 `sec_*` 源。versionCode 22→23、versionName 1.14.0→1.15.0。
 
