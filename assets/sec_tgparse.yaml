@@ -1,2 +1,1 @@
-proxies:
-  - {"name":"TGParse|[🇭🇰]t.me/v2ray_configs_pools","type":"vless","server":"204.115.18.125","port":443,"uuid":"16df1de4-c945-4978-acc0-29e37d6b3ce5","udp":true,"tls":true,"skip-cert-verify":true,"servername":"hk01.static-s3.org","flow":"xtls-rprx-vision","client-fingerprint":"chrome","reality-opts":{"public-key":"rOpxQtWuTqa7X24oanKYJflfcfPvFOAiGD2ZKNHqBnE","short-id":"0e5990222686a55e"}}
+proxies: []

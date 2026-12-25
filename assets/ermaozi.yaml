@@ -241,6 +241,14 @@ proxies:
       headers:
         Host: jiangjc.pages.dev
       path: /
+  - name: "Ermaozi|JP_speednode_0046"
+    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+    port: 20003
+    server: sclass-c2.catcat321.com
+    skip-cert-verify: false
+    sni: hk.catxstar.com
+    type: trojan
+    udp: true
   - alpn:
     - http/1.1
     name: "Ermaozi|🇫🇷[www.v2nodes.com] trojan-FR-... #3"
@@ -414,6 +422,23 @@ proxies:
       headers:
         Host: cdn.playremote.stream
       path: /session-ws
+  - alpn:
+    - h2
+    - http/1.1
+    client-fingerprint: chrome
+    name: "Ermaozi|🇺🇸 美国 | USA #7"
+    network: xhttp
+    port: 8443
+    server: us1.relaysurf.icu
+    servername: us1.relaysurf.icu
+    tls: true
+    type: vless
+    udp: true
+    uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
+    xhttp-opts:
+      host: us1.relaysurf.icu
+      mode: packet-up
+      path: /connect
   - name: "Ermaozi|🇧🇷 巴西 | BRA 3"
     server: 151.244.213.6
     port: 11371
@@ -700,20 +725,6 @@ proxies:
       path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
       host: es1.efv.me
       mode: stream-one
-    udp: true
-  - name: "Ermaozi|ProxyPool | 🇺🇸 美国 | USA 6"
-    server: 188.208.48.16
-    port: 52014
-    type: vless
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    tls: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    servername: cloudflare.com
-    client-fingerprint: random
-    network: tcp
     udp: true
   - name: "Ermaozi|🇻🇳 越南 | VNM"
     server: 103.162.14.250

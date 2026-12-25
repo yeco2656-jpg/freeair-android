@@ -60,6 +60,15 @@ proxies:
       servername: xmfhlpy.com
       skip-cert-verify: true
       name: "ClashSubURL|德国_黑森州_05"
+    - type: trojan
+      server: sclass-c2.catcat321.com
+      port: 20003
+      udp: true
+      password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+      tls: true
+      servername: sclass-c2.catcat321.com
+      skip-cert-verify: true
+      name: "ClashSubURL|日本_Tokyo_01"
     - type: vmess
       server: 64.204.147.251
       port: 1270
@@ -131,20 +140,6 @@ proxies:
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       udp: true
       name: "ClashSubURL|巴西_圣保罗州_06"
-    - type: vless
-      server: 138.16.185.27
-      port: 443
-      udp: true
-      uuid: Fluffy_VPN-31IiMnqX
-      flow: xtls-rprx-vision
-      packet-encoding: xudp
-      tls: true
-      reality-opts:
-        public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
-        short-id: ""
-      client-fingerprint: chrome
-      servername: ya.ru
-      name: "ClashSubURL|俄罗斯联邦_Moscow_01"
     - type: vless
       server: 5889fet.es18.fenwould.pics
       port: 443

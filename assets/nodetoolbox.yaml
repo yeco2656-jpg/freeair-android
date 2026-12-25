@@ -49,6 +49,16 @@ proxies:
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       udp: true
       name: "NodeToolbox|巴西_圣保罗州_02"
+    - type: trojan
+      server: sclass-c2.catcat321.com
+      port: 20003
+      udp: true
+      password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+      tls: true
+      servername: sclass-c2.catcat321.com
+      skip-cert-verify: true
+      client-fingerprint: chrome
+      name: "NodeToolbox|日本_Tokyo_01"
     - type: vmess
       server: 64.204.147.161
       port: 1270
@@ -161,3 +171,16 @@ proxies:
       servername: app.streamru19.net
       client-fingerprint: firefox
       name: "NodeToolbox|立陶宛_希奥利艾县_01"
+    - type: vless
+      server: 212.2.34.190
+      port: 443
+      udp: true
+      uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
+      flow: xtls-rprx-vision
+      tls: true
+      reality-opts:
+        public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
+        short-id: 9efb5271d6c5a1c1
+      client-fingerprint: firefox
+      servername: 3f5607t.nl16.dunmore.icu
+      name: "NodeToolbox|波兰_Masovian_02"
