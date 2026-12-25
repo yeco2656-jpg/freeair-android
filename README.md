@@ -4,14 +4,16 @@
 
 ## 下载
 
-- 最新版：[Releases](../../releases/latest) → `FreeAir-1.16.0-arm64.apk`
-- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.16.0-arm64.apk`
+- 最新版：[Releases](../../releases/latest) → `FreeAir-1.17.0-arm64.apk`
+- 直链：`https://github.com/yeco2656-jpg/freeair-android/releases/latest/download/FreeAir-1.17.0-arm64.apk`
 
 装法：传到手机 → 点 APK → 允许「安装未知应用」→ 打开 → 点「启动」→ 系统弹「连接请求」时点**确定**。
 
 > **v1.12.0 换正式签名了：1.11.x 及更早版本不能覆盖安装** → 先在手机上卸载旧版，再手动装一次 `FreeAir-1.12.0-arm64.apk`（旧版里的固定节点/设置会清空，重新选即可）；从 1.12.0 起后续版本应用内更新可正常覆盖。
 
-## 特性（v1.16.0）
+## 特性（v1.17.0）
+
+- **节点源扩容到 18 个正常池源（v1.17.0，与电脑端 12-26 同一套）**：电脑端换搜索通道（GitHub Search API + 节点雷达 38 源表 + 余下引擎实测）后新增 9 个实测存活源（barryfar / mfuuv2 / multiproxy / openproxylist / ruk1ng / solispirit_ss / solispirit_vmess / subcrawler / tgparse），去掉 0 活的 ripaojiedian；正常池 18 源 190 条、次等池 2 源 8 条（official 4 + zhuhai 4）。`update-providers.py` / `subconvert.py` 同步修复：vmess http-opts.path 列表化、SS 乱码口令丢弃、C0/C1 控制字符清理。versionCode 24→25、versionName 1.16.0→1.17.0。
 
 - **Zhuhai 源整源划入次等池**（v1.16.0，与电脑端 12-24 夜同一套）：源标记为 Zhuhai（`Zhuhai|...`，GitHub zhuhaiuk/free-nodes）的 7 个节点从正常池全部挪进次等池 `providers_secondary/zhuhai.yaml`，正常池（10 源 119 条）不含任何 Zhuhai 节点，只有点「次等池:开」才会用到（次等池 10 源 34 条）。电脑端 `update-providers.py` 加源级规则 `SECONDARY_SOURCES={'zhuhai'}`、`revive-providers.py` 复活也只写次等池。versionCode 23→24、versionName 1.15.0→1.16.0。
 

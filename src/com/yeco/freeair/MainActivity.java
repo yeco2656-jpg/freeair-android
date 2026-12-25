@@ -310,13 +310,16 @@ public class MainActivity extends Activity {
 
     /** 从 v2rayfree.cc 拉当天最新的 clash 订阅，抽出 proxies 列表写进 files/mihomo/providers/v2rayfree.yaml */
     private static final String[] PROVIDER_NAMES = {
-            "official", "alvinwiki", "clashsuburl", "ermaozi", "nodetoolbox",
-            "nomorewalls", "pawdroid", "proxypool", "ripaojiedian", "zhuhai"
+            "official", "alvinwiki", "clashsuburl", "ermaozi", "nodetoolbox", "nomorewalls",
+            "pawdroid", "proxypool", "xyfqzy", "barryfar", "mfuuv2", "multiproxy",
+            "openproxylist", "ruk1ng", "solispirit_ss", "solispirit_vmess", "subcrawler", "tgparse"
     };
     /** 2026-12-24 v1.14.0：次等池（港澳台 + v1.15.0 起含 Google 判港/中的误判节点）源名 —— 与电脑端 providers_secondary 同步；GitHub assets 里叫 sec_<名>.yaml */
     private static final String[] SECONDARY_NAMES = {
-            "alvinwiki", "official", "pawdroid", "clashsuburl", "ermaozi", "nodetoolbox",
-            "nomorewalls", "proxypool", "ripaojiedian", "zhuhai"
+            "alvinwiki", "barryfar", "clashsuburl", "ermaozi", "mfuuv2", "multiproxy",
+            "nodetoolbox", "nomorewalls", "official", "openproxylist", "pawdroid", "proxypool",
+            "ripaojiedian", "ruk1ng", "solispirit_ss", "solispirit_vmess", "subcrawler", "tgparse",
+            "xyfqzy", "zhuhai"
     };
 
     private void onUpdate() {

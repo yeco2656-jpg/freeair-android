@@ -102,12 +102,15 @@ final class Core {
         //   assets/<key>.yaml      → files/mihomo/providers/<key>.yaml           （正常池）
         //   assets/sec_<key>.yaml  → files/mihomo/providers_secondary/<key>.yaml （次等池，默认不走）
         // 列表必须与 assets 里实际有的文件一致（之前写死 xyfqzy.yaml，assets 里没有它 → 全新安装会在 copyAsset 抛错）
-        String[] provNames = { "official", "alvinwiki", "clashsuburl", "ermaozi", "nodetoolbox",
-                "nomorewalls", "pawdroid", "proxypool", "ripaojiedian", "zhuhai" };
+        String[] provNames = { "official", "alvinwiki", "clashsuburl", "ermaozi", "nodetoolbox", "nomorewalls",
+                "pawdroid", "proxypool", "xyfqzy", "barryfar", "mfuuv2", "multiproxy",
+                "openproxylist", "ruk1ng", "solispirit_ss", "solispirit_vmess", "subcrawler", "tgparse" };
         // 2026-12-24 v1.15.0：次等池多了 3 个源（alvinwiki / official / pawdroid）——
         //   被 Google 判成港/中的节点（state/geo-demote.json）也降级进次等池，它们来自这几个源
-        String[] secNames = { "alvinwiki", "official", "pawdroid", "clashsuburl", "ermaozi", "nodetoolbox",
-                "nomorewalls", "proxypool", "ripaojiedian", "zhuhai" };
+        String[] secNames = { "alvinwiki", "barryfar", "clashsuburl", "ermaozi", "mfuuv2", "multiproxy",
+                "nodetoolbox", "nomorewalls", "official", "openproxylist", "pawdroid", "proxypool",
+                "ripaojiedian", "ruk1ng", "solispirit_ss", "solispirit_vmess", "subcrawler", "tgparse",
+                "xyfqzy", "zhuhai" };
         java.util.List<String[]> fileList = new java.util.ArrayList<String[]>();
         fileList.add(new String[] { "config.yaml", "config.yaml" });
         for (String p : provNames) fileList.add(new String[] { p + ".yaml", "providers/" + p + ".yaml" });

@@ -27,6 +27,13 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
+  barryfar:
+    type: file
+    path: ./providers/barryfar.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
   clashsuburl:
     type: file
     path: ./providers/clashsuburl.yaml
@@ -37,6 +44,20 @@ proxy-providers:
   ermaozi:
     type: file
     path: ./providers/ermaozi.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  mfuuv2:
+    type: file
+    path: ./providers/mfuuv2.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  multiproxy:
+    type: file
+    path: ./providers/multiproxy.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -62,6 +83,13 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
+  openproxylist:
+    type: file
+    path: ./providers/openproxylist.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
   pawdroid:
     type: file
     path: ./providers/pawdroid.yaml
@@ -76,9 +104,37 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
-  ripaojiedian:
+  ruk1ng:
     type: file
-    path: ./providers/ripaojiedian.yaml
+    path: ./providers/ruk1ng.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  solispirit_ss:
+    type: file
+    path: ./providers/solispirit_ss.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  solispirit_vmess:
+    type: file
+    path: ./providers/solispirit_vmess.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  subcrawler:
+    type: file
+    path: ./providers/subcrawler.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  tgparse:
+    type: file
+    path: ./providers/tgparse.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -97,6 +153,13 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
+  sec_barryfar:
+    type: file
+    path: ./providers_secondary/barryfar.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
   sec_clashsuburl:
     type: file
     path: ./providers_secondary/clashsuburl.yaml
@@ -107,6 +170,20 @@ proxy-providers:
   sec_ermaozi:
     type: file
     path: ./providers_secondary/ermaozi.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  sec_mfuuv2:
+    type: file
+    path: ./providers_secondary/mfuuv2.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  sec_multiproxy:
+    type: file
+    path: ./providers_secondary/multiproxy.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -132,6 +209,13 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
+  sec_openproxylist:
+    type: file
+    path: ./providers_secondary/openproxylist.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
   sec_pawdroid:
     type: file
     path: ./providers_secondary/pawdroid.yaml
@@ -149,6 +233,41 @@ proxy-providers:
   sec_ripaojiedian:
     type: file
     path: ./providers_secondary/ripaojiedian.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  sec_ruk1ng:
+    type: file
+    path: ./providers_secondary/ruk1ng.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  sec_solispirit_ss:
+    type: file
+    path: ./providers_secondary/solispirit_ss.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  sec_solispirit_vmess:
+    type: file
+    path: "./providers_secondary/solispirit_vmess.yaml"
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  sec_subcrawler:
+    type: file
+    path: ./providers_secondary/subcrawler.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  sec_tgparse:
+    type: file
+    path: ./providers_secondary/tgparse.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -182,14 +301,22 @@ proxy-groups:
   expected-status: 204
   use:
   - alvinwiki
+  - barryfar
   - clashsuburl
   - ermaozi
+  - mfuuv2
+  - multiproxy
   - nodetoolbox
   - nomorewalls
   - official
+  - openproxylist
   - pawdroid
   - proxypool
-  - ripaojiedian
+  - ruk1ng
+  - solispirit_ss
+  - solispirit_vmess
+  - subcrawler
+  - tgparse
   - xyfqzy
   proxies: []
 - name: FreeAirSecondary
@@ -203,14 +330,23 @@ proxy-groups:
   expected-status: 204
   use:
   - sec_alvinwiki
+  - sec_barryfar
   - sec_clashsuburl
   - sec_ermaozi
+  - sec_mfuuv2
+  - sec_multiproxy
   - sec_nodetoolbox
   - sec_nomorewalls
   - sec_official
+  - sec_openproxylist
   - sec_pawdroid
   - sec_proxypool
   - sec_ripaojiedian
+  - sec_ruk1ng
+  - sec_solispirit_ss
+  - sec_solispirit_vmess
+  - sec_subcrawler
+  - sec_tgparse
   - sec_xyfqzy
   - sec_zhuhai
   proxies: []
