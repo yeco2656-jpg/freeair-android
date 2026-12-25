@@ -1,4 +1,4 @@
 proxies:
-    - {name: "Ripaozhijian|🇹🇼 台湾2|@ripaojiedian", server: a54ge.df6h451rh.xin, port: 443, type: anytls, password: 0324fbc29561, client-fingerprint: chrome, udp: true, sni: docs.microsoft.com, skip-cert-verify: true}
     - {name: "Ripaozhijian|🇹🇼 台湾1|@ripaojiedian", server: zhilegelian444.bpca2026.top, port: 443, type: trojan, password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0, sni: zhilegelian444.bpca2026.top, skip-cert-verify: true, udp: true}
     - {name: "Ripaozhijian|🇭🇰 香港|@ripaojiedian", server: 191.223.39.79, port: 443, type: vless, uuid: a406f62a-d043-4660-8ea2-4501462e8032, tls: true, tfo: false, flow: xtls-rprx-vision, skip-cert-verify: true, reality-opts: {public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM, short-id: "c6b71ca78e0b8edf"}, servername: www.17173.com, client-fingerprint: chrome, network: tcp, udp: true}
+    - {name: "Ripaozhijian|🇭🇰 香港2|@ripaojiedian", server: 177.2.20.245, port: 35754, type: anytls, password: f3153267-c42e-44fc-ae94-b625701af006, client-fingerprint: chrome, udp: true, sni: www.lamer.com, skip-cert-verify: true}

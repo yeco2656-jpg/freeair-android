@@ -656,13 +656,6 @@ proxies:
     skip-cert-verify: true
     servername: xmfhlpy.com
     udp: true
-  - name: "Ermaozi|🇩🇪 德国 | DEU"
-    server: 18.170.86.246
-    port: 443
-    type: ss
-    cipher: 2022-blake3-chacha20-poly1305
-    password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-    udp: true
   - name: "Ermaozi|🇩🇪 德国 | DEU 3"
     server: c3c488t.de27.hopnode.icu
     port: 443
@@ -676,6 +669,23 @@ proxies:
     servername: c3c488t.de27.hopnode.icu
     client-fingerprint: chrome
     network: tcp
+    udp: true
+  - name: "Ermaozi|ProxyPool | 🇩🇪 德国 | DEU 4"
+    server: r8.pythonmakemigreat.wiki
+    port: 443
+    type: vless
+    uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+    tls: true
+    reality-opts:
+      public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    servername: cdn.study.golangwikito.cfd
+    client-fingerprint: ios
+    network: xhttp
+    xhttp-opts:
+      path: /
+      host: cdn.study.golangwikito.cfd
+      mode: packet-up
+      x-padding-bytes: 100-500
     udp: true
   - name: "Ermaozi|🇩🇪 德国 | DEU 6"
     server: time.is
@@ -693,29 +703,6 @@ proxies:
     udp: true
   - name: "Ermaozi|🇩🇪 德国 | DEU 7"
     server: www.musinsa.com
-    port: 443
-    type: vless
-    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-    tls: true
-    alpn:
-    - http/1.1
-    servername: xx.jimobenpao.com
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: xx.jimobenpao.com
-    udp: true
-  - name: "Ermaozi|ProxyPool | 🇩🇪 德国 | DEU 8"
-    server: 34.244.181.74
-    port: 443
-    type: ss
-    cipher: 2022-blake3-chacha20-poly1305
-    password: vVa973vgk9WS+wcjL7DujT0DBtTelUl6hUJLjX3Noe8=
-    udp: true
-  - name: "Ermaozi|🇩🇪 德国 | DEU 10"
-    server: 104.25.240.209
     port: 443
     type: vless
     uuid: 54a84681-99f5-4cff-b42a-832746b0877d
@@ -754,6 +741,22 @@ proxies:
     udp: true
   - name: "Ermaozi|🇳🇱 荷兰 | NLD 2"
     server: cf.0sm.com
+    port: 443
+    type: vless
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    alpn:
+    - http/1.1
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+    udp: true
+  - name: "Ermaozi|🇳🇱 荷兰 | NLD 3"
+    server: 104.21.83.94
     port: 443
     type: vless
     uuid: 54a84681-99f5-4cff-b42a-832746b0877d
@@ -934,19 +937,6 @@ proxies:
       headers:
         Host: xx.jimobenpao.com
     udp: true
-  - name: "Ermaozi|ProxyPool | 🇺🇸 美国 | USA 9"
-    server: 140.174.60.5
-    port: 443
-    type: vless
-    uuid: 1fc77a9a-def5-4dd1-8700-d588f630190a
-    tls: true
-    reality-opts:
-      public-key: yDDYTYtkbUzQX8ednwVfTzTr82b4ZyAumHxXO9rHRRI
-      short-id: 203a26ad1f416a64
-    servername: www.cloudflare.com
-    client-fingerprint: chrome
-    network: tcp
-    udp: true
   - name: "Ermaozi|ProxyPool | 🇺🇸 美国 | USA 10"
     server: www.pcmag.com
     port: 443
@@ -976,13 +966,6 @@ proxies:
       path: /
       headers:
         Host: xx.jimobenpao.com
-    udp: true
-  - name: "Ermaozi|ProxyPool | 🇺🇸 美国 | USA 13"
-    server: 216.106.176.112
-    port: 19999
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
   - name: "Ermaozi|ProxyPool | 🇺🇸 美国 | USA 14"
     server: 104.18.125.141
@@ -1093,4 +1076,11 @@ proxies:
       path: /
       headers:
         Host: xx.jimobenpao.com
+    udp: true
+  - name: "Ermaozi|🇺🇸 美国 | USA 22"
+    server: 188.208.48.9
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true

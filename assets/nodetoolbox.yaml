@@ -1,11 +1,4 @@
 proxies:
-    - type: ss
-      server: 18.170.86.246
-      port: 443
-      cipher: 2022-blake3-chacha20-poly1305
-      password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-      udp: true
-      name: "NodeToolbox|英国_英格兰_01"
     - type: vless
       server: 216.106.176.112
       port: 52014

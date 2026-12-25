@@ -1,40 +1,28 @@
 proxies:
-  - name: "Zhuhai|JP - zhuhai.uk"
+  - name: "Zhuhai|HK - zhuhai.uk 02"
     type: vless
-    server: 45.63.127.213
+    server: www.visa.com.hk
     port: 443
-    uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
     tls: true
-    servername: itunes.apple.com
+    servername: xx.jimobenpao.com
     client-fingerprint: chrome
     network: ws
     ws-opts:
-      path: "/ws"
+      path: "/"
       headers:
-        Host: itunes.apple.com
-    reality-opts:
-      public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
-      short-id: b68f7194
-  - name: "Zhuhai|JP - zhuhai.uk 04"
-    type: vless
-    server: 45.76.100.165
+        Host: xx.jimobenpao.com
+  - name: "Zhuhai|TW - zhuhai.uk"
+    type: anytls
+    server: mfjh645drfj1dr6j5.df6h451rh.xin
     port: 443
-    uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
-    tls: true
-    servername: itunes.apple.com
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: itunes.apple.com
-    reality-opts:
-      public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
-      short-id: 9dde1fdb
-  - name: "Zhuhai|DE - zhuhai.uk 01"
+    password: 0324fbc29561
+    udp: true
+    sni: px.ads.linkedin.com
+    skip-cert-verify: true
+  - name: "Zhuhai|DE - zhuhai.uk 02"
     type: ss
     server: 18.170.86.246
     port: 443
     cipher: 2022-blake3-chacha20-poly1305
     password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-    udp: true

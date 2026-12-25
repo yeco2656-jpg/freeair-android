@@ -1,13 +1,1 @@
-proxies:
-    - type: anytls
-      server: a54ge.df6h451rh.xin
-      port: 443
-      password: 0324fbc29561
-      udp: true
-      client-fingerprint: chrome
-      idle-session-check-interval: 30
-      idle-session-timeout: 30
-      min-idle-session: 1
-      sni: docs.microsoft.com
-      skip-cert-verify: true
-      name: "ClashSubURL|台湾_彰化县_04"
+proxies: []

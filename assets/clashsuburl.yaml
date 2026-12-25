@@ -1,11 +1,4 @@
 proxies:
-    - type: ss
-      server: 18.170.86.246
-      port: 443
-      cipher: 2022-blake3-chacha20-poly1305
-      password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-      udp: true
-      name: "ClashSubURL|英国_英格兰_02"
     - type: vless
       server: 138.16.185.27
       port: 443
