@@ -1,89 +1,27 @@
 proxies:
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1038'
-  type: ss
-  server: 151.244.213.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1037'
-  type: ss
-  server: 151.244.213.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #63'
-  type: ss
-  server: 47.254.144.142
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-  skip-cert-verify: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #259'
-  type: ss
-  server: 31.77.143.194
-  port: 41697
-  cipher: chacha20-ietf-poly1305
-  password: wVLeGJNfDXwqQflLCSryq2
-  udp: true
-  skip-cert-verify: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #109'
-  type: ss
-  server: 8.220.83.202
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-  skip-cert-verify: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #758'
-  type: ss
-  server: 151.244.213.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1036'
-  type: ss
-  server: 151.244.213.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #878'
-  type: ss
-  server: 216.106.176.112
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #106'
-  type: ss
-  server: 8.211.55.151
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-  skip-cert-verify: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #91'
-  type: ss
-  server: 47.254.141.39
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-  skip-cert-verify: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1155'
-  type: ss
-  server: 82.153.62.145
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1150","type":"ss","server":"82.153.62.145","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1035","type":"ss","server":"151.244.213.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #271","type":"ss","server":"74.234.59.81","port":443,"cipher":"chacha20-ietf-poly1305","password":"znEtjgHLXH4FBLic","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1249","type":"ss","server":"172.99.188.71","port":443,"cipher":"aes-256-gcm","password":"pKEW8JPByTVTLtM","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #283","type":"ss","server":"89.22.234.121","port":443,"cipher":"chacha20-ietf-poly1305","password":"CxtcZaOSFYiJnloyTZJ0z2","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #89","type":"ss","server":"47.254.141.39","port":443,"cipher":"2022-blake3-chacha20-poly1305","password":"8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #275","type":"ss","server":"dash.chiex.ir","port":1349,"cipher":"chacha20-ietf-poly1305","password":"BR5N5pNQ43QeEjGrwwypsBMdUGsvSo6-","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #107","type":"ss","server":"8.220.83.202","port":443,"cipher":"2022-blake3-chacha20-poly1305","password":"8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #250","type":"ss","server":"turkeygaming.panelstan.ir","port":1080,"cipher":"chacha20-ietf-poly1305","password":"3Rh09ZJjnRCwphIy5K9aTT16vR9Lt5dF","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1248","type":"ss","server":"172.105.244.165","port":443,"cipher":"aes-256-gcm","password":"pKEW8JPByTVTLtM","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #65","type":"ss","server":"8.211.48.252","port":443,"cipher":"2022-blake3-chacha20-poly1305","password":"8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #273","type":"ss","server":"usa.sorcekade.ir","port":1080,"cipher":"chacha20-ietf-poly1305","password":"B4307zwsybee4mdbponeK-wP_yk6oY_T","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #339","type":"ss","server":"e3.cover20.ir","port":56985,"cipher":"chacha20-ietf-poly1305","password":"IlSY+D+ttxp8OM8tXCCsWnKh3Eh6Kl4rAAv3nE0X08Q=","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #258","type":"ss","server":"31.77.143.194","port":41697,"cipher":"chacha20-ietf-poly1305","password":"wVLeGJNfDXwqQflLCSryq2","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #448","type":"ss","server":"109.122.251.86","port":20700,"cipher":"chacha20-ietf-poly1305","password":"pLGCPnj2WgzxX1IedW8yd7trwRlXqjLa","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #761","type":"ss","server":"151.244.213.45","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #252","type":"ss","server":"57.129.138.142","port":8080,"cipher":"chacha20-ietf-poly1305","password":"3trhawxytex6gj93","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #880","type":"ss","server":"216.106.176.112","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1224","type":"ss","server":"e1n1g.pubgpubg.org","port":443,"cipher":"aes-256-gcm","password":"ffa7b2ef-fffe-4643-b67c-f9fb9fa65766","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #365","type":"ss","server":"88.216.254.18","port":1080,"cipher":"chacha20-ietf-poly1305","password":"V7WLaYdujkwnj6xxXq-2BSxGWEcSJtTA","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1034","type":"ss","server":"151.244.213.54","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #61","type":"ss","server":"47.254.142.167","port":443,"cipher":"2022-blake3-chacha20-poly1305","password":"8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #100","type":"ss","server":"8.209.115.219","port":443,"cipher":"2022-blake3-chacha20-poly1305","password":"8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #248","type":"ss","server":"H1.abol.ahbpanel.ir","port":1080,"cipher":"chacha20-ietf-poly1305","password":"3Rh09ZJjnRCwphIy5K9aTT16vR9Lt5dF","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #269","type":"ss","server":"54.36.174.140","port":443,"cipher":"chacha20-ietf-poly1305","password":"ytw2awn","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1283","type":"ss","server":"172.104.159.28","port":443,"cipher":"xchacha20-ietf-poly1305","password":"boj52l1lkjwgvr0vsjsi0wydsiwjoip","udp":true,"skip-cert-verify":true}
