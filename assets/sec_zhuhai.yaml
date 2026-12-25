@@ -1,5 +1,5 @@
 proxies:
-  - name: "Zhuhai|HK - zhuhai.uk 02"
+  - name: "Zhuhai|JP - zhuhai.uk 05"
     type: vless
     server: www.visa.com.hk
     port: 443
@@ -12,17 +12,31 @@ proxies:
       path: "/"
       headers:
         Host: xx.jimobenpao.com
-  - name: "Zhuhai|TW - zhuhai.uk"
-    type: anytls
-    server: mfjh645drfj1dr6j5.df6h451rh.xin
-    port: 443
-    password: 0324fbc29561
+  - name: "Zhuhai|FR - zhuhai.uk 03"
+    type: vless
+    server: 164.138.2.35
+    port: 8443
+    uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
     udp: true
-    sni: px.ads.linkedin.com
-    skip-cert-verify: true
-  - name: "Zhuhai|DE - zhuhai.uk 02"
-    type: ss
-    server: 18.170.86.246
-    port: 443
-    cipher: 2022-blake3-chacha20-poly1305
-    password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+    network: tcp
+    flow: xtls-rprx-vision
+    tls: true
+    servername: apple.com
+    client-fingerprint: edge
+    reality-opts:
+      public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+      short-id: 6ba85179e30d4fc2
+  - name: "Zhuhai|BR - zhuhai.uk 01"
+    type: vless
+    server: 151.244.213.61
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+    network: tcp
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5

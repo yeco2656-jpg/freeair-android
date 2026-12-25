@@ -8,12 +8,3 @@ proxies:
     sni: zhilegelian444.bpca2026.top
     type: trojan
     udp: true
-  - client-fingerprint: chrome
-    name: "NoMoreWalls|🇭🇰 香港2|@ripaojiedian"
-    password: f3153267-c42e-44fc-ae94-b625701af006
-    port: 35754
-    server: 177.2.20.245
-    skip-cert-verify: true
-    sni: www.lamer.com
-    type: anytls
-    udp: true

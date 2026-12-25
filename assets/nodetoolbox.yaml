@@ -1,66 +1,13 @@
 proxies:
-    - type: vless
-      server: 216.106.176.112
-      port: 52014
+    - type: ss
+      server: 82.153.62.145
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-      flow: xtls-rprx-vision
-      packet-encoding: xudp
-      tls: true
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      client-fingerprint: random
-      servername: cloudflare.com
-      name: "NodeToolbox|美国_弗吉尼亚州_01"
-    - type: vless
-      server: 104.18.94.238
-      port: 443
-      udp: true
-      uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-      tls: true
-      servername: xx.jimobenpao.com
-      client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: /
-        headers:
-          Host: xx.jimobenpao.com
-      name: "NodeToolbox|美国_新泽西州_01"
-    - type: vless
-      server: 104.17.139.169
-      port: 443
-      udp: true
-      uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-      tls: true
-      servername: xx.jimobenpao.com
-      client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: /
-        headers:
-          Host: xx.jimobenpao.com
-      name: "NodeToolbox|美国_新泽西州_02"
-    - type: vless
-      server: us1.relaysurf.icu
-      port: 8443
-      udp: true
-      uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-      packet-encoding: none
-      tls: true
-      servername: us1.relaysurf.icu
-      client-fingerprint: chrome
-      alpn:
-        - h2
-        - http/1.1
-      network: xhttp
-      xhttp-opts:
-        path: /connect
-        host: us1.relaysurf.icu
-        mode: packet-up
-      name: "NodeToolbox|美国_纽约州_01"
+      name: "NodeToolbox|英国_英格兰_01"
     - type: vmess
-      server: 64.204.147.161
+      server: 82.153.62.44
       port: 1270
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
       alterId: 0
@@ -69,23 +16,34 @@ proxies:
       tls: true
       servername: xmfhlpy.com
       skip-cert-verify: true
-      name: "NodeToolbox|德国_黑森州_03"
+      name: "NodeToolbox|英国_英格兰_02"
     - type: vless
-      server: 138.16.185.27
-      port: 443
+      server: 144.31.174.188
+      port: 17443
       udp: true
-      uuid: Fluffy_VPN-31IiMnqX
-      flow: xtls-rprx-vision
-      packet-encoding: xudp
+      uuid: cbc642b4-1b87-4eab-aa3b-79ac296483ff
+      packet-encoding: none
       tls: true
       reality-opts:
-        public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
-        short-id: ""
-      client-fingerprint: chrome
-      servername: ya.ru
-      name: "NodeToolbox|俄罗斯联邦_Moscow_01"
+        public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
+        short-id: f28145401b4f633a
+      client-fingerprint: firefox
+      servername: www.samsung.com
+      network: xhttp
+      xhttp-opts:
+        path: /
+        host: www.samsung.com
+        mode: auto
+      name: "NodeToolbox|荷兰_北荷兰省_01"
     - type: ss
-      server: 151.244.213.27
+      server: 8.209.110.41
+      port: 443
+      cipher: 2022-blake3-chacha20-poly1305
+      password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+      udp: true
+      name: "NodeToolbox|德国_黑森州_01"
+    - type: ss
+      server: 151.244.213.45
       port: 19999
       cipher: aes-256-gcm
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -99,8 +57,29 @@ proxies:
       udp: true
       name: "NodeToolbox|巴西_圣保罗州_02"
     - type: vmess
-      server: 64.204.147.69
-      port: 11371
+      server: 64.204.147.161
+      port: 1270
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: xmfhlpy.com
+      name: "NodeToolbox|德国_黑森州_02"
+    - type: vmess
+      server: 64.204.147.89
+      port: 1270
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      name: "NodeToolbox|德国_黑森州_03"
+    - type: vmess
+      server: 64.204.147.251
+      port: 1270
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
       alterId: 0
       cipher: auto
@@ -120,20 +99,8 @@ proxies:
       servername: xmfhlpy.com
       skip-cert-verify: true
       name: "NodeToolbox|德国_黑森州_05"
-    - type: vless
-      server: 196.196.148.227
-      port: 443
-      udp: true
-      uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-      tls: true
-      reality-opts:
-        public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-        short-id: 5d790b096b251cd7
-      client-fingerprint: firefox
-      servername: 6d0d3ct.se5.h1clayd.shop
-      name: "NodeToolbox|尼日尔_Niamey_01"
     - type: vmess
-      server: 151.244.213.51
+      server: 64.204.147.69
       port: 11371
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
       alterId: 0
@@ -142,7 +109,26 @@ proxies:
       tls: true
       servername: xmfhlpy.com
       skip-cert-verify: true
+      name: "NodeToolbox|德国_黑森州_06"
+    - type: ss
+      server: 151.244.213.54
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      udp: true
       name: "NodeToolbox|巴西_圣保罗州_03"
+    - type: vless
+      server: 212.2.39.52
+      port: 443
+      udp: true
+      uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+      tls: true
+      reality-opts:
+        public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+        short-id: 3c32e1d148f1b29c
+      client-fingerprint: chrome
+      servername: 8d3887t.nl25.h1clayd.shop
+      name: "NodeToolbox|波兰_Masovian_01"
     - type: vmess
       server: 151.244.213.42
       port: 11371
@@ -154,85 +140,44 @@ proxies:
       servername: xmfhlpy.com
       skip-cert-verify: true
       name: "NodeToolbox|巴西_圣保罗州_04"
-    - type: vmess
-      server: 151.244.213.24
-      port: 11371
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-      alterId: 0
-      cipher: auto
-      udp: true
-      tls: true
-      servername: xmfhlpy.com
-      skip-cert-verify: true
-      name: "NodeToolbox|巴西_圣保罗州_05"
     - type: vless
-      server: 153.56.231.178
+      server: us1.relaysurf.icu
+      port: 8443
+      udp: true
+      uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
+      packet-encoding: none
+      tls: true
+      servername: us1.relaysurf.icu
+      client-fingerprint: chrome
+      alpn:
+        - h2
+        - http/1.1
+      network: xhttp
+      xhttp-opts:
+        path: /connect
+        host: us1.relaysurf.icu
+        mode: packet-up
+      name: "NodeToolbox|美国_纽约州_01"
+    - type: vless
+      server: app.streamru19.net
       port: 443
       udp: true
-      uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-      packet-encoding: xudp
+      uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
+      flow: xtls-rprx-vision
       tls: true
-      reality-opts:
-        public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-        short-id: 5d790b096b251cd7
-      client-fingerprint: random
-      servername: 6d0d3ct.se5.h1clayd.shop
-      name: "NodeToolbox|德国_黑森州_06"
-    - type: vmess
-      server: 64.204.147.89
-      port: 1270
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-      alterId: 0
-      cipher: auto
-      udp: true
-      tls: true
-      servername: xmfhlpy.com
-      skip-cert-verify: true
-      name: "NodeToolbox|德国_黑森州_07"
-    - type: vless
-      server: 199.19.77.87
-      port: 443
-      udp: true
-      uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-      tls: true
-      reality-opts:
-        public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-        short-id: fc8e5fe34703dbb7
+      servername: app.streamru19.net
       client-fingerprint: firefox
-      servername: a5f590g.nl26.hopnode.icu
-      network: grpc
-      grpc-opts:
-        grpc-service-name: 929bd1552ca3
-      name: "NodeToolbox|波兰_波美拉尼亚省_01"
-    - type: vmess
-      server: 188.114.99.137
+      name: "NodeToolbox|立陶宛_希奥利艾县_01"
+    - type: vless
+      server: 212.2.34.190
       port: 443
-      uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-      alterId: 0
-      cipher: auto
       udp: true
+      uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
+      flow: xtls-rprx-vision
       tls: true
-      servername: guanwang.awsno.com
-      client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: /hls/cctv5phd.m3u8
-        headers:
-          Host: guanwang.awsno.com
-      name: "NodeToolbox|美国_哥伦比亚特区_01"
-    - type: vmess
-      server: 172.67.190.164
-      port: 443
-      uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-      alterId: 0
-      cipher: auto
-      udp: true
-      tls: true
-      servername: guanwang.awsno.com
-      client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: /hls/cctv5phd.m3u8
-        headers:
-          Host: guanwang.awsno.com
-      name: "NodeToolbox|美国_新泽西州_03"
+      reality-opts:
+        public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
+        short-id: 9efb5271d6c5a1c1
+      client-fingerprint: firefox
+      servername: 3f5607t.nl16.dunmore.icu
+      name: "NodeToolbox|波兰_Masovian_02"
