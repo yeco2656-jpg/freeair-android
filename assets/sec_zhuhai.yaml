@@ -1,93 +1,40 @@
 proxies:
-- name: Zhuhai|NL - zhuhai.uk
-  type: vless
-  server: 212.2.39.52
-  port: 443
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  tls: true
-  servername: 8d3887t.nl25.h1clayd.shop
-  skip-cert-verify: true
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM"
-    short-id: 3c32e1d148f1b29c
-- name: Zhuhai|DE - zhuhai.uk 02
-  type: vless
-  server: 170.62.194.102
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  flow: xtls-rprx-vision
-  tls: true
-  servername: anytype.io
-  skip-cert-verify: true
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A"
-    short-id: eb3f70d5c2adb308
-- name: Zhuhai|JP - zhuhai.uk 02
-  type: vless
-  server: 139.162.91.182
-  port: 443
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-  reality-opts:
-    public-key: "k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU"
-    short-id: db1a5f5e
-- name: Zhuhai|DE - zhuhai.uk 03
-  type: vless
-  server: 31.58.191.140
-  port: 8443
-  uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
-  tls: true
-  servername: aws.amazon.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: "X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc"
-    short-id: 75add29ad308a69f
-- name: Zhuhai|NL - zhuhai.uk 05
-  type: vless
-  server: 2606:4700:9b08::3676:b5f6
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: Zhuhai|NL - zhuhai.uk 06
-  type: vless
-  server: 2606:4700:9c60::8945:47f6
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  tls: true
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- name: Zhuhai|DE - zhuhai.uk 01
-  type: vless
-  server: 170.62.194.103
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: anytype.io
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A"
-    short-id: eb3f70d5c2adb308
+  - name: "Zhuhai|JP - zhuhai.uk"
+    type: vless
+    server: 45.63.127.213
+    port: 443
+    uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
+    tls: true
+    servername: itunes.apple.com
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: itunes.apple.com
+    reality-opts:
+      public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
+      short-id: b68f7194
+  - name: "Zhuhai|JP - zhuhai.uk 04"
+    type: vless
+    server: 45.76.100.165
+    port: 443
+    uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+    tls: true
+    servername: itunes.apple.com
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: itunes.apple.com
+    reality-opts:
+      public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+      short-id: 9dde1fdb
+  - name: "Zhuhai|DE - zhuhai.uk 01"
+    type: ss
+    server: 18.170.86.246
+    port: 443
+    cipher: 2022-blake3-chacha20-poly1305
+    password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+    udp: true

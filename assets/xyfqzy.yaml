@@ -1,0 +1,60 @@
+proxies:
+  - client-fingerprint: random
+    flow: xtls-rprx-vision
+    name: "XYFQZY|🇧🇷BR - udptoos.com"
+    network: tcp
+    port: '52014'
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 151.244.213.61
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    xudp: true
+  - client-fingerprint: random
+    flow: xtls-rprx-vision
+    name: "XYFQZY|🇧🇷BR - udptoos.com #2"
+    network: tcp
+    port: '52014'
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 151.244.213.52
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    xudp: true
+  - client-fingerprint: ios
+    encryption: none
+    grpc-opts:
+      grpc-service-name: 67h2o3erm0t9imsj
+    name: "XYFQZY|🇪🇪EE - udptoos.com"
+    network: grpc
+    port: '443'
+    server: 87.232.116.50
+    servername: 7sc8q8kwlv0z9d5h.cdn.cachefleet.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 645710cd-317d-420b-bb07-db6620cc65d0
+    xudp: true
+  - client-fingerprint: random
+    flow: xtls-rprx-vision
+    name: "XYFQZY|🇬🇧GB - udptoos.com"
+    network: tcp
+    port: '52014'
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    server: 82.110.60.43
+    servername: cloudflare.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    xudp: true

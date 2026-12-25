@@ -1,3 +1,1 @@
-proxies:
-    - {name: "ProxyPool|🇭🇰 香港 | HKG", server: hiking.vaelor.world, port: 35556, type: ss, cipher: chacha20-ietf-poly1305, password: d14d034b-7f14-4050-84a5-6781e0852f50, udp: true}
-    - {name: "ProxyPool|🇭🇰 香港 | HKG 2", server: 191.223.39.79, port: 443, type: vless, uuid: 296b3c77-6bc1-47b2-9a78-8fb8cfbb79d5, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM, short-id: "c6b71ca78e0b8edf" }, servername: www.17173.com, client-fingerprint: chrome, network: tcp, udp: true}
+proxies: []

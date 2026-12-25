@@ -83,9 +83,9 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
-  zhuhai:
+  xyfqzy:
     type: file
-    path: ./providers/zhuhai.yaml
+    path: ./providers/xyfqzy.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -153,6 +153,13 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
+  sec_xyfqzy:
+    type: file
+    path: ./providers_secondary/xyfqzy.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
   sec_zhuhai:
     type: file
     path: ./providers_secondary/zhuhai.yaml
@@ -183,7 +190,7 @@ proxy-groups:
   - pawdroid
   - proxypool
   - ripaojiedian
-  - zhuhai
+  - xyfqzy
   proxies: []
 - name: FreeAirSecondary
   type: url-test
@@ -204,6 +211,7 @@ proxy-groups:
   - sec_pawdroid
   - sec_proxypool
   - sec_ripaojiedian
+  - sec_xyfqzy
   - sec_zhuhai
   proxies: []
 - name: FreeAirOut
