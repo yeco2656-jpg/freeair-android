@@ -117,6 +117,17 @@ proxies:
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       udp: true
       name: "NodeToolbox|巴西_圣保罗州_01"
+    - type: vmess
+      server: 202.50.253.69
+      port: 11371
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      name: "NodeToolbox|意大利_Lombardy_01"
     - type: ss
       server: 151.244.213.27
       port: 19999

@@ -110,6 +110,20 @@ proxies:
       tls: true
       servername: xmfhlpy.com
       name: "ClashSubURL|德国_黑森州_01"
+    - type: vless
+      server: 38.114.120.97
+      port: 52014
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      flow: xtls-rprx-vision
+      packet-encoding: xudp
+      tls: true
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      client-fingerprint: random
+      servername: cloudflare.com
+      name: "ClashSubURL|英国_英格兰_04"
     - type: vmess
       server: 64.204.147.251
       port: 1270
@@ -231,6 +245,17 @@ proxies:
       tls: true
       servername: xmfhlpy.com
       name: "ClashSubURL|巴西_圣保罗州_08"
+    - type: vmess
+      server: 202.50.253.69
+      port: 11371
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      name: "ClashSubURL|意大利_Lombardy_01"
     - type: vmess
       server: 151.244.213.35
       port: 1270

@@ -1,7 +1,11 @@
 proxies:
-  - {"name":"SubCrawler|美国_1226125990+M56","type":"ss","server":"23.108.41.72","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"SubCrawler|伊朗_122612043+M60","type":"ss","server":"151.244.213.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"SubCrawler|巴西_122612168+L33","type":"ss","server":"152.233.20.235","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"SubCrawler|美国_1226126144+H77","type":"ss","server":"38.86.135.39","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"SubCrawler|英国_122612188+M60","type":"ss","server":"82.153.62.145","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"SubCrawler|CF中转_122612093 L0","type":"vmess","server":"104.16.0.1","port":80,"uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"cipher":"auto","udp":true,"network":"ws","ws-opts":{"path":"/ws","headers":{"Host":"vmess.lbw666.dpdns.org"}}}
+  - {"name":"SubCrawler|伊朗_122612048+M60","type":"ss","server":"151.244.213.54","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"SubCrawler|CF中转_122612092 L0","type":"vmess","server":"104.17.0.1","port":80,"uuid":"0cf6d970-3f1d-4aae-a989-92a8f76ae3db","alterId":0,"cipher":"auto","udp":true,"network":"ws","ws-opts":{"path":"/ws","headers":{"Host":"vmess.lbw666.dpdns.org"}}}
+  - {"name":"SubCrawler|美国_1226125990+M56","type":"ss","server":"23.108.41.72","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"SubCrawler|英国_122612188+M60","type":"ss","server":"82.153.62.145","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"SubCrawler|伊朗_122612047+M60","type":"ss","server":"151.244.213.45","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"SubCrawler|巴西_122612168+L33","type":"ss","server":"152.233.20.235","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"SubCrawler|美国_1226126063+H80","type":"ss","server":"38.91.100.240","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"SubCrawler|伊朗_122612043+M60","type":"ss","server":"151.244.213.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"SubCrawler|伊朗_122612044+M60","type":"ss","server":"151.244.213.27","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}

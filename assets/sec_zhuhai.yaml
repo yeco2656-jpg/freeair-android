@@ -1,27 +1,23 @@
 proxies:
-  - name: "Zhuhai|BR - zhuhai.uk 02"
-    type: vmess
-    server: 151.244.213.42
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    servername: xmfhlpy.com
-  - name: "Zhuhai|US - zhuhai.uk 07"
+  - name: "Zhuhai|US - zhuhai.uk 09"
     type: anytls
     server: us014.fjolskylduoryggisverndar.com
     port: 443
     password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
     udp: true
-    sni: us014.fjolskylduoryggisverndar.com
     skip-cert-verify: true
-  - name: "Zhuhai|BR - zhuhai.uk 03"
-    type: ss
-    server: 151.244.213.45
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  - name: "Zhuhai|KR - zhuhai.uk"
+    type: vless
+    server: 89.19.49.175
+    port: 443
+    uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
+    flow: xtls-rprx-vision
+    tls: true
+    servername: www.ubuntu.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: LXK0Tpr1hvjmn46-5LmXg3S_vcpmAZPmoi19jQK_7DE
+      short-id: f0b83ca39040cf62
   - name: "Zhuhai|BR - zhuhai.uk 01"
     type: vless
     server: 151.244.213.61
