@@ -11,7 +11,7 @@ proxies:
       headers:
         Host: vp60.cc.cd
       path: /Telegram🇨🇳+@WangCai2fp=chrome
-  - name: "NoMoreWalls|🏳[www.v2nodes.com] vless- #1"
+  - name: "NoMoreWalls|🏳[www.v2nodes.com] vless- #2"
     network: ws
     port: 2052
     server: 104.18.109.147
@@ -22,7 +22,7 @@ proxies:
       headers:
         Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
       path: /Telegram-XV2ry2?ed=2048
-  - name: "NoMoreWalls|🇸🇬[www.v2nodes.com] vless-SG #2"
+  - name: "NoMoreWalls|🇸🇬[www.v2nodes.com] vless-SG-2..."
     network: ws
     port: 8080
     server: 104.26.13.31
@@ -60,6 +60,19 @@ proxies:
       headers:
         Host: xx.jimobenpao.com
       path: /
+  - client-fingerprint: chrome
+    name: "NoMoreWalls|🏳[www.v2nodes.com] vless- #1"
+    network: ws
+    port: 443
+    server: 104.21.84.217
+    servername: ws.holograms.media
+    tls: true
+    type: vless
+    uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+    ws-opts:
+      headers:
+        Host: ws.holograms.media
+      path: /ws
   - alpn:
     - http/1.1
     client-fingerprint: chrome
@@ -204,17 +217,24 @@ proxies:
         Host: ds6fb3q8fg3nh.cloudfront.net
       path: /put
   - cipher: aes-256-gcm
-    name: "NoMoreWalls|🇧🇷 巴西 | BRA #4"
+    name: "NoMoreWalls|🇧🇷 巴西 | BRA #13"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 151.244.213.9
     type: ss
     udp: true
   - cipher: aes-256-gcm
-    name: "NoMoreWalls|🇧🇷 巴西 | BRA #1"
+    name: "NoMoreWalls|🇧🇷 巴西 | BRA #14"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 151.244.213.27
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: "NoMoreWalls|🇩🇪 德国 | DEU #11"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.62.145
     type: ss
     udp: true
   - name: "NoMoreWalls|🇸🇬[www.v2nodes.com] trojan-SG-... #1"
@@ -229,19 +249,9 @@ proxies:
       headers:
         Host: jiangjc.pages.dev
       path: /
-  - client-fingerprint: chrome
-    name: "NoMoreWalls|JP_speednode_0047"
-    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-    port: 20003
-    server: sclass-c2.catcat321.com
-    servername: sclass-c2.catcat321.com
-    skip-cert-verify: true
-    tls: true
-    type: trojan
-    udp: true
   - alpn:
     - http/1.1
-    name: "NoMoreWalls|🇫🇷[www.v2nodes.com] trojan-FR-... #2"
+    name: "NoMoreWalls|🇫🇷[www.v2nodes.com] trojan-FR-... #3"
     network: ws
     password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
     port: 2053
@@ -263,12 +273,220 @@ proxies:
     type: trojan
     udp: true
   - cipher: aes-256-gcm
-    name: "NoMoreWalls|🇧🇷 巴西 | BRA #2"
+    name: "NoMoreWalls|🇧🇷 巴西 | BRA #6"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 151.244.213.45
     type: ss
     udp: true
+  - alterId: 0
+    cipher: auto
+    name: "NoMoreWalls|🇧🇷 巴西 | BRA"
+    port: 11371
+    server: 151.244.213.6
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: "NoMoreWalls|🇩🇪 德国 | DEU 14"
+    port: 1270
+    server: 64.204.147.161
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: "NoMoreWalls|🇩🇪 德国 | DEU 18"
+    port: 1270
+    server: 64.204.147.89
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alpn:
+    - h2
+    - http/1.1
+    client-fingerprint: chrome
+    name: "NoMoreWalls|🇺🇸US_1|2.8MB/s"
+    network: xhttp
+    port: 8443
+    server: us1.relaysurf.icu
+    servername: us1.relaysurf.icu
+    tls: true
+    type: vless
+    udp: true
+    uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
+    xhttp-opts:
+      host: us1.relaysurf.icu
+      mode: packet-up
+      path: /connect
+  - cipher: 2022-blake3-chacha20-poly1305
+    name: "NoMoreWalls|🇩🇪 德国 | DEU #2"
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    port: 443
+    server: 47.254.141.39
+    type: ss
+    udp: true
+  - cipher: 2022-blake3-chacha20-poly1305
+    name: "NoMoreWalls|🇩🇪 德国 | DEU #3"
+    password: QZ3CXqhkg4R9gPFkT/NRXEJOBR3UgF9y/o0ZYZH3ul0=
+    port: 443
+    server: 52.215.204.80
+    type: ss
+    udp: true
+  - cipher: chacha20-ietf-poly1305
+    name: "NoMoreWalls|🇷🇺RU_1|1.4MB/s"
+    password: wVLeGJNfDXwqQflLCSryq2
+    port: 41697
+    server: 31.77.143.194
+    type: ss
+    udp: true
+  - encryption: mlkem768x25519plus.native.0rtt.yukP-qgfnbvuSmnHuY369WnfHb0JqmQTxTYLqfntP34
+    name: "NoMoreWalls|🇫🇮FI_1|2.0MB/s"
+    network: tcp
+    port: 2086
+    server: s.vnexjet.ir
+    type: vless
+    udp: true
+    uuid: c890cd6d-45dc-4389-bffd-d1e8fe4d2852
+    xudp: true
+  - alterId: '0'
+    cipher: auto
+    name: "NoMoreWalls|🇩🇪DE_7|1.4MB/s"
+    network: tcp
+    port: 1270
+    server: 64.204.147.251
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    xudp: true
+  - alterId: 0
+    cipher: auto
+    name: "NoMoreWalls|🇩🇪 德国 | DEU #21"
+    network: tcp
+    port: 1270
+    server: 82.153.62.44
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    xudp: true
+  - alterId: 0
+    cipher: auto
+    name: "NoMoreWalls|🇩🇪 德国 | DEU #15"
+    network: tcp
+    port: 1270
+    server: 64.204.147.53
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    xudp: true
+  - alterId: '0'
+    cipher: auto
+    name: "NoMoreWalls|🇨🇦CA_1|1.0MB/s"
+    network: ws
+    port: 443
+    server: scanned-besides-minute-automation.trycloudflare.com
+    servername: scanned-besides-minute-automation.trycloudflare.com
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
+    ws-opts:
+      headers:
+        Host: scanned-besides-minute-automation.trycloudflare.com
+      path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
+    xudp: true
+  - encryption: mlkem768x25519plus.native.0rtt.W9JgQVcuFw8whsaB1md5n00qIb-zZcte1MIMvqamyQc
+    name: "NoMoreWalls|🇫🇮FI_3|3.1MB/s"
+    network: tcp
+    port: 24109
+    server: s.vnexjet.ir
+    type: vless
+    udp: true
+    uuid: c890cd6d-45dc-4389-bffd-d1e8fe4d2852
+    xudp: true
+  - client-fingerprint: firefox
+    name: "NoMoreWalls|🇩🇪DE_14|2.9MB/s"
+    network: xhttp
+    port: 8443
+    server: 103.27.157.212
+    servername: de1.relaysurf.icu
+    tls: true
+    type: vless
+    udp: true
+    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+    xhttp-opts:
+      mode: packet-up
+      path: /connect
+    xudp: true
+  - client-fingerprint: firefox
+    name: "NoMoreWalls|🇺🇸US_33|1.8MB/s"
+    network: ws
+    port: 443
+    server: 193.202.11.141
+    servername: usa68.tcpdoor.net
+    tls: true
+    type: vless
+    udp: true
+    uuid: e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e
+    ws-opts:
+      headers:
+        Host: ''
+        User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; vivo 1603 Build/MMB29M) AppleWebKit/537.36
+          (KHTML, like Gecko) Chrome/58.0.3029.83 Mobile Safari/537.36
+      path: /ws
+    xudp: true
+  - alpn:
+    - h2
+    - http/1.1
+    client-fingerprint: chrome
+    encryption: none
+    name: "NoMoreWalls|🇪🇪 爱沙尼亚 | EST #1"
+    network: xhttp
+    port: 8443
+    server: 132.243.65.220
+    servername: ee3.relayhub.icu
+    tls: true
+    type: vless
+    udp: true
+    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+    xhttp-opts:
+      mode: packet-up
+      path: /connect
+    xudp: true
+  - client-fingerprint: firefox
+    name: "NoMoreWalls|🇦🇹 奥地利 | AUT #1"
+    network: xhttp
+    port: 8443
+    server: austria3.tofreedom.ru
+    servername: austria3.tofreedom.ru
+    tls: true
+    type: vless
+    udp: true
+    uuid: 0cbc7167-5ac4-54f0-a4b9-f5c72dc77bc7
+    xhttp-opts:
+      host: austria3.tofreedom.ru
+      mode: auto
+      path: /
   - cipher: aes-256-gcm
     name: "NoMoreWalls|🇧🇷 巴西 | BRA #3"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -278,9 +496,9 @@ proxies:
     udp: true
   - alterId: 0
     cipher: auto
-    name: "NoMoreWalls|🇧🇷 巴西 | BRA 7"
-    port: 11371
-    server: 151.244.213.24
+    name: "NoMoreWalls|🇧🇷 巴西 | BRA 4"
+    port: 1270
+    server: 151.244.213.35
     servername: xmfhlpy.com
     skip-cert-verify: true
     tls: true
@@ -301,6 +519,28 @@ proxies:
   - alterId: 0
     cipher: auto
     name: "NoMoreWalls|🇧🇷 巴西 | BRA 9"
+    port: 11371
+    server: 151.244.213.42
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: "NoMoreWalls|🇧🇷 巴西 | BRA 10"
+    port: 1270
+    server: 151.244.213.62
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: "NoMoreWalls|🇧🇷 巴西 | BRA 11"
     port: 1270
     server: 151.244.213.53
     servername: xmfhlpy.com
@@ -311,58 +551,59 @@ proxies:
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   - alterId: 0
     cipher: auto
-    name: "NoMoreWalls|🇧🇷 巴西 | BRA 10"
+    name: "NoMoreWalls|🇧🇷 巴西 | BRA 12"
     port: 11371
-    server: 151.244.213.6
+    server: 151.244.213.51
     servername: xmfhlpy.com
     skip-cert-verify: true
     tls: true
     type: vmess
     udp: true
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  - cipher: aes-256-gcm
-    name: "NoMoreWalls|🇩🇪 德国 | DEU #1"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 82.153.62.145
+  - alterId: 0
+    cipher: auto
+    name: "NoMoreWalls|🇧🇷 巴西 | BRA 15"
+    port: 11371
+    server: 151.244.213.24
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: "NoMoreWalls|🇧🇷 巴西 | BRA 16"
+    port: 1270
+    server: 151.244.213.26
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: 2022-blake3-chacha20-poly1305
+    name: "NoMoreWalls|🇩🇪 德国 | DEU #4"
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    port: 443
+    server: 47.254.142.167
     type: ss
     udp: true
-  - alterId: 0
-    cipher: auto
-    name: "NoMoreWalls|🇩🇪 德国 | DEU 4"
-    port: 1270
-    server: 64.204.147.161
-    servername: xmfhlpy.com
-    skip-cert-verify: true
-    tls: true
-    type: vmess
+  - name: "NoMoreWalls|🇩🇪 德国 | DEU #5"
+    network: ws
+    port: 80
+    server: bin.khirss.ir
+    tls: false
+    type: vless
     udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  - alterId: 0
-    cipher: auto
-    name: "NoMoreWalls|🇩🇪 德国 | DEU 5"
-    port: 1270
-    server: 64.204.147.251
-    servername: xmfhlpy.com
-    skip-cert-verify: true
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    uuid: 0be2a8a5-4f28-4944-d196-799559e02469
+    ws-opts:
+      headers:
+        Host: clo.khirss.ir
+      path: /er=2048
   - alterId: 0
     cipher: auto
     name: "NoMoreWalls|🇩🇪 德国 | DEU 6"
-    port: 1270
-    server: 64.204.147.53
-    servername: xmfhlpy.com
-    skip-cert-verify: true
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  - alterId: 0
-    cipher: auto
-    name: "NoMoreWalls|🇩🇪 德国 | DEU 7"
     port: 11371
     server: 64.204.147.69
     servername: xmfhlpy.com
@@ -371,30 +612,72 @@ proxies:
     type: vmess
     udp: true
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  - alterId: 0
-    cipher: auto
-    name: "NoMoreWalls|🇩🇪 德国 | DEU 8"
-    port: 1270
-    server: 64.204.147.89
-    servername: xmfhlpy.com
-    skip-cert-verify: true
-    tls: true
-    type: vmess
+  - encryption: mlkem768x25519plus.native.0rtt.Eo1Ivu7F9ccWpcMaZHHcB0tD5jk9xATf51LoXF0ChlI
+    http-opts:
+      headers:
+        Host:
+        - tgju.org//?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24/
+      method: GET
+      path:
+      - /
+    name: "NoMoreWalls|🇩🇪 德国 | DEU #7"
+    network: http
+    port: 2091
+    server: 83ba93671d.xorvia.ir
+    tls: false
+    type: vless
     udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  - alterId: 0
-    cipher: auto
-    name: "NoMoreWalls|🇩🇪 德国 | DEU 9"
-    port: 1270
-    server: 82.153.62.44
-    servername: xmfhlpy.com
-    skip-cert-verify: true
+    uuid: 152a0c84-82e4-4013-87f0-9389077dcb70
+  - alpn:
+    - h2
+    - http/1.1
+    - h3
+    client-fingerprint: chrome
+    encryption: mlkem768x25519plus.native.0rtt.7fT1C4bZ60a7c0NiPGIortkDQDpQJI8YjS6VGuyyMhY
+    name: "NoMoreWalls|🇩🇪 德国 | DEU #17"
+    network: ws
+    port: 2087
+    server: s.vnexshop.ir
+    servername: s.vnexshop.ir
     tls: true
-    type: vmess
+    type: vless
     udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    uuid: c890cd6d-45dc-4389-bffd-d1e8fe4d2852
+    ws-opts:
+      headers:
+        Host: s.vnexshop.ir
+      path: /
+  - client-fingerprint: firefox
+    name: "NoMoreWalls|🇪🇪 爱沙尼亚 | EST #2"
+    network: xhttp
+    port: 8443
+    server: 132.243.65.76
+    servername: ee2.relaysurf.icu
+    tls: true
+    type: vless
+    udp: true
+    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+    xhttp-opts:
+      mode: packet-up
+      path: /connect
+  - alpn:
+    - h2
+    - http/1.1
+    client-fingerprint: chrome
+    name: "NoMoreWalls|🇪🇪 爱沙尼亚 | EST #3"
+    network: xhttp
+    port: 8443
+    server: 132.243.65.36
+    servername: ee1.relayhub.icu
+    tls: true
+    type: vless
+    udp: true
+    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+    xhttp-opts:
+      mode: packet-up
+      path: /connect
   - client-fingerprint: chrome
-    name: "NoMoreWalls|🇪🇸 西班牙 | ESP #2"
+    name: "NoMoreWalls|🇪🇸 西班牙 | ESP #1"
     network: xhttp
     port: 443
     server: es1.efv.me
@@ -407,11 +690,36 @@ proxies:
       host: es1.efv.me
       mode: stream-one
       path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
+  - alpn:
+    - h2
+    - http/1.1
+    client-fingerprint: chrome
+    name: "NoMoreWalls|🇫🇷 法国 | FRA #1"
+    network: xhttp
+    port: 443
+    server: 193.148.253.228
+    servername: mama7a.baklajann.ru
+    tls: true
+    type: vless
+    udp: true
+    uuid: bfa64ad8-5318-405f-a715-06d5b3479681
+    xhttp-opts:
+      host: mama7a.baklajann.ru
+      mode: auto
+      path: /
+      sc-max-each-post-bytes: 524288
+  - cipher: aes-256-gcm
+    name: "NoMoreWalls|🇬🇧 英国 | GBR #2"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 38.114.120.97
+    type: ss
+    udp: true
   - alterId: 0
     cipher: auto
-    name: "NoMoreWalls|🇮🇹 意大利 | ITA"
-    port: 11371
-    server: 202.50.253.69
+    name: "NoMoreWalls|🇲🇽 墨西哥 | MEX"
+    port: 1270
+    server: 151.242.20.26
     servername: xmfhlpy.com
     skip-cert-verify: true
     tls: true
@@ -420,18 +728,47 @@ proxies:
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   - alpn:
     - h2
-    - http/1.1
-    client-fingerprint: chrome
-    name: "NoMoreWalls|🇺🇸 美国 | USA #2"
+    client-fingerprint: firefox
+    name: "NoMoreWalls|🇳🇱 荷兰 | NLD #1"
     network: xhttp
-    port: 8443
-    server: us1.relaysurf.icu
-    servername: us1.relaysurf.icu
+    port: 443
+    server: speedtest.velaroorts.ir
+    servername: speedtest.velaroorts.ir
     tls: true
     type: vless
     udp: true
-    uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
+    uuid: 91354a25-a7d5-4e9e-a8b1-7dcefe17d148
     xhttp-opts:
-      host: us1.relaysurf.icu
-      mode: packet-up
-      path: /connect
+      host: speedtest.velaroorts.ir
+      mode: stream-one
+      no-grpc-header: true
+      path: /tulip
+      x-padding-bytes: 100-1000
+  - alpn:
+    - h2
+    client-fingerprint: chrome
+    name: "NoMoreWalls|🇸🇬 新加坡 | SGP #1"
+    network: tcp
+    port: 443
+    server: specialforces.asia
+    servername: m.zoom.us
+    tls: true
+    type: vless
+    udp: true
+    uuid: ced310d4-b55a-484a-a048-7d5151347c55
+    ws-opts:
+      headers:
+        Host: specialforces.asia
+      path: /
+  - alpn:
+    - ''
+    alterId: 0
+    cipher: auto
+    name: "NoMoreWalls|🇺🇸 美国 | USA 2"
+    port: 55590
+    server: hs.tkgcloud.cn
+    skip-cert-verify: true
+    tls: false
+    type: vmess
+    udp: true
+    uuid: 0ce793cc-4078-4518-960a-892130488fd0
