@@ -1,10 +1,11 @@
 proxies:
-  - name: "Zhuhai|US - zhuhai.uk 09"
-    type: anytls
-    server: us014.fjolskylduoryggisverndar.com
-    port: 443
-    password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-    udp: true
+  - name: "Zhuhai|DE - zhuhai.uk"
+    type: trojan
+    server: sclass-c2.catcat321.com
+    port: 20003
+    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+    tls: true
+    sni: hk.catxstar.com
     skip-cert-verify: true
   - name: "Zhuhai|KR - zhuhai.uk"
     type: vless
@@ -20,7 +21,7 @@ proxies:
       short-id: f0b83ca39040cf62
   - name: "Zhuhai|BR - zhuhai.uk 01"
     type: vless
-    server: 151.244.213.61
+    server: 151.244.213.7
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     udp: true
@@ -32,17 +33,3 @@ proxies:
     reality-opts:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
-  - name: "Zhuhai|FR - zhuhai.uk 03"
-    type: vless
-    server: 164.138.2.35
-    port: 8443
-    uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
-    udp: true
-    network: tcp
-    flow: xtls-rprx-vision
-    tls: true
-    servername: apple.com
-    client-fingerprint: edge
-    reality-opts:
-      public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-      short-id: 6ba85179e30d4fc2
