@@ -60,19 +60,6 @@ proxies:
       headers:
         Host: xx.jimobenpao.com
       path: /
-  - client-fingerprint: chrome
-    name: "Ermaozi|🏳[www.v2nodes.com] vless-"
-    network: ws
-    port: 443
-    server: 104.21.84.217
-    servername: ws.holograms.media
-    tls: true
-    type: vless
-    uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-    ws-opts:
-      headers:
-        Host: ws.holograms.media
-      path: /ws
   - alpn:
     - http/1.1
     client-fingerprint: chrome
@@ -551,13 +538,6 @@ proxies:
     client-fingerprint: random
     network: tcp
     udp: true
-  - name: "Ermaozi|🇩🇪 德国 | DEU 2"
-    server: 47.254.141.39
-    port: 443
-    type: ss
-    cipher: 2022-blake3-chacha20-poly1305
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    udp: true
   - name: "Ermaozi|🇩🇪 德国 | DEU 3"
     server: 52.215.204.80
     port: 443
@@ -698,17 +678,6 @@ proxies:
       headers:
         Host: s.vnexshop.ir
     udp: true
-  - name: "Ermaozi|🇩🇪 德国 | DEU 19"
-    server: yjs5pg9hf929.dop16.com
-    port: 443
-    type: vless
-    uuid: 74930c97-95d3-49f3-bec4-95537d57b44d
-    tls: true
-    flow: xtls-rprx-vision
-    servername: yjs5pg9hf929.dop16.com
-    client-fingerprint: chrome
-    network: tcp
-    udp: true
   - name: "Ermaozi|🇩🇪 德国 | DEU 20"
     server: kx7.pythonmakemigreat.wiki
     port: 8443
@@ -814,6 +783,13 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: xmfhlpy.com
+    udp: true
+  - name: "Ermaozi|🇬🇧 英国 | GBR 2"
+    server: 38.114.120.97
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
   - name: "Ermaozi|🇰🇷 韩国 | KOR"
     server: 5852aax.pl7.fernpath.top

@@ -60,19 +60,6 @@ proxies:
       headers:
         Host: xx.jimobenpao.com
       path: /
-  - client-fingerprint: chrome
-    name: "NoMoreWalls|🏳[www.v2nodes.com] vless- #1"
-    network: ws
-    port: 443
-    server: 104.21.84.217
-    servername: ws.holograms.media
-    tls: true
-    type: vless
-    uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-    ws-opts:
-      headers:
-        Host: ws.holograms.media
-      path: /ws
   - alpn:
     - http/1.1
     client-fingerprint: chrome
@@ -330,13 +317,6 @@ proxies:
       mode: packet-up
       path: /connect
   - cipher: 2022-blake3-chacha20-poly1305
-    name: "NoMoreWalls|🇩🇪 德国 | DEU #2"
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    port: 443
-    server: 47.254.141.39
-    type: ss
-    udp: true
-  - cipher: 2022-blake3-chacha20-poly1305
     name: "NoMoreWalls|🇩🇪 德国 | DEU #3"
     password: QZ3CXqhkg4R9gPFkT/NRXEJOBR3UgF9y/o0ZYZH3ul0=
     port: 443
@@ -397,23 +377,6 @@ proxies:
     type: vmess
     udp: true
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-  - alterId: '0'
-    cipher: auto
-    name: "NoMoreWalls|🇨🇦CA_1|1.0MB/s"
-    network: ws
-    port: 443
-    server: scanned-besides-minute-automation.trycloudflare.com
-    servername: scanned-besides-minute-automation.trycloudflare.com
-    skip-cert-verify: false
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
-    ws-opts:
-      headers:
-        Host: scanned-besides-minute-automation.trycloudflare.com
-      path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
     xudp: true
   - encryption: mlkem768x25519plus.native.0rtt.W9JgQVcuFw8whsaB1md5n00qIb-zZcte1MIMvqamyQc
     name: "NoMoreWalls|🇫🇮FI_3|3.1MB/s"
@@ -676,20 +639,6 @@ proxies:
     xhttp-opts:
       mode: packet-up
       path: /connect
-  - client-fingerprint: chrome
-    name: "NoMoreWalls|🇪🇸 西班牙 | ESP #1"
-    network: xhttp
-    port: 443
-    server: es1.efv.me
-    servername: es1.efv.me
-    tls: true
-    type: vless
-    udp: true
-    uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-    xhttp-opts:
-      host: es1.efv.me
-      mode: stream-one
-      path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
   - alpn:
     - h2
     - http/1.1
@@ -708,6 +657,17 @@ proxies:
       mode: auto
       path: /
       sc-max-each-post-bytes: 524288
+  - alterId: 0
+    cipher: auto
+    name: "NoMoreWalls|🇬🇧 英国 | GBR"
+    port: 1270
+    server: 38.114.120.97
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   - cipher: aes-256-gcm
     name: "NoMoreWalls|🇬🇧 英国 | GBR #2"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
