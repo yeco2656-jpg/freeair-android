@@ -1,19 +1,63 @@
 proxies:
-    - type: vmess
-      server: 120.48.133.162
-      port: 10086
-      uuid: 44e4b174-fc3d-44da-94c5-4ef12ddedd33
-      alterId: 0
-      cipher: auto
+    - type: ss
+      server: 82.153.62.145
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       udp: true
-      servername: 120.48.133.162
+      name: "ClashSubURL|8元老牌专线机场：cczzuu.top"
+    - type: vless
+      server: 82.153.62.97
+      port: 52014
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      flow: xtls-rprx-vision
+      tls: true
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      client-fingerprint: random
+      servername: cloudflare.com
+      name: "ClashSubURL|英国_英格兰_01"
+    - type: ss
+      server: 47.245.170.82
+      port: 443
+      cipher: 2022-blake3-chacha20-poly1305
+      password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+      udp: true
+      name: "ClashSubURL|德国_黑森州_01"
+    - type: vless
+      server: 132.243.65.220
+      port: 8443
+      udp: true
+      uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+      packet-encoding: none
+      tls: true
+      servername: ee3.relayhub.icu
+      client-fingerprint: chrome
+      alpn:
+        - h2
+        - http/1.1
+      network: xhttp
+      xhttp-opts:
+        path: /connect
+        mode: packet-up
+      name: "ClashSubURL|爱沙尼亚_哈尔尤县_01"
+    - type: vless
+      server: 37.120.188.7
+      port: 443
+      udp: true
+      uuid: 64e6830d-b8f2-47bf-9cf2-3145daa7d4ff
+      servername: 37.120.188.7
       network: ws
       ws-opts:
         path: /
-      name: "ClashSubURL|8元老牌专线机场：cczzuu.top"
+        headers:
+          Host: 37.120.188.7
+      name: "ClashSubURL|德国_巴伐利亚州_01"
     - type: hysteria
-      server: 137.175.82.41
-      port: 45678
+      server: 137.175.82.44
+      port: 25673
       protocol: udp
       up: 11 Mbps
       down: 55 Mbps
@@ -24,15 +68,15 @@ proxies:
         - h3
       name: "ClashSubURL|美国_加州_01"
     - type: ss
-      server: 82.153.62.145
+      server: 64.204.147.90
       port: 19999
       cipher: aes-256-gcm
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       udp: true
-      name: "ClashSubURL|英国_英格兰_01"
+      name: "ClashSubURL|德国_黑森州_02"
     - type: hysteria
-      server: 137.175.82.42
-      port: 25671
+      server: 137.175.82.41
+      port: 25673
       protocol: udp
       up: 11 Mbps
       down: 55 Mbps
@@ -43,8 +87,8 @@ proxies:
         - h3
       name: "ClashSubURL|美国_加州_02"
     - type: hysteria
-      server: 137.175.82.41
-      port: 25673
+      server: 137.175.82.42
+      port: 25671
       protocol: udp
       up: 11 Mbps
       down: 55 Mbps
@@ -66,12 +110,37 @@ proxies:
       alpn:
         - h3
       name: "ClashSubURL|美国_加州_04"
+    - type: vless
+      server: 132.243.65.76
+      port: 8443
+      udp: true
+      uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+      packet-encoding: none
+      tls: true
+      servername: ee2.relaysurf.icu
+      client-fingerprint: firefox
+      network: xhttp
+      xhttp-opts:
+        path: /connect
+        mode: packet-up
+      name: "ClashSubURL|爱沙尼亚_哈尔尤县_02"
+    - type: vmess
+      server: 82.153.62.44
+      port: 1270
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      name: "ClashSubURL|英国_英格兰_02"
     - type: hysteria
-      server: 137.175.82.43
-      port: 25672
+      server: 38.174.184.195
+      port: 25674
       protocol: udp
-      up: 11 Mbps
-      down: 55 Mbps
+      up: 20 Mbps
+      down: 20 Mbps
       auth-str: dongtaiwang.com
       sni: bing.com
       skip-cert-verify: true
@@ -91,29 +160,6 @@ proxies:
         - h3
       name: "ClashSubURL|美国_加州_06"
     - type: hysteria
-      server: 137.175.82.44
-      port: 25673
-      protocol: udp
-      up: 11 Mbps
-      down: 55 Mbps
-      auth-str: dongtaiwang.com
-      sni: bing.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "ClashSubURL|美国_加州_07"
-    - type: vmess
-      server: 82.153.62.44
-      port: 1270
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-      alterId: 0
-      cipher: auto
-      udp: true
-      tls: true
-      servername: xmfhlpy.com
-      skip-cert-verify: true
-      name: "ClashSubURL|英国_英格兰_02"
-    - type: hysteria
       server: 137.175.82.41
       port: 25671
       protocol: udp
@@ -124,99 +170,34 @@ proxies:
       skip-cert-verify: true
       alpn:
         - h3
-      name: "ClashSubURL|美国_加州_08"
-    - type: ss
-      server: 185.116.173.18
-      port: 19999
-      cipher: aes-256-gcm
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      name: "ClashSubURL|美国_加州_07"
+    - type: vmess
+      server: 151.244.213.62
+      port: 1270
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      alterId: 0
+      cipher: auto
       udp: true
-      name: "ClashSubURL|美国_加州_11"
-    - type: hysteria
-      server: 38.174.184.195
-      port: 25674
-      protocol: udp
-      up: 20 Mbps
-      down: 20 Mbps
-      auth-str: dongtaiwang.com
-      sni: bing.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "ClashSubURL|美国_加州_12"
+      tls: true
+      servername: xmfhlpy.com
+      name: "ClashSubURL|巴西_圣保罗州_01"
     - type: vless
-      server: 164.138.2.35
-      port: 8443
+      server: 87.82.61.52
+      port: 52014
       udp: true
-      uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
       flow: xtls-rprx-vision
       packet-encoding: xudp
       tls: true
       reality-opts:
-        public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-        short-id: 6ba85179e30d4fc2
-      client-fingerprint: edge
-      servername: apple.com
-      name: "ClashSubURL|芬兰_新地区_01"
-    - type: ss
-      server: 64.204.147.90
-      port: 19999
-      cipher: aes-256-gcm
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      udp: true
-      name: "ClashSubURL|德国_黑森州_01"
-    - type: vless
-      server: 46.28.64.160
-      port: 443
-      udp: true
-      uuid: 351955cd-fcd8-437a-85fa-1e8f223aa662
-      flow: xtls-rprx-vision
-      tls: true
-      reality-opts:
-        public-key: UdORWupnFMb9iXNe961xx4QrCuVwuEg9XCkLOE5eRSg
-        short-id: 532e18d89700dc9b
-      client-fingerprint: chrome
-      servername: www.ubuntu.com
-      name: "ClashSubURL|拉脱维亚_Riga_01"
-    - type: hysteria
-      server: 38.174.184.194
-      port: 20022
-      protocol: udp
-      up: 20 Mbps
-      down: 20 Mbps
-      auth-str: dongtaiwang.com
-      sni: bing.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "ClashSubURL|美国_加州_14"
-    - type: vless
-      server: 37.120.188.7
-      port: 443
-      udp: true
-      uuid: 64e6830d-b8f2-47bf-9cf2-3145daa7d4ff
-      servername: 37.120.188.7
-      network: ws
-      ws-opts:
-        path: /
-        headers:
-          Host: 37.120.188.7
-      name: "ClashSubURL|德国_巴伐利亚州_01"
-    - type: hysteria
-      server: 137.175.82.42
-      port: 20022
-      protocol: udp
-      up: 20 Mbps
-      down: 20 Mbps
-      auth-str: dongtaiwang.com
-      sni: bing.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "ClashSubURL|美国_加州_15"
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      client-fingerprint: random
+      servername: cloudflare.com
+      name: "ClashSubURL|英国_英格兰_03"
     - type: hysteria
       server: 137.175.82.41
-      port: 20022
+      port: 45678
       protocol: udp
       up: 11 Mbps
       down: 55 Mbps
@@ -225,16 +206,18 @@ proxies:
       skip-cert-verify: true
       alpn:
         - h3
-      name: "ClashSubURL|美国_加州_16"
-    - type: ss
-      server: 185.184.128.1
-      port: 22
-      cipher: chacha20-ietf-poly1305
-      password: YxcLKKJQXxQYojaF
+      name: "ClashSubURL|美国_加州_08"
+    - type: trojan
+      server: sclass-c2.catcat321.com
+      port: 20003
       udp: true
-      name: "ClashSubURL|俄罗斯_Moscow_01"
+      password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+      tls: true
+      servername: sclass-c2.catcat321.com
+      skip-cert-verify: true
+      name: "ClashSubURL|日本_Tokyo_01"
     - type: vmess
-      server: 64.204.147.251
+      server: 64.204.147.161
       port: 1270
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
       alterId: 0
@@ -243,7 +226,44 @@ proxies:
       tls: true
       servername: xmfhlpy.com
       skip-cert-verify: true
-      name: "ClashSubURL|德国_黑森州_02"
+      name: "ClashSubURL|德国_黑森州_03"
+    - type: hysteria
+      server: 137.175.82.43
+      port: 25672
+      protocol: udp
+      up: 11 Mbps
+      down: 55 Mbps
+      auth-str: dongtaiwang.com
+      sni: bing.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_09"
+    - type: vless
+      server: 151.244.213.61
+      port: 52014
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      flow: xtls-rprx-vision
+      packet-encoding: none
+      tls: true
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      client-fingerprint: random
+      servername: cloudflare.com
+      name: "ClashSubURL|巴西_圣保罗州_02"
+    - type: vmess
+      server: 64.204.147.53
+      port: 1270
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      name: "ClashSubURL|德国_黑森州_04"
     - type: vmess
       server: 64.204.147.89
       port: 1270
@@ -254,7 +274,21 @@ proxies:
       tls: true
       servername: xmfhlpy.com
       skip-cert-verify: true
-      name: "ClashSubURL|德国_黑森州_03"
+      name: "ClashSubURL|德国_黑森州_06"
+    - type: vless
+      server: 151.244.213.43
+      port: 52014
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      flow: xtls-rprx-vision
+      packet-encoding: none
+      tls: true
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      client-fingerprint: random
+      servername: cloudflare.com
+      name: "ClashSubURL|巴西_圣保罗州_03"
     - type: vmess
       server: 202.50.253.69
       port: 11371
@@ -266,50 +300,19 @@ proxies:
       servername: xmfhlpy.com
       skip-cert-verify: true
       name: "ClashSubURL|意大利_Lombardy_01"
-    - type: vless
-      server: 178.20.46.61
-      port: 2053
-      udp: true
-      uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
-      flow: xtls-rprx-vision
-      packet-encoding: none
-      tls: true
-      reality-opts:
-        public-key: e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ
-        short-id: be6f7f3b9e3a816c
-      client-fingerprint: qq
-      servername: spbu.ru
-      name: "ClashSubURL|俄罗斯联邦_Moscow_01"
-    - type: ss
-      server: 151.244.213.27
-      port: 19999
-      cipher: aes-256-gcm
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      udp: true
-      name: "ClashSubURL|巴西_圣保罗州_01"
-    - type: ss
-      server: 151.244.213.45
-      port: 19999
-      cipher: aes-256-gcm
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      udp: true
-      name: "ClashSubURL|巴西_圣保罗州_02"
-    - type: ss
-      server: 151.244.213.9
-      port: 19999
-      cipher: aes-256-gcm
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      udp: true
-      name: "ClashSubURL|巴西_圣保罗州_03"
-    - type: ss
-      server: 151.244.213.54
-      port: 19999
-      cipher: aes-256-gcm
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      udp: true
-      name: "ClashSubURL|巴西_圣保罗州_04"
     - type: vmess
-      server: 64.204.147.53
+      server: 64.204.147.69
+      port: 11371
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      name: "ClashSubURL|德国_黑森州_09"
+    - type: vmess
+      server: 151.244.213.35
       port: 1270
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
       alterId: 0
@@ -317,10 +320,9 @@ proxies:
       udp: true
       tls: true
       servername: xmfhlpy.com
-      client-fingerprint: chrome
-      name: "ClashSubURL|德国_黑森州_04"
+      name: "ClashSubURL|巴西_圣保罗州_04"
     - type: vmess
-      server: 64.204.147.161
+      server: 64.204.147.251
       port: 1270
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
       alterId: 0
@@ -329,7 +331,21 @@ proxies:
       tls: true
       servername: xmfhlpy.com
       skip-cert-verify: true
-      name: "ClashSubURL|德国_黑森州_07"
+      name: "ClashSubURL|德国_黑森州_13"
+    - type: vless
+      server: 82.110.60.16
+      port: 52014
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      flow: xtls-rprx-vision
+      packet-encoding: xudp
+      tls: true
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      client-fingerprint: random
+      servername: cloudflare.com
+      name: "ClashSubURL|英国_英格兰_04"
     - type: vless
       server: 64.204.147.25
       port: 52014
@@ -342,26 +358,23 @@ proxies:
         short-id: d4b7e8c1a9f2b3e5
       client-fingerprint: random
       servername: cloudflare.com
-      name: "ClashSubURL|德国_黑森州_08"
+      name: "ClashSubURL|德国_黑森州_14"
     - type: vless
-      server: r9.pythonmakemigreat.wiki
-      port: 8443
+      server: 151.242.31.25
+      port: 52014
       udp: true
-      uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-      packet-encoding: xudp
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      flow: xtls-rprx-vision
+      packet-encoding: none
       tls: true
       reality-opts:
-        public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-        short-id: ""
-      client-fingerprint: safari
-      servername: stream.study.golangwikito.cfd
-      network: xhttp
-      xhttp-opts:
-        path: /
-        mode: packet-up
-      name: "ClashSubURL|俄罗斯_St.Petersburg_01"
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      client-fingerprint: random
+      servername: cloudflare.com
+      name: "ClashSubURL|德国_黑森州_15"
     - type: vmess
-      server: 64.204.147.69
+      server: 151.244.213.33
       port: 11371
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
       alterId: 0
@@ -369,7 +382,39 @@ proxies:
       udp: true
       tls: true
       servername: xmfhlpy.com
-      name: "ClashSubURL|德国_黑森州_10"
+      name: "ClashSubURL|巴西_圣保罗州_05"
+    - type: vless
+      server: 151.244.213.34
+      port: 52014
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      flow: xtls-rprx-vision
+      tls: true
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      client-fingerprint: random
+      servername: cloudflare.com
+      name: "ClashSubURL|巴西_圣保罗州_06"
+    - type: hysteria
+      server: 204.202.24.20
+      port: 35678
+      protocol: udp
+      up: 100 Mbps
+      down: 100 Mbps
+      auth-str: dongtaiwang.com
+      sni: www.bing.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_11"
+    - type: ss
+      server: 151.244.213.54
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      udp: true
+      name: "ClashSubURL|巴西_圣保罗州_07"
     - type: vmess
       server: 151.242.20.26
       port: 1270
@@ -381,3 +426,187 @@ proxies:
       servername: xmfhlpy.com
       skip-cert-verify: true
       name: "ClashSubURL|墨西哥_墨西哥城市_01"
+    - type: hysteria
+      server: 204.202.24.22
+      port: 35678
+      protocol: udp
+      up: 20 Mbps
+      down: 20 Mbps
+      auth-str: dongtaiwang.com
+      sni: www.bing.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_12"
+    - type: hysteria
+      server: 204.202.24.21
+      port: 35678
+      protocol: udp
+      up: 20 Mbps
+      down: 20 Mbps
+      auth-str: dongtaiwang.com
+      sni: www.bing.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_14"
+    - type: ss
+      server: 151.244.213.36
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      udp: true
+      name: "ClashSubURL|巴西_圣保罗州_08"
+    - type: ss
+      server: 151.244.213.27
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      udp: true
+      name: "ClashSubURL|巴西_圣保罗州_09"
+    - type: vless
+      server: 164.138.2.35
+      port: 8443
+      udp: true
+      uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
+      flow: xtls-rprx-vision
+      tls: true
+      reality-opts:
+        public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+        short-id: 6ba85179e30d4fc2
+      client-fingerprint: chrome
+      servername: apple.com
+      name: "ClashSubURL|芬兰_新地区_01"
+    - type: hysteria
+      server: 38.174.184.194
+      port: 20022
+      protocol: udp
+      up: 20 Mbps
+      down: 20 Mbps
+      auth-str: dongtaiwang.com
+      sni: bing.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_15"
+    - type: vmess
+      server: 151.244.213.26
+      port: 1270
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: xmfhlpy.com
+      name: "ClashSubURL|巴西_圣保罗州_10"
+    - type: vmess
+      server: 151.244.213.60
+      port: 11371
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: xmfhlpy.com
+      name: "ClashSubURL|巴西_圣保罗州_11"
+    - type: vless
+      server: 13.141.36.33
+      port: 443
+      udp: true
+      uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+      packet-encoding: xudp
+      tls: true
+      reality-opts:
+        public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+        short-id: f72d4a2c7cbbacb1
+      client-fingerprint: chrome
+      servername: 80cb66x.nl13.h1clayd.click
+      network: xhttp
+      xhttp-opts:
+        path: /d610f026b146
+        host: 80cb66x.nl13.h1clayd.click
+        mode: auto
+      name: "ClashSubURL|荷兰_林堡省_01"
+    - type: ss
+      server: 151.244.213.9
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      udp: true
+      name: "ClashSubURL|巴西_圣保罗州_13"
+    - type: ss
+      server: 185.184.128.1
+      port: 22
+      cipher: chacha20-ietf-poly1305
+      password: YxcLKKJQXxQYojaF
+      udp: true
+      name: "ClashSubURL|俄罗斯_Moscow_01"
+    - type: hysteria
+      server: 137.175.82.41
+      port: 20022
+      protocol: udp
+      up: 11 Mbps
+      down: 55 Mbps
+      auth-str: dongtaiwang.com
+      sni: bing.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_16"
+    - type: hysteria
+      server: 38.6.222.131
+      port: 11008
+      protocol: udp
+      up: 11 Mbps
+      down: 55 Mbps
+      auth-str: dongtaiwang.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_18"
+    - type: vless
+      server: 38.180.90.30
+      port: 443
+      udp: true
+      uuid: d2f54800-2f9d-47e8-b358-823db05b6fb4
+      flow: xtls-rprx-vision
+      tls: true
+      reality-opts:
+        public-key: 8Z0uSEL6CB7SD8HA6wcWo5g5aFugYwaeO2E8uDA4mGU
+        short-id: 1f0edd3675488f96
+      client-fingerprint: chrome
+      servername: www.ubuntu.com
+      name: "ClashSubURL|美国_得克萨斯州_01"
+    - type: hysteria
+      server: 195.154.44.227
+      port: 55668
+      protocol: udp
+      up: 20 Mbps
+      down: 20 Mbps
+      auth-str: github.com/Alvin9999-newpac/fanqiang
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|法国_法兰西岛_01"
+    - type: vmess
+      server: 151.244.213.51
+      port: 11371
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: xmfhlpy.com
+      client-fingerprint: chrome
+      name: "ClashSubURL|巴西_圣保罗州_14"
+    - type: hysteria
+      server: 137.175.82.43
+      port: 20022
+      protocol: udp
+      up: 20 Mbps
+      down: 20 Mbps
+      auth-str: dongtaiwang.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_19"

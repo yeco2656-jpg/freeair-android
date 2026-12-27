@@ -5,197 +5,197 @@ proxies:
   - {"name":"4n0nymou3|🇸🇬 #2","type":"ss","server":"lists.damnsanket.link","port":48048,"cipher":"chacha20-ietf-poly1305","password":"wtrTx2LG4p1e237J4TyDWm8ubRE7j6mxPjjtr4CvMNqG23kMfzoiNSdgqfaTTkDe95whzu2wR11egEjwWn5Qg3AAYMrKTCsj","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇦🇱","type":"ss","server":"130.49.189.158","port":43558,"cipher":"chacha20-ietf-poly1305","password":"yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇸🇪","type":"ss","server":"46.246.98.155","port":44013,"cipher":"chacha20-ietf-poly1305","password":"C18xZzLLidINcA02DYVMgH","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #2","type":"ss","server":"67.220.73.247","port":443,"cipher":"chacha20-ietf-poly1305","password":"DGjtV63aPW3E","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇺🇦","type":"ss","server":"194.38.23.137","port":51348,"cipher":"chacha20-ietf-poly1305","password":"QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #3","type":"ss","server":"216.172.144.199","port":40643,"cipher":"chacha20-ietf-poly1305","password":"Xd4G9xn7AgT88msCYC9MZfavMUqd3dWFNAvswi6KfaD9YcexptMbPn4cSECEMzDgvAMomAWJHyweqJer99ssMVYGH6TK8k4c","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #4","type":"ss","server":"198.98.53.130","port":443,"cipher":"chacha20-ietf-poly1305","password":"eDfN7SODQceIOmIAbtJJtK","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #5","type":"ss","server":"news.bushyjenz.cyou","port":42878,"cipher":"chacha20-ietf-poly1305","password":"ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇳🇱","type":"ss","server":"82.38.31.212","port":8080,"cipher":"chacha20-ietf-poly1305","password":"k1dBOmOB4oqi7Ump37a1bQ","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇳🇱 #2","type":"ss","server":"82.38.31.215","port":8080,"cipher":"chacha20-ietf-poly1305","password":"k1dBOmOB4oqi7Ump37a1bQ","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇳🇱 #3","type":"ss","server":"82.38.31.217","port":8080,"cipher":"chacha20-ietf-poly1305","password":"k1dBOmOB4oqi7Ump37a1bQ","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #2","type":"ss","server":"216.172.144.199","port":40643,"cipher":"chacha20-ietf-poly1305","password":"Xd4G9xn7AgT88msCYC9MZfavMUqd3dWFNAvswi6KfaD9YcexptMbPn4cSECEMzDgvAMomAWJHyweqJer99ssMVYGH6TK8k4c","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #3","type":"ss","server":"198.98.53.130","port":443,"cipher":"chacha20-ietf-poly1305","password":"eDfN7SODQceIOmIAbtJJtK","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #4","type":"ss","server":"news.bushyjenz.cyou","port":42878,"cipher":"chacha20-ietf-poly1305","password":"ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇨🇭","type":"ss","server":"208.69.78.133","port":443,"cipher":"chacha20-ietf-poly1305","password":"ncIkubmoDGslAA","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇳🇱 #4","type":"ss","server":"193.29.139.235","port":443,"cipher":"chacha20-ietf-poly1305","password":"oZIoA69Q8yhcQV8ka3Pa3A","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇳🇱 #5","type":"ss","server":"82.38.31.162","port":443,"cipher":"chacha20-ietf-poly1305","password":"oZIoA69Q8yhcQV8ka3Pa3A","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇳🇱 #6","type":"ss","server":"82.38.31.35","port":8080,"cipher":"chacha20-ietf-poly1305","password":"oZIoA69Q8yhcQV8ka3Pa3A","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇳🇱","type":"ss","server":"193.29.139.235","port":443,"cipher":"chacha20-ietf-poly1305","password":"oZIoA69Q8yhcQV8ka3Pa3A","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇳🇱 #2","type":"ss","server":"82.38.31.162","port":443,"cipher":"chacha20-ietf-poly1305","password":"oZIoA69Q8yhcQV8ka3Pa3A","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇳🇱 #3","type":"ss","server":"82.38.31.35","port":8080,"cipher":"chacha20-ietf-poly1305","password":"oZIoA69Q8yhcQV8ka3Pa3A","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇯🇵","type":"ss","server":"jp.sth-outline.giize.com","port":1081,"cipher":"chacha20-ietf-poly1305","password":"rTAXUE1Txj2TDUAV6OCwWw","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇫🇷","type":"ss","server":"54.36.209.221","port":22,"cipher":"chacha20-ietf-poly1305","password":"rvwD6ST56X0IqCVxinkkz7","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇬🇧","type":"ss","server":"141.98.101.182","port":443,"cipher":"aes-128-gcm","password":"shadowsocks","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #6","type":"ss","server":"173.244.56.6","port":443,"cipher":"aes-128-gcm","password":"shadowsocks","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #5","type":"ss","server":"173.244.56.6","port":443,"cipher":"aes-128-gcm","password":"shadowsocks","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇯🇵 #2","type":"ss","server":"47.74.27.11","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇯🇵 #3","type":"ss","server":"8.209.197.190","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇯🇵 #4","type":"ss","server":"8.209.198.176","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇯🇵 #5","type":"ss","server":"8.209.236.2","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇯🇵 #6","type":"ss","server":"8.209.249.205","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇯🇵 #7","type":"ss","server":"8.211.128.146","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇯🇵 #8","type":"ss","server":"8.211.174.191","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇯🇵 #9","type":"ss","server":"8.216.14.94","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇯🇵 #10","type":"ss","server":"8.216.15.55","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇯🇵 #11","type":"ss","server":"8.216.16.98","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇯🇵 #12","type":"ss","server":"8.216.17.189","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇯🇵 #13","type":"ss","server":"8.216.17.52","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇯🇵 #14","type":"ss","server":"8.216.5.230","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇯🇵 #15","type":"ss","server":"8.216.7.48","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇯🇵 #16","type":"ss","server":"8.216.8.185","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇯🇵 #17","type":"ss","server":"8.216.9.154","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇯🇵 #18","type":"ss","server":"8.216.9.15","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇯🇵 #19","type":"ss","server":"8.216.9.190","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇯🇵 #20","type":"ss","server":"8.216.9.41","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇯🇵 #3","type":"ss","server":"47.74.9.21","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇯🇵 #4","type":"ss","server":"8.209.197.190","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇯🇵 #5","type":"ss","server":"8.209.198.176","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇯🇵 #6","type":"ss","server":"8.209.221.183","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇯🇵 #7","type":"ss","server":"8.209.222.150","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇯🇵 #8","type":"ss","server":"8.209.249.205","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇯🇵 #9","type":"ss","server":"8.211.128.146","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇯🇵 #10","type":"ss","server":"8.211.154.126","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇯🇵 #11","type":"ss","server":"8.216.15.30","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇯🇵 #12","type":"ss","server":"8.216.15.55","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇯🇵 #13","type":"ss","server":"8.216.17.86","port":6666,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇯🇵 #14","type":"ss","server":"8.216.5.89","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇯🇵 #15","type":"ss","server":"8.216.9.151","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇯🇵 #16","type":"ss","server":"8.216.9.190","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇯🇵 #17","type":"ss","server":"8.216.9.217","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇧🇷","type":"ss","server":"103.14.27.239","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #7","type":"ss","server":"142.202.49.109","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #8","type":"ss","server":"216.106.178.242","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #6","type":"ss","server":"142.202.49.109","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #7","type":"ss","server":"216.106.178.242","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇧🇷 #2","type":"ss","server":"103.14.27.77","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #9","type":"ss","server":"109.104.152.52","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #10","type":"ss","server":"109.104.152.74","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #11","type":"ss","server":"109.104.152.96","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #12","type":"ss","server":"109.104.152.98","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #13","type":"ss","server":"136.176.200.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #14","type":"ss","server":"139.64.164.118","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #15","type":"ss","server":"139.64.165.116","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #16","type":"ss","server":"139.64.165.174","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #17","type":"ss","server":"140.150.199.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #18","type":"ss","server":"140.150.199.34","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #19","type":"ss","server":"140.150.199.50","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #20","type":"ss","server":"142.202.48.122","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #21","type":"ss","server":"142.214.215.218","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #8","type":"ss","server":"109.104.152.52","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #9","type":"ss","server":"109.104.152.74","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #10","type":"ss","server":"109.104.152.96","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #11","type":"ss","server":"109.104.152.98","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #12","type":"ss","server":"136.176.200.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #13","type":"ss","server":"139.64.164.118","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #14","type":"ss","server":"139.64.165.116","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #15","type":"ss","server":"140.150.199.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #16","type":"ss","server":"140.150.199.34","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #17","type":"ss","server":"140.150.199.50","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #18","type":"ss","server":"142.214.215.218","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇮🇳","type":"ss","server":"147.136.86.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #22","type":"ss","server":"148.72.132.151","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #23","type":"ss","server":"148.72.132.152","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #24","type":"ss","server":"148.72.132.153","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #25","type":"ss","server":"148.72.132.155","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #26","type":"ss","server":"149.102.225.244","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #19","type":"ss","server":"148.72.132.151","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #20","type":"ss","server":"148.72.132.152","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #21","type":"ss","server":"148.72.132.153","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #22","type":"ss","server":"148.72.132.155","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #23","type":"ss","server":"149.102.225.244","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇨🇭 #2","type":"ss","server":"149.50.214.2","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇨🇭 #3","type":"ss","server":"149.50.214.4","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇨🇭 #4","type":"ss","server":"149.50.214.5","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #27","type":"ss","server":"149.88.105.194","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇳🇿","type":"ss","server":"151.241.36.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇲🇾","type":"ss","server":"151.244.14.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #28","type":"ss","server":"151.245.149.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇦🇹","type":"ss","server":"154.47.19.33","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #29","type":"ss","server":"157.254.251.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #24","type":"ss","server":"151.245.149.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇦🇹","type":"ss","server":"154.47.19.43","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #25","type":"ss","server":"157.254.251.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇩🇪 #2","type":"ss","server":"158.173.140.209","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇸🇬 #3","type":"ss","server":"158.173.142.209","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇦🇺","type":"ss","server":"158.173.18.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #30","type":"ss","server":"158.173.4.209","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #31","type":"ss","server":"158.173.6.209","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #32","type":"ss","server":"158.173.6.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇫🇷 #2","type":"ss","server":"162.19.82.57","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #33","type":"ss","server":"162.211.120.107","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #34","type":"ss","server":"162.211.121.68","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #35","type":"ss","server":"162.211.121.69","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #36","type":"ss","server":"162.251.61.151","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #37","type":"ss","server":"162.251.61.152","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #38","type":"ss","server":"162.251.61.184","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #39","type":"ss","server":"162.251.61.222","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #40","type":"ss","server":"162.251.62.119","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇯🇵 #21","type":"ss","server":"163.8.44.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #26","type":"ss","server":"158.173.4.209","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #27","type":"ss","server":"158.173.6.209","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #28","type":"ss","server":"158.173.6.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇫🇷","type":"ss","server":"162.19.82.57","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #29","type":"ss","server":"162.211.120.107","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #30","type":"ss","server":"162.211.121.68","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #31","type":"ss","server":"162.211.121.69","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #32","type":"ss","server":"162.251.61.151","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #33","type":"ss","server":"162.251.62.119","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇯🇵 #18","type":"ss","server":"163.8.44.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #34","type":"ss","server":"167.88.63.15","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇹🇷","type":"ss","server":"168.222.66.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #41","type":"ss","server":"169.150.221.193","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #42","type":"ss","server":"169.197.141.53","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #43","type":"ss","server":"169.197.141.74","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #44","type":"ss","server":"169.197.141.85","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #45","type":"ss","server":"169.197.141.96","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #46","type":"ss","server":"172.111.36.105","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #47","type":"ss","server":"172.111.36.149","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #48","type":"ss","server":"172.111.36.151","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #49","type":"ss","server":"172.111.36.156","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #50","type":"ss","server":"172.111.36.159","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #51","type":"ss","server":"172.111.36.162","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #52","type":"ss","server":"172.111.36.163","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #53","type":"ss","server":"172.111.36.189","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #54","type":"ss","server":"172.111.36.217","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #55","type":"ss","server":"172.111.36.222","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #56","type":"ss","server":"172.111.36.238","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #57","type":"ss","server":"172.111.38.130","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #58","type":"ss","server":"172.111.38.133","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #59","type":"ss","server":"172.111.38.151","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #60","type":"ss","server":"173.208.209.34","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #61","type":"ss","server":"173.232.182.126","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #62","type":"ss","server":"173.232.182.144","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #63","type":"ss","server":"173.232.182.153","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #64","type":"ss","server":"173.232.182.162","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #65","type":"ss","server":"173.232.182.180","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #66","type":"ss","server":"173.232.182.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #67","type":"ss","server":"173.232.182.45","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #68","type":"ss","server":"173.232.182.54","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #69","type":"ss","server":"173.232.182.81","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #70","type":"ss","server":"173.232.182.90","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #71","type":"ss","server":"173.232.182.99","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #72","type":"ss","server":"173.232.186.36","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #73","type":"ss","server":"173.249.164.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #74","type":"ss","server":"173.249.164.27","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #75","type":"ss","server":"173.249.164.36","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #76","type":"ss","server":"173.249.164.45","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #77","type":"ss","server":"173.249.164.54","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #78","type":"ss","server":"176.116.32.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #79","type":"ss","server":"176.116.34.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇫🇷 #3","type":"ss","server":"178.92.58.27","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇫🇷 #4","type":"ss","server":"178.92.58.36","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #35","type":"ss","server":"169.150.221.193","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #36","type":"ss","server":"169.197.141.91","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #37","type":"ss","server":"172.111.36.105","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #38","type":"ss","server":"172.111.36.149","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #39","type":"ss","server":"172.111.36.151","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #40","type":"ss","server":"172.111.36.156","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #41","type":"ss","server":"172.111.36.159","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #42","type":"ss","server":"172.111.36.162","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #43","type":"ss","server":"172.111.36.163","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #44","type":"ss","server":"172.111.36.217","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #45","type":"ss","server":"172.111.36.222","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #46","type":"ss","server":"172.111.36.238","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #47","type":"ss","server":"172.111.38.130","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #48","type":"ss","server":"173.208.209.34","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #49","type":"ss","server":"173.232.182.126","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #50","type":"ss","server":"173.232.182.144","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #51","type":"ss","server":"173.232.182.153","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #52","type":"ss","server":"173.232.182.162","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #53","type":"ss","server":"173.232.182.180","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #54","type":"ss","server":"173.232.182.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #55","type":"ss","server":"173.232.182.45","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #56","type":"ss","server":"173.232.182.54","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #57","type":"ss","server":"173.232.182.81","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #58","type":"ss","server":"173.232.182.90","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #59","type":"ss","server":"173.232.182.99","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #60","type":"ss","server":"173.232.186.36","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #61","type":"ss","server":"173.249.164.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #62","type":"ss","server":"173.249.164.27","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #63","type":"ss","server":"173.249.164.36","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #64","type":"ss","server":"173.249.164.45","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #65","type":"ss","server":"173.249.164.54","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #66","type":"ss","server":"176.116.34.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇫🇷 #2","type":"ss","server":"178.92.58.27","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇫🇷 #3","type":"ss","server":"178.92.58.36","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇨🇦","type":"ss","server":"178.93.212.45","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇨🇦 #2","type":"ss","server":"178.93.212.63","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇨🇦 #3","type":"ss","server":"178.93.212.72","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇨🇦 #4","type":"ss","server":"178.93.212.81","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇨🇦 #3","type":"ss","server":"178.93.212.81","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇨🇦 #4","type":"ss","server":"178.93.212.90","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇨🇦 #5","type":"ss","server":"178.93.212.99","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇲🇽","type":"ss","server":"178.93.231.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇫🇷 #5","type":"ss","server":"178.93.91.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇨🇭 #5","type":"ss","server":"178.94.213.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇫🇷 #4","type":"ss","server":"178.93.91.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇨🇭 #3","type":"ss","server":"178.94.213.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇵🇱","type":"ss","server":"178.95.224.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇬🇧 #2","type":"ss","server":"185.122.130.27","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇵🇹","type":"ss","server":"185.231.233.146","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇨🇭 #6","type":"ss","server":"186.190.215.207","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇨🇭 #7","type":"ss","server":"186.190.215.240","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #80","type":"ss","server":"188.208.48.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #81","type":"ss","server":"188.208.49.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #82","type":"ss","server":"192.154.254.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #67","type":"ss","server":"188.208.48.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #68","type":"ss","server":"188.208.49.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #69","type":"ss","server":"192.154.254.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇨🇿","type":"ss","server":"193.151.160.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇬🇧 #3","type":"ss","server":"198.244.178.215","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇬🇧 #4","type":"ss","server":"198.244.202.140","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇬🇧 #5","type":"ss","server":"198.244.202.215","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #83","type":"ss","server":"202.50.253.128","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #84","type":"ss","server":"202.50.253.137","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #85","type":"ss","server":"202.50.253.27","port":2999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #86","type":"ss","server":"202.50.253.54","port":2999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #87","type":"ss","server":"202.50.253.9","port":2999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #88","type":"ss","server":"207.210.125.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #89","type":"ss","server":"207.210.125.36","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #90","type":"ss","server":"207.210.125.45","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #91","type":"ss","server":"216.106.182.141","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #92","type":"ss","server":"216.106.182.85","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #93","type":"ss","server":"216.122.186.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #94","type":"ss","server":"216.122.186.27","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #95","type":"ss","server":"216.122.186.36","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #96","type":"ss","server":"216.122.186.45","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #97","type":"ss","server":"216.122.186.63","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #98","type":"ss","server":"23.108.41.71","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #99","type":"ss","server":"23.154.136.113","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #100","type":"ss","server":"23.175.145.150","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #101","type":"ss","server":"23.175.145.172","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇰🇷","type":"ss","server":"31.56.102.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇰🇷 #2","type":"ss","server":"31.56.102.27","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇰🇷 #3","type":"ss","server":"31.56.102.36","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #70","type":"ss","server":"202.50.253.128","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #71","type":"ss","server":"202.50.253.137","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #72","type":"ss","server":"202.50.253.27","port":2999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #73","type":"ss","server":"202.50.253.54","port":2999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #74","type":"ss","server":"202.50.253.9","port":2999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #75","type":"ss","server":"207.210.125.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #76","type":"ss","server":"207.210.125.36","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #77","type":"ss","server":"207.210.125.45","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #78","type":"ss","server":"216.106.182.141","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #79","type":"ss","server":"216.106.182.85","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #80","type":"ss","server":"216.106.183.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #81","type":"ss","server":"216.122.186.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #82","type":"ss","server":"216.122.186.27","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #83","type":"ss","server":"216.122.186.36","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #84","type":"ss","server":"216.122.186.45","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #85","type":"ss","server":"216.122.186.54","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #86","type":"ss","server":"216.122.186.63","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #87","type":"ss","server":"23.108.41.71","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #88","type":"ss","server":"23.175.145.150","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #89","type":"ss","server":"23.175.145.172","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇰🇷","type":"ss","server":"31.56.102.27","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇧🇪","type":"ss","server":"31.57.98.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #102","type":"ss","server":"31.59.70.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #90","type":"ss","server":"31.59.70.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇧🇪 #2","type":"ss","server":"31.77.117.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #103","type":"ss","server":"38.107.226.124","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #104","type":"ss","server":"38.114.121.145","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #105","type":"ss","server":"38.114.121.171","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #106","type":"ss","server":"38.68.134.29","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #107","type":"ss","server":"38.91.101.183","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #108","type":"ss","server":"45.129.133.209","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #91","type":"ss","server":"38.114.121.145","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #92","type":"ss","server":"38.121.43.231","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #93","type":"ss","server":"38.68.134.29","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #94","type":"ss","server":"45.129.133.209","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
   - {"name":"4n0nymou3|🇧🇪 #3","type":"ss","server":"45.159.13.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #109","type":"ss","server":"45.43.206.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #110","type":"ss","server":"62.169.132.209","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #111","type":"ss","server":"67.220.71.124","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #112","type":"ss","server":"67.220.71.53","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #113","type":"ss","server":"67.220.73.229","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #114","type":"ss","server":"68.233.42.146","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #115","type":"ss","server":"68.67.199.108","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #116","type":"ss","server":"68.67.199.171","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #117","type":"ss","server":"68.67.199.225","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #118","type":"ss","server":"76.9.109.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇨🇭 #8","type":"ss","server":"79.127.184.83","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #119","type":"ss","server":"82.153.233.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #120","type":"ss","server":"82.153.62.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #121","type":"ss","server":"82.153.62.27","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #122","type":"ss","server":"82.153.62.63","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #123","type":"ss","server":"82.153.62.81","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"4n0nymou3|🇺🇸 #124","type":"ss","server":"107.158.254.10","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #95","type":"ss","server":"45.43.206.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #96","type":"ss","server":"62.169.132.209","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #97","type":"ss","server":"67.220.71.124","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #98","type":"ss","server":"67.220.71.53","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #99","type":"ss","server":"68.233.42.146","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #100","type":"ss","server":"68.67.199.108","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #101","type":"ss","server":"68.67.199.171","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #102","type":"ss","server":"68.67.199.225","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #103","type":"ss","server":"76.9.109.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇨🇭 #4","type":"ss","server":"79.127.184.83","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #104","type":"ss","server":"82.153.62.63","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #105","type":"ss","server":"82.153.62.72","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #106","type":"ss","server":"82.153.62.81","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇧🇷 #3","type":"ss","server":"103.88.233.156","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #107","type":"ss","server":"107.158.254.10","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #108","type":"ss","server":"109.104.152.86","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #109","type":"ss","server":"109.104.152.88","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #110","type":"ss","server":"136.176.124.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇸🇪 #2","type":"ss","server":"138.199.55.226","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #111","type":"ss","server":"139.64.164.103","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #112","type":"ss","server":"139.64.164.123","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #113","type":"ss","server":"139.64.165.217","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #114","type":"ss","server":"140.150.199.26","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #115","type":"ss","server":"142.202.48.118","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #116","type":"ss","server":"142.202.48.120","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #117","type":"ss","server":"142.202.48.23","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #118","type":"ss","server":"142.202.48.28","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #119","type":"ss","server":"142.202.48.81","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #120","type":"ss","server":"142.202.49.104","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #121","type":"ss","server":"142.202.49.80","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #122","type":"ss","server":"148.72.132.154","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇷🇴","type":"ss","server":"149.102.239.195","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #123","type":"ss","server":"149.22.94.213","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇬🇧 #5","type":"ss","server":"149.7.16.64","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇸🇬 #4","type":"ss","server":"149.88.107.37","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇸🇬 #5","type":"ss","server":"149.88.107.39","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #124","type":"ss","server":"15.204.106.165","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇦🇪","type":"ss","server":"151.244.213.54","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇦🇪 #2","type":"ss","server":"151.244.213.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇦🇹 #2","type":"ss","server":"154.47.19.45","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇧🇪 #4","type":"ss","server":"158.173.198.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #125","type":"ss","server":"162.251.60.125","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #126","type":"ss","server":"162.251.60.93","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #127","type":"ss","server":"167.88.61.232","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"4n0nymou3|🇺🇸 #128","type":"ss","server":"167.88.62.120","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}

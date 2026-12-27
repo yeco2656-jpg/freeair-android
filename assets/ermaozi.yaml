@@ -3,7 +3,7 @@ proxies:
     - h3
     auth-str: dongtaiwang.com
     down: 55 Mbps
-    name: "Ermaozi|🇫🇷FR_2|1.1MB/s"
+    name: "Ermaozi|https://a*******9.com #2"
     port: 33221
     protocol: udp
     server: 62.210.70.191
@@ -17,165 +17,6 @@ proxies:
     server: 54.213.89.22
     skip-cert-verify: true
     sni: vk.com
-    tls: false
-    type: hysteria2
-  - name: "Ermaozi|@OutlineReleasedKey"
-    password: 04920673-035c-410d-94e4-5b1469d3fb6f
-    port: 42848
-    server: 91.211.27.231
-    tls: false
-    type: hysteria2
-  - name: "Ermaozi|@VPsave"
-    password: 21a94b87-449a-4542-8537-af5f97599d5b
-    port: 33000
-    server: 134.65.224.86
-    sni: hy1.kipfel.dev
-    tls: false
-    type: hysteria2
-  - name: "Ermaozi|🚹97@v2ray_configs_pools"
-    password: 2c366360-0333-4738-9423-6d5b378e3594
-    port: 443
-    server: 108.181.9.242
-    skip-cert-verify: true
-    sni: iosapps.itunes.apple.com
-    tls: false
-    type: hysteria2
-  - name: "Ermaozi|@OutlineReleasedKey #3"
-    password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
-    port: 37447
-    server: 31.56.184.37
-    sni: sin.wolfrzb.com
-    tls: false
-    type: hysteria2
-  - alpn:
-    - h3
-    name: "Ermaozi|⚜️Join ->[Telegram:tik7net_vp..."
-    obfs: salamander
-    obfs-password: eqzkfwjlso4xl4dn
-    password: 55sr4jfcmwvaddh4
-    port: 27822
-    server: dl.shayanshopsoftnew.ir
-    skip-cert-verify: false
-    sni: dl.shayanshopsoftnew.ir
-    tls: false
-    type: hysteria2
-  - name: "Ermaozi|Telegram:@v2rayng3"
-    obfs: salamander
-    obfs-password: uw9b2qq5rx
-    password: 6aab8efdf13945829ae3699c342be406
-    port: 443
-    server: 31.76.80.69
-    skip-cert-verify: false
-    sni: fiproxy1.lockdwn.com
-    tls: false
-    type: hysteria2
-  - name: "Ermaozi|@EXPRESSVPN_420"
-    obfs: salamander
-    obfs-password: ovhugc2itg9w5jyx
-    password: 71rv8razg7dylovi
-    port: 30000
-    server: 128.140.7.223
-    skip-cert-verify: false
-    sni: dash.mahdighofran.xyz
-    tls: false
-    type: hysteria2
-  - name: "Ermaozi|🚹100@v2ray_configs_pools"
-    password: AJ02ZEa6nTedX4HpVsdk
-    port: 8444
-    server: 176.122.142.220
-    skip-cert-verify: true
-    sni: www.lovelive-anime.jp
-    tls: false
-    type: hysteria2
-  - name: "Ermaozi|🩵+@Azarakhsh_Proxy+🩷"
-    obfs: salamander
-    obfs-password: KevinZakarian
-    password: KevinZakarian
-    port: 8443
-    server: 179.61.132.96
-    skip-cert-verify: true
-    sni: 179.61.132.96
-    tls: false
-    type: hysteria2
-  - name: "Ermaozi|@prrofile_purple | ViP ⚡"
-    obfs: salamander
-    obfs-password: Telegram@vpnjey
-    password: Telegram
-    port: 443
-    server: 179.61.138.145
-    skip-cert-verify: false
-    sni: de2.jey.cc.cd
-    tls: false
-    type: hysteria2
-  - name: "Ermaozi|Telegram@vpnjey"
-    obfs: salamander
-    obfs-password: Telegram@vpnjey
-    password: VpNJEy
-    port: 36264
-    server: 179.61.138.145
-    skip-cert-verify: true
-    sni: de2.jey.cc.cd
-    tls: false
-    type: hysteria2
-  - name: "Ermaozi|Telegram@vpnjey #1"
-    obfs: salamander
-    obfs-password: Telegram@vpnjey
-    password: VpNJEy
-    port: 5707
-    server: 2a0f:5707:aaf1:11a6::1
-    skip-cert-verify: true
-    sni: de2.jey.cc.cd
-    tls: false
-    type: hysteria2
-  - name: "Ermaozi|@KAFING_2"
-    obfs: salamander
-    obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
-    password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
-    port: 35000
-    server: 181.214.99.162
-    skip-cert-verify: true
-    sni: api.kermanshahi.org
-    tls: false
-    type: hysteria2
-  - name: "Ermaozi|@KAFING_2 #2"
-    obfs: salamander
-    obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
-    password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
-    port: 35000
-    server: 5.175.249.174
-    skip-cert-verify: true
-    sni: api.kermanshahi.org
-    tls: false
-    type: hysteria2
-  - name: "Ermaozi|@OutlineReleasedKey #4"
-    password: b652305a-0c63-4527-8cb3-0ea582076124
-    port: 2443
-    server: 51.81.87.73
-    sni: rs6.freeguard.org
-    tls: false
-    type: hysteria2
-  - name: "Ermaozi|@OutlineReleasedKey #5"
-    password: d4ca9415f0eac7897472e1e5b86d2e96
-    port: 443
-    server: 50.7.38.243
-    sni: promo.betust.net
-    tls: false
-    type: hysteria2
-  - name: "Ermaozi|@OutlineReleasedKey #6"
-    password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-    port: 443
-    server: 66.90.116.144
-    sni: app.streamru30.net
-    tls: false
-    type: hysteria2
-  - name: "Ermaozi|@confiig_hub #1"
-    obfs: salamander
-    obfs-password: rG07s3COMIEvdnQipRyWzx_H_2xygNC3
-    password: p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR
-    port: 443
-    server: 130.49.161.70
-    skip-cert-verify: false
-    sni: hy2.aspidnet.xyz
     tls: false
     type: hysteria2
   - name: "Ermaozi|🇦🇪[www.v2nodes.com] vless-AE-1..."
@@ -202,37 +43,18 @@ proxies:
       headers:
         Host: uae.unixzone.us
       path: /
-  - name: "Ermaozi|🇦🇷[www.v2nodes.com] vless-AR-1..."
-    port: 52014
-    server: 89.40.166.7
-    tls: false
-    type: vless
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  - name: "Ermaozi|🇦🇺 澳大利亚 | AUS #1"
+  - name: "Ermaozi|🇦🇺[www.v2nodes.com] vless-AU-1..."
     network: ws
     port: 8443
     server: 203.57.51.177
     tls: false
     type: vless
-    udp: true
     uuid: cc6d1712-d08a-4462-b468-772f3aa772d9
     ws-opts:
       headers:
         Host: 203.57.51.177
       path: /
-  - name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-3..."
-    network: ws
-    port: 443
-    server: www.getlucky.com
-    servername: vp60.cc.cd
-    tls: true
-    type: vless
-    uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-    ws-opts:
-      headers:
-        Host: vp60.cc.cd
-      path: /Telegram🇨🇳+@WangCai2fp=chrome
-  - name: "Ermaozi|🏳[www.v2nodes.com] vless-"
+  - name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-2... #1"
     network: ws
     port: 2052
     server: 104.18.109.147
@@ -325,35 +147,16 @@ proxies:
     uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
     ws-opts:
       path: /
-  - name: "Ermaozi|🇰🇿[www.v2nodes.com] vless-KZ-1..."
-    port: 443
-    server: 2.27.130.64
-    tls: false
-    type: vless
-    uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
   - name: "Ermaozi|🇳🇱[www.v2nodes.com] vless-NL-1..."
     port: 443
     server: 66.248.205.34
     tls: false
     type: vless
     uuid: 97e864de-1ea1-4b12-8196-f9c98c56d2b2
-  - alpn:
-    - h2
-    client-fingerprint: chrome
-    grpc-opts:
-      grpc-service-name: grpc
-    name: "Ermaozi|🇵🇱[www.v2nodes.com] vless-PL-1..."
-    network: grpc
-    port: 25012
-    server: daa92e0e9a3f276b529e6a07.excloud.fun
-    servername: daa92e0e9a3f276b529e6a07.excloud.fun
-    tls: true
-    type: vless
-    uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
   - client-fingerprint: firefox
     grpc-opts:
       grpc-service-name: 138-124-86-230-sslip-io
-    name: "Ermaozi|🇸🇪[www.v2nodes.com] vless-SE-1..."
+    name: "Ermaozi|🇸🇪[www.v2nodes.com] vless-SE-1... #1"
     network: grpc
     port: 48115
     server: 138.124.86.230
@@ -364,7 +167,7 @@ proxies:
   - alpn:
     - h2
     client-fingerprint: chrome
-    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1..."
+    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1... #1"
     port: 443
     server: specialforces.asia
     servername: m.zoom.us
@@ -374,7 +177,7 @@ proxies:
   - alpn:
     - http/1.1
     client-fingerprint: chrome
-    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1... #1"
+    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1... #2"
     network: ws
     port: 443
     server: cu.877774.xyz
@@ -389,7 +192,7 @@ proxies:
   - alpn:
     - http/1.1
     client-fingerprint: chrome
-    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1... #2"
+    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1... #3"
     network: ws
     port: 443
     server: 172.64.150.17
@@ -404,7 +207,7 @@ proxies:
   - alpn:
     - http/1.1
     client-fingerprint: chrome
-    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1... #3"
+    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1... #4"
     network: ws
     port: 443
     server: 172.66.0.172
@@ -419,7 +222,7 @@ proxies:
   - alpn:
     - http/1.1
     client-fingerprint: chrome
-    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1... #4"
+    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1... #5"
     network: ws
     port: 443
     server: icook.hk
@@ -434,7 +237,7 @@ proxies:
   - alpn:
     - http/1.1
     client-fingerprint: chrome
-    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1... #5"
+    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1... #6"
     network: ws
     port: 443
     server: 104.18.37.154
@@ -447,7 +250,7 @@ proxies:
         Host: xx.jimobenpao.com
       path: /
   - client-fingerprint: chrome
-    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1... #6"
+    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1... #7"
     network: ws
     port: 443
     server: www.garmin.com
@@ -462,7 +265,7 @@ proxies:
   - alpn:
     - http/1.1
     client-fingerprint: chrome
-    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1... #7"
+    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1... #8"
     network: ws
     port: 443
     server: www.hltv.org
@@ -477,7 +280,7 @@ proxies:
   - alpn:
     - http/1.1
     client-fingerprint: chrome
-    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1... #8"
+    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1... #9"
     network: ws
     port: 443
     server: 162.159.153.209
@@ -502,6 +305,18 @@ proxies:
       headers:
         Host: xstack.mahanfixe.workers.dev
       path: /xiron
+  - name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-3..."
+    network: ws
+    port: 443
+    server: www.getlucky.com
+    servername: vp60.cc.cd
+    tls: true
+    type: vless
+    uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+    ws-opts:
+      headers:
+        Host: vp60.cc.cd
+      path: /Telegram🇨🇳+@WangCai2fp=chrome
   - name: "Ermaozi|🇹🇭[www.v2nodes.com] vless-TH-1..."
     network: ws
     port: 80
@@ -514,13 +329,12 @@ proxies:
       headers:
         Host: ds6fb3q8fg3nh.cloudfront.net
       path: /put
-  - name: "Ermaozi|🇺🇸 美国 | USA #3"
+  - name: "Ermaozi|🇺🇸[www.v2nodes.com] vless-US-1..."
     network: ws
     port: 443
     server: 152.67.255.223
     tls: false
     type: vless
-    udp: true
     uuid: 21c3e20d-f0e2-4d6c-b489-bc8801686fed
     ws-opts:
       headers:
@@ -571,33 +385,30 @@ proxies:
     server: 188.191.111.29
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇧🇷 巴西 | BRA #2"
+    name: "Ermaozi|🇧🇷[www.v2nodes.com] ss-BR-1627..."
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 151.244.213.45
     type: ss
-    udp: true
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇧🇷 巴西 | BRA #3"
+    name: "Ermaozi|🇧🇷 巴西 | BRA 4"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 151.244.213.54
     type: ss
     udp: true
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇧🇷 巴西 | BRA #4"
+    name: "Ermaozi|🏳[www.v2nodes.com] ss- #1"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 151.244.213.9
     type: ss
-    udp: true
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇧🇷 巴西 | BRA #1"
+    name: "Ermaozi|🇧🇷[www.v2nodes.com] ss-BR-1626..."
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 151.244.213.27
     type: ss
-    udp: true
   - cipher: aes-256-gcm
     name: "Ermaozi|🇨🇦[www.v2nodes.com] ss-CA-1626..."
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -767,26 +578,33 @@ proxies:
     server: 64.204.147.81
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🏳[www.v2nodes.com] ss- #3"
+    name: "Ermaozi|🇩🇪[www.v2nodes.com] ss-DE-1626... #5"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 82.153.62.99
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇩🇪[www.v2nodes.com] ss-DE-1626... #5"
+    name: "Ermaozi|🇩🇪[www.v2nodes.com] ss-DE-1626... #6"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 82.153.62.18
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇩🇪 德国 | DEU #1"
+    name: "Ermaozi|🇩🇪DE_3|2.6MB/s"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 64.204.147.90
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: "Ermaozi|🇩🇪DE_4|2.3MB/s"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 82.153.62.145
     type: ss
     udp: true
   - cipher: aes-256-gcm
-    name: "Ermaozi|🏳[www.v2nodes.com] ss- #4"
+    name: "Ermaozi|🇩🇪[www.v2nodes.com] ss-DE-1626... #9"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 151.242.31.117
@@ -804,13 +622,13 @@ proxies:
     server: 93.177.115.72
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇪🇸[www.v2nodes.com] ss-ES-1626... #1"
+    name: "Ermaozi|🏳[www.v2nodes.com] ss- #3"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 93.177.115.99
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇪🇸[www.v2nodes.com] ss-ES-1626... #2"
+    name: "Ermaozi|🇪🇸[www.v2nodes.com] ss-ES-1626... #1"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 93.177.115.63
@@ -888,31 +706,31 @@ proxies:
     server: 23.162.152.22
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🏳[www.v2nodes.com] ss- #5"
+    name: "Ermaozi|🇫🇷[www.v2nodes.com] ss-FR-1615..."
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 38.109.228.110
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇫🇷[www.v2nodes.com] ss-FR-1615..."
+    name: "Ermaozi|🇫🇷[www.v2nodes.com] ss-FR-1615... #1"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 167.17.64.27
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇫🇷[www.v2nodes.com] ss-FR-1615... #1"
+    name: "Ermaozi|🇫🇷[www.v2nodes.com] ss-FR-1615... #2"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 172.99.189.142
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇫🇷[www.v2nodes.com] ss-FR-1615... #2"
+    name: "Ermaozi|🇫🇷[www.v2nodes.com] ss-FR-1615... #3"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 167.17.64.175
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇫🇷[www.v2nodes.com] ss-FR-1615... #3"
+    name: "Ermaozi|🇫🇷[www.v2nodes.com] ss-FR-1615... #4"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 167.17.64.22
@@ -1002,7 +820,7 @@ proxies:
     server: 141.98.101.181
     type: ss
   - cipher: aes-128-gcm
-    name: "Ermaozi|🏳[www.v2nodes.com] ss- #6"
+    name: "Ermaozi|🇬🇧[www.v2nodes.com] ss-GB-8004..."
     password: shadowsocks
     port: 443
     server: 141.98.101.178
@@ -1116,61 +934,61 @@ proxies:
     server: 8.216.9.151
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #4"
+    name: "Ermaozi|🏳[www.v2nodes.com] ss- #4"
     password: '123456'
     port: 5555
     server: 8.216.18.167
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #5"
+    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #4"
     password: '123456'
     port: 5555
     server: 8.216.14.14
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #6"
+    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #5"
     password: '123456'
     port: 5555
     server: 8.216.17.52
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #7"
+    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #6"
     password: '123456'
     port: 5555
     server: 8.216.9.154
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #8"
+    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #7"
     password: '123456'
     port: 5555
     server: 8.216.18.189
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #9"
+    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #8"
     password: '123456'
     port: 5555
     server: 8.216.9.42
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #10"
+    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #9"
     password: '123456'
     port: 5555
     server: 8.216.15.30
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #11"
+    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #10"
     password: '123456'
     port: 5555
     server: 8.216.6.19
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #12"
+    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #11"
     password: '123456'
     port: 5555
     server: 8.216.18.170
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🏳[www.v2nodes.com] ss- #7"
+    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #12"
     password: '123456'
     port: 5555
     server: 8.211.130.59
@@ -1212,19 +1030,19 @@ proxies:
     server: 47.74.18.249
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🏳[www.v2nodes.com] ss- #8"
+    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #19"
     password: '123456'
     port: 5555
     server: 8.209.249.190
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #19"
+    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #20"
     password: '123456'
     port: 5555
     server: 8.209.221.90
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #20"
+    name: "Ermaozi|🇯🇵[www.v2nodes.com] ss-JP-1625... #21"
     password: '123456'
     port: 5555
     server: 8.216.17.189
@@ -1277,12 +1095,6 @@ proxies:
     port: 51628
     server: 156.67.120.205
     type: ss
-  - cipher: aes-256-gcm
-    name: "Ermaozi|🇳🇱[www.v2nodes.com] ss-NL-1565..."
-    password: iOaIXNsQXVIxwmkY
-    port: 8388
-    server: 140.82.56.38
-    type: ss
   - cipher: chacha20-ietf-poly1305
     name: "Ermaozi|🇳🇱[www.v2nodes.com] ss-NL-1564..."
     password: oZIoA69Q8yhcQV8ka3Pa3A
@@ -1302,25 +1114,25 @@ proxies:
     server: 82.38.31.181
     type: ss
   - cipher: chacha20-ietf-poly1305
-    name: "Ermaozi|🏳[www.v2nodes.com] ss- #9"
+    name: "Ermaozi|🇳🇱[www.v2nodes.com] ss-NL-1452... #1"
     password: k1dBOmOB4oqi7Ump37a1bQ
     port: 8080
     server: 82.38.31.216
     type: ss
   - cipher: chacha20-ietf-poly1305
-    name: "Ermaozi|🇳🇱[www.v2nodes.com] ss-NL-1452... #1"
+    name: "Ermaozi|🇳🇱[www.v2nodes.com] ss-NL-1452... #2"
     password: k1dBOmOB4oqi7Ump37a1bQ
     port: 8080
     server: 82.38.31.207
     type: ss
   - cipher: chacha20-ietf-poly1305
-    name: "Ermaozi|🇳🇱[www.v2nodes.com] ss-NL-1452... #2"
+    name: "Ermaozi|🇳🇱[www.v2nodes.com] ss-NL-1452... #3"
     password: k1dBOmOB4oqi7Ump37a1bQ
     port: 8080
     server: 82.38.31.203
     type: ss
   - cipher: chacha20-ietf-poly1305
-    name: "Ermaozi|🇳🇱[www.v2nodes.com] ss-NL-1452... #3"
+    name: "Ermaozi|🇳🇱[www.v2nodes.com] ss-NL-1452... #4"
     password: k1dBOmOB4oqi7Ump37a1bQ
     port: 8080
     server: 193.29.139.198
@@ -1380,13 +1192,6 @@ proxies:
     server: 138.199.55.243
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇸🇬 新加坡2|@ripaojiedian"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 91.124.168.9
-    type: ss
-    udp: true
-  - cipher: aes-256-gcm
     name: "Ermaozi|🇸🇬[www.v2nodes.com] ss-SG-1626..."
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
@@ -1399,33 +1204,214 @@ proxies:
     server: 149.88.106.74
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🏳[www.v2nodes.com] ss- #10"
+    name: "Ermaozi|🇸🇬[www.v2nodes.com] ss-SG-1615... #1"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 149.88.107.74
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🏳[www.v2nodes.com] ss- #11"
+    name: "Ermaozi|🇸🇬[www.v2nodes.com] ss-SG-1615... #2"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 149.88.107.47
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇺🇸 美国 | USA #1"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 38.86.135.39
-    type: ss
-    udp: true
-  - cipher: aes-256-gcm
-    name: "Ermaozi|🇺🇸US_3|2.9MB/s"
+    name: "Ermaozi|🇺🇸[www.v2nodes.com] ss-US-1627..."
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 23.108.41.72
     type: ss
   - cipher: aes-256-gcm
-    name: "Ermaozi|🇺🇸[www.v2nodes.com] ss-US-1627... #2"
+    name: "Ermaozi|🇺🇸[www.v2nodes.com] ss-US-1627... #1"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 66.163.114.246
     type: ss
+  - cipher: aes-256-gcm
+    name: "Ermaozi|🇺🇸[www.v2nodes.com] ss-US-1627... #2"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 216.106.176.112
+    type: ss
+  - cipher: aes-256-gcm
+    name: "Ermaozi|🇺🇸[www.v2nodes.com] ss-US-1626..."
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 176.116.32.9
+    type: ss
+  - cipher: aes-256-gcm
+    name: "Ermaozi|🇺🇸[www.v2nodes.com] ss-US-1626... #1"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 216.122.186.45
+    type: ss
+  - cipher: aes-256-gcm
+    name: "Ermaozi|🏳[www.v2nodes.com] ss- #5"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 67.220.74.31
+    type: ss
+  - cipher: aes-256-gcm
+    name: "Ermaozi|🇺🇸[www.v2nodes.com] ss-US-1626... #2"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 38.99.82.25
+    type: ss
+  - cipher: aes-256-gcm
+    name: "Ermaozi|🇺🇸[www.v2nodes.com] ss-US-1626... #3"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 158.173.4.9
+    type: ss
+  - cipher: aes-256-gcm
+    name: "Ermaozi|🇻🇳[www.v2nodes.com] ss-VN-1625..."
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 123.31.38.177
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: "Ermaozi|🇿🇦[www.v2nodes.com] ss-ZA-1336..."
+    password: aduB9HGxQHjA2SBMRjkHX6
+    port: 443
+    server: 102.37.156.224
+    type: ss
+  - name: "Ermaozi|🇸🇬[www.v2nodes.com] trojan-SG-... #2"
+    network: ws
+    password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+    port: 8443
+    server: www.wto.org
+    skip-cert-verify: true
+    sni: jiangjc.pages.dev
+    type: trojan
+    ws-opts:
+      headers:
+        Host: jiangjc.pages.dev
+      path: /
+  - client-fingerprint: chrome
+    name: "Ermaozi|JP_speednode_0046"
+    network: tcp
+    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+    port: 20003
+    server: sclass-c2.catcat321.com
+    skip-cert-verify: false
+    sni: hk.catxstar.com
+    type: trojan
+    udp: true
+  - alpn:
+    - http/1.1
+    name: "Ermaozi|🇫🇷[www.v2nodes.com] trojan-FR-... #2"
+    network: ws
+    password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+    port: 2053
+    server: 159.69.25.32
+    skip-cert-verify: true
+    sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+    type: trojan
+    ws-opts:
+      headers:
+        Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+      path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+  - name: "Ermaozi|🇮🇹[www.v2nodes.com] trojan-IT-..."
+    password: eadc39f6-48cf-4f35-b786-7d8606bb01a8
+    port: 55619
+    server: 152.175.12.244
+    skip-cert-verify: true
+    sni: www.biliimg.com
+    type: trojan
+  - name: "Ermaozi|🇲🇾[www.v2nodes.com] trojan-MY-..."
+    password: 5931134d1cde66bf83a54acdfebe7ab2
+    port: 443
+    server: 47.250.84.25
+    type: trojan
+  - client-fingerprint: random
+    name: "Ermaozi|🇰🇷 韩国|@ripaojiedian"
+    password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
+    port: 36779
+    server: 177.2.20.245
+    skip-cert-verify: true
+    sni: www.lamer.com
+    type: anytls
+    udp: true
+  - alterId: 0
+    cipher: auto
+    name: "Ermaozi|🇸🇬 新加坡|@ripaojiedian 2"
+    port: 11371
+    server: 91.124.168.6
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: aes-256-gcm
+    name: "Ermaozi|🇸🇬 新加坡2|@ripaojiedian"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 91.124.168.9
+    type: ss
+    udp: true
+  - alterId: 0
+    cipher: auto
+    name: "Ermaozi|🇺🇸 美国4|@ripaojiedian"
+    port: 11371
+    server: 188.208.49.15
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - name: "Ermaozi|美国5|@ripaojiedian"
+    network: tcp
+    password: fa44af33-4a12-4967-838a-23cbf2c1b21f
+    port: 22301
+    server: 38.106.19.247
+    skip-cert-verify: true
+    sni: qwec35.sadmartini.com
+    type: trojan
+    udp: true
+  - alterId: 0
+    cipher: auto
+    name: "Ermaozi|美国4|@ripaojiedian"
+    network: tcp
+    port: 11371
+    server: 188.208.49.6
+    servername: xmfhlpy.com
+    tls: true
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: aes-256-gcm
+    name: "Ermaozi|美国3|@ripaojiedian"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 188.208.49.18
+    type: ss
+  - alterId: 0
+    cipher: auto
+    name: "Ermaozi|🇧🇷BR_1|2.4MB/s"
+    port: 1270
+    server: 151.244.213.44
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - alterId: 0
+    cipher: auto
+    name: "Ermaozi|🇧🇷 巴西 | BRA 6"
+    port: 1270
+    server: 151.244.213.62
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: 2022-blake3-chacha20-poly1305
+    name: "Ermaozi|🇩🇪DE_1|1.5MB/s"
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    port: 443
+    server: 8.211.31.20
+    type: ss
+    udp: true
