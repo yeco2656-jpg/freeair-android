@@ -1,1 +1,2 @@
-proxies: []
+proxies:
+  - {"name":"MfuuV2|🇭🇰HK香港丨yoyapai.com\\\\r","type":"trojan","server":"sclass-00.catcat321.com","port":20103,"password":"d9064589-74af-432a-9390-5d8a9da281bf","udp":true,"skip-cert-verify":true,"sni":"hk.catxstar.com"}

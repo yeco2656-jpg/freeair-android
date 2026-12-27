@@ -1,0 +1,756 @@
+proxies:
+- name: "Mfuu|\U0001F1FA\U0001F1F8 美国"
+  type: vmess
+  server: 40.27.216.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1EE\U0001F1F7 伊朗 V2CROSS.COM"
+  type: ss
+  server: 151.242.31.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  udp: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1EE\U0001F1F7 伊朗 V2CROSS.COM #2"
+  type: vmess
+  server: 151.242.31.188
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 美国 V2CROSS.COM"
+  type: vmess
+  server: 173.232.182.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 美国 加州"
+  type: vmess
+  server: 64.204.147.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1E9\U0001F1F0 丹麦 V2CROSS.COM"
+  type: vmess
+  server: 158.173.6.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 美国 加州 #2"
+  type: vmess
+  server: 64.204.147.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1EC\U0001F1E7 英国 V2CROSS.COM"
+  type: ss
+  server: 185.122.130.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  udp: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1E8\U0001F1E6 加拿大2|@ripaojiedian"
+  type: vmess
+  server: 178.93.212.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1E8\U0001F1E6 加拿大3|@ripaojiedian"
+  type: vmess
+  server: 178.93.212.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1EE\U0001F1F3 印度|@ripaojiedian"
+  type: vmess
+  server: 155.117.141.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1E8\U0001F1E6 加拿大|@ripaojiedian"
+  type: ss
+  server: 178.93.212.144
+  port: 19999
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  udp: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1F8\U0001F1EC 新加坡|@ripaojiedian"
+  type: vmess
+  server: 158.173.142.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1F8\U0001F1EC 新加坡3|@ripaojiedian"
+  type: ss
+  server: 158.173.142.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  udp: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 美国4|@ripaojiedian"
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8US美国"
+  type: vmess
+  server: 158.173.4.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.173.4.208
+- name: "Mfuu|\U0001F1EA\U0001F1F8ES西班牙"
+  type: vmess
+  server: 151.247.78.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.78.15
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享)"
+  type: ss
+  server: 158.173.4.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  udp: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #2"
+  type: vmess
+  server: 176.126.194.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #3"
+  type: vmess
+  server: 173.232.182.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #4"
+  type: vmess
+  server: 176.126.194.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #5"
+  type: vmess
+  server: 176.126.194.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #6"
+  type: vmess
+  server: 176.126.194.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #7"
+  type: vmess
+  server: 158.173.4.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #8"
+  type: vmess
+  server: 176.126.194.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #9"
+  type: vmess
+  server: 76.9.109.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #10"
+  type: vmess
+  server: 173.232.182.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #11"
+  type: vmess
+  server: 173.232.182.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #12"
+  type: vmess
+  server: 76.9.109.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #13"
+  type: vmess
+  server: 173.232.182.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #15"
+  type: vmess
+  server: 173.232.182.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #16"
+  type: vmess
+  server: 173.232.182.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #17"
+  type: vmess
+  server: 173.232.182.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #18"
+  type: vmess
+  server: 76.9.109.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #19"
+  type: vmess
+  server: 173.232.182.152
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #20"
+  type: vmess
+  server: 173.232.182.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #21"
+  type: vmess
+  server: 173.232.182.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #22"
+  type: vmess
+  server: 173.232.182.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #23"
+  type: vmess
+  server: 173.232.182.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #24"
+  type: vmess
+  server: 173.232.182.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #25"
+  type: vmess
+  server: 173.232.182.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #26"
+  type: vmess
+  server: 173.232.182.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #27"
+  type: vmess
+  server: 76.9.109.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #28"
+  type: ss
+  server: 76.9.109.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  udp: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #29"
+  type: vmess
+  server: 173.232.182.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #30"
+  type: vmess
+  server: 173.232.182.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #31"
+  type: vmess
+  server: 173.232.182.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #32"
+  type: vmess
+  server: 76.9.109.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #33"
+  type: vmess
+  server: 173.232.182.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #34"
+  type: vmess
+  server: 40.27.216.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #35"
+  type: vmess
+  server: 173.232.182.179
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #36"
+  type: vmess
+  server: 76.9.109.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #37"
+  type: vmess
+  server: 173.232.182.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #38"
+  type: vmess
+  server: 76.9.109.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #39"
+  type: vmess
+  server: 173.232.182.177
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #41"
+  type: vmess
+  server: 173.232.182.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #42"
+  type: vmess
+  server: 173.232.182.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #43"
+  type: vmess
+  server: 176.126.194.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #44"
+  type: vmess
+  server: 176.126.194.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #45"
+  type: ss
+  server: 76.9.109.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  udp: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #46"
+  type: vmess
+  server: 173.232.182.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #47"
+  type: vmess
+  server: 176.126.194.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #48"
+  type: vmess
+  server: 40.27.216.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #49"
+  type: vmess
+  server: 173.232.182.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #52"
+  type: vmess
+  server: 173.232.182.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #53"
+  type: vmess
+  server: 76.9.109.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #54"
+  type: ss
+  server: 202.50.253.108
+  port: 2999
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  udp: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1F8 US美国(mibei77.com 米贝节点分享) #55"
+  type: ss
+  server: 202.50.253.54
+  port: 2999
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  udp: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1F5\U0001F1F1 PL波兰(mibei77.com 米贝节点分享)"
+  type: ss
+  server: 202.50.253.27
+  port: 2999
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  udp: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1F3\U0001F1F1 NL荷兰(mibei77.com 米贝节点分享)"
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  udp: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1F2\U0001F1FD MX墨西哥(mibei77.com 米贝节点分享)"
+  type: ss
+  server: 151.242.20.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  udp: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1F0\U0001F1F7 KR韩国(mibei77.com 米贝节点分享)"
+  type: ss
+  server: 202.50.253.36
+  port: 2999
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  udp: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1E8\U0001F1E6 CA加拿大(mibei77.com 米贝节点分享)"
+  type: vmess
+  server: 173.232.182.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1E8\U0001F1E6 CA加拿大(mibei77.com 米贝节点分享) #2"
+  type: ss
+  server: 202.50.253.128
+  port: 19999
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  udp: true
+  skip-cert-verify: true
+- name: "Mfuu|AE阿拉伯(mibei77.com 米贝节点分享)"
+  type: vmess
+  server: 151.247.88.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|AE阿拉伯(mibei77.com 米贝节点分享) #2"
+  type: vmess
+  server: 151.247.88.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: "Mfuu|\U0001F1FA\U0001F1E6 乌克兰(mibei77.com 米贝节点分享)"
+  type: ss
+  server: 178.93.231.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  udp: true
+  skip-cert-verify: true
