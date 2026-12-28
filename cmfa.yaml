@@ -1220,7 +1220,106 @@ proxies:
   obfs: salamander
   obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
 proxy-groups:
-- name: FreeAir
+- name: FreeAirOut
+  type: select
+  proxies:
+  - FreeAirAuto
+  - FreeAirSecondary
+  - Ariyan|🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪
+  - ClashSubURL|8元老牌专线机场：cczzuu.top
+  - ClashSubURL|德国_黑森州_01
+  - ClashSubURL|德国_黑森州_02
+  - 'Hautuiye|🇺🇸 美国 | USA #3'
+  - 'Hautuiye|🇺🇸 美国 | USA #4'
+  - Hautuiye|🇩🇪 德国 | DEU
+  - 'Hautuiye|🇩🇪 德国 | DEU #2'
+  - 'Hautuiye|🇩🇪 德国 | DEU #3'
+  - 'Hautuiye|🇩🇪 德国 | DEU #4'
+  - Komeiji|BY|非代理·原生|01
+  - Komeiji|BY|非代理·原生|02
+  - Komeiji|美国|非代理·原生|03
+  - Komeiji|美国|非代理·原生|05
+  - Komeiji|美国|非代理·原生|06
+  - Komeiji|美国|代理·原生|01
+  - Komeiji|英国|非代理·广播|01
+  - Komeiji|英国|非代理·广播|02
+  - Komeiji|英国|非代理·广播|03
+  - Komeiji|英国|非代理·广播|04
+  - Komeiji|美国|非代理·原生|07
+  - Komeiji|波兰|非代理·广播|01
+  - Komeiji|德国|非代理·广播|01
+  - Komeiji|荷兰|非代理·广播|02
+  - Komeiji|拉脱维亚|非代理·广播|01
+  - Komeiji|美国|非代理·原生|08
+  - Komeiji|美国|非代理·原生|09
+  - Komeiji|美国|非代理·原生|10
+  - Komeiji|荷兰|非代理·广播|03
+  - Komeiji|荷兰|非代理·广播|04
+  - Komeiji|美国|非代理·原生|11
+  - Komeiji|美国|非代理·原生|12
+  - Komeiji|美国|非代理·原生|13
+  - Komeiji|德国|非代理·广播|03
+  - Komeiji|美国|非代理·原生|14
+  - Komeiji|美国|非代理·原生|15
+  - Komeiji|德国|代理·广播|01
+  - Komeiji|美国|非代理·原生|16
+  - Komeiji|德国|代理·广播|02
+  - Komeiji|德国|代理·广播|03
+  - Komeiji|德国|代理·广播|04
+  - Komeiji|德国|代理·广播|05
+  - Komeiji|波兰|代理·广播|01
+  - Komeiji|美国|代理·原生|02
+  - Komeiji|德国|代理·广播|06
+  - Komeiji|美国|代理·原生|03
+  - Komeiji|美国|代理·原生|04
+  - Komeiji|波兰|代理·广播|02
+  - Komeiji|波兰|代理·广播|03
+  - 4n0nymou3|🇱🇻
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 20022 · 82.41
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25671 · 82.42
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25672 · 82.43
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25673 · 82.44
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 184.194
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25674 · 184.195
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.21
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.22
+  - 官方|🇫🇷 法国 巴黎 · VLESS · 37783 · 14
+  - 官方|🇺🇸 美国 圣何塞 · ShadowQUIC · 25443 · 0.165
+  - OpenProxyList|🇩🇪[openproxylist.com] vmess-DE
+  - 'OpenProxyList|🇩🇪[openproxylist.com] vmess-DE #3'
+  - Shaoyou|\U0001F1E9\U0001F1EADE_1|1.3MB/s
+  - Shaoyou|\U0001F1E9\U0001F1EADE_2|4.3MB/s
+  - Shaoyou|\U0001F1EB\U0001F1F7FR_1|1.3MB/s
+  - Shaoyou|\U0001F1EB\U0001F1F7FR_2|1.3MB/s
+  - Shaoyou|\U0001F1ED\U0001F1F0HK_1|3.6MB/s
+  - Shaoyou|\U0001F1F3\U0001F1F1NL_1|1.1MB/s
+  - Shaoyou|\U0001F1F3\U0001F1F1NL_2|2.2MB/s
+  - Shaoyou|\U0001F1F5\U0001F1F1PL_2|1.7MB/s
+  - Shaoyou|\U0001F1EB\U0001F1F7FR_3|3.5MB/s
+  - Shaoyou|\U0001F1F5\U0001F1F1PL_3|1013KB/s
+  - Shaoyou|\U0001F1FA\U0001F1F8US_3|1.4MB/s
+  - Shaoyou|\U0001F1EB\U0001F1F7FR_4|1.2MB/s
+  - Shaoyou|\U0001F1E8\U0001F1E6CA_1|2.8MB/s
+  - Shaoyou|\U0001F1E8\U0001F1E6CA_2|2.9MB/s
+  - Shaoyou|\U0001F1E8\U0001F1E6CA_3|1.2MB/s
+  - Shaoyou|\U0001F1FA\U0001F1F8US_13|4.9MB/s
+  - Shaoyou|\U0001F1F5\U0001F1F1PL_4|1.1MB/s
+  - Shaoyou|\U0001F1F5\U0001F1F1PL_5|1.6MB/s
+  - Shaoyou|\U0001F1E7\U0001F1FEBY_1|1.4MB/s
+  - Shaoyou|\U0001F1F5\U0001F1F1PL_6|1.4MB/s
+  - 'Splatedk|🇩🇪 Германия #20 | 144ms | 26.1 Mbps'
+  - 'Splatedk|🇩🇪 Германия #23 | 151ms | 5.1 Mbps'
+  - 'Splatedk|🇩🇪 Германия #24 | 153ms | 27.1 Mbps'
+  - 'Splatedk|🇩🇪 Германия #32 | 187ms | 35.9 Mbps'
+  - 'Splatedk|🇺🇸 США #18 | 245ms | 21.0 Mbps'
+  - 'Splatedk|🇺🇸 США #20 | 251ms | 18.2 Mbps'
+  - XYFQZY|🇺🇸US - udptoos.com
+  - 'ZXCursed|🇺🇸 United States | [*CIDR] #3'
+  - 'ZXCursed|🇺🇸 United States | [*CIDR] #7'
+  - 'ZXCursed|🇺🇸 United States | [*CIDR] #18'
+  - 官方|🇫🇷 法国 巴黎 · Hysteria · 33221 · 70.191
+  - Zhuhai|NL - zhuhai.uk 05
+- name: FreeAirAuto
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
@@ -1332,105 +1431,6 @@ proxy-groups:
   lazy: true
   expected-status: 204
   proxies:
-  - 官方|🇫🇷 法国 巴黎 · Hysteria · 33221 · 70.191
-  - Zhuhai|NL - zhuhai.uk 05
-- name: FreeAirOut
-  type: select
-  proxies:
-  - FreeAir
-  - FreeAirSecondary
-  - Ariyan|🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪
-  - ClashSubURL|8元老牌专线机场：cczzuu.top
-  - ClashSubURL|德国_黑森州_01
-  - ClashSubURL|德国_黑森州_02
-  - 'Hautuiye|🇺🇸 美国 | USA #3'
-  - 'Hautuiye|🇺🇸 美国 | USA #4'
-  - Hautuiye|🇩🇪 德国 | DEU
-  - 'Hautuiye|🇩🇪 德国 | DEU #2'
-  - 'Hautuiye|🇩🇪 德国 | DEU #3'
-  - 'Hautuiye|🇩🇪 德国 | DEU #4'
-  - Komeiji|BY|非代理·原生|01
-  - Komeiji|BY|非代理·原生|02
-  - Komeiji|美国|非代理·原生|03
-  - Komeiji|美国|非代理·原生|05
-  - Komeiji|美国|非代理·原生|06
-  - Komeiji|美国|代理·原生|01
-  - Komeiji|英国|非代理·广播|01
-  - Komeiji|英国|非代理·广播|02
-  - Komeiji|英国|非代理·广播|03
-  - Komeiji|英国|非代理·广播|04
-  - Komeiji|美国|非代理·原生|07
-  - Komeiji|波兰|非代理·广播|01
-  - Komeiji|德国|非代理·广播|01
-  - Komeiji|荷兰|非代理·广播|02
-  - Komeiji|拉脱维亚|非代理·广播|01
-  - Komeiji|美国|非代理·原生|08
-  - Komeiji|美国|非代理·原生|09
-  - Komeiji|美国|非代理·原生|10
-  - Komeiji|荷兰|非代理·广播|03
-  - Komeiji|荷兰|非代理·广播|04
-  - Komeiji|美国|非代理·原生|11
-  - Komeiji|美国|非代理·原生|12
-  - Komeiji|美国|非代理·原生|13
-  - Komeiji|德国|非代理·广播|03
-  - Komeiji|美国|非代理·原生|14
-  - Komeiji|美国|非代理·原生|15
-  - Komeiji|德国|代理·广播|01
-  - Komeiji|美国|非代理·原生|16
-  - Komeiji|德国|代理·广播|02
-  - Komeiji|德国|代理·广播|03
-  - Komeiji|德国|代理·广播|04
-  - Komeiji|德国|代理·广播|05
-  - Komeiji|波兰|代理·广播|01
-  - Komeiji|美国|代理·原生|02
-  - Komeiji|德国|代理·广播|06
-  - Komeiji|美国|代理·原生|03
-  - Komeiji|美国|代理·原生|04
-  - Komeiji|波兰|代理·广播|02
-  - Komeiji|波兰|代理·广播|03
-  - 4n0nymou3|🇱🇻
-  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 20022 · 82.41
-  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25671 · 82.42
-  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25672 · 82.43
-  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25673 · 82.44
-  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 184.194
-  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25674 · 184.195
-  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.21
-  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.22
-  - 官方|🇫🇷 法国 巴黎 · VLESS · 37783 · 14
-  - 官方|🇺🇸 美国 圣何塞 · ShadowQUIC · 25443 · 0.165
-  - OpenProxyList|🇩🇪[openproxylist.com] vmess-DE
-  - 'OpenProxyList|🇩🇪[openproxylist.com] vmess-DE #3'
-  - Shaoyou|\U0001F1E9\U0001F1EADE_1|1.3MB/s
-  - Shaoyou|\U0001F1E9\U0001F1EADE_2|4.3MB/s
-  - Shaoyou|\U0001F1EB\U0001F1F7FR_1|1.3MB/s
-  - Shaoyou|\U0001F1EB\U0001F1F7FR_2|1.3MB/s
-  - Shaoyou|\U0001F1ED\U0001F1F0HK_1|3.6MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_1|1.1MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_2|2.2MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F1PL_2|1.7MB/s
-  - Shaoyou|\U0001F1EB\U0001F1F7FR_3|3.5MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F1PL_3|1013KB/s
-  - Shaoyou|\U0001F1FA\U0001F1F8US_3|1.4MB/s
-  - Shaoyou|\U0001F1EB\U0001F1F7FR_4|1.2MB/s
-  - Shaoyou|\U0001F1E8\U0001F1E6CA_1|2.8MB/s
-  - Shaoyou|\U0001F1E8\U0001F1E6CA_2|2.9MB/s
-  - Shaoyou|\U0001F1E8\U0001F1E6CA_3|1.2MB/s
-  - Shaoyou|\U0001F1FA\U0001F1F8US_13|4.9MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F1PL_4|1.1MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F1PL_5|1.6MB/s
-  - Shaoyou|\U0001F1E7\U0001F1FEBY_1|1.4MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F1PL_6|1.4MB/s
-  - 'Splatedk|🇩🇪 Германия #20 | 144ms | 26.1 Mbps'
-  - 'Splatedk|🇩🇪 Германия #23 | 151ms | 5.1 Mbps'
-  - 'Splatedk|🇩🇪 Германия #24 | 153ms | 27.1 Mbps'
-  - 'Splatedk|🇩🇪 Германия #32 | 187ms | 35.9 Mbps'
-  - 'Splatedk|🇺🇸 США #18 | 245ms | 21.0 Mbps'
-  - 'Splatedk|🇺🇸 США #20 | 251ms | 18.2 Mbps'
-  - XYFQZY|🇺🇸US - udptoos.com
-  - 'ZXCursed|🇺🇸 United States | [*CIDR] #3'
-  - 'ZXCursed|🇺🇸 United States | [*CIDR] #7'
-  - 'ZXCursed|🇺🇸 United States | [*CIDR] #18'
   - 官方|🇫🇷 法国 巴黎 · Hysteria · 33221 · 70.191
   - Zhuhai|NL - zhuhai.uk 05
 rules:
