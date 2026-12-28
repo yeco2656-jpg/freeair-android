@@ -35,14 +35,6 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: 官方|🇺🇸 美国 圣何塞 · Mieru · 55334 · 57.141
-  type: mieru
-  server: 198.200.57.141
-  port: 55334
-  transport: TCP
-  username: alvin9999.com
-  password: alvin9999.com
-  multiplexing: MULTIPLEXING_LOW
 - name: 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 3
   type: hysteria2
   server: 2001:bc8:32d7:17b::3

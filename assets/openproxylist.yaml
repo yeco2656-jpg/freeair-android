@@ -1,149 +1,39 @@
 proxies:
-  - {"name":"OpenProxyList|🏳[openproxylist.com]","type":"ss","server":"185.184.128.1","port":22,"cipher":"chacha20-ietf-poly1305","password":"YxcLKKJQXxQYojaF","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇫🇮[openproxylist.com]","type":"vless","server":"hub.victoriamet.net","port":443,"uuid":"3825dcb0-bc7e-4c8a-832e-b6d74c98e219","udp":true,"tls":true,"skip-cert-verify":true,"servername":"hub.victoriamet.net","client-fingerprint":"chrome","alpn":["http/1.1"],"network":"ws","ws-opts":{"path":"/gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588","headers":{"Host":"hub.victoriamet.net"}}}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] vmess-DE","type":"vmess","server":"82.153.62.171","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇧🇷[openproxylist.com]","type":"ss","server":"151.244.213.63","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇧🇷[openproxylist.com] #2","type":"ss","server":"151.244.213.36","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇰🇿[openproxylist.com] vmess-KZ","type":"vmess","server":"136.176.125.8","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xmfhlpy.com"}
-  - {"name":"OpenProxyList|🇨🇿[openproxylist.com]","type":"vless","server":"arubcheck2.footballfantasyforum.com","port":8443,"uuid":"01446051-b2fc-4f3d-a85c-7c211e6d5da9","udp":true,"tls":true,"skip-cert-verify":true,"servername":"arubcheck2.footballfantasyforum.com","client-fingerprint":"chrome","alpn":["h2","http/1.1"]}
-  - {"name":"OpenProxyList|🇺🇸[openproxylist.com]","type":"ss","server":"167.88.63.29","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇺🇸[openproxylist.com] #2","type":"ss","server":"185.116.173.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇳🇬[openproxylist.com]","type":"ss","server":"31.57.98.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇫🇷[openproxylist.com]","type":"ss","server":"54.36.209.221","port":22,"cipher":"chacha20-ietf-poly1305","password":"rvwD6ST56X0IqCVxinkkz7","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🏳[openproxylist.com] #2","type":"ss","server":"185.116.173.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com]","type":"ss","server":"152.233.20.235","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇺🇸[openproxylist.com] #3","type":"ss","server":"23.108.41.72","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇺🇸[openproxylist.com] vmess-US","type":"vmess","server":"188.208.49.6","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xmfhlpy.com"}
-  - {"name":"OpenProxyList|🇺🇸[openproxylist.com] #4","type":"ss","server":"66.163.114.246","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇺🇸[openproxylist.com] #5","type":"ss","server":"216.106.176.112","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇺🇸[openproxylist.com] #6","type":"ss","server":"188.208.49.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇸🇬[openproxylist.com]","type":"ss","server":"91.124.168.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇸🇬[openproxylist.com] #2","type":"vless","server":"172.66.214.132","port":443,"uuid":"54a84681-99f5-4cff-b42a-832746b0877d","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xx.jimobenpao.com","client-fingerprint":"chrome","alpn":["http/1.1"],"network":"ws","ws-opts":{"path":"/","headers":{"Host":"xx.jimobenpao.com"}}}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] #2","type":"ss","server":"95.177.109.35","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🏳[openproxylist.com] #3","type":"ss","server":"84.20.4.84","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🏳[openproxylist.com] #4","type":"ss","server":"217.217.212.54","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🏳[openproxylist.com] #5","type":"ss","server":"176.116.32.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇺🇸[openproxylist.com] #7","type":"ss","server":"216.122.186.45","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇺🇸[openproxylist.com] #8","type":"ss","server":"67.220.74.31","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇺🇸[openproxylist.com] #9","type":"ss","server":"38.99.82.25","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] vmess-DE #2","type":"vmess","server":"64.204.147.251","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xmfhlpy.com"}
-  - {"name":"OpenProxyList|🇲🇽[openproxylist.com] vmess-MX","type":"vmess","server":"151.242.20.26","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xmfhlpy.com"}
-  - {"name":"OpenProxyList|🏳[openproxylist.com] #6","type":"ss","server":"158.173.197.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇱🇰[openproxylist.com]","type":"ss","server":"95.134.118.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] vmess-DE #3","type":"vmess","server":"151.242.31.177","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xmfhlpy.com"}
-  - {"name":"OpenProxyList|🇮🇳[openproxylist.com] vmess-IN","type":"vmess","server":"155.117.141.17","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xmfhlpy.com"}
-  - {"name":"OpenProxyList|🇨🇦[openproxylist.com]","type":"ss","server":"178.93.212.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🏳[openproxylist.com] #7","type":"ss","server":"158.173.4.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇺🇸[openproxylist.com] vmess-US #2","type":"vmess","server":"139.64.165.128","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇮🇹[openproxylist.com] vmess-IT","type":"vmess","server":"185.164.175.144","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🏳[openproxylist.com] vmess-","type":"vmess","server":"185.164.175.51","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇬🇧[openproxylist.com] vmess-GB","type":"vmess","server":"87.83.1.33","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇦🇺[openproxylist.com]","type":"ss","server":"158.173.18.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇺🇸[openproxylist.com] vmess-US #3","type":"vmess","server":"173.232.182.141","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] #3","type":"ss","server":"82.153.62.54","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] vmess-DE #4","type":"vmess","server":"64.204.147.161","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xmfhlpy.com"}
-  - {"name":"OpenProxyList|🇸🇪[openproxylist.com]","type":"ss","server":"151.247.88.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] vmess-DE #5","type":"vmess","server":"64.204.147.134","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] vmess-DE #6","type":"vmess","server":"151.242.31.42","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🏳[openproxylist.com] vmess- #2","type":"vmess","server":"76.9.109.26","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] #4","type":"ss","server":"64.204.147.180","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇪🇸[openproxylist.com] vmess-ES","type":"vmess","server":"93.177.115.51","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] #5","type":"ss","server":"64.204.147.81","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇪🇸[openproxylist.com]","type":"ss","server":"93.177.115.72","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🏳[openproxylist.com] #8","type":"ss","server":"82.153.62.99","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🏳[openproxylist.com] #9","type":"ss","server":"82.153.233.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🏳[openproxylist.com] vmess- #3","type":"vmess","server":"173.232.182.123","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xmfhlpy.com","network":"raw"}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] #6","type":"ss","server":"82.153.62.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] vmess-DE #7","type":"vmess","server":"64.204.147.143","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xmfhlpy.com"}
-  - {"name":"OpenProxyList|🏳[openproxylist.com] vmess- #4","type":"vmess","server":"64.204.147.89","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"64.204.147.89"}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] #7","type":"ss","server":"64.204.147.216","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇺🇸[openproxylist.com] vmess-US #4","type":"vmess","server":"173.232.182.17","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xmfhlpy.com"}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] #8","type":"ss","server":"82.153.62.145","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] #9","type":"ss","server":"151.242.31.117","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] #10","type":"ss","server":"64.204.147.234","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇪🇸[openproxylist.com] #2","type":"ss","server":"93.177.115.99","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇭[openproxylist.com]","type":"ss","server":"82.153.233.63","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇧🇪[openproxylist.com] vmess-BE","type":"vmess","server":"188.191.111.16","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xmfhlpy.com"}
-  - {"name":"OpenProxyList|🏳[openproxylist.com] #10","type":"ss","server":"151.247.88.63","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇪🇸[openproxylist.com] #3","type":"ss","server":"93.177.115.63","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] vmess-DE #8","type":"vmess","server":"64.204.147.53","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇭[openproxylist.com] vmess-CH","type":"vmess","server":"82.153.233.51","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇭[openproxylist.com] #2","type":"ss","server":"186.190.215.25","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇦[openproxylist.com] #2","type":"ss","server":"178.93.212.63","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🏳[openproxylist.com] vmess- #5","type":"vmess","server":"176.126.194.15","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xmfhlpy.com"}
-  - {"name":"OpenProxyList|🇳🇿[openproxylist.com]","type":"ss","server":"151.241.36.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇺🇸[openproxylist.com] vmess-US #5","type":"vmess","server":"40.27.216.26","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xmfhlpy.com"}
-  - {"name":"OpenProxyList|🇪🇸[openproxylist.com] #4","type":"vless","server":"151.247.78.70","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","udp":true,"tls":true,"skip-cert-verify":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","client-fingerprint":"random","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] vmess-DE #9","type":"vmess","server":"151.242.31.125","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xmfhlpy.com"}
-  - {"name":"OpenProxyList|🇸🇪[openproxylist.com] #2","type":"ss","server":"151.247.88.27","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇭[openproxylist.com] #3","type":"ss","server":"178.94.213.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇸🇪[openproxylist.com] vmess-SE","type":"vmess","server":"151.247.88.42","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇮🇱[openproxylist.com]","type":"ss","server":"79.176.255.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] #11","type":"ss","server":"82.153.62.181","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇭[openproxylist.com] #4","type":"ss","server":"82.153.233.81","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🏳[openproxylist.com] #11","type":"ss","server":"217.217.212.36","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇬🇧[openproxylist.com]","type":"ss","server":"158.173.134.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇫🇷[openproxylist.com] #2","type":"ss","server":"167.17.64.87","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇭[openproxylist.com] #5","type":"ss","server":"186.190.215.171","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇲🇩[openproxylist.com]","type":"ss","server":"158.173.196.82","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇫🇷[openproxylist.com] #3","type":"ss","server":"178.92.58.36","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇦[openproxylist.com] #3","type":"ss","server":"178.93.212.36","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇯🇵[openproxylist.com] vmess-JP","type":"vmess","server":"82.47.148.33","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xmfhlpy.com"}
-  - {"name":"OpenProxyList|🏳[openproxylist.com] #12","type":"ss","server":"172.99.190.13","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇬🇧[openproxylist.com] #2","type":"ss","server":"149.7.16.30","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇪🇸[openproxylist.com] #5","type":"ss","server":"93.177.115.45","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇪🇸[openproxylist.com] #6","type":"ss","server":"93.177.115.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] vmess-DE #10","type":"vmess","server":"151.242.31.170","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇦[openproxylist.com] #4","type":"ss","server":"178.93.212.27","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇬🇧[openproxylist.com] #3","type":"ss","server":"172.99.190.149","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇧🇪[openproxylist.com] vmess-BE #2","type":"vmess","server":"188.191.111.48","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇫🇷[openproxylist.com] #4","type":"ss","server":"38.109.228.162","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] vmess-DE #11","type":"vmess","server":"64.204.147.123","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇮🇸[openproxylist.com]","type":"ss","server":"158.173.199.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇬🇧[openproxylist.com] #4","type":"ss","server":"149.7.16.66","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇫🇷[openproxylist.com] #5","type":"ss","server":"38.109.228.144","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🏳[openproxylist.com] #13","type":"ss","server":"38.109.228.210","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] vmess-DE #12","type":"vmess","server":"151.242.31.8","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇦[openproxylist.com] #5","type":"ss","server":"178.93.212.198","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇭[openproxylist.com] #6","type":"ss","server":"186.190.215.60","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇭[openproxylist.com] #7","type":"ss","server":"186.190.215.177","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇮🇹[openproxylist.com]","type":"ss","server":"202.50.253.101","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇦[openproxylist.com] vmess-CA","type":"vmess","server":"178.93.212.231","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xmfhlpy.com"}
-  - {"name":"OpenProxyList|🇨🇦[openproxylist.com] #6","type":"ss","server":"178.93.212.117","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇮🇹[openproxylist.com] #2","type":"ss","server":"202.50.253.119","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇦[openproxylist.com] #7","type":"ss","server":"178.93.212.153","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇦[openproxylist.com] #8","type":"ss","server":"178.93.212.72","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇵🇹[openproxylist.com]","type":"ss","server":"185.231.233.146","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇳🇱[openproxylist.com]","type":"ss","server":"89.222.112.197","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇪🇸[openproxylist.com] #7","type":"ss","server":"93.177.115.81","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇩🇪[openproxylist.com] vmess-DE #13","type":"vmess","server":"64.204.147.98","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇭[openproxylist.com] #8","type":"ss","server":"79.127.184.118","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇦[openproxylist.com] vmess-CA #2","type":"vmess","server":"178.93.212.188","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇧🇪[openproxylist.com]","type":"ss","server":"188.191.111.29","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇬🇧[openproxylist.com] #5","type":"ss","server":"172.99.190.64","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇦[openproxylist.com] vmess-CA #3","type":"vmess","server":"178.93.212.168","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇬🇧[openproxylist.com] #6","type":"ss","server":"38.114.120.191","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇪🇸[openproxylist.com] #8","type":"ss","server":"93.177.115.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇭[openproxylist.com] #9","type":"ss","server":"23.166.88.65","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇭[openproxylist.com] #10","type":"ss","server":"23.166.88.63","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇨🇭[openproxylist.com] vmess-CH #2","type":"vmess","server":"82.153.233.42","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xmfhlpy.com"}
-  - {"name":"OpenProxyList|🇮🇸[openproxylist.com] #2","type":"ss","server":"45.133.192.254","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇮🇱[openproxylist.com] #2","type":"ss","server":"79.176.255.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇲🇾[openproxylist.com]","type":"ss","server":"152.233.3.33","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇹🇭[openproxylist.com]","type":"vless","server":"aisplay.ais.co.th","port":80,"uuid":"1c5c61e1-af38-4424-a445-fe0f607de15c","udp":true,"network":"ws","ws-opts":{"path":"/put","headers":{"Host":"ds6fb3q8fg3nh.cloudfront.net"}}}
-  - {"name":"OpenProxyList|🇨🇿[openproxylist.com] #2","type":"ss","server":"152.233.16.130","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇵🇱[openproxylist.com]","type":"ss","server":"178.95.224.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇻🇳[openproxylist.com]","type":"ss","server":"123.31.38.177","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇸🇪[openproxylist.com] #3","type":"ss","server":"45.159.13.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇲🇩[openproxylist.com] #2","type":"ss","server":"158.173.196.73","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇦🇺[openproxylist.com] #2","type":"ss","server":"158.173.18.209","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇬🇧[openproxylist.com] #7","type":"ss","server":"66.163.117.245","port":443,"cipher":"chacha20-ietf-poly1305","password":"n87cM0Lv7Y3T","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇯🇵[openproxylist.com]","type":"ss","server":"8.211.174.60","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇯🇵[openproxylist.com] #2","type":"ss","server":"8.209.245.25","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇯🇵[openproxylist.com] #3","type":"ss","server":"8.216.16.102","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇯🇵[openproxylist.com] #4","type":"ss","server":"8.216.9.151","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇯🇵[openproxylist.com] #5","type":"ss","server":"8.216.18.167","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇯🇵[openproxylist.com] #6","type":"ss","server":"8.216.17.52","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇯🇵[openproxylist.com] #7","type":"ss","server":"8.216.9.154","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🏳[openproxylist.com] #14","type":"ss","server":"8.216.18.189","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇯🇵[openproxylist.com] #8","type":"ss","server":"8.216.9.42","port":5555,"cipher":"aes-256-gcm","password":"123456","udp":true,"skip-cert-verify":true}
+- name: OpenProxyList|🇫🇮[openproxylist.com]
+  type: vless
+  server: hub.victoriamet.net
+  port: 443
+  uuid: 3825dcb0-bc7e-4c8a-832e-b6d74c98e219
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: hub.victoriamet.net
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588
+    headers:
+      Host: hub.victoriamet.net
+- name: OpenProxyList|🇩🇪[openproxylist.com] vmess-DE
+  type: vmess
+  server: 82.153.62.171
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 'OpenProxyList|🇩🇪[openproxylist.com] vmess-DE #3'
+  type: vmess
+  server: 151.242.31.177
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com

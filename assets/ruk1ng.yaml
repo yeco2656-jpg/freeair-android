@@ -1,5 +1,0 @@
-proxies:
-  - {"name":"Ruk1ng|D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_4760637c","type":"ss","server":"108.130.116.227","port":443,"cipher":"2022-blake3-chacha20-poly1305","password":"JT2I/ehYTjSdyuy6FCYeoGStYCLm9npTQhgTZnpOqRw=","udp":true,"skip-cert-verify":true}
-  - {"name":"Ruk1ng|C🟠🇰🇿hos[🤖💬🔮🧩]_dokng.com_71f40dcb","type":"vmess","server":"89.44.193.52","port":443,"uuid":"34417210-fdd7-4168-f99f-9b68e8874a7d","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"zhongya.glnyhlgc.com","network":"ws","ws-opts":{"path":"/7788/secret"}}
-  - {"name":"Ruk1ng|A🟢🇬🇧res[🤖💬🔮🧩]_dokng.com_58a5ec79","type":"vless","server":"187.55.33.19","port":837,"uuid":"d8b42cd5-b149-4356-9e61-444444444444","udp":true}
-  - {"name":"Ruk1ng|A🟢🇬🇧res[🤖💬🔮🧩]_dokng.com_6ca8181b","type":"vless","server":"187.55.33.19","port":824,"uuid":"d8b42cd5-b149-4356-9e61-111111111111","udp":true}

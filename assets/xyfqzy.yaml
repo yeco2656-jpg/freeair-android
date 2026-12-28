@@ -1,39 +1,27 @@
 proxies:
-  - alpn:
-    - h3
-    auth_str: dongtaiwang.com
-    down: '100'
-    name: "XYFQZY|🇺🇸US - udptoos.com"
-    obfs: ''
-    port: '35678'
-    protocol: ''
-    server: 204.202.24.20
-    skip-cert-verify: true
-    sni: ''
-    type: hysteria
-    up: '100'
-  - alpn:
-    - h3
-    auth_str: dongtaiwang.com
-    down: '20'
-    name: "XYFQZY|🇺🇸US - udptoos.com #2"
-    obfs: ''
-    port: '35678'
-    protocol: ''
-    server: 204.202.24.21
-    skip-cert-verify: true
-    sni: ''
-    type: hysteria
-    up: '20'
-  - down: ''
-    fingerprint: ''
-    name: "XYFQZY|🇸🇬SG - udptoos.com"
-    obfs: salamander
-    obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
-    password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
-    port: '443'
-    server: 66.42.62.253
-    skip-cert-verify: true
-    sni: www.cloudflare.com
-    type: hysteria2
-    up: ''
+- alpn:
+  - h3
+  auth_str: dongtaiwang.com
+  down: '100'
+  name: XYFQZY|🇺🇸US - udptoos.com
+  obfs: ''
+  port: '35678'
+  protocol: ''
+  server: 204.202.24.20
+  skip-cert-verify: true
+  sni: ''
+  type: hysteria
+  up: '100'
+- alpn:
+  - h3
+  auth_str: dongtaiwang.com
+  down: '20'
+  name: 'XYFQZY|🇺🇸US - udptoos.com #2'
+  obfs: ''
+  port: '35678'
+  protocol: ''
+  server: 204.202.24.21
+  skip-cert-verify: true
+  sni: ''
+  type: hysteria
+  up: '20'

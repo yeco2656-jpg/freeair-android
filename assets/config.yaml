@@ -20,58 +20,9 @@ sniffer:
       - 443
       - 8443
 proxy-providers:
-  alvinwiki:
-    type: file
-    path: ./providers/alvinwiki.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  amirvoid:
-    type: file
-    path: ./providers/amirvoid.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
   ariyan:
     type: file
     path: ./providers/ariyan.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  bahemmat:
-    type: file
-    path: ./providers/bahemmat.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  barryfar:
-    type: file
-    path: ./providers/barryfar.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  caa:
-    type: file
-    path: ./providers/caa.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  cfen:
-    type: file
-    path: ./providers/cfen.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  clashmint:
-    type: file
-    path: ./providers/clashmint.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -90,13 +41,6 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
-  ermaozi:
-    type: file
-    path: ./providers/ermaozi.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
   hautuiye:
     type: file
     path: ./providers/hautuiye.yaml
@@ -111,37 +55,9 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
-  mfuu:
-    type: file
-    path: ./providers/mfuu.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  mfuuv2:
-    type: file
-    path: ./providers/mfuuv2.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
   multiproxy:
     type: file
     path: ./providers/multiproxy.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  nodetoolbox:
-    type: file
-    path: ./providers/nodetoolbox.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  nomorewalls:
-    type: file
-    path: ./providers/nomorewalls.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -160,34 +76,6 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
-  pawdroid:
-    type: file
-    path: ./providers/pawdroid.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  proxypool:
-    type: file
-    path: ./providers/proxypool.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  radikal:
-    type: file
-    path: ./providers/radikal.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  ruk1ng:
-    type: file
-    path: ./providers/ruk1ng.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
   shaoyou:
     type: file
     path: ./providers/shaoyou.yaml
@@ -195,58 +83,9 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
-  shifeiquan:
-    type: file
-    path: ./providers/shifeiquan.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  solispirit_ss:
-    type: file
-    path: ./providers/solispirit_ss.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  solispirit_vmess:
-    type: file
-    path: ./providers/solispirit_vmess.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
   splatedk:
     type: file
     path: ./providers/splatedk.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  subcrawler:
-    type: file
-    path: ./providers/subcrawler.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  sylphnet:
-    type: file
-    path: ./providers/sylphnet.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  tgparse:
-    type: file
-    path: ./providers/tgparse.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  vestranet:
-    type: file
-    path: ./providers/vestranet.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -538,39 +377,16 @@ proxy-groups:
   lazy: true
   expected-status: 204
   use:
-  - alvinwiki
-  - amirvoid
   - ariyan
-  - bahemmat
-  - barryfar
-  - caa
-  - cfen
-  - clashmint
   - clashsuburl
   - diversan
-  - ermaozi
   - hautuiye
   - komeiji
-  - mfuu
-  - mfuuv2
   - multiproxy
-  - nodetoolbox
-  - nomorewalls
   - official
   - openproxylist
-  - pawdroid
-  - proxypool
-  - radikal
-  - ruk1ng
   - shaoyou
-  - shifeiquan
-  - solispirit_ss
-  - solispirit_vmess
   - splatedk
-  - subcrawler
-  - sylphnet
-  - tgparse
-  - vestranet
   - xyfqzy
   - zxcursed
   proxies: []
