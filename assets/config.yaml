@@ -20,83 +20,6 @@ sniffer:
       - 443
       - 8443
 proxy-providers:
-  ariyan:
-    type: file
-    path: ./providers/ariyan.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  clashsuburl:
-    type: file
-    path: ./providers/clashsuburl.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  diversan:
-    type: file
-    path: ./providers/diversan.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  komeiji:
-    type: file
-    path: ./providers/komeiji.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  multiproxy:
-    type: file
-    path: ./providers/multiproxy.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  official:
-    type: file
-    path: ./providers/official.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  openproxylist:
-    type: file
-    path: ./providers/openproxylist.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  shaoyou:
-    type: file
-    path: ./providers/shaoyou.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  splatedk:
-    type: file
-    path: ./providers/splatedk.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  xyfqzy:
-    type: file
-    path: ./providers/xyfqzy.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  zxcursed:
-    type: file
-    path: ./providers/zxcursed.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
   sec_alvinwiki:
     type: file
     path: ./providers_secondary/alvinwiki.yaml
@@ -369,18 +292,7 @@ proxy-groups:
   max-failed-times: 3
   lazy: true
   expected-status: 204
-  use:
-  - ariyan
-  - clashsuburl
-  - diversan
-  - komeiji
-  - multiproxy
-  - official
-  - openproxylist
-  - shaoyou
-  - splatedk
-  - xyfqzy
-  - zxcursed
+  use: []
   proxies: []
 - name: FreeAirSecondary
   type: url-test

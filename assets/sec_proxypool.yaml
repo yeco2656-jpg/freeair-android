@@ -1,1 +1,2 @@
-proxies: []
+proxies:
+    - {name: "ProxyPool|🇭🇰 香港 | HKG", server: 202.85.53.7, port: 48826, type: vless, uuid: c190fa36-269d-4de8-9a34-79125242f061, tls: false, servername: 202.85.53.7, client-fingerprint: chrome, network: ws, ws-opts: {path: "/?ed=2560", headers: {Host: 202.85.53.7}}, udp: true}

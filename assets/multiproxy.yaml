@@ -1,9 +1,0 @@
-proxies:
-- name: 4n0nymou3|🇱🇻
-  type: ss
-  server: 188.130.154.46.nip.io
-  port: 7341
-  cipher: chacha20-ietf-poly1305
-  password: lDN3-HvU52AWpjQj0Di21PUQO2CA5C2_
-  udp: true
-  skip-cert-verify: true
