@@ -1,0 +1,78 @@
+proxies:
+- name: 'Splatedk|🇩🇪 Германия #20 | 144ms | 26.1 Mbps'
+  type: vless
+  server: cache-24.antiviruses.cc
+  port: 443
+  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cache-24.antiviruses.cc
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: gTA-nG-APnxj6Eby-ynDRnJCppV0Ga6twDxUqbXg1yg
+    short-id: 59ed248434b1c168
+- name: 'Splatedk|🇩🇪 Германия #23 | 151ms | 5.1 Mbps'
+  type: vless
+  server: repo-25.antiviruses.cc
+  port: 443
+  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: repo-25.antiviruses.cc
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: gTA-nG-APnxj6Eby-ynDRnJCppV0Ga6twDxUqbXg1yg
+    short-id: 59ed248434b1c168
+- name: 'Splatedk|🇩🇪 Германия #24 | 153ms | 27.1 Mbps'
+  type: vless
+  server: 5.129.222.191
+  port: 443
+  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cache-24.antiviruses.cc
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: gTA-nG-APnxj6Eby-ynDRnJCppV0Ga6twDxUqbXg1yg
+    short-id: 59ed248434b1c168
+- name: 'Splatedk|🇩🇪 Германия #32 | 187ms | 35.9 Mbps'
+  type: vless
+  server: 82.41.188.158
+  port: 443
+  uuid: 0381455c-bfd2-44f0-8537-127e168a04a1
+  udp: true
+  network: tcp
+  tls: true
+  servername: f3b21at.de23.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: lneTk9CP66okHF_VgXVaSj_QNpRzEmvrAmRxmux5JVU
+    short-id: 08485ad122fafbd5
+- name: 'Splatedk|🇺🇸 США #18 | 245ms | 21.0 Mbps'
+  type: hysteria2
+  server: 38.49.36.200
+  port: 443
+  password: d5wo6l4OL1XFFKvuPsdgQ1RzA2y5Q3ogsgPtDGzshrU
+  sni: cn2-1.biuioi.eu.org
+  obfs: salamander
+  obfs-password: leFUknfESapoVBKprUHdvzumlf_E7KprhAFwOAsgnGI
+- name: 'Splatedk|🇺🇸 США #20 | 251ms | 18.2 Mbps'
+  type: vless
+  server: 195.209.220.116
+  port: 39156
+  uuid: 2f3bd0d8-8fbd-4ca6-881c-b47190bc7a4c
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 271406t.us6.brisbyne.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: -KBzt9ibCbViMEiRz52IkmCdOzH1FPK8rNcH7gtuYQ4
+    short-id: 692d9ed6155c3a47

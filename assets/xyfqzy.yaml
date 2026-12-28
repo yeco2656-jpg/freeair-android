@@ -1,0 +1,14 @@
+proxies:
+- alpn:
+  - h3
+  auth_str: dongtaiwang.com
+  down: '100'
+  name: XYFQZY|🇺🇸US - udptoos.com
+  obfs: ''
+  port: '35678'
+  protocol: ''
+  server: 204.202.24.20
+  skip-cert-verify: true
+  sni: ''
+  type: hysteria
+  up: '100'

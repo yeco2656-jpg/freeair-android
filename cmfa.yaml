@@ -1,0 +1,1377 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: true
+unified-delay: true
+tcp-concurrent: true
+find-process-mode: 'off'
+sniffer:
+  enable: true
+  sniff:
+    HTTP:
+      ports:
+      - 80
+      - 8080-8880
+      override-destination: true
+    TLS:
+      ports:
+      - 443
+      - 8443
+profile:
+  store-selected: true
+proxies:
+- name: Ariyan|🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪
+  type: vmess
+  server: 151.242.31.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- type: vless
+  server: 13.141.36.33
+  port: 443
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  packet-encoding: xudp
+  tls: true
+  reality-opts:
+    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+    short-id: f72d4a2c7cbbacb1
+  client-fingerprint: chrome
+  servername: 80cb66x.nl13.h1clayd.click
+  network: xhttp
+  xhttp-opts:
+    path: /d610f026b146
+    host: 80cb66x.nl13.h1clayd.click
+    mode: auto
+  name: ClashSubURL|8元老牌专线机场：cczzuu.top
+- type: vmess
+  server: 151.242.31.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: ClashSubURL|德国_黑森州_01
+- type: vmess
+  server: 64.204.147.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: ClashSubURL|德国_黑森州_02
+- name: 'Hautuiye|🇺🇸 美国 | USA #3'
+  type: vless
+  server: 140.248.145.242
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: piracy-android.video-streams.org
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: piracy-android.video-streams.org
+- name: 'Hautuiye|🇺🇸 美国 | USA #4'
+  type: vless
+  server: piracy-android.video-streams.org
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: piracy-android.video-streams.org
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: piracy-android.video-streams.org
+- name: Hautuiye|🇩🇪 德国 | DEU
+  type: vmess
+  server: 64.204.147.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 'Hautuiye|🇩🇪 德国 | DEU #2'
+  type: vmess
+  server: 64.204.147.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 'Hautuiye|🇩🇪 德国 | DEU #3'
+  type: vmess
+  server: 151.242.31.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 'Hautuiye|🇩🇪 德国 | DEU #4'
+  type: vmess
+  server: 151.242.31.177
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  encryption: none
+  name: Komeiji|BY|非代理·原生|01
+  network: xhttp
+  port: 443
+  server: 134.17.14.124
+  servername: byw-2.avito.business
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8d562809-fcba-4612-a8bb-e5e008c36112
+  xhttp-opts:
+    mode: stream-one
+    path: /api/v2/upload/8a3f1c5be24d2854
+    reuse-settings:
+      h-keep-alive-period: 45
+      h-max-request-times: 1200-1800
+      h-max-reusable-secs: 3600-6000
+      max-connections: '2'
+  xudp: true
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  encryption: none
+  name: Komeiji|BY|非代理·原生|02
+  network: xhttp
+  packet-encoding: xudp
+  port: 443
+  server: 134.17.14.102
+  servername: byw-3.avito.business
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8d562809-fcba-4612-a8bb-e5e008c36112
+  xhttp-opts:
+    mode: stream-one
+    path: /api/v2/upload/8a3f1c5be24d2854
+    reuse-settings:
+      h-keep-alive-period: 45
+      h-max-request-times: 1200-1800
+      h-max-reusable-secs: 3600-6000
+      max-connections: '2'
+  xudp: true
+- down: ''
+  name: Komeiji|美国|非代理·原生|03
+  obfs: salamander
+  obfs-password: leFUknfESapoVBKprUHdvzumlf_E7KprhAFwOAsgnGI
+  password: d5wo6l4OL1XFFKvuPsdgQ1RzA2y5Q3ogsgPtDGzshrU
+  port: 443
+  server: cn2-1.biuioi.eu.org
+  skip-cert-verify: false
+  sni: cn2-1.biuioi.eu.org
+  type: hysteria2
+  udp: true
+  up: ''
+- type: hysteria
+  name: Komeiji|美国|非代理·原生|05
+  server: 137.175.82.41
+  port: 25673
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- type: hysteria
+  name: Komeiji|美国|非代理·原生|06
+  server: 137.175.82.42
+  port: 25671
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- name: Komeiji|美国|代理·原生|01
+  server: 204.202.24.20
+  port: 35678
+  type: hysteria
+  auth-str: dongtaiwang.com
+  up: 100
+  down: 100
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: Komeiji|英国|非代理·广播|01
+  type: vless
+  server: 187.55.33.19
+  port: 825
+  uuid: d8b42cd5-b149-4356-9e61-111111111111
+  udp: true
+- name: Komeiji|英国|非代理·广播|02
+  port: 837
+  server: 187.55.33.19
+  type: vless
+  uuid: d8b42cd5-b149-4356-9e61-444444444444
+- name: Komeiji|英国|非代理·广播|03
+  type: vless
+  server: 89.207.179.114
+  port: 837
+  uuid: d8b42cd5-b149-4356-9e61-444444444444
+  udp: true
+- name: Komeiji|英国|非代理·广播|04
+  type: vless
+  server: 187.55.33.19
+  port: 824
+  uuid: d8b42cd5-b149-4356-9e61-111111111111
+  udp: true
+- name: Komeiji|美国|非代理·原生|07
+  server: 137.175.82.41
+  port: 25674
+  type: hysteria
+  auth-str: dongtaiwang.com
+  up: 20
+  down: 20
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: Komeiji|波兰|非代理·广播|01
+  type: vless
+  server: dl-39.antiviruses.cc
+  port: 443
+  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
+  udp: true
+  tls: true
+  servername: dl-39.antiviruses.cc
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 5ACmogKrN-Hr55Eie3O9Rq9zd7kyYXinzNO5pgZpUgo
+    short-id: dacec8b2f96e897e
+- name: Komeiji|德国|非代理·广播|01
+  type: vless
+  server: cache-46.antiviruses.cc
+  port: 443
+  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
+  udp: true
+  tls: true
+  servername: cache-46.antiviruses.cc
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: gTA-nG-APnxj6Eby-ynDRnJCppV0Ga6twDxUqbXg1yg
+    short-id: 59ed248434b1c168
+- name: Komeiji|荷兰|非代理·广播|02
+  server: 172.235.164.147
+  port: 47751
+  type: hysteria2
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  auth: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  sni: api.push.apple.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+  udp: true
+- name: Komeiji|拉脱维亚|非代理·广播|01
+  type: ss
+  server: 188.130.154.46.nip.io
+  port: 7341
+  cipher: chacha20-ietf-poly1305
+  password: lDN3-HvU52AWpjQj0Di21PUQO2CA5C2_
+  udp: true
+- name: Komeiji|美国|非代理·原生|08
+  server: 38.174.184.195
+  port: 25674
+  type: hysteria
+  auth-str: dongtaiwang.com
+  up: 20
+  down: 20
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- type: hysteria
+  name: Komeiji|美国|非代理·原生|09
+  server: 137.175.82.43
+  port: 25672
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- name: Komeiji|美国|非代理·原生|10
+  server: 137.175.82.41
+  port: 25671
+  type: hysteria
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: Komeiji|荷兰|非代理·广播|03
+  type: vless
+  server: 83.141.92.243
+  port: 17443
+  uuid: 44a20acd-da91-45ae-9074-9a3886a61a17
+  udp: true
+  tls: true
+  servername: 83-141-92-243.sslip.io
+  network: ws
+  ws-opts:
+    path: /smf-blank-nl-7827cb86c47846?smf_observe=gN9qRr7CwXqKQWso9m7P2MO48rl-OxbbQYBVfybYCuY
+    headers:
+      Host: 83-141-92-243.sslip.io
+- alpn:
+  - h3
+  auth: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  down: 200
+  name: Komeiji|荷兰|非代理·广播|04
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  port: 47751
+  server: 172.233.38.94
+  skip-cert-verify: true
+  sni: api.push.apple.com
+  type: hysteria2
+  udp: true
+  up: 100
+- name: Komeiji|美国|非代理·原生|11
+  server: 137.175.82.44
+  port: 25673
+  type: hysteria
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- type: hysteria
+  name: Komeiji|美国|非代理·原生|12
+  server: 137.175.82.42
+  port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '20'
+  down: '20'
+  auth-str: dongtaiwang.com
+- type: hysteria
+  name: Komeiji|美国|非代理·原生|13
+  server: 137.175.82.41
+  port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- name: Komeiji|德国|非代理·广播|03
+  type: vmess
+  server: 151.242.31.177
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Komeiji|美国|非代理·原生|14
+  server: 137.175.82.41
+  port: 45678
+  type: hysteria
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: Komeiji|美国|非代理·原生|15
+  server: 137.175.82.41
+  port: 25672
+  type: hysteria
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: Komeiji|德国|代理·广播|01
+  type: vless
+  server: knoll.antiviruses.cc
+  port: 443
+  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
+  udp: true
+  tls: true
+  servername: knoll.antiviruses.cc
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JAnDjHKuc2biWdqqXD9nPtARVsR2oJ8DgqpTljhcfUM
+    short-id: 5483a67ef2a63f1a
+- name: Komeiji|美国|非代理·原生|16
+  server: 137.175.82.44
+  port: 20022
+  type: hysteria
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: Komeiji|德国|代理·广播|02
+  type: vmess
+  server: 82.153.62.171
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: Komeiji|德国|代理·广播|03
+  type: vless
+  server: pkg-15.antiviruses.cc
+  port: 443
+  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
+  udp: true
+  tls: true
+  servername: pkg-15.antiviruses.cc
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1I5B7r-0CoCuI0S4L9BmdUnlP767r9JchVpf43wQdg8
+    short-id: 9370b028fd1c12fd
+- name: Komeiji|德国|代理·广播|04
+  type: vless
+  server: repo-25.antiviruses.cc
+  port: 443
+  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
+  udp: true
+  tls: true
+  servername: repo-25.antiviruses.cc
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: gTA-nG-APnxj6Eby-ynDRnJCppV0Ga6twDxUqbXg1yg
+    short-id: 59ed248434b1c168
+- name: Komeiji|德国|代理·广播|05
+  type: vless
+  server: mirror-53.antiviruses.cc
+  port: 443
+  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
+  udp: true
+  tls: true
+  servername: mirror-53.antiviruses.cc
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: pT1-GkLmb-EneIRnj8r9q-UNbnOQnNEdXz-RQQvTlSM
+    short-id: f6c54ec794ca0eb2
+- name: Komeiji|波兰|代理·广播|01
+  server: 82.41.188.145
+  port: 443
+  type: vless
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  tls: true
+  reality-opts:
+    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
+    short-id: c03a3603d7c73b68
+  servername: 5852aax.pl7.fernpath.top
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /6f05d6ead046
+    host: 5852aax.pl7.fernpath.top
+    mode: auto
+  udp: true
+- name: Komeiji|美国|代理·原生|02
+  type: vless
+  server: 140.248.145.242
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  udp: true
+  tls: true
+  servername: piracy-android.video-streams.org
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: piracy-android.video-streams.org
+- name: Komeiji|德国|代理·广播|06
+  type: vless
+  server: update-70.antiviruses.cc
+  port: 443
+  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
+  udp: true
+  tls: true
+  servername: update-70.antiviruses.cc
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: gTA-nG-APnxj6Eby-ynDRnJCppV0Ga6twDxUqbXg1yg
+    short-id: 59ed248434b1c168
+- client-fingerprint: chrome
+  encryption: none
+  name: Komeiji|美国|代理·原生|03
+  network: ws
+  port: 443
+  server: guessable-turnpikes.cdn-content.com
+  servername: guessable-turnpikes.cdn-content.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  ws-opts:
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36
+    path: /ws
+  xudp: true
+- name: Komeiji|美国|代理·原生|04
+  type: vless
+  server: piracy-android.video-streams.org
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  udp: true
+  tls: true
+  servername: piracy-android.video-streams.org
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: piracy-android.video-streams.org
+- name: Komeiji|波兰|代理·广播|02
+  type: vless
+  server: 82.41.162.158
+  port: 443
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  udp: true
+  tls: true
+  servername: 5852aax.pl7.fernpath.top
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
+    short-id: c03a3603d7c73b68
+  network: xhttp
+  xhttp-opts:
+    path: /6f05d6ead046
+    host: 5852aax.pl7.fernpath.top
+    mode: auto
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: Komeiji|波兰|代理·广播|03
+  network: xhttp
+  port: 2053
+  server: 179.253.95.137
+  servername: streamlive.portal-guard.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 786a8581-f9a3-4511-826f-8de315de4e52
+  xhttp-opts:
+    host: streamlive.portal-guard.com
+    mode: auto
+    path: /assets/stream-7e92c4/
+  xudp: true
+- name: 4n0nymou3|🇱🇻
+  type: ss
+  server: 188.130.154.46.nip.io
+  port: 7341
+  cipher: chacha20-ietf-poly1305
+  password: lDN3-HvU52AWpjQj0Di21PUQO2CA5C2_
+  udp: true
+  skip-cert-verify: true
+- name: 官方|🇺🇸 美国 圣何塞 · Hysteria · 20022 · 82.41
+  type: hysteria
+  server: 137.175.82.41
+  port: 20022
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 官方|🇺🇸 美国 圣何塞 · Hysteria · 25671 · 82.42
+  type: hysteria
+  server: 137.175.82.42
+  port: 25671
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 官方|🇺🇸 美国 圣何塞 · Hysteria · 25672 · 82.43
+  type: hysteria
+  server: 137.175.82.43
+  port: 25672
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 官方|🇺🇸 美国 圣何塞 · Hysteria · 25673 · 82.44
+  type: hysteria
+  server: 137.175.82.44
+  port: 25673
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 184.194
+  type: hysteria
+  server: 38.174.184.194
+  port: 35678
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  protocol: udp
+  up: 20 Mbps
+  down: 20 Mbps
+- name: 官方|🇺🇸 美国 圣何塞 · Hysteria · 25674 · 184.195
+  type: hysteria
+  server: 38.174.184.195
+  port: 25674
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  protocol: udp
+  up: 20 Mbps
+  down: 20 Mbps
+- name: 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.21
+  type: hysteria
+  server: 204.202.24.21
+  port: 35678
+  skip-cert-verify: true
+  auth-str: dongtaiwang.com
+  sni: www.bing.com
+  alpn:
+  - h3
+  protocol: udp
+  up: 20 Mbps
+  down: 20 Mbps
+- name: 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.22
+  type: hysteria
+  server: 204.202.24.22
+  port: 35678
+  skip-cert-verify: true
+  auth-str: dongtaiwang.com
+  sni: www.bing.com
+  alpn:
+  - h3
+  protocol: udp
+  up: 20 Mbps
+  down: 20 Mbps
+- name: 官方|🇫🇷 法国 巴黎 · VLESS · 37783 · 14
+  type: vless
+  server: 2001:bc8:32d7:302::14
+  port: 37783
+  uuid: a289c660-1b12-432b-a06c-c2ae469272b0
+  network: xhttp
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  encryption: mlkem768x25519plus.native.0rtt.I5ge5qOTUhKE8xpufKI84yktvqqG9qkViwYe20uFZUyGwbnK7QMv6Tih0subInSmZTyem1QFG1CDFvGfgMBu3Yw1ryNJfGjMnALAqZawBoukaROcTzxXmFAzuejDalyhxxfNJkeUefW3biOHIzcu_AairYSvJ8l_iHJpKVEKXZWPQWiq-tm_nPJz_oDDhFElaCHKnCslodSen2M6afQQ0HYKc6nKZmZwc1cHG1GKW9xHx6CBfLhFVOhT62tCvbxShul1NJgL-shELnovAtS1aHBFQKDOIiJYC7Ww0awUfsyGIFhnJIhdnqFHnkG7sOcdiWiH-ZkQ11p065zAWEQ14HTOi-aqCAsnWNwdRxwj1_qlArYd3nNF1dXKARRikbMFutC5GyyvSJxk7XwHRGWoK_q6_zK2amtIrsin6tov5kKs3UqywFJMJ2rMtgYZXpvK_TdXumLGUimIq9vFW7idpbMlv9F84NY8UbtrkyB87IQwdKqbtnuOMzxkYik-i9N5vaKcXLSdOGRpMgAKSMt5NbSyllcEh6qUTZoVb_h8ZmYij8csvbGWxodCj1WvOGoRtGGnTSpWMdG3X3ZxXlhNQ6tpIPGTfxkzjPtRjHQDcqm0fgrLjWONnkGxMQRO-Wi50vzNPzW9Vuy5BlZszdGqpjLNRLGw24JTAYKXpxiUkTxUxhO3LRC8kMvGVBgxjImwmwev1IqfPiVIMSwhV0FAMNw27nALh0qyPnNLbFpbTFuTL6V83YypFDl1yahns_AE86ufKnSAaSs_0PwMM_ZDfkhE7nRKCygaD9UjWWygRWq6fZarZahcTAqrZUYPXWxqDsrE7VRYO3ch70AHi6ZXTyKR1YcyM0Kiw3S0kxpjbtWReOJ3lXwry-BjcusDKhRsAxErDIBD6IFuY5ucRTtpfPoNgiq7rSFG8SFNvTe-_wh39Bwjj3JeRnw6kzujiKgxGiAH9GYm6LVvG2ljdWacJjSyoDE6mbFwgRCGdDh4h6eMCPs7hjQmNByx76lb0PYt-BuD9xCfiEFMoKJzTjWUvOy1gbmOrjY5xtkkByo8PCS40YRqXiYQ0Me9U5t_lsdxrvO6f7ajFHBNp_IiQOAstWu9UKC2hiABnVWbHaTFeQSp0tAx9rm5vehC0_a3EAHByGzGFUQ-QWpUO5mvGzZKpPVQrgovg2GsgepxgOMymOgv2CbLNKiwAJJyjDe5d5yXiueH3ZdppJqepXrOGuGOn3e-8RKVu3I-nCp-aMS769Yl5mmS8BYOpxW3HseSzZZMIta4hjsa7hqSgmycflvLV5x-8bM9iBFZ7iOey9oYyEkEbFN-6-Alh2dQfopjE2QNFqW6KatBKHXKHNVoayoc4ZegDKPNAEnAo9wIHkBpDFC-fVoCkGMDcRSeNbF67keruuE0xfMA8ltaklEyRwMcxVQwMhILq6vKlzpJF9OJMGVg5amP_-i4NAsKEfC8Ayp61gByykoWKTWkuLAEAYtXXNIfQ9BPvZca1BITgpC69lapO4SH1UAZ4KRxOTVtbHES_GsjM_lkTv940p3IDkG7jfvxIfY_Q9C3QVbkilRpPvg
+  servername: www.yahoo.com
+  reality-opts:
+    public-key: tQeEamJmYVUUfjRLX7ETvMnPj4DrHzRhR5TI684oYgg
+    short-id: 21569dd6
+  client-fingerprint: chrome
+  xhttp-opts:
+    path: /OCrp5Ajs
+    mode: auto
+- name: 官方|🇺🇸 美国 圣何塞 · ShadowQUIC · 25443 · 0.165
+  type: shadowquic
+  server: 198.247.0.165
+  port: 25443
+  username: dongtaiwang.com
+  password: dongtaiwang.com
+  sni: www.yahoo.com
+  alpn:
+  - h3
+  congestion-controller: bbr
+  zero-rtt: true
+  udp-over-stream: false
+- name: OpenProxyList|🇩🇪[openproxylist.com] vmess-DE
+  type: vmess
+  server: 82.153.62.171
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 'OpenProxyList|🇩🇪[openproxylist.com] vmess-DE #3'
+  type: vmess
+  server: 151.242.31.177
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: Shaoyou|\U0001F1E9\U0001F1EADE_1|1.3MB/s
+  port: 1270
+  server: 64.204.147.80
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- auth: capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv
+  name: Shaoyou|\U0001F1E9\U0001F1EADE_2|4.3MB/s
+  obfs: salamander
+  obfs-password: 3EVwb0oCVHdstdqF
+  password: capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv
+  port: 8444
+  server: 89.163.239.238
+  skip-cert-verify: true
+  sni: vpn.local
+  type: hysteria2
+  udp: true
+- alpn:
+  - h3
+  auth-str: github.com/Alvin9999-newpac/fanqiang
+  auth_str: github.com/Alvin9999-newpac/fanqiang
+  down: 20
+  name: Shaoyou|\U0001F1EB\U0001F1F7FR_1|1.3MB/s
+  port: 55668
+  server: 195.154.44.227
+  skip-cert-verify: true
+  type: hysteria
+  up: 20
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: Shaoyou|\U0001F1EB\U0001F1F7FR_2|1.3MB/s
+  port: 24667
+  protocol: udp
+  server: 62.210.70.191
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 11
+- client-fingerprint: chrome
+  name: Shaoyou|\U0001F1ED\U0001F1F0HK_1|3.6MB/s
+  network: ws
+  port: 48826
+  server: 202.85.53.7
+  servername: 202.85.53.7
+  tls: false
+  type: vless
+  udp: true
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  ws-opts:
+    headers:
+      Host: 202.85.53.7
+    path: /?ed=2560
+- client-fingerprint: qq
+  name: Shaoyou|\U0001F1F3\U0001F1F1NL_1|1.1MB/s
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+    short-id: f72d4a2c7cbbacb1
+  server: 164.37.224.249
+  servername: 80cb66x.nl13.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  xhttp-opts:
+    host: 80cb66x.nl13.h1clayd.click
+    mode: auto
+    path: /d610f026b146
+- alpn:
+  - h3
+  auth: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  down: 200
+  name: Shaoyou|\U0001F1F3\U0001F1F1NL_2|2.2MB/s
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  port: 47751
+  server: 172.233.38.94
+  skip-cert-verify: true
+  sni: api.push.apple.com
+  type: hysteria2
+  udp: true
+  up: 100
+- client-fingerprint: firefox
+  name: Shaoyou|\U0001F1F5\U0001F1F1PL_2|1.7MB/s
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: FMPEWEAKuMAf6ctTBsJsbyBcOOQUEaCg8q1sTPyMelY
+    short-id: 28fcf2c0380198f5
+  server: 736ad4x.pl9.pellwick.top
+  servername: 736ad4x.pl9.pellwick.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: d6eaeee8-a38b-496a-9db1-2108a9776597
+  xhttp-opts:
+    host: 736ad4x.pl9.pellwick.top
+    mode: auto
+    path: /ddc52d57ac92
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: Shaoyou|\U0001F1EB\U0001F1F7FR_3|3.5MB/s
+  password: CiK7coMJSTGbfhRFYJGCDJQM
+  port: '21402'
+  server: eu1.px.enzonic.com
+  skip-cert-verify: false
+  sni: eu1.px.enzonic.com
+  type: trojan
+  udp: true
+- client-fingerprint: firefox
+  encryption: none
+  name: Shaoyou|\U0001F1F5\U0001F1F1PL_3|1013KB/s
+  network: xhttp
+  port: '2053'
+  server: 179.253.95.172
+  servername: streamlive.portal-guard.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f1e1ac72-7611-4438-acd3-e33454773620
+  xhttp-opts:
+    host: streamlive.portal-guard.com
+    mode: auto
+    path: /assets/stream-7e92c4/
+  xudp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 20 Mbps
+  name: Shaoyou|\U0001F1FA\U0001F1F8US_3|1.4MB/s
+  port: 35678
+  protocol: udp
+  server: 204.202.24.21
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria
+  up: 20 Mbps
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: Shaoyou|\U0001F1EB\U0001F1F7FR_4|1.2MB/s
+  port: 36699
+  protocol: udp
+  server: 163.172.117.163
+  skip-cert-verify: true
+  type: hysteria
+  up: 11
+- name: Shaoyou|\U0001F1E8\U0001F1E6CA_1|2.8MB/s
+  obfs: salamander
+  obfs-password: KCxd7iT2uwrrWvLM
+  password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
+  port: 8444
+  server: 66.70.179.198
+  skip-cert-verify: true
+  sni: vpn.local
+  type: hysteria2
+  x-toolall-mihomo: true
+- name: Shaoyou|\U0001F1E8\U0001F1E6CA_2|2.9MB/s
+  port: 824
+  server: 187.55.33.19
+  type: vless
+  uuid: d8b42cd5-b149-4356-9e61-111111111111
+- name: Shaoyou|\U0001F1E8\U0001F1E6CA_3|1.2MB/s
+  port: 825
+  server: 187.55.33.19
+  type: vless
+  uuid: d8b42cd5-b149-4356-9e61-111111111111
+- down: ''
+  fingerprint: ''
+  name: Shaoyou|\U0001F1FA\U0001F1F8US_13|4.9MB/s
+  obfs: salamander
+  obfs-password: leFUknfESapoVBKprUHdvzumlf_E7KprhAFwOAsgnGI
+  password: d5wo6l4OL1XFFKvuPsdgQ1RzA2y5Q3ogsgPtDGzshrU
+  port: '443'
+  server: cn2-1.biuioi.eu.org
+  skip-cert-verify: false
+  sni: cn2-1.biuioi.eu.org
+  type: hysteria2
+  up: ''
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: Shaoyou|\U0001F1F5\U0001F1F1PL_4|1.1MB/s
+  network: xhttp
+  port: '2053'
+  server: 179.253.95.188
+  servername: streamlive.portal-guard.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 932fc3dd-5fb7-439b-8a2f-22280fdcea86
+  xhttp-opts:
+    host: streamlive.portal-guard.com
+    mode: auto
+    path: /assets/stream-7e92c4/
+  xudp: true
+- client-fingerprint: chrome
+  name: Shaoyou|\U0001F1F5\U0001F1F1PL_5|1.6MB/s
+  network: xhttp
+  port: '2053'
+  server: 179.253.95.106
+  servername: streamlive.portal-guard.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 786a8581-f9a3-4511-826f-8de315de4e52
+  xhttp-opts:
+    host: streamlive.portal-guard.com
+    mode: auto
+    path: /assets/stream-7e92c4/
+  xudp: true
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  encryption: none
+  name: Shaoyou|\U0001F1E7\U0001F1FEBY_1|1.4MB/s
+  network: xhttp
+  port: '443'
+  server: 134.17.14.102
+  servername: byw-3.avito.business
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8d562809-fcba-4612-a8bb-e5e008c36112
+  xhttp-opts:
+    mode: stream-one
+    path: /api/v2/upload/8a3f1c5be24d2854
+    reuse-settings:
+      h-keep-alive-period: 45
+      h-max-request-times: 1200-1800
+      h-max-reusable-secs: 3600-6000
+      max-connections: '2'
+  xudp: true
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: Shaoyou|\U0001F1F5\U0001F1F1PL_6|1.4MB/s
+  network: xhttp
+  port: '2053'
+  server: 179.253.95.154
+  servername: streamlive.portal-guard.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 786a8581-f9a3-4511-826f-8de315de4e52
+  xhttp-opts:
+    host: streamlive.portal-guard.com
+    mode: auto
+    path: /assets/stream-7e92c4/
+  xudp: true
+- name: 'Splatedk|🇩🇪 Германия #20 | 144ms | 26.1 Mbps'
+  type: vless
+  server: cache-24.antiviruses.cc
+  port: 443
+  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cache-24.antiviruses.cc
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: gTA-nG-APnxj6Eby-ynDRnJCppV0Ga6twDxUqbXg1yg
+    short-id: 59ed248434b1c168
+- name: 'Splatedk|🇩🇪 Германия #23 | 151ms | 5.1 Mbps'
+  type: vless
+  server: repo-25.antiviruses.cc
+  port: 443
+  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: repo-25.antiviruses.cc
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: gTA-nG-APnxj6Eby-ynDRnJCppV0Ga6twDxUqbXg1yg
+    short-id: 59ed248434b1c168
+- name: 'Splatedk|🇩🇪 Германия #24 | 153ms | 27.1 Mbps'
+  type: vless
+  server: 5.129.222.191
+  port: 443
+  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cache-24.antiviruses.cc
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: gTA-nG-APnxj6Eby-ynDRnJCppV0Ga6twDxUqbXg1yg
+    short-id: 59ed248434b1c168
+- name: 'Splatedk|🇩🇪 Германия #32 | 187ms | 35.9 Mbps'
+  type: vless
+  server: 82.41.188.158
+  port: 443
+  uuid: 0381455c-bfd2-44f0-8537-127e168a04a1
+  udp: true
+  network: tcp
+  tls: true
+  servername: f3b21at.de23.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: lneTk9CP66okHF_VgXVaSj_QNpRzEmvrAmRxmux5JVU
+    short-id: 08485ad122fafbd5
+- name: 'Splatedk|🇺🇸 США #18 | 245ms | 21.0 Mbps'
+  type: hysteria2
+  server: 38.49.36.200
+  port: 443
+  password: d5wo6l4OL1XFFKvuPsdgQ1RzA2y5Q3ogsgPtDGzshrU
+  sni: cn2-1.biuioi.eu.org
+  obfs: salamander
+  obfs-password: leFUknfESapoVBKprUHdvzumlf_E7KprhAFwOAsgnGI
+- name: 'Splatedk|🇺🇸 США #20 | 251ms | 18.2 Mbps'
+  type: vless
+  server: 195.209.220.116
+  port: 39156
+  uuid: 2f3bd0d8-8fbd-4ca6-881c-b47190bc7a4c
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 271406t.us6.brisbyne.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: -KBzt9ibCbViMEiRz52IkmCdOzH1FPK8rNcH7gtuYQ4
+    short-id: 692d9ed6155c3a47
+- alpn:
+  - h3
+  auth_str: dongtaiwang.com
+  down: '100'
+  name: XYFQZY|🇺🇸US - udptoos.com
+  obfs: ''
+  port: '35678'
+  protocol: ''
+  server: 204.202.24.20
+  skip-cert-verify: true
+  sni: ''
+  type: hysteria
+  up: '100'
+- name: 'ZXCursed|🇺🇸 United States | [*CIDR] #3'
+  type: vless
+  server: 129.101.106.202
+  port: 443
+  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: repo-25.antiviruses.cc
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: gTA-nG-APnxj6Eby-ynDRnJCppV0Ga6twDxUqbXg1yg
+    short-id: 59ed248434b1c168
+- name: 'ZXCursed|🇺🇸 United States | [*CIDR] #7'
+  type: vless
+  server: 201.34.130.108
+  port: 443
+  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: dl-39.antiviruses.cc
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 5ACmogKrN-Hr55Eie3O9Rq9zd7kyYXinzNO5pgZpUgo
+    short-id: dacec8b2f96e897e
+- name: 'ZXCursed|🇺🇸 United States | [*CIDR] #18'
+  type: vless
+  server: mirror-53.antiviruses.cc
+  port: 443
+  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: mirror-53.antiviruses.cc
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: pT1-GkLmb-EneIRnj8r9q-UNbnOQnNEdXz-RQQvTlSM
+    short-id: f6c54ec794ca0eb2
+- name: 官方|🇫🇷 法国 巴黎 · Hysteria · 33221 · 70.191
+  type: hysteria
+  server: 62.210.70.191
+  port: 33221
+  skip-cert-verify: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  alpn:
+  - h3
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+- name: Zhuhai|NL - zhuhai.uk 05
+  type: hysteria2
+  server: 172.233.38.94
+  port: 47751
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  sni: api.push.apple.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+proxy-groups:
+- name: FreeAir
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  tolerance: 80
+  timeout: 8000
+  max-failed-times: 3
+  lazy: true
+  expected-status: 204
+  proxies:
+  - Ariyan|🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪
+  - ClashSubURL|8元老牌专线机场：cczzuu.top
+  - ClashSubURL|德国_黑森州_01
+  - ClashSubURL|德国_黑森州_02
+  - 'Hautuiye|🇺🇸 美国 | USA #3'
+  - 'Hautuiye|🇺🇸 美国 | USA #4'
+  - Hautuiye|🇩🇪 德国 | DEU
+  - 'Hautuiye|🇩🇪 德国 | DEU #2'
+  - 'Hautuiye|🇩🇪 德国 | DEU #3'
+  - 'Hautuiye|🇩🇪 德国 | DEU #4'
+  - Komeiji|BY|非代理·原生|01
+  - Komeiji|BY|非代理·原生|02
+  - Komeiji|美国|非代理·原生|03
+  - Komeiji|美国|非代理·原生|05
+  - Komeiji|美国|非代理·原生|06
+  - Komeiji|美国|代理·原生|01
+  - Komeiji|英国|非代理·广播|01
+  - Komeiji|英国|非代理·广播|02
+  - Komeiji|英国|非代理·广播|03
+  - Komeiji|英国|非代理·广播|04
+  - Komeiji|美国|非代理·原生|07
+  - Komeiji|波兰|非代理·广播|01
+  - Komeiji|德国|非代理·广播|01
+  - Komeiji|荷兰|非代理·广播|02
+  - Komeiji|拉脱维亚|非代理·广播|01
+  - Komeiji|美国|非代理·原生|08
+  - Komeiji|美国|非代理·原生|09
+  - Komeiji|美国|非代理·原生|10
+  - Komeiji|荷兰|非代理·广播|03
+  - Komeiji|荷兰|非代理·广播|04
+  - Komeiji|美国|非代理·原生|11
+  - Komeiji|美国|非代理·原生|12
+  - Komeiji|美国|非代理·原生|13
+  - Komeiji|德国|非代理·广播|03
+  - Komeiji|美国|非代理·原生|14
+  - Komeiji|美国|非代理·原生|15
+  - Komeiji|德国|代理·广播|01
+  - Komeiji|美国|非代理·原生|16
+  - Komeiji|德国|代理·广播|02
+  - Komeiji|德国|代理·广播|03
+  - Komeiji|德国|代理·广播|04
+  - Komeiji|德国|代理·广播|05
+  - Komeiji|波兰|代理·广播|01
+  - Komeiji|美国|代理·原生|02
+  - Komeiji|德国|代理·广播|06
+  - Komeiji|美国|代理·原生|03
+  - Komeiji|美国|代理·原生|04
+  - Komeiji|波兰|代理·广播|02
+  - Komeiji|波兰|代理·广播|03
+  - 4n0nymou3|🇱🇻
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 20022 · 82.41
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25671 · 82.42
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25672 · 82.43
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25673 · 82.44
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 184.194
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25674 · 184.195
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.21
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.22
+  - 官方|🇫🇷 法国 巴黎 · VLESS · 37783 · 14
+  - 官方|🇺🇸 美国 圣何塞 · ShadowQUIC · 25443 · 0.165
+  - OpenProxyList|🇩🇪[openproxylist.com] vmess-DE
+  - 'OpenProxyList|🇩🇪[openproxylist.com] vmess-DE #3'
+  - Shaoyou|\U0001F1E9\U0001F1EADE_1|1.3MB/s
+  - Shaoyou|\U0001F1E9\U0001F1EADE_2|4.3MB/s
+  - Shaoyou|\U0001F1EB\U0001F1F7FR_1|1.3MB/s
+  - Shaoyou|\U0001F1EB\U0001F1F7FR_2|1.3MB/s
+  - Shaoyou|\U0001F1ED\U0001F1F0HK_1|3.6MB/s
+  - Shaoyou|\U0001F1F3\U0001F1F1NL_1|1.1MB/s
+  - Shaoyou|\U0001F1F3\U0001F1F1NL_2|2.2MB/s
+  - Shaoyou|\U0001F1F5\U0001F1F1PL_2|1.7MB/s
+  - Shaoyou|\U0001F1EB\U0001F1F7FR_3|3.5MB/s
+  - Shaoyou|\U0001F1F5\U0001F1F1PL_3|1013KB/s
+  - Shaoyou|\U0001F1FA\U0001F1F8US_3|1.4MB/s
+  - Shaoyou|\U0001F1EB\U0001F1F7FR_4|1.2MB/s
+  - Shaoyou|\U0001F1E8\U0001F1E6CA_1|2.8MB/s
+  - Shaoyou|\U0001F1E8\U0001F1E6CA_2|2.9MB/s
+  - Shaoyou|\U0001F1E8\U0001F1E6CA_3|1.2MB/s
+  - Shaoyou|\U0001F1FA\U0001F1F8US_13|4.9MB/s
+  - Shaoyou|\U0001F1F5\U0001F1F1PL_4|1.1MB/s
+  - Shaoyou|\U0001F1F5\U0001F1F1PL_5|1.6MB/s
+  - Shaoyou|\U0001F1E7\U0001F1FEBY_1|1.4MB/s
+  - Shaoyou|\U0001F1F5\U0001F1F1PL_6|1.4MB/s
+  - 'Splatedk|🇩🇪 Германия #20 | 144ms | 26.1 Mbps'
+  - 'Splatedk|🇩🇪 Германия #23 | 151ms | 5.1 Mbps'
+  - 'Splatedk|🇩🇪 Германия #24 | 153ms | 27.1 Mbps'
+  - 'Splatedk|🇩🇪 Германия #32 | 187ms | 35.9 Mbps'
+  - 'Splatedk|🇺🇸 США #18 | 245ms | 21.0 Mbps'
+  - 'Splatedk|🇺🇸 США #20 | 251ms | 18.2 Mbps'
+  - XYFQZY|🇺🇸US - udptoos.com
+  - 'ZXCursed|🇺🇸 United States | [*CIDR] #3'
+  - 'ZXCursed|🇺🇸 United States | [*CIDR] #7'
+  - 'ZXCursed|🇺🇸 United States | [*CIDR] #18'
+- name: FreeAirSecondary
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  tolerance: 80
+  timeout: 8000
+  max-failed-times: 3
+  lazy: true
+  expected-status: 204
+  proxies:
+  - 官方|🇫🇷 法国 巴黎 · Hysteria · 33221 · 70.191
+  - Zhuhai|NL - zhuhai.uk 05
+- name: FreeAirOut
+  type: select
+  proxies:
+  - FreeAir
+  - FreeAirSecondary
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
+- GEOSITE,cn,DIRECT
+- GEOIP,CN,DIRECT,no-resolve
+- MATCH,FreeAirOut
+- IP-CIDR,169.254.0.0/16,DIRECT,no-resolve
+- IP-CIDR,224.0.0.0/4,DIRECT,no-resolve
+- IP-CIDR,255.255.255.255/32,DIRECT,no-resolve
+- IP-CIDR6,::1/128,DIRECT,no-resolve
+- IP-CIDR6,fc00::/7,DIRECT,no-resolve
+- IP-CIDR6,fe80::/10,DIRECT,no-resolve
+- IP-CIDR6,ff00::/8,DIRECT,no-resolve
+- DOMAIN-SUFFIX,local,DIRECT
+dns:
+  enable: true
+  listen: 127.0.0.1:1053
+  ipv6: true
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+  - '*.lan'
+  - '*.local'
+  - +.msftconnecttest.com
+  - +.msftncsi.com
+  default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  nameserver:
+  - https://dns.alidns.com/dns-query
+  - https://doh.pub/dns-query
+  proxy-server-nameserver:
+  - https://dns.alidns.com/dns-query

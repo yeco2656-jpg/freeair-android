@@ -34,13 +34,6 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
-  diversan:
-    type: file
-    path: ./providers/diversan.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
   hautuiye:
     type: file
     path: ./providers/hautuiye.yaml
@@ -62,9 +55,37 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
+  official:
+    type: file
+    path: ./providers/official.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  openproxylist:
+    type: file
+    path: ./providers/openproxylist.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
   shaoyou:
     type: file
     path: ./providers/shaoyou.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  splatedk:
+    type: file
+    path: ./providers/splatedk.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  xyfqzy:
+    type: file
+    path: ./providers/xyfqzy.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -351,11 +372,14 @@ proxy-groups:
   use:
   - ariyan
   - clashsuburl
-  - diversan
   - hautuiye
   - komeiji
   - multiproxy
+  - official
+  - openproxylist
   - shaoyou
+  - splatedk
+  - xyfqzy
   - zxcursed
   proxies: []
 - name: FreeAirSecondary

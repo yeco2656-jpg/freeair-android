@@ -13,6 +13,20 @@ proxies:
     path: /ws
     headers:
       Host: piracy-android.video-streams.org
+- name: 'Hautuiye|🇺🇸 美国 | USA #4'
+  type: vless
+  server: piracy-android.video-streams.org
+  port: 443
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: piracy-android.video-streams.org
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: piracy-android.video-streams.org
 - name: Hautuiye|🇩🇪 德国 | DEU
   type: vmess
   server: 64.204.147.98
@@ -53,17 +67,3 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: Hautuiye|瑞典+V2CROSS.COM
-  type: vless
-  server: imaginary-warren.video-streams.org
-  port: 443
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: imaginary-warren.video-streams.org
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: imaginary-warren.video-streams.org
