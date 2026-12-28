@@ -30,20 +30,6 @@ proxies:
   alpn:
   - h2
   - http/1.1
-- name: 'ZXCursed|🇺🇸 United States | [*CIDR] #2'
-  type: vless
-  server: 129.101.105.73
-  port: 443
-  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pkg-15.antiviruses.cc
-  flow: xtls-rprx-vision
-  client-fingerprint: edge
-  reality-opts:
-    public-key: 1I5B7r-0CoCuI0S4L9BmdUnlP767r9JchVpf43wQdg8
-    short-id: 9370b028fd1c12fd
 - name: 'ZXCursed|🇺🇸 United States | [*CIDR] #3'
   type: vless
   server: 129.101.106.202

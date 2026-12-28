@@ -41,13 +41,6 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
-  hautuiye:
-    type: file
-    path: ./providers/hautuiye.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
   komeiji:
     type: file
     path: ./providers/komeiji.yaml
@@ -380,7 +373,6 @@ proxy-groups:
   - ariyan
   - clashsuburl
   - diversan
-  - hautuiye
   - komeiji
   - multiproxy
   - official

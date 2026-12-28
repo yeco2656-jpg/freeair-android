@@ -16,35 +16,6 @@ proxies:
     path: /gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588
     headers:
       Host: hub.victoriamet.net
-- name: Diversan|🇩🇪 [WL] Сервер 8
-  type: vless
-  server: 188.225.62.37
-  port: 443
-  uuid: f1cdc512-1061-4f94-86f7-cac1870f5b9b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xcterm.com
-  client-fingerprint: firefox
-  alpn:
-  - h2
-  network: grpc
-  grpc-opts:
-    grpc-service-name: xcterm.de
-- name: Diversan|🇩🇪 [WL] Сервер 17
-  type: vless
-  server: 212.109.218.189
-  port: 443
-  uuid: 83c44052-7b61-4b4e-8e23-7f7e27c6ce16
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: www.lenovo.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE
-    short-id: 0c203e78519eb899
 - name: Diversan|🇬🇧 [WL] Сервер 65
   type: vless
   server: 201.24.113.15

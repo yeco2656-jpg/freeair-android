@@ -55,17 +55,6 @@ proxies:
   reality-opts:
     public-key: JAnDjHKuc2biWdqqXD9nPtARVsR2oJ8DgqpTljhcfUM
     short-id: 5483a67ef2a63f1a
-- name: 'Splatedk|🇵🇱 Польша #7 | 152ms | 10.3 Mbps'
-  type: vless
-  server: 177.3.254.85
-  port: 443
-  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: tls-101-148.antiviruses.cc
-  client-fingerprint: firefox
 - name: 'Splatedk|🇩🇪 Германия #24 | 153ms | 27.1 Mbps'
   type: vless
   server: 5.129.222.191
