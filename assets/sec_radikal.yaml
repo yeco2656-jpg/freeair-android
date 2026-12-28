@@ -1,0 +1,41 @@
+proxies:
+  - name: "Radikal|HK \\U0001F1ED\\U0001F1F0 | @Raydikalx | 52B86F"
+    server: 87.83.171.8
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "Radikal|HK \\U0001F1ED\\U0001F1F0 | @Raydikalx | C1CAF5"
+    server: 151.247.44.15
+    port: 11371
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "Radikal|HK \\U0001F1ED\\U0001F1F0 | @Raydikalx | EF49D0"
+    server: 151.247.44.17
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: xmfhlpy.com
+    network: tcp
+  - name: "Radikal|HK \\U0001F1ED\\U0001F1F0 | @Raydikalx | 11F1FA"
+    server: 87.83.171.18
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true

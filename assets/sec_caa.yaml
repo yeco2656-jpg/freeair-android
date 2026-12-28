@@ -1,0 +1,5 @@
+proxies:
+  - {"name":"CAA|🇹🇼 @CAA_V2ray | TS #3","type":"vmess","server":"136.176.200.15","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"none","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xmfhlpy.com"}
+  - {"name":"CAA|🇹🇼 @CAA_V2ray | TS","type":"ss","server":"136.176.200.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"CAA|🇹🇼 @CAA_V2ray | TS #4","type":"vmess","server":"136.176.200.17","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xmfhlpy.com","network":"raw"}
+  - {"name":"CAA|🇹🇼 @CAA_V2ray | TS #5","type":"ss","server":"136.176.200.18","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}

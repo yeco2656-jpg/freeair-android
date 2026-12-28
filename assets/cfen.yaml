@@ -1,0 +1,1914 @@
+proxies:
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1970 - xiaohe"
+    type: ss
+    server: 169.197.142.84
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇨🇭 CH 2141 - xiaohe"
+    type: ss
+    server: 79.127.184.76
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇱🇹 LT 1737 - xiaohe"
+    type: vmess
+    server: 87.86.208.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 87.86.208.8
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 536 - xiaohe"
+    type: vmess
+    server: 173.232.186.24
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1555 - xiaohe"
+    type: ss
+    server: 169.197.142.218
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇰🇭 KH 652 - xiaohe"
+    type: vmess
+    server: 164.37.216.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇦🇹 AT 691 - xiaohe"
+    type: ss
+    server: 152.53.1.57
+    port: 8388
+    cipher: chacha20-ietf-poly1305
+    password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+    udp: true
+  - name: "CFEN|[F] 🇨🇭 CH 1945 - xiaohe"
+    type: ss
+    server: 208.69.78.133
+    port: 443
+    cipher: chacha20-ietf-poly1305
+    password: ncIkubmoDGslAA
+    udp: true
+  - name: "CFEN|[F] 🇮🇹 意大利 (Italy) 1147 - xiaohe"
+    type: ss
+    server: 202.50.253.20
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇳🇱 荷兰 (Netherlands) 419 - xiaohe"
+    type: ss
+    server: 82.38.31.156
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1365 - xiaohe"
+    type: vmess
+    server: 50.3.39.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇨🇭 CH 1965 - xiaohe"
+    type: ss
+    server: 134.195.199.25
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1149 - xiaohe"
+    type: vmess
+    server: 68.67.199.60
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+  - name: "CFEN|[F] 🇮🇱 IL 1816 - xiaohe"
+    type: vmess
+    server: 169.150.248.97
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1495 - xiaohe"
+    type: vmess
+    server: 157.254.251.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇳🇱 荷兰 (Netherlands) 93 - xiaohe"
+    type: ss
+    server: 82.38.31.218
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1471 - xiaohe"
+    type: ss
+    server: 38.114.121.2
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 548 - xiaohe"
+    type: vmess
+    server: 50.3.39.24
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 50.3.39.24
+  - name: "CFEN|[F] 🇩🇪 德国 (Germany) 1333 - xiaohe"
+    type: ss
+    server: 82.153.62.108
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇲🇩 MD 2006 - xiaohe"
+    type: ss
+    server: 158.173.196.82
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 2172 - xiaohe"
+    type: ss
+    server: 207.210.125.45
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇧🇬 BG 718 - xiaohe"
+    type: vmess
+    server: 82.22.99.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 82.22.99.17
+  - alpn:
+    - h2
+    - http/1.1
+    client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    name: "CFEN|[A] US_speednode_0273"
+    port: 443
+    server: prsv.space.done.s-keno.ru
+    servername: prsv.space.done.s-keno.ru
+    skip-cert-verify: false
+    tls: true
+    type: vless
+    udp: true
+    uuid: 111023e9-68bf-40e9-bcf5-e2bcdaa87688
+  - name: "CFEN|[F] 🇳🇱 荷兰 (Netherlands) 124 - xiaohe"
+    type: ss
+    server: 82.38.31.195
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 547 - xiaohe"
+    type: vmess
+    server: 50.3.39.60
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 50.3.39.60
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1369 - xiaohe"
+    type: ss
+    server: 174.140.226.228
+    port: 45341
+    cipher: chacha20-ietf-poly1305
+    password: 8Xv8eT5THS7ciPUVPrrT6TbhQkJPp1VjN2Bm2qnCQFbpwJAA2HrBkWDK9k5oaAYipzDT3EpvXWQB2hzPLhW28Y1Esq1bkY2v
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1288 - xiaohe"
+    type: ss
+    server: 45.43.206.162
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇸🇪 SE 1014 - xiaohe"
+    type: vmess
+    server: 62.93.166.180
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇷🇸 RS 460 - xiaohe"
+    type: vmess
+    server: 87.86.210.15
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 339 - xiaohe"
+    type: vmess
+    server: 173.232.201.62
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+  - name: "CFEN|[F] 🇱🇹 LT 1875 - xiaohe"
+    type: vmess
+    server: 87.86.208.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1754 - xiaohe"
+    type: ss
+    server: 66.185.30.132
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇯🇵 日本 (Japan) 2055 - xiaohe"
+    type: ss
+    server: 8.216.18.167
+    port: 5555
+    cipher: aes-256-gcm
+    password: '123456'
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 811 - xiaohe"
+    type: vmess
+    server: 185.215.133.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 185.215.133.17
+  - name: "CFEN|[F] 🇵🇹 PT 581 - xiaohe"
+    type: ss
+    server: 185.231.233.146
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇸🇪 SE 1783 - xiaohe"
+    type: ss
+    server: 151.247.88.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 354 - xiaohe"
+    type: ss
+    server: 167.88.62.206
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 688 - xiaohe"
+    type: vmess
+    server: 50.3.39.33
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 50.3.39.33
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1525 - xiaohe"
+    type: ss
+    server: 139.64.164.90
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇪🇸 西班牙 (Spain) 946 - xiaohe"
+    type: ss
+    server: 93.177.115.81
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇬🇧 英国 (United Kingdom) 273 - xiaohe"
+    type: ss
+    server: 198.244.202.215
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇯🇵 日本 (Japan) 22 - xiaohe"
+    type: vmess
+    server: 82.47.148.33
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 303 - xiaohe"
+    type: vmess
+    server: 45.43.192.89
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇳🇱 荷兰 (Netherlands) 1769 - xiaohe"
+    type: vless
+    server: 66.248.205.34
+    port: 443
+    uuid: 97e864de-1ea1-4b12-8196-f9c98c56d2b2
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    reality-opts:
+      public-key: ubwwgSSyLXMbD4Qq9EVDcekBJTa4FjqNWEaBbZ4M23o
+    servername: www.cloudflare.com
+    client-fingerprint: chrome
+  - alpn:
+    - http/1.1
+    client-fingerprint: chrome
+    name: "CFEN|[A] 🇸🇬[www.v2nodes.com] vless-SG-1... #8"
+    network: ws
+    port: 443
+    server: www.hltv.org
+    servername: xx.jimobenpao.com
+    tls: true
+    type: vless
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    ws-opts:
+      headers:
+        Host: xx.jimobenpao.com
+      path: /
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 862 - xiaohe"
+    type: vmess
+    server: 173.249.164.15
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 173.249.164.15
+  - name: "CFEN|[F] 🇸🇬 新加坡 (Singapore) 764 - xiaohe"
+    type: ss
+    server: 149.88.107.74
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1885 - xiaohe"
+    type: ss
+    server: 23.158.200.116
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1418 - xiaohe"
+    type: vmess
+    server: 38.91.107.188
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 192 - xiaohe"
+    type: vmess
+    server: 38.91.106.13
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇹🇯 TJ 230 - xiaohe"
+    type: vmess
+    server: 186.241.190.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 186.241.190.6
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 165 - xiaohe"
+    type: vmess
+    server: 167.88.61.44
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 214 - xiaohe"
+    type: vmess
+    server: 185.204.92.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇪🇸 西班牙 (Spain) 626 - xiaohe"
+    type: vmess
+    server: 151.247.78.15
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 151.247.78.15
+  - alpn:
+    - http/1.1
+    name: "CFEN|[A] 🇫🇷[www.v2nodes.com] trojan-FR-... #2"
+    network: ws
+    password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+    port: 2053
+    server: 159.69.25.32
+    skip-cert-verify: true
+    sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+    type: trojan
+    ws-opts:
+      headers:
+        Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+      path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+  - name: "CFEN|[F] 🇨🇭 CH 1704 - xiaohe"
+    type: ss
+    server: 23.166.88.7
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1290 - xiaohe"
+    type: vmess
+    server: 172.252.128.44
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇳🇱 荷兰 (Netherlands) 154 - xiaohe"
+    type: ss
+    server: 82.38.31.46
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 954 - xiaohe"
+    type: vmess
+    server: 185.155.103.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 185.155.103.8
+  - name: "CFEN|[F] 🇪🇸 西班牙 (Spain) 638 - xiaohe"
+    type: ss
+    server: 80.174.120.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - client-fingerprint: edge
+    name: "CFEN|[A] 🇸🇬SG_2|3.3MB/s"
+    network: ws
+    port: 8443
+    server: 188.164.248.123
+    servername: vp21.cc.cd
+    tls: true
+    type: vless
+    udp: true
+    uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+    ws-opts:
+      headers:
+        Host: vp21.cc.cd
+        User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.100 Safari/537.36
+      path: /
+    xudp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 61 - xiaohe"
+    type: vmess
+    server: 15.204.106.100
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇮🇹 意大利 (Italy) 1256 - xiaohe"
+    type: vmess
+    server: 185.164.175.42
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 185.164.175.42
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 132 - xiaohe"
+    type: vmess
+    server: 45.43.206.107
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1368 - xiaohe"
+    type: vmess
+    server: 207.210.125.42
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 647 - xiaohe"
+    type: vmess
+    server: 45.43.206.71
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 436 - xiaohe"
+    type: ss
+    server: 142.202.48.81
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 51 - xiaohe"
+    type: vmess
+    server: 169.197.142.22
+    port: 18000
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: false
+    skip-cert-verify: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 859 - xiaohe"
+    type: ss
+    server: 167.88.61.6
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1402 - xiaohe"
+    type: ss
+    server: 15.204.247.124
+    port: 2375
+    cipher: aes-256-gcm
+    password: faBAoD54k87UJG7
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1672 - xiaohe"
+    type: ss
+    server: 67.220.67.32
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇧🇷 BR 769 - xiaohe"
+    type: ss
+    server: 151.244.213.27
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇸🇬 新加坡 (Singapore) 267 - xiaohe"
+    type: vmess
+    server: 149.88.107.44
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇨🇭 CH 57 - xiaohe"
+    type: vmess
+    server: 82.153.233.42
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 82.153.233.42
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 359 - xiaohe"
+    type: vmess
+    server: 169.197.140.219
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|🏠 🇺🇸 美国 (United States) 61 (家宽) - xiaohe"
+    type: ss
+    server: 216.106.182.139
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇨🇭 CH 1948 - xiaohe"
+    type: ss
+    server: 186.190.215.177
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1658 - xiaohe"
+    type: vmess
+    server: 45.86.51.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1546 - xiaohe"
+    type: vmess
+    server: 173.232.182.26
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 173.232.182.26
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1282 - xiaohe"
+    type: ss
+    server: 45.43.192.90
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇨🇭 CH 567 - xiaohe"
+    type: vmess
+    server: 178.83.209.42
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 178.83.209.42
+  - name: "CFEN|[F] 🇵🇭 PH 100 - xiaohe"
+    type: vmess
+    server: 217.119.143.10
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇩🇪 德国 (Germany) 568 - xiaohe"
+    type: vless
+    server: b555a3t.de17.dunmore.icu
+    port: 443
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    reality-opts:
+      public-key: IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA
+    servername: b555a3t.de17.dunmore.icu
+    client-fingerprint: chrome
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 552 - xiaohe"
+    type: ss
+    server: 142.202.48.28
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 283 - xiaohe"
+    type: ss
+    server: 15.204.106.185
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1279 - xiaohe"
+    type: vmess
+    server: 169.197.142.196
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇳🇱 荷兰 (Netherlands) 152 - xiaohe"
+    type: ss
+    server: 82.38.31.35
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    udp: true
+  - name: "CFEN|[F] 🇫🇷 法国 (France) 307 - xiaohe"
+    type: ss
+    server: 172.99.189.142
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇩🇪 德国 (Germany) 500 - xiaohe"
+    type: ss
+    server: 185.184.128.1
+    port: 22
+    cipher: chacha20-ietf-poly1305
+    password: YxcLKKJQXxQYojaF
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 217 - xiaohe"
+    type: vmess
+    server: 38.110.1.246
+    port: 18000
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: false
+    skip-cert-verify: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 409 - xiaohe"
+    type: ss
+    server: 169.197.141.143
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇬🇧 英国 (United Kingdom) 1662 - xiaohe"
+    type: vmess
+    server: 87.83.1.15
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇯🇵 日本 (Japan) 2110 - xiaohe"
+    type: ss
+    server: 8.209.221.90
+    port: 5555
+    cipher: aes-256-gcm
+    password: '123456'
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 208 - xiaohe"
+    type: vmess
+    server: 188.208.51.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1125 - xiaohe"
+    type: vmess
+    server: 68.67.199.53
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇯🇵 日本 (Japan) 779 - xiaohe"
+    type: vless
+    server: 37.120.222.70
+    port: 8082
+    uuid: 59c3c1c7-62d0-4707-9d67-5ff9c008591c
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+    network: ws
+    ws-opts:
+      path: /@Marisa_kristi
+      headers:
+        Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+  - name: "CFEN|[F] 🇸🇬 新加坡 (Singapore) 1913 - xiaohe"
+    type: vmess
+    server: 149.88.106.76
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|🏠 🇺🇸 美国 (United States) 39 (家宽) - xiaohe"
+    type: ss
+    server: 216.106.178.219
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 607 - xiaohe"
+    type: vmess
+    server: 176.126.194.33
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+  - name: "CFEN|[F] 🇫🇷 法国 (France) 1016 - xiaohe"
+    type: vmess
+    server: 178.93.91.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 178.93.91.8
+  - name: "CFEN|[F] 🇸🇬 新加坡 (Singapore) 1146 - xiaohe"
+    type: vless
+    server: 217.142.185.237
+    port: 2053
+    uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
+    udp: true
+    tls: false
+    skip-cert-verify: true
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 217.142.185.237
+  - name: "CFEN|🏠 🇺🇸 美国 (United States) 55 (家宽) - xiaohe"
+    type: vmess
+    server: 140.150.199.18
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 140.150.199.18
+  - name: "CFEN|[F] 🇭🇷 HR 1491 - xiaohe"
+    type: vmess
+    server: 82.47.142.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 82.47.142.6
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1590 - xiaohe"
+    type: ss
+    server: 162.251.60.93
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 236 - xiaohe"
+    type: vmess
+    server: 185.215.133.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇩🇪 德国 (Germany) 253 - xiaohe"
+    type: vless
+    server: eu02.123450908.xyz
+    port: 2052
+    uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+    udp: true
+    tls: false
+    skip-cert-verify: true
+    network: ws
+    ws-opts:
+      path: /rain1226
+      headers:
+        Host: eu02.123450908.xyz
+  - alpn:
+    - ''
+    alterId: '0'
+    cipher: auto
+    name: "CFEN|[A] 🇨🇦CA_1|1.9MB/s"
+    network: ws
+    port: 443
+    server: florida-secret-amazing-roll.trycloudflare.com
+    servername: florida-secret-amazing-roll.trycloudflare.com
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
+    ws-opts:
+      headers:
+        Host: florida-secret-amazing-roll.trycloudflare.com
+      path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
+    xudp: true
+  - name: "CFEN|[A] 🇨🇭[www.v2nodes.com] vless-CH-1... #1"
+    port: 52014
+    server: 178.83.209.106
+    tls: false
+    type: vless
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 42 - xiaohe"
+    type: ss
+    server: 45.129.133.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[A] 🇸🇬[www.v2nodes.com] vless-SG-2... #1"
+    network: ws
+    port: 2052
+    server: 104.18.109.147
+    tls: false
+    type: vless
+    uuid: c29d39bd-92a4-45db-bb61-56013998617c
+    ws-opts:
+      headers:
+        Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+      path: /Telegram-XV2ry2?ed=2048
+  - alpn:
+    - h3
+    auth-str: dongtaiwang.com
+    auth_str: dongtaiwang.com
+    down: 55
+    name: "CFEN|[A] 🇺🇸US_10|1.6MB/s"
+    port: 25673
+    protocol: udp
+    server: 137.175.82.44
+    skip-cert-verify: true
+    type: hysteria
+    udp: true
+    up: 11
+  - name: "CFEN|[F] 🇰🇿 KZ 2190 - xiaohe"
+    type: vmess
+    server: 136.176.125.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1295 - xiaohe"
+    type: ss
+    server: 45.43.192.54
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1331 - xiaohe"
+    type: vmess
+    server: 76.9.109.24
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1064 - xiaohe"
+    type: vmess
+    server: 68.67.199.26
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 68.67.199.26
+  - name: "CFEN|[F] 🇸🇬 新加坡 (Singapore) 1086 - xiaohe"
+    type: vmess
+    server: 178.83.114.71
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[A] configraygan"
+    obfs: salamander
+    obfs-password: 141bykif4148rtll
+    password: 5wnfo81jw35128k0
+    port: 48295
+    server: 31.76.27.151
+    skip-cert-verify: false
+    sni: 31.76.27.151
+    tls: false
+    type: hysteria2
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 60 - xiaohe"
+    type: vmess
+    server: 15.204.106.167
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 15.204.106.167
+  - name: "CFEN|[F] 🇿🇦 ZA 1472 - xiaohe"
+    type: vmess
+    server: 217.217.207.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 217.217.207.8
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 466 - xiaohe"
+    type: vmess
+    server: 104.247.222.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 991 - xiaohe"
+    type: ss
+    server: 67.220.71.53
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇮🇳 印度 (India) 912 - xiaohe"
+    type: vmess
+    server: 155.117.141.15
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 960 - xiaohe"
+    type: ss
+    server: 38.64.138.224
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 15 - xiaohe"
+    type: vmess
+    server: 15.204.106.176
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 15.204.106.176
+  - name: "CFEN|[F] 🇮🇹 意大利 (Italy) 1413 - xiaohe"
+    type: ss
+    server: 81.22.36.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇵🇪 PE 1804 - xiaohe"
+    type: vmess
+    server: 82.47.13.15
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 82.47.13.15
+  - name: "CFEN|[F] 🇧🇷 BR 2186 - xiaohe"
+    type: ss
+    server: 103.14.27.239
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1441 - xiaohe"
+    type: ss
+    server: 38.64.138.115
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - alpn:
+    - http/1.1
+    client-fingerprint: chrome
+    name: "CFEN|[A] 🇺🇸 美国 | USA #1"
+    network: ws
+    port: 443
+    server: 140.248.145.242
+    servername: piracy-android.video-streams.org
+    tls: true
+    type: vless
+    udp: true
+    uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+    ws-opts:
+      headers:
+        Host: piracy-android.video-streams.org
+      path: /ws
+  - name: "CFEN|[A] 🇸🇬[www.v2nodes.com] vless-SG-2..."
+    network: ws
+    port: 8080
+    server: 104.26.13.31
+    servername: ip.sb
+    tls: false
+    type: vless
+    uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+    ws-opts:
+      headers:
+        Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+      path: /
+  - name: "CFEN|[F] 🇸🇪 SE 397 - xiaohe"
+    type: vmess
+    server: 45.159.13.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 526 - xiaohe"
+    type: vmess
+    server: 45.86.51.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇫🇮 FI 604 - xiaohe"
+    type: vmess
+    server: 107.149.35.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 455 - xiaohe"
+    type: vmess
+    server: 173.232.182.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+  - name: "CFEN|[F] 🇮🇹 意大利 (Italy) 358 - xiaohe"
+    type: ss
+    server: 202.50.253.119
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1077 - xiaohe"
+    type: vmess
+    server: 68.67.199.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 68.67.199.17
+  - name: "CFEN|[F] 🇮🇪 IE 71 - xiaohe"
+    type: vless
+    server: 34.255.236.200
+    port: 443
+    uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: aws23-5f99.ir-learn.com
+    network: ws
+    ws-opts:
+      path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
+      headers:
+        Host: aws23-5f99.ir-learn.com
+  - name: "CFEN|[F] 🇩🇪 德国 (Germany) 515 - xiaohe"
+    type: ss
+    server: 57.129.76.233
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇸🇬 新加坡 (Singapore) 50 - xiaohe"
+    type: vmess
+    server: 178.83.114.53
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇫🇷 法国 (France) 392 - xiaohe"
+    type: ss
+    server: 167.17.64.22
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇯🇵 日本 (Japan) 535 - xiaohe"
+    type: ss
+    server: 47.74.0.207
+    port: 5555
+    cipher: aes-256-gcm
+    password: '123456'
+    udp: true
+  - name: "CFEN|[F] 🇧🇪 BE 1874 - xiaohe"
+    type: vmess
+    server: 82.152.192.21
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 82.152.192.21
+  - name: "CFEN|[F] 🇳🇱 荷兰 (Netherlands) 944 - xiaohe"
+    type: ss
+    server: 82.38.31.219
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "CFEN|[F] 🇯🇵 日本 (Japan) 540 - xiaohe"
+    type: ss
+    server: 8.216.9.42
+    port: 5555
+    cipher: aes-256-gcm
+    password: '123456'
+    udp: true
+  - name: "CFEN|🏠 🇯🇵 日本 (Japan) 47 (家宽) - xiaohe"
+    type: vless
+    server: 188.34.142.174
+    port: 444
+    uuid: da46ec1f-84ad-4470-866f-010b58357b19
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+    network: ws
+    ws-opts:
+      path: /@Marisa_kristi
+      headers:
+        Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+  - name: "CFEN|[F] 🇯🇵 日本 (Japan) 2166 - xiaohe"
+    type: ss
+    server: 8.216.18.189
+    port: 5555
+    cipher: aes-256-gcm
+    password: '123456'
+    udp: true
+  - name: "CFEN|[F] 🇧🇪 BE 1340 - xiaohe"
+    type: vmess
+    server: 188.191.111.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 188.191.111.6
+  - name: "CFEN|[F] 🇬🇧 英国 (United Kingdom) 1351 - xiaohe"
+    type: vmess
+    server: 149.7.16.228
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇩🇪 德国 (Germany) 115 - xiaohe"
+    type: vless
+    server: 57.129.41.216
+    port: 80
+    uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
+    udp: true
+    tls: false
+    skip-cert-verify: true
+    network: ws
+    ws-opts:
+      path: /vless/
+      headers:
+        Host: OV-Germany1.09vpn.com
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 979 - xiaohe"
+    type: vmess
+    server: 76.9.109.80
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1872 - xiaohe"
+    type: vmess
+    server: 15.204.106.185
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇩🇪 德国 (Germany) 598 - xiaohe"
+    type: vmess
+    server: 64.204.147.132
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 64.204.147.132
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 589 - xiaohe"
+    type: ss
+    server: 169.197.141.149
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇸🇬 新加坡 (Singapore) 1346 - xiaohe"
+    type: vmess
+    server: 178.83.114.96
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 437 - xiaohe"
+    type: vmess
+    server: 68.67.199.107
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 68.67.199.107
+  - name: "CFEN|🏠 🇺🇸 美国 (United States) 13 (家宽) - xiaohe"
+    type: ss
+    server: 139.64.165.174
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 168 - xiaohe"
+    type: vmess
+    server: 188.208.49.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 188.208.49.8
+  - name: "CFEN|[F] 🇳🇱 荷兰 (Netherlands) 697 - xiaohe"
+    type: ss
+    server: 193.29.139.212
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: QCXDxuDlTTMD7jtgHUjIoj
+    udp: true
+  - name: "CFEN|🏠 🇺🇸 美国 (United States) 48 (家宽) - xiaohe"
+    type: ss
+    server: 216.106.177.118
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇨🇦 加拿大 (Canada) 667 - xiaohe"
+    type: ss
+    server: 178.93.212.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|🏠 🇺🇸 美国 (United States) 32 (家宽) - xiaohe"
+    type: ss
+    server: 38.64.138.146
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1518 - xiaohe"
+    type: vmess
+    server: 173.232.182.96
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 180 - xiaohe"
+    type: ss
+    server: 172.111.36.156
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 542 - xiaohe"
+    type: ss
+    server: 172.111.36.30
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇹🇷 土耳其 (Turkey) 131 - xiaohe"
+    type: ss
+    server: 168.222.66.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇦🇹 AT 256 - xiaohe"
+    type: vmess
+    server: 82.110.60.89
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 771 - xiaohe"
+    type: vmess
+    server: 45.43.206.141
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇳🇱 荷兰 (Netherlands) 188 - xiaohe"
+    type: ss
+    server: 82.38.31.183
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - cipher: aes-256-gcm
+    name: "CFEN|[A] 🇯🇵[www.v2nodes.com] ss-JP-1625... #5"
+    password: '123456'
+    port: 5555
+    server: 8.216.14.14
+    type: ss
+  - alpn:
+    - h3
+    auth-str: dongtaiwang.com
+    auth_str: dongtaiwang.com
+    down: 55
+    name: "CFEN|[A] 🇫🇷 法国 | FRA"
+    port: 33221
+    protocol: udp
+    server: 62.210.70.191
+    skip-cert-verify: true
+    sni: bing.com
+    type: hysteria
+    udp: true
+    up: 11
+  - alterId: 0
+    cipher: auto
+    name: "CFEN|[A] 🇩🇪 德国 | DEU 5"
+    port: 1270
+    server: 64.204.147.134
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 149 - xiaohe"
+    type: vmess
+    server: 76.9.109.78
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇹🇯 TJ 486 - xiaohe"
+    type: vmess
+    server: 186.241.190.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇸🇬 新加坡 (Singapore) 922 - xiaohe"
+    type: vmess
+    server: 149.88.106.69
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 1364 - xiaohe"
+    type: vmess
+    server: 40.27.216.80
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 40.27.216.80
+  - name: "CFEN|[F] 🇸🇬 新加坡 (Singapore) 28 - xiaohe"
+    type: vmess
+    server: 178.83.114.114
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 889 - xiaohe"
+    type: vmess
+    server: 68.67.199.195
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 68.67.199.195
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 2151 - xiaohe"
+    type: vmess
+    server: 173.232.182.24
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇳🇱 荷兰 (Netherlands) 1452 - xiaohe"
+    type: ss
+    server: 82.38.31.217
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "CFEN|[F] 🇳🇱 荷兰 (Netherlands) 731 - xiaohe"
+    type: ss
+    server: 82.38.31.189
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "CFEN|[F] 🇫🇷 法国 (France) 806 - xiaohe"
+    type: ss
+    server: 172.99.189.176
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇳🇱 荷兰 (Netherlands) 606 - xiaohe"
+    type: ss
+    server: 82.38.31.198
+    port: 8080
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    udp: true
+  - name: "CFEN|[F] 🇳🇿 NZ 1719 - xiaohe"
+    type: vmess
+    server: 151.241.36.15
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 151.241.36.15
+  - name: "CFEN|[F] 🇨🇦 加拿大 (Canada) 855 - xiaohe"
+    type: vmess
+    server: 178.93.212.33
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 178.93.212.33
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 340 - xiaohe"
+    type: vmess
+    server: 45.43.206.114
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 379 - xiaohe"
+    type: ss
+    server: 91.219.212.186
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇦🇷 AR 1567 - xiaohe"
+    type: vmess
+    server: 89.40.166.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 89.40.166.6
+  - name: "CFEN|[F] 🇱🇻 LV 1513 - xiaohe"
+    type: ss
+    server: 188.130.154.46
+    port: 7341
+    cipher: chacha20-ietf-poly1305
+    password: lDN3-HvU52AWpjQj0Di21PUQO2CA5C2_
+    udp: true
+  - name: "CFEN|[F] 🇲🇽 MX 1735 - xiaohe"
+    type: vmess
+    server: 151.242.20.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 151.242.20.8
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 457 - xiaohe"
+    type: vmess
+    server: 173.232.182.35
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: ''
+  - name: "CFEN|[F] 🇩🇪 德国 (Germany) 553 - xiaohe"
+    type: ss
+    server: 82.153.62.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇨🇭 CH 78 - xiaohe"
+    type: ss
+    server: 82.153.233.27
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇨🇦 加拿大 (Canada) 1097 - xiaohe"
+    type: vmess
+    server: 178.93.212.179
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 178.93.212.179
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 819 - xiaohe"
+    type: vmess
+    server: 173.232.201.8
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 137 - xiaohe"
+    type: ss
+    server: 45.43.206.153
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇨🇦 加拿大 (Canada) 205 - xiaohe"
+    type: ss
+    server: 178.93.212.36
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 585 - xiaohe"
+    type: vmess
+    server: 188.208.48.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 188.208.48.6
+  - name: "CFEN|[F] 🇺🇸 美国 (United States) 147 - xiaohe"
+    type: vless
+    server: 104.16.230.132
+    port: 443
+    uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: lay-prairie-corporation-lines.trycloudflare.com
+    network: ws
+    ws-opts:
+      path: /AXiiovrXQp
+      headers:
+        Host: lay-prairie-corporation-lines.trycloudflare.com
+  - name: "CFEN|[F] 🇨🇭 CH 178 - xiaohe"
+    type: ss
+    server: 79.127.184.110
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: "CFEN|🏠 🇺🇸 美国 (United States) 42 (家宽) - xiaohe"
+    type: ss
+    server: 216.106.178.211
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
