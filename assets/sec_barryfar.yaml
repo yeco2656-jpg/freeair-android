@@ -1,3 +1,1 @@
-proxies:
-  - {"name":"BarryFar|🇭🇰","type":"ss","server":"151.247.44.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"BarryFar|[217432] - 🇹🇼 Taiwan | @freenettir","type":"vmess","server":"165.154.226.45","port":80,"uuid":"fa0702f4-8ec9-48e5-9b53-a0afb7c3717e","alterId":0,"cipher":"auto","udp":true,"network":"ws","ws-opts":{"path":"/"}}
+proxies: []

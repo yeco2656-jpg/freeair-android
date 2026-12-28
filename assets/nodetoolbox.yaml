@@ -45,29 +45,6 @@ proxies:
       servername: xmfhlpy.com
       skip-cert-verify: true
       name: "NodeToolbox|德国_黑森州_01"
-    - type: hysteria
-      server: 137.175.82.44
-      port: 25673
-      protocol: udp
-      up: 11 Mbps
-      down: 55 Mbps
-      auth-str: dongtaiwang.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "NodeToolbox|美国_加州_01"
-    - type: hysteria
-      server: 137.175.82.41
-      port: 25672
-      protocol: udp
-      up: 11 Mbps
-      down: 55 Mbps
-      auth-str: dongtaiwang.com
-      sni: bing.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "NodeToolbox|美国_加州_02"
     - type: vmess
       server: 64.204.147.98
       port: 1270
@@ -79,18 +56,6 @@ proxies:
       servername: xmfhlpy.com
       skip-cert-verify: true
       name: "NodeToolbox|德国_黑森州_02"
-    - type: hysteria
-      server: 137.175.82.41
-      port: 25673
-      protocol: udp
-      up: 11 Mbps
-      down: 55 Mbps
-      auth-str: dongtaiwang.com
-      sni: bing.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "NodeToolbox|美国_加州_04"
     - type: vless
       server: 140.248.145.242
       port: 443
@@ -107,64 +72,6 @@ proxies:
         headers:
           Host: piracy-android.video-streams.org
       name: "NodeToolbox|美国_伊利诺伊州_01"
-    - type: hysteria
-      server: 38.174.184.195
-      port: 25674
-      protocol: udp
-      up: 20 Mbps
-      down: 20 Mbps
-      auth-str: dongtaiwang.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "NodeToolbox|美国_加州_05"
-    - type: hysteria
-      server: 137.175.82.41
-      port: 45678
-      protocol: udp
-      up: 11 Mbps
-      down: 55 Mbps
-      auth-str: dongtaiwang.com
-      sni: bing.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "NodeToolbox|美国_加州_06"
-    - type: hysteria
-      server: 137.175.82.43
-      port: 25672
-      protocol: udp
-      up: 11 Mbps
-      down: 55 Mbps
-      auth-str: dongtaiwang.com
-      sni: bing.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "NodeToolbox|美国_加州_07"
-    - type: hysteria
-      server: 137.175.82.42
-      port: 20022
-      protocol: udp
-      up: 20 Mbps
-      down: 20 Mbps
-      auth-str: dongtaiwang.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "NodeToolbox|美国_加州_09"
-    - type: hysteria
-      server: 204.202.24.20
-      port: 35678
-      protocol: udp
-      up: 100 Mbps
-      down: 100 Mbps
-      auth-str: dongtaiwang.com
-      sni: www.bing.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "NodeToolbox|美国_加州_10"
     - type: vmess
       server: 151.242.31.125
       port: 1270
@@ -176,18 +83,6 @@ proxies:
       servername: xmfhlpy.com
       skip-cert-verify: true
       name: "NodeToolbox|德国_黑森州_03"
-    - type: hysteria
-      server: 137.175.82.41
-      port: 25674
-      protocol: udp
-      up: 20 Mbps
-      down: 20 Mbps
-      auth-str: dongtaiwang.com
-      sni: bing.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "NodeToolbox|美国_加州_11"
     - type: vless
       server: 172.64.145.87
       port: 443
@@ -204,54 +99,6 @@ proxies:
         max-early-data: 2048
         early-data-header-name: Sec-WebSocket-Protocol
       name: "NodeToolbox|美国_新泽西州_01"
-    - type: hysteria
-      server: 137.175.82.42
-      port: 25671
-      protocol: udp
-      up: 11 Mbps
-      down: 55 Mbps
-      auth-str: dongtaiwang.com
-      sni: bing.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "NodeToolbox|美国_加州_14"
-    - type: hysteria
-      server: 38.174.184.194
-      port: 20022
-      protocol: udp
-      up: 20 Mbps
-      down: 20 Mbps
-      auth-str: dongtaiwang.com
-      sni: bing.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "NodeToolbox|美国_加州_15"
-    - type: hysteria
-      server: 137.175.82.41
-      port: 20022
-      protocol: udp
-      up: 11 Mbps
-      down: 55 Mbps
-      auth-str: dongtaiwang.com
-      sni: bing.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "NodeToolbox|美国_加州_16"
-    - type: hysteria
-      server: 137.175.82.41
-      port: 25671
-      protocol: udp
-      up: 11 Mbps
-      down: 55 Mbps
-      auth-str: dongtaiwang.com
-      sni: bing.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "NodeToolbox|美国_加州_17"
     - type: vmess
       server: 82.153.62.171
       port: 1270
@@ -263,18 +110,6 @@ proxies:
       servername: xmfhlpy.com
       skip-cert-verify: true
       name: "NodeToolbox|英国_英格兰_01"
-    - type: hysteria
-      server: 204.202.24.22
-      port: 35678
-      protocol: udp
-      up: 20 Mbps
-      down: 20 Mbps
-      auth-str: dongtaiwang.com
-      sni: www.bing.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "NodeToolbox|美国_加州_18"
     - type: vless
       server: 46.28.70.173
       port: 443
@@ -288,44 +123,6 @@ proxies:
       client-fingerprint: chrome
       servername: www.ubuntu.com
       name: "NodeToolbox|捷克_Prague_01"
-    - type: vless
-      server: sowt-analitics.me
-      port: 443
-      udp: true
-      uuid: 3825dcb0-bc7e-4c8a-832e-b6d74c98e219
-      tls: true
-      servername: sowt-analitics.me
-      client-fingerprint: chrome
-      alpn:
-        - http/1.1
-      network: ws
-      ws-opts:
-        path: /gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9
-        headers:
-          Host: sowt-analitics.me
-      name: "NodeToolbox|俄罗斯_罗斯托夫州_01"
-    - type: hysteria2
-      server: 66.42.62.253
-      port: 443
-      password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
-      udp: true
-      sni: www.cloudflare.com
-      skip-cert-verify: true
-      obfs: salamander
-      obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
-      name: "NodeToolbox|新加坡_SouthWest_01"
-    - type: hysteria
-      server: 38.6.222.132
-      port: 11008
-      protocol: udp
-      up: 11 Mbps
-      down: 55 Mbps
-      auth-str: dongtaiwang.com
-      sni: bing.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "NodeToolbox|美国_加州_21"
     - type: vless
       server: 121.127.34.133
       port: 443
@@ -355,53 +152,6 @@ proxies:
         headers:
           Host: guanwang.awsno.com
       name: "NodeToolbox|美国_哥伦比亚特区_01"
-    - type: hysteria
-      server: 137.175.82.43
-      port: 20022
-      protocol: udp
-      up: 20 Mbps
-      down: 20 Mbps
-      auth-str: dongtaiwang.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "NodeToolbox|美国_加州_22"
-    - type: hysteria
-      server: 38.6.222.131
-      port: 11008
-      protocol: udp
-      up: 11 Mbps
-      down: 55 Mbps
-      auth-str: dongtaiwang.com
-      sni: bing.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "NodeToolbox|美国_加州_23"
-    - type: hysteria
-      server: 204.202.24.21
-      port: 35678
-      protocol: udp
-      up: 20 Mbps
-      down: 20 Mbps
-      auth-str: dongtaiwang.com
-      sni: www.bing.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "NodeToolbox|美国_加州_24"
-    - type: hysteria
-      server: 62.210.70.191
-      port: 33221
-      protocol: udp
-      up: 11 Mbps
-      down: 55 Mbps
-      auth-str: dongtaiwang.com
-      sni: bing.com
-      skip-cert-verify: true
-      alpn:
-        - h3
-      name: "NodeToolbox|法国_法兰西岛_01"
     - type: vless
       server: 164.5.225.111
       port: 443
@@ -415,21 +165,6 @@ proxies:
       client-fingerprint: firefox
       servername: 6eceedt.tr2.safetunn.shop
       name: "NodeToolbox|芬兰_新地区_01"
-    - type: vless
-      server: anecdotal-part.video-streams.org
-      port: 443
-      udp: true
-      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-      packet-encoding: xudp
-      tls: true
-      servername: anecdotal-part.video-streams.org
-      client-fingerprint: chrome
-      network: ws
-      ws-opts:
-        path: /ws
-        headers:
-          Host: anecdotal-part.video-streams.org
-      name: "NodeToolbox|美国_加州_26"
     - type: vless
       server: 167.17.33.127
       port: 28206
