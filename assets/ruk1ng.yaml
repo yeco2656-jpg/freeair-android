@@ -1,0 +1,11 @@
+proxies:
+  - {"name":"Ruk1ng|D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_36a8a1a0","type":"ss","server":"52.31.255.135","port":443,"cipher":"2022-blake3-chacha20-poly1305","password":"N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=","udp":true,"skip-cert-verify":true}
+  - {"name":"Ruk1ng|D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_9d661433","type":"ss","server":"34.241.106.94","port":443,"cipher":"2022-blake3-chacha20-poly1305","password":"X3BKGcxUgHYKThDsyocjD2kSDROVnl2/RH69/uzLH58=","udp":true,"skip-cert-verify":true}
+  - {"name":"Ruk1ng|D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_4760637c","type":"ss","server":"108.130.116.227","port":443,"cipher":"2022-blake3-chacha20-poly1305","password":"JT2I/ehYTjSdyuy6FCYeoGStYCLm9npTQhgTZnpOqRw=","udp":true,"skip-cert-verify":true}
+  - {"name":"Ruk1ng|C🟠🇰🇿hos[🤖💬🔮🧩]_dokng.com_71f40dcb","type":"vmess","server":"89.44.193.52","port":443,"uuid":"34417210-fdd7-4168-f99f-9b68e8874a7d","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"zhongya.glnyhlgc.com","network":"ws","ws-opts":{"path":"/7788/secret"}}
+  - {"name":"Ruk1ng|C🟠🇯🇵hos[🤖💬🔮🧩]_dokng.com_164c2b62","type":"vless","server":"x.jimobenpao.com","port":443,"uuid":"54a84681-99f5-4cff-b42a-832746b0877d","udp":true,"tls":true,"skip-cert-verify":true,"servername":"x.jimobenpao.com","network":"ws","ws-opts":{"path":"/","headers":{"Host":"x.jimobenpao.com"}}}
+  - {"name":"Ruk1ng|A🟢🇬🇧res[🤖💬🔮🧩]_dokng.com_58a5ec79","type":"vless","server":"187.55.33.19","port":837,"uuid":"d8b42cd5-b149-4356-9e61-444444444444","udp":true}
+  - {"name":"Ruk1ng|A🟢🇬🇧res[🤖💬🔮🧩]_dokng.com_6ca8181b","type":"vless","server":"187.55.33.19","port":824,"uuid":"d8b42cd5-b149-4356-9e61-111111111111","udp":true}
+  - {"name":"Ruk1ng|A🟢🇬🇧res[🤖💬🔮🧩]_dokng.com_2f19804f","type":"vless","server":"187.55.33.19","port":825,"uuid":"d8b42cd5-b149-4356-9e61-111111111111","udp":true}
+  - {"name":"Ruk1ng|A🟢🇬🇧res[🤖💬🔮🧩]_dokng.com_3984acf0","type":"vless","server":"89.207.179.114","port":837,"uuid":"d8b42cd5-b149-4356-9e61-444444444444","udp":true}
+  - {"name":"Ruk1ng|U⚪🏳️ukn[🤖💬🔮🧩]_dokng.com_9061488d","type":"vmess","server":"136.176.124.8","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","udp":true,"tls":true,"skip-cert-verify":true,"servername":"xmfhlpy.com"}

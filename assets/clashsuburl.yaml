@@ -1,0 +1,75 @@
+proxies:
+    - type: vless
+      server: 13.141.36.33
+      port: 443
+      udp: true
+      uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+      packet-encoding: xudp
+      tls: true
+      reality-opts:
+        public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+        short-id: f72d4a2c7cbbacb1
+      client-fingerprint: chrome
+      servername: 80cb66x.nl13.h1clayd.click
+      network: xhttp
+      xhttp-opts:
+        path: /d610f026b146
+        host: 80cb66x.nl13.h1clayd.click
+        mode: auto
+      name: "ClashSubURL|荷兰_林堡省_01"
+    - type: vless
+      server: 132.243.65.220
+      port: 8443
+      udp: true
+      uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+      packet-encoding: none
+      tls: true
+      servername: ee3.relayhub.icu
+      client-fingerprint: chrome
+      alpn:
+        - h2
+        - http/1.1
+      network: xhttp
+      xhttp-opts:
+        path: /connect
+        mode: packet-up
+      name: "ClashSubURL|爱沙尼亚_哈尔尤县_01"
+    - type: vless
+      server: 138.16.185.27
+      port: 443
+      udp: true
+      uuid: Fluffy_VPN-31IiMnqX
+      flow: xtls-rprx-vision
+      packet-encoding: xudp
+      tls: true
+      reality-opts:
+        public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
+        short-id: ""
+      client-fingerprint: chrome
+      servername: ya.ru
+      name: "ClashSubURL|俄罗斯联邦_Moscow_01"
+    - type: vless
+      server: 2.27.130.64
+      port: 443
+      udp: true
+      uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
+      flow: xtls-rprx-vision
+      tls: true
+      reality-opts:
+        public-key: 2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0
+        short-id: 86b80f1e713a33ad
+      client-fingerprint: firefox
+      servername: kz.pink-service.ru
+      name: "ClashSubURL|哈萨克斯坦_Astana_01"
+    - type: vless
+      server: 6d0d3ct.se5.h1clayd.shop
+      port: 443
+      udp: true
+      uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+      tls: true
+      reality-opts:
+        public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+        short-id: 5d790b096b251cd7
+      client-fingerprint: firefox
+      servername: 6d0d3ct.se5.h1clayd.shop
+      name: "ClashSubURL|以色列_特拉维夫区_01"
