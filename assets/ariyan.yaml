@@ -1,0 +1,24 @@
+proxies:
+- name: Ariyan|@ConfigV2RayNG
+  type: vless
+  server: api.ferrin.uk
+  port: 443
+  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: bc28780a.ferrin.uk
+  alpn:
+  - h2
+  network: xhttp
+- name: Ariyan|🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪
+  type: vmess
+  server: 151.242.31.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
