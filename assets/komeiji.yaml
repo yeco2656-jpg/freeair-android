@@ -1,524 +1,173 @@
 proxies:
-  - name: "Komeiji|美国|非代理·原生|01"
-    server: 204.202.24.22
-    port: 35678
-    type: hysteria
-    auth-str: dongtaiwang.com
-    up: 20
-    down: 20
-    protocol: udp
-    skip-cert-verify: true
-    alpn:
-    - h3
-    udp: true
-  - alpn:
-    - h3
-    auth-str: dongtaiwang.com
-    down: '20'
-    name: "Komeiji|美国|非代理·原生|02"
-    password: dongtaiwang.com
-    port: 35678
-    server: 204.202.24.21
-    servername: www.bing.com
-    skip-cert-verify: true
-    sni: www.bing.com
-    tls: true
-    type: hysteria
-    up: '20'
-    x-toolall-mihomo: true
-  - alpn:
-    - h2
-    client-fingerprint: firefox
-    encryption: none
-    name: "Komeiji|BY|非代理·原生|01"
-    network: xhttp
-    port: 443
-    server: 134.17.14.124
-    servername: byw-2.avito.business
-    tls: true
-    type: vless
-    udp: true
-    uuid: 8d562809-fcba-4612-a8bb-e5e008c36112
-    xhttp-opts:
-      mode: stream-one
-      path: /api/v2/upload/8a3f1c5be24d2854
-      reuse-settings:
-        h-keep-alive-period: 45
-        h-max-request-times: 1200-1800
-        h-max-reusable-secs: 3600-6000
-        max-connections: '2'
-    xudp: true
-  - name: "Komeiji|NG|非代理·原生|01"
-    type: vless
-    server: 41.73.0.100
-    port: 30002
-    uuid: 593e6509-248a-4d3f-920d-a6bdd4392578
-    flow: xtls-rprx-vision
-    tls: true
-    servername: www.microsoft.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: Ytkb0JZAlJT4zYZIuxxvrw2dRNxFZlCXMsJtDaIHAzk
-      short-id: aa54ec35c3f0edd3
-  - alpn:
-    - h2
-    client-fingerprint: firefox
-    encryption: none
-    name: "Komeiji|BY|非代理·原生|02"
-    network: xhttp
-    packet-encoding: xudp
-    port: 443
-    server: 134.17.14.102
-    servername: byw-3.avito.business
-    tls: true
-    type: vless
-    udp: true
-    uuid: 8d562809-fcba-4612-a8bb-e5e008c36112
-    xhttp-opts:
-      mode: stream-one
-      path: /api/v2/upload/8a3f1c5be24d2854
-      reuse-settings:
-        h-keep-alive-period: 45
-        h-max-request-times: 1200-1800
-        h-max-reusable-secs: 3600-6000
-        max-connections: '2'
-    xudp: true
-  - name: "Komeiji|美国|非代理·原生|03"
-    type: vmess
-    server: 172.67.190.164
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: guanwang.awsno.com
-    network: ws
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
-  - alpn:
-    - h3
-    auth-str: dongtaiwang.com
-    down: 55
-    name: "Komeiji|美国|非代理·原生|04"
-    port: 25672
-    protocol: udp
-    server: 137.175.82.41
-    skip-cert-verify: true
-    type: hysteria
-    udp: true
-    up: 11
-  - name: "Komeiji|美国|非代理·原生|05"
-    server: 137.175.82.42
-    port: 20022
-    type: hysteria
-    auth-str: dongtaiwang.com
-    up: 20
-    down: 20
-    protocol: udp
-    skip-cert-verify: true
-    alpn:
-    - h3
-    udp: true
-  - name: "Komeiji|日本|非代理·原生|01"
-    type: ss
-    server: 107.174.178.50
-    port: 10096
-    cipher: aes-128-gcm
-    password: 2yrluw3qujNlCqkONK8lACGf
-  - alpn:
-    - h3
-    auth-str: dongtaiwang.com
-    down: 55
-    name: "Komeiji|美国|非代理·原生|06"
-    port: 25671
-    protocol: udp
-    server: 137.175.82.41
-    skip-cert-verify: true
-    type: hysteria
-    udp: true
-    up: 11
-  - alpn:
-    - h3
-    auth-str: dongtaiwang.com
-    down: 55
-    name: "Komeiji|美国|非代理·原生|07"
-    port: 45678
-    protocol: udp
-    server: 137.175.82.41
-    skip-cert-verify: true
-    type: hysteria
-    udp: true
-    up: 11
-  - name: "Komeiji|德国|非代理·原生|01"
-    server: grs3.camellora1.ir
-    port: 80
-    type: vless
-    uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-    tls: false
-    encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-    network: http
-    http-opts:
-      method: GET
-      path:
-      - /api/v1/stream
-      headers:
-        Host:
-        - tgju.org
-    udp: true
-  - name: "Komeiji|英国|非代理·原生|01"
-    type: vless
-    server: prem-n1.go-cdn.dev
-    port: 34038
-    uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0566
-    udp: true
-    tls: true
-    servername: prem.pythoncdn.com
-    flow: xtls-rprx-vision
-    skip-cert-verify: true
-  - type: hysteria
-    name: "Komeiji|美国|非代理·原生|08"
-    server: 137.175.82.41
-    port: 25673
-    password: dongtaiwang.com
-    tls: true
-    servername: bing.com
-    sni: bing.com
-    skip-cert-verify: true
-    alpn:
-    - h3
-    up: '11'
-    down: '55'
-    auth-str: dongtaiwang.com
-  - alpn:
-    - h3
-    auth-str: dongtaiwang.com
-    down: 20
-    name: "Komeiji|美国|非代理·原生|09"
-    port: 25674
-    protocol: udp
-    server: 38.174.184.195
-    skip-cert-verify: true
-    type: hysteria
-    udp: true
-    up: 20
-  - name: "Komeiji|德国|非代理·原生|02"
-    server: zhenti.zalize.com
-    port: 443
-    type: vless
-    uuid: 97ff65fa-ce80-42ed-b546-1514829c4ce1
-    tls: true
-    encryption: mlkem768x25519plus.native.0rtt.L5jXw-7wN-AfP8yL2ZAcXrjC-ExaHJuPnOB6Q2p6BTg
-    servername: ded1.ircdn.lat
-    client-fingerprint: firefox
-    network: ws
-    ws-opts:
-      path: /30262/api
-      headers:
-        Host: ded1.ircdn.lat
-      v2ray-http-upgrade: true
-    udp: true
-  - name: "Komeiji|芬兰|非代理·原生|01"
-    server: 45.92.160.85
-    port: 8443
-    type: hysteria2
-    password: 1Bao3iudBk7TXRea
-    auth: 1Bao3iudBk7TXRea
-    sni: ru4-selfsni-node.nekopass.ru
-    skip-cert-verify: true
-    alpn:
-    - h3
-  - type: hysteria
-    name: "Komeiji|美国|非代理·原生|10"
-    server: 38.6.222.132
-    port: 11008
-    password: dongtaiwang.com
-    tls: true
-    servername: bing.com
-    sni: bing.com
-    skip-cert-verify: true
-    alpn:
-    - h3
-    up: '11'
-    down: '55'
-    auth-str: dongtaiwang.com
-  - alpn:
-    - h3
-    auth-str: dongtaiwang.com
-    down: 55
-    name: "Komeiji|美国|非代理·原生|11"
-    port: 25673
-    protocol: udp
-    server: 137.175.82.44
-    skip-cert-verify: true
-    type: hysteria
-    udp: true
-    up: 11
-  - type: hysteria
-    name: "Komeiji|美国|非代理·原生|12"
-    server: 137.175.82.43
-    port: 25672
-    password: dongtaiwang.com
-    tls: true
-    servername: bing.com
-    sni: bing.com
-    skip-cert-verify: true
-    alpn:
-    - h3
-    up: '11'
-    down: '55'
-    auth-str: dongtaiwang.com
-  - type: hysteria
-    name: "Komeiji|美国|非代理·原生|13"
-    server: 137.175.82.42
-    port: 25671
-    password: dongtaiwang.com
-    tls: true
-    servername: bing.com
-    sni: bing.com
-    skip-cert-verify: true
-    alpn:
-    - h3
-    up: '11'
-    down: '55'
-    auth-str: dongtaiwang.com
-  - type: hysteria
-    name: "Komeiji|美国|非代理·原生|14"
-    server: 137.175.82.41
-    port: 20022
-    password: dongtaiwang.com
-    tls: true
-    servername: bing.com
-    sni: bing.com
-    skip-cert-verify: true
-    alpn:
-    - h3
-    up: '11'
-    down: '55'
-    auth-str: dongtaiwang.com
-  - alpn:
-    - h3
-    auth-str: dongtaiwang.com
-    down: 55
-    name: "Komeiji|美国|非代理·原生|15"
-    port: 20022
-    protocol: udp
-    server: 137.175.82.44
-    skip-cert-verify: true
-    type: hysteria
-    udp: true
-    up: 11
-  - name: "Komeiji|美国|非代理·原生|16"
-    server: 38.174.184.194
-    port: 20022
-    type: hysteria
-    auth-str: dongtaiwang.com
-    up: 20
-    down: 20
-    protocol: udp
-    skip-cert-verify: true
-    alpn:
-    - h3
-    udp: true
-  - name: "Komeiji|新加坡|非代理·未知|01"
-    type: vless
-    server: 129.150.32.12
-    port: 20499
-    uuid: 6e1af121-e1a6-4970-8c03-541c89b02d95
-    udp: true
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 129.150.32.12
-  - alpn:
-    - h3
-    auth-str: dongtaiwang.com
-    down: 20
-    name: "Komeiji|美国|非代理·原生|17"
-    port: 25674
-    protocol: udp
-    server: 137.175.82.41
-    skip-cert-verify: true
-    type: hysteria
-    udp: true
-    up: 20
-  - name: "Komeiji|韩国|非代理·广播|01"
-    type: hysteria2
-    server: 141.164.47.186
-    port: 443
-    password: mCA__Wc8BaGMwbXur6mu7JiSJuPuNU3f1hO3kbUUuXc
-    sni: www.bing.com
-    skip-cert-verify: true
-    obfs: salamander
-    obfs-password: FVBEvdmY9BSrqxKcnwkZQUUSOvsvZ78fFeN5xeF6-qQ
-  - name: "Komeiji|新加坡|非代理·未知|02"
-    server: 138.2.102.168
-    port: 45119
-    type: vless
-    uuid: 61d839a8-2bc8-4739-a737-585d8fa38350
-    tls: false
-    packet-encoding: xudp
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 138.2.102.168
-    udp: true
-  - alpn:
-    - h3
-    auth: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-    down: 200
-    name: "Komeiji|荷兰|非代理·广播|01"
-    obfs: salamander
-    obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-    password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-    port: 47751
-    server: 172.233.38.94
-    skip-cert-verify: true
-    sni: api.push.apple.com
-    type: hysteria2
-    udp: true
-    up: 100
-  - name: "Komeiji|美国|非代理·原生|18"
-    server: 129.146.20.52
-    port: 52709
-    type: vless
-    uuid: 53f28446-c866-4e3a-ba8e-be9e888d90a8
-    tls: false
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: 129.146.20.52
-    udp: true
-  - client-fingerprint: chrome
-    encryption: none
-    flow: xtls-rprx-vision
-    name: "Komeiji|荷兰|非代理·广播|02"
-    network: tcp
-    port: 443
-    reality-opts:
-      public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
-      short-id: a1b2c3d4e5f6
-    server: 129.101.124.132
-    servername: pro.fizdoc.ru
-    tls: true
-    type: vless
-    udp: true
-    uuid: 8e8aed49-cd8c-4673-9673-28f274a1f861
-    xudp: true
-  - name: "Komeiji|德国|非代理·广播|01"
-    type: vmess
-    server: 151.242.31.177
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-  - name: "Komeiji|荷兰|非代理·广播|03"
-    type: vless
-    server: 83.141.92.243
-    port: 17443
-    uuid: 44a20acd-da91-45ae-9074-9a3886a61a17
-    udp: true
-    tls: true
-    servername: 83-141-92-243.sslip.io
-    network: ws
-    ws-opts:
-      path: /smf-blank-nl-7827cb86c47846?smf_observe=gN9qRr7CwXqKQWso9m7P2MO48rl-OxbbQYBVfybYCuY
-      headers:
-        Host: 83-141-92-243.sslip.io
-  - alpn:
-    - h3
-    auth-str: dongtaiwang.com
-    down: 100
-    name: "Komeiji|美国|代理·原生|01"
-    port: 35678
-    protocol: udp
-    server: 204.202.24.20
-    skip-cert-verify: true
-    type: hysteria
-    udp: true
-    up: 100
-    x-toolall-mihomo: true
-  - name: "Komeiji|德国|非代理·广播|03"
-    server: 208.103.161.98
-    port: 443
-    type: vless
-    uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
-    tls: true
-    alpn:
-    - h3
-    - h2
-    - http/1.1
-    encryption: mlkem768x25519plus.random.0rtt.100-111-1111.75-0-111.50-0-3333.mdSQTZfHpeJwWktn1pQYlqSNWCTFRAckkllAh7zAnzxxAEVlXVAw76ZANNeCc_GyNSaKiiYl_9yV8uNrBrg-9-hxoElTxsGj6ehJgsgNWXUApvF66shXkUy1lLec34PJRby5a_JQComUGyCLPPkNIUqaAsyprcF-48uX4KWWtde0HtGFaZjPSApTREWFcwak9yiuSTabdtVeB9BBaqDPXFBMuFg9cLmbNUmhfaGX6fl45YgTu6pT0lo7wrXJ6dom9JM6EipinBFOZ0lyxfXJl-WprPhCngrI78NPQnwVypi6bnWWpOyXnlF7fLIxSJZcvGRhYPNfaxi9yShPqdgI5YpCrNIBjnkjleMpDQehk0FUo7ys6Fd5FRCUlXIcmXVKMMFvy5dU4PBsP-TId5wzZ2Wjj_ae1EOg32w5nYRADyZQHZlIdlWxEhdYXjlsY7VKJ7yMjbEvs2p_XcyGQ8fCMVCu0ktcJhohd3Y18osaDpyVuVklvMW6SKwB2cNvnJYTF-YhcaF--7NZCOIpVAW6AnVGUlMj-5yMNETF_rtOeAhn1gjKhFGAUsEy1TIC2bZqqzacqIFnbzpKc8hF7UxnjiVnyRURpMVTUgGWOnMf53qCYsC7eve5X-Q8cryWYJhRWYrK42whamexghKx3opDIanDBva3qByu8EyZThCJlLFMyPrM7ceJB0d3S3TNXIByJhGYHiiKw6cykXACipjAfzwX1rbBA3w2oJAAswXPM4k9WEJw6ot8ORNJ-JBgQNa6juudQOMwaqGPatWrG7qEiPQChdEi2oBF73vJisyooxjJ-XFv-nRFNQDOiDSnaYEclkRpg7VQ8aFoUdKKsTJuDKV1z9ywJsUywdlRKARMmKpdXHM9ExYiGzQe8TuRfWzEx3EGxBByyjW4MdHFWFFjOVps4qrLj4M8JqtyWZpHr9GqO-qj-1rHfrap_pGqDdseHiqFdHC5AGiDctUcX0cUslO2yKYRPxnPq4dw6_jLeSJd0BqMgnlMHCY3dgywmytR-bmFLNknkSxxN9ySXXJxARaU5JWI1UpKX5PPiTzNzDi-OCeZmEsDZmFoJAEm9QM4vTdWFqeMOpOcCZypO3yMOyqBaHJKJaArU8RGTZLBqbMOgfpuj8vI7jySrTdWBXhjqzFNcnUEpkM3UgoS0WqfPsY-wCll5wu1-vmv3cm3TtqANMFT1DdQvoBdleKhIOUv5cBL5kx5aXcXVICsuHOU38xnrzFyBCgKurV6m7gInXimq2VsyahWrcpvZnd_Y7AfixVPxDmCbDcNQzRvCdKH1AOOHPmlL2i2EtJOsPusIRwa2gW0dwiYaNq8GjabugXIGMNE39wcSKRa7gQaTaQZsEqnwlbBvVDO9RBggKhY2Uiqpcoz7inFJtRveaooStqd_JRzVuVy28PKzjY0HzGVlCOK2mQCevKaPaUdV6DJyNhKMppj8RW_lXQv-ox7ZhpDWesv7zzOJKsfYYyz9HFNDuKUuQFwCcadswAXJ5oIiXFkHCeUFaOZ4HmXkwevWQCWZBJOVqDC7UBqkrxJJTBwNhZk7cLBxbpeVlzhqfJu8Pg
-    servername: static.zeduium.com
-    client-fingerprint: firefox
-    network: xhttp
-    xhttp-opts:
-      path: /assets/v3/k9Tq4mZx7Lp2
-      mode: auto
-      uplink-http-method: POST
-      x-padding-bytes: 30-950
-      x-padding-key: stream-id
-      x-padding-method: tokenish
-      x-padding-obfs-mode: true
-      x-padding-placement: query
-    udp: true
-  - name: "Komeiji|德国|非代理·广播|04"
-    type: vmess
-    server: 64.204.147.98
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    udp: true
-    tls: true
-    servername: xmfhlpy.com
-  - name: "Komeiji|波兰|非代理·广播|01"
-    server: 179.253.95.160
-    port: 2053
-    type: vless
-    uuid: 803f82ac-82e6-46e1-9eec-845324aa63c6
-    tls: true
-    servername: streamlive.portal-guard.com
-    client-fingerprint: chrome
-    network: xhttp
-    xhttp-opts:
-      path: /assets/stream-7e92c4/
-      host: streamlive.portal-guard.com
-      mode: auto
-    udp: true
-  - name: "Komeiji|波兰|非代理·广播|02"
-    server: 179.253.95.188
-    port: 2053
-    type: vless
-    uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
-    tls: true
-    alpn:
-    - h2
-    servername: streamlive.portal-guard.com
-    client-fingerprint: chrome
-    network: xhttp
-    xhttp-opts:
-      path: /assets/stream-7e92c4/
-      host: streamlive.portal-guard.com
-      mode: auto
-    udp: true
-  - name: "Komeiji|泰国|代理·原生|01"
-    server: 13.227.65.33
-    port: 80
-    type: vless
-    client-fingerprint: chrome
-    uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-    network: ws
-    tls: false
-    ws-opts:
-      path: '%2Fyay'
-      headers:
-        Host: d37bawnvqx75hf.cloudfront.net
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55
+  name: Komeiji|美国|非代理·原生|07
+  port: 45678
+  protocol: udp
+  server: 137.175.82.41
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 11
+- name: Komeiji|德国|非代理·原生|01
+  server: grs3.camellora1.ir
+  port: 80
+  type: vless
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+  tls: false
+  encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /api/v1/stream
+    headers:
+      Host:
+      - tgju.org
+  udp: true
+- name: Komeiji|英国|非代理·原生|01
+  type: vless
+  server: prem-n1.go-cdn.dev
+  port: 34038
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0566
+  udp: true
+  tls: true
+  servername: prem.pythoncdn.com
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+- name: Komeiji|德国|非代理·原生|02
+  server: zhenti.zalize.com
+  port: 443
+  type: vless
+  uuid: 97ff65fa-ce80-42ed-b546-1514829c4ce1
+  tls: true
+  encryption: mlkem768x25519plus.native.0rtt.L5jXw-7wN-AfP8yL2ZAcXrjC-ExaHJuPnOB6Q2p6BTg
+  servername: ded1.ircdn.lat
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /30262/api
+    headers:
+      Host: ded1.ircdn.lat
+    v2ray-http-upgrade: true
+  udp: true
+- type: hysteria
+  name: Komeiji|美国|非代理·原生|12
+  server: 137.175.82.43
+  port: 25672
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- type: hysteria
+  name: Komeiji|美国|非代理·原生|13
+  server: 137.175.82.42
+  port: 25671
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- name: Komeiji|美国|非代理·原生|16
+  server: 38.174.184.194
+  port: 20022
+  type: hysteria
+  auth-str: dongtaiwang.com
+  up: 20
+  down: 20
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: Komeiji|新加坡|非代理·未知|01
+  type: vless
+  server: 129.150.32.12
+  port: 20499
+  uuid: 6e1af121-e1a6-4970-8c03-541c89b02d95
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 129.150.32.12
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 20
+  name: Komeiji|美国|非代理·原生|17
+  port: 25674
+  protocol: udp
+  server: 137.175.82.41
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 20
+- name: Komeiji|荷兰|非代理·广播|03
+  type: vless
+  server: 83.141.92.243
+  port: 17443
+  uuid: 44a20acd-da91-45ae-9074-9a3886a61a17
+  udp: true
+  tls: true
+  servername: 83-141-92-243.sslip.io
+  network: ws
+  ws-opts:
+    path: /smf-blank-nl-7827cb86c47846?smf_observe=gN9qRr7CwXqKQWso9m7P2MO48rl-OxbbQYBVfybYCuY
+    headers:
+      Host: 83-141-92-243.sslip.io
+- name: Komeiji|波兰|非代理·广播|01
+  server: 179.253.95.160
+  port: 2053
+  type: vless
+  uuid: 803f82ac-82e6-46e1-9eec-845324aa63c6
+  tls: true
+  servername: streamlive.portal-guard.com
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /assets/stream-7e92c4/
+    host: streamlive.portal-guard.com
+    mode: auto
+  udp: true
+- name: Komeiji|波兰|非代理·广播|02
+  server: 179.253.95.188
+  port: 2053
+  type: vless
+  uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
+  tls: true
+  alpn:
+  - h2
+  servername: streamlive.portal-guard.com
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /assets/stream-7e92c4/
+    host: streamlive.portal-guard.com
+    mode: auto
+  udp: true
+- name: Komeiji|泰国|代理·原生|01
+  server: 13.227.65.33
+  port: 80
+  type: vless
+  client-fingerprint: chrome
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  network: ws
+  tls: false
+  ws-opts:
+    path: '%2Fyay'
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net

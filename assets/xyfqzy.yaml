@@ -1,149 +1,140 @@
 proxies:
-  - alpn:
-    - h2
-    - http/1.1
-    client-fingerprint: unsafe
-    encryption: mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc
-    name: "XYFQZY|🇨🇦CA - udptoos.com #2"
-    network: xhttp
-    port: 443
-    server: 188.114.98.0
-    servername: usir.vgs.net.tr
-    tls: true
-    type: vless
-    udp: true
-    uuid: b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7
-    xhttp-opts:
-      host: usir.vgs.net.tr
-      mode: auto
-      path: /requestdatasources
-    xudp: true
-  - alpn:
-    - h2
-    client-fingerprint: firefox
-    name: "XYFQZY|🇷🇺RU - udptoos.com"
-    network: xhttp
-    port: 443
-    server: 196.240.6.128
-    servername: bc28780a.ferrin.uk
-    tls: true
-    type: vless
-    udp: true
-    uuid: bc28780a-98a3-409f-9343-70bf2260f31e
-    xhttp-opts:
-      host: bc28780a.ferrin.uk
-      mode: stream-one
-      path: /fi
-  - alpn:
-    - h2
-    - http/1.1
-    client-fingerprint: chrome
-    name: "XYFQZY|🇪🇪EE - udptoos.com"
-    network: xhttp
-    port: 8443
-    server: 132.243.65.220
-    servername: ee3.relayhub.icu
-    tls: true
-    type: vless
-    udp: true
-    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-    xhttp-opts:
-      mode: packet-up
-      path: /connect
-  - client-fingerprint: chrome
-    name: "XYFQZY|🇷🇺RU - udptoos.com #2"
-    network: ws
-    port: 7443
-    server: 201.24.113.15
-    servername: rockdash113.argonaft2.online
-    tls: true
-    type: vless
-    udp: true
-    uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
-    ws-opts:
-      headers:
-        Host: rockdash113.argonaft2.online
-      path: /api
-  - client-fingerprint: chrome
-    name: "XYFQZY|🇺🇸US - udptoos.com #14"
-    network: ws
-    port: 443
-    server: 151.101.161.242
-    servername: barbered-mattocks.video-streams.org
-    tls: true
-    type: vless
-    udp: true
-    uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-    ws-opts:
-      headers:
-        Host: barbered-mattocks.video-streams.org
-      path: /ws
-  - alpn:
-    - h2
-    - http/1.1
-    client-fingerprint: unsafe
-    encryption: mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc
-    name: "XYFQZY|🇺🇸US - udptoos.com #18"
-    network: xhttp
-    port: 443
-    server: 188.114.99.0
-    servername: usir.vgs.net.tr
-    tls: true
-    type: vless
-    udp: true
-    uuid: b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7
-    xhttp-opts:
-      host: usir.vgs.net.tr
-      mode: auto
-      path: /requestdatasources
-  - alpn:
-    - http/1.1
-    client-fingerprint: chrome
-    name: "XYFQZY|🇺🇸US - udptoos.com #22"
-    network: ws
-    port: 443
-    server: 140.248.145.242
-    servername: piracy-android.video-streams.org
-    tls: true
-    type: vless
-    udp: true
-    uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-    ws-opts:
-      headers:
-        Host: piracy-android.video-streams.org
-      path: /ws
-  - client-fingerprint: chrome
-    encryption: none
-    name: "XYFQZY|🇳🇱NL - udptoos.com #20"
-    network: xhttp
-    port: '443'
-    reality-opts:
-      public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
-      short-id: f72d4a2c7cbbacb1
-    server: 13.141.36.33
-    servername: 80cb66x.nl13.h1clayd.click
-    tls: true
-    type: vless
-    udp: true
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    xhttp-opts:
-      host: 80cb66x.nl13.h1clayd.click
-      mode: auto
-      path: /d610f026b146
-    xudp: true
-  - client-fingerprint: firefox
-    encryption: none
-    name: "XYFQZY|🇵🇱PL - udptoos.com #2"
-    network: xhttp
-    port: '2053'
-    server: 179.253.95.172
-    servername: streamlive.portal-guard.com
-    tls: true
-    type: vless
-    udp: true
-    uuid: f1e1ac72-7611-4438-acd3-e33454773620
-    xhttp-opts:
-      host: streamlive.portal-guard.com
-      mode: auto
-      path: /assets/stream-7e92c4/
-    xudp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  name: XYFQZY|🇫🇷FR - udptoos.com
+  port: 33221
+  protocol: udp
+  server: 62.210.70.191
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11 Mbps
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 'XYFQZY|🇫🇷FR - udptoos.com #2'
+  port: 24667
+  protocol: udp
+  server: 62.210.70.191
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 11
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 100
+  name: 'XYFQZY|🇺🇸US - udptoos.com #2'
+  port: 35678
+  protocol: udp
+  server: 204.202.24.20
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 100
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '20'
+  name: 'XYFQZY|🇺🇸US - udptoos.com #8'
+  password: dongtaiwang.com
+  port: 35678
+  server: 204.202.24.21
+  servername: www.bing.com
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+- name: XYFQZY|🇨🇦CA - udptoos.com
+  obfs: salamander
+  obfs-password: KCxd7iT2uwrrWvLM
+  password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
+  port: 8444
+  server: 66.70.179.198
+  skip-cert-verify: true
+  sni: vpn.local
+  type: hysteria2
+  x-toolall-mihomo: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: unsafe
+  encryption: mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc
+  name: 'XYFQZY|🇨🇦CA - udptoos.com #2'
+  network: xhttp
+  port: 443
+  server: 188.114.98.0
+  servername: usir.vgs.net.tr
+  tls: true
+  type: vless
+  udp: true
+  uuid: b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7
+  xhttp-opts:
+    host: usir.vgs.net.tr
+    mode: auto
+    path: /requestdatasources
+  xudp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: XYFQZY|🇪🇪EE - udptoos.com
+  network: xhttp
+  port: 8443
+  server: 132.243.65.220
+  servername: ee3.relayhub.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+- client-fingerprint: chrome
+  name: 'XYFQZY|🇷🇺RU - udptoos.com #2'
+  network: ws
+  port: 7443
+  server: 201.24.113.15
+  servername: rockdash113.argonaft2.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+  ws-opts:
+    headers:
+      Host: rockdash113.argonaft2.online
+    path: /api
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 'XYFQZY|🇺🇸US - udptoos.com #21'
+  port: 25672
+  protocol: udp
+  server: 137.175.82.41
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 11
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 20
+  name: 'XYFQZY|🇺🇸US - udptoos.com #23'
+  port: 25674
+  protocol: udp
+  server: 38.174.184.195
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 20

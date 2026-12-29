@@ -1,2 +1,1 @@
-proxies:
-    - {"name": "Splatedk|🇭🇰 Гонконг #1 | 237ms | 2.3 Mbps", "type": "vless", "server": "tool.toolfable.com", "port": 443, "uuid": "9015df98-bede-40a9-a3ea-bd7b9973b48d", "udp": true, "network": "ws", "tls": true, "servername": "tool.toolfable.com", "client-fingerprint": "chrome", "ws-opts": {"path": "/70079ed6b1a3", "headers": {"Host": "tool.toolfable.com"}}}
+proxies: []
