@@ -1,1 +1,15 @@
-proxies: []
+proxies:
+    - type: trojan
+      server: zhilegelian444.bpca2026.top
+      port: 443
+      udp: true
+      password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
+      tls: true
+      servername: zhilegelian444.bpca2026.top
+      skip-cert-verify: true
+      network: ws
+      ws-opts:
+        path: /images
+        headers:
+          Host: zhilegelian444.bpca2026.top
+      name: "ClashSubURL|台湾_彰化县_01"

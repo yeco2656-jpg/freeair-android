@@ -1,0 +1,6 @@
+proxies:
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #75","type":"ss","server":"8.209.118.36","port":443,"cipher":"2022-blake3-chacha20-poly1305","password":"8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1265","type":"ss","server":"172.105.244.165","port":443,"cipher":"aes-256-gcm","password":"pKEW8JPByTVTLtM","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #53","type":"ss","server":"8.211.48.66","port":443,"cipher":"2022-blake3-chacha20-poly1305","password":"8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #54","type":"ss","server":"8.211.57.43","port":443,"cipher":"2022-blake3-chacha20-poly1305","password":"8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=","udp":true,"skip-cert-verify":true}
+  - {"name":"SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #346","type":"ss","server":"2a01:7e01::2000:fdff:fee2:332d","port":8443,"cipher":"chacha20-ietf-poly1305","password":"boj52l1lkjwgvr0vsjsi0wydsiwjoip","udp":true,"skip-cert-verify":true}

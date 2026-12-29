@@ -1,58 +1,20 @@
 proxies:
-- name: ProxyPool|🇩🇪 德国 | DEU 2
-  server: 151.242.31.35
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: ProxyPool|🇩🇪 德国 | DEU 5
-  server: 8.211.53.194
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: ProxyPool|🇩🇪 德国 | DEU 6
-  server: 8.209.65.214
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: ProxyPool|🇩🇪 德国 | DEU 7
-  server: 64.204.147.62
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- name: ProxyPool|🇩🇪 德国 | DEU 8
-  server: 8.209.119.127
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: ProxyPool|🇺🇸 美国 | USA 9
-  server: 62.146.230.40
-  port: 443
-  type: vless
-  uuid: e36f1245-150f-41bb-a3ec-01c662c98994
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: XZVFWDs8_LVsmAsqRQxosqasifEKa7ckuc_7V6r9kkU
-    short-id: 3da6a1221cab7b2f
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
+    - {name: "ProxyPool|🇧🇷 巴西 | BRA 2", server: 151.243.137.69, port: 443, type: vless, uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI, short-id: "6e2db02bd362b772" }, servername: www.ubuntu.com, client-fingerprint: chrome, network: tcp, udp: true}
+    - {name: "ProxyPool|🇩🇪 德国 | DEU", server: 8.209.65.214, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, udp: true}
+    - {name: "ProxyPool|🇩🇪 德国 | DEU 2", server: 34.254.180.71, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=, udp: true}
+    - {name: "ProxyPool|🇩🇪 德国 | DEU 3", server: 47.245.174.67, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, udp: true}
+    - {name: "ProxyPool|🇩🇪 德国 | DEU 6", server: 8.209.118.36, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, udp: true}
+    - {name: "ProxyPool|🇩🇪 德国 | DEU 7", server: 151.242.31.35, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+    - {name: "ProxyPool|🇩🇪 德国 | DEU 11", server: 64.204.147.62, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, skip-cert-verify: true, servername: xmfhlpy.com, udp: true}
+    - {name: "ProxyPool|🇩🇪 德国 | DEU 12", server: 8.209.96.89, port: 443, type: ss, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, udp: true}
+    - {name: "ProxyPool|🇩🇪 德国 | DEU 13", server: 196.240.5.36, port: 443, type: vless, uuid: 3617be38-4e8f-4f46-bbc1-4e262c562653, tls: true, alpn: [h2], servername: 3617be38.ferrin.uk, client-fingerprint: firefox, network: xhttp, xhttp-opts: {path: /fi, mode: stream-one}, udp: true}
+    - {name: "ProxyPool|🇩🇪 德国 | DEU 15", server: 109.107.190.45, port: 443, type: vless, uuid: 44b8fb29-a671-4662-194b-ff0f50865c83, tls: true, reality-opts: {public-key: iHlhiQGOU5cXMAxd8badvK5jnZZB5HXR8niG2pQc5mc, short-id: "f441b1afebbdf5bc" }, servername: cloudflarestatus.com, client-fingerprint: chrome, network: xhttp, xhttp-opts: {path: /data/import, host: cloudflarestatus.com}, udp: true}
+    - {name: "ProxyPool|🇬🇧 英国 | GBR", server: 179.253.95.183, port: 2053, type: vless, uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24, tls: true, alpn: [h2], servername: streamlive.portal-guard.com, client-fingerprint: chrome, network: xhttp, xhttp-opts: {path: /assets/stream-7e92c4/, host: streamlive.portal-guard.com, mode: auto}, udp: true}
+    - {name: "ProxyPool|🇬🇧 英国 | GBR 2", server: 179.253.95.179, port: 2053, type: vless, uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24, tls: true, alpn: [h2], servername: streamlive.portal-guard.com, client-fingerprint: chrome, network: xhttp, xhttp-opts: {path: /assets/stream-7e92c4/, host: streamlive.portal-guard.com, mode: auto}, udp: true}
+    - {name: "ProxyPool|🇮🇹 意大利 | ITA 3", server: 202.50.253.83, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+    - {name: "ProxyPool|🇮🇹 意大利 | ITA 5", server: 202.50.253.74, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+    - {name: "ProxyPool|🇱🇻 拉脱维亚 | LVA", server: 31.76.104.19, port: 2083, type: vless, uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed, tls: true, servername: onecloudstream.com, client-fingerprint: firefox, network: ws, ws-opts: {path: /vless-ws}, udp: true}
+    - {name: "ProxyPool|🇳🇱 荷兰 | NLD", server: 164.37.224.249, port: 443, type: vless, uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839, tls: true, reality-opts: {public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0, short-id: "f72d4a2c7cbbacb1" }, servername: 80cb66x.nl13.h1clayd.click, client-fingerprint: qq, network: xhttp, xhttp-opts: {path: /d610f026b146, host: 80cb66x.nl13.h1clayd.click, mode: auto}, udp: true}
+    - {name: "ProxyPool|🇳🇱 荷兰 | NLD 3", server: 50.7.41.78, port: 443, type: vless, uuid: b8268b48-dc57-44b7-9c27-c1baa65329af, tls: true, reality-opts: {public-key: 7eBcYafWQgihIs2N94IwsLESV3GKZvS-ODPduBx5mAM, short-id: "b89bbfb5ea84da89" }, servername: cloudflarestatus.com, client-fingerprint: chrome, network: xhttp, xhttp-opts: {path: /account/verify, host: cloudflarestatus.com}, udp: true}
+    - {name: "ProxyPool|🇺🇸 美国 | USA 13", server: 95.181.173.109, port: 443, type: vless, uuid: 9a0080f8-1ee8-4dac-2cbd-7e9e0441a5bd, tls: true, reality-opts: {public-key: OoZvP3VRjc4o8yxMoFszHNQ9nc5g6cjPmUSDAPcIZn4, short-id: "32393ff7e17c071e" }, servername: cloudflare.com, client-fingerprint: chrome, network: xhttp, xhttp-opts: {path: /manifest/app, host: cloudflare.com}, udp: true}
+    - {name: "ProxyPool|🇺🇸 美国 | USA 14", server: 217.12.207.246, port: 443, type: vless, uuid: b538377e-c372-414d-bd02-becfed21852f, tls: true, packet-encoding: xudp, servername: shazam.wbciran.com, client-fingerprint: chrome, network: ws, ws-opts: {path: /u7HtaBd, headers: {Host: shazam.wbciran.com}}, udp: true}

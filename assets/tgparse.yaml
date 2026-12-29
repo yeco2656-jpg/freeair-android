@@ -1,0 +1,7 @@
+proxies:
+  - {"name":"TGParse|@NexGozar #2","type":"trojan","server":"2a06:98c1:3120::7","port":443,"password":"SvCfTrojanbcdd0a945ddc","udp":true,"skip-cert-verify":true,"sni":"proxy.csctvawtfagent.com","network":"ws","ws-opts":{"path":"/trojan-cf","headers":{"Host":"proxy.csctvawtfagent.com"}}}
+  - {"name":"TGParse|@Alfred_Config #2","type":"vless","server":"2a01:4f8:1c18:4078::1","port":8080,"uuid":"b1a1fb9d-a72e-4ac0-8c1e-aa05256f0855","udp":true,"network":"http","http-opts":{"path":["/"],"headers":{"Host":["www.icloud.com"]}}}
+  - {"name":"TGParse|@NexGozar","type":"trojan","server":"2606:4700:4408::ac40:9bd1","port":443,"password":"SvCfTrojanbcdd0a945ddc","udp":true,"skip-cert-verify":true,"sni":"proxy.csctvawtfagent.com","network":"ws","ws-opts":{"path":"/trojan-cf","headers":{"Host":"proxy.csctvawtfagent.com"}}}
+  - {"name":"TGParse|2a01:4f8:1c18:4078::1:443","type":"vless","server":"2a01:4f8:1c18:4078::1","port":443,"uuid":"a9a95d7c-ee7e-4ee0-9cbd-89cb566d08e9","udp":true,"tls":true,"skip-cert-verify":true}
+  - {"name":"TGParse|Telegram@vpnjey","type":"hysteria2","server":"2a0f:5707:aaf1:11a6::1","port":36264,"password":"vPNJEY","skip-cert-verify":true,"sni":"de2.jey.cc.cd","obfs":"salamander","obfs-password":"Telegram@vpnjey"}
+  - {"name":"TGParse|@MDvpnSEC #3","type":"ss","server":"2a01:7e01::2000:fdff:fee2:332d","port":8443,"cipher":"chacha20-ietf-poly1305","password":"boj52l1lkjwgvr0vsjsi0wydsiwjoip","udp":true,"skip-cert-verify":true}
