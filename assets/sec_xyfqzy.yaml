@@ -1,1 +1,17 @@
-proxies: []
+proxies:
+  - client-fingerprint: chrome
+    name: "XYFQZY|🇭🇰HK - udptoos.com"
+    network: ws
+    port: 48826
+    server: 202.85.53.7
+    servername: 202.85.53.7
+    tls: false
+    type: vless
+    udp: true
+    uuid: c190fa36-269d-4de8-9a34-79125242f061
+    ws-opts:
+      early-data-header-name: Sec-WebSocket-Protocol
+      headers:
+        Host: 202.85.53.7
+      max-early-data: 2560
+      path: /
