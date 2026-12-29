@@ -1,3 +1,1 @@
-proxies:
-    - {name: "ProxyPool|🇭🇰 香港 | HKG", server: tool.toolfable.com, port: 443, type: vless, uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d, tls: true, alpn: [http/1.1], servername: tool.toolfable.com, client-fingerprint: chrome, network: ws, ws-opts: {path: /70079ed6b1a3, headers: {Host: tool.toolfable.com}}, udp: true}
-    - {name: "ProxyPool|🇭🇰 香港 | HKG 2", server: 47.86.198.75, port: 80, type: vmess, uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c, alterId: 0, cipher: auto, tls: false, alpn: [""], skip-cert-verify: true, network: ws, ws-opts: {path: /spn.html, headers: {Host: realname.chinatelecomhk.com}}, udp: true}
+proxies: []
