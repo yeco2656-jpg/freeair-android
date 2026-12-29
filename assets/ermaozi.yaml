@@ -1,0 +1,58 @@
+proxies:
+  - name: "Ermaozi|Telegram@vpnjey #1"
+    obfs: salamander
+    obfs-password: Telegram@vpnjey
+    password: vPNJEY
+    port: 5707
+    server: 2a0f:5707:aaf1:11a6::1
+    skip-cert-verify: true
+    sni: de2.jey.cc.cd
+    tls: false
+    type: hysteria2
+  - name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-2..."
+    network: ws
+    port: 2052
+    server: 104.18.109.147
+    tls: false
+    type: vless
+    uuid: c29d39bd-92a4-45db-bb61-56013998617c
+    ws-opts:
+      headers:
+        Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+      path: /Telegram-XV2ry2?ed=2048
+  - name: "Ermaozi|🇰🇿[www.v2nodes.com] vless-KZ-1..."
+    port: 443
+    server: 2.27.130.64
+    tls: false
+    type: vless
+    uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
+  - alpn:
+    - http/1.1
+    client-fingerprint: chrome
+    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1... #2"
+    network: ws
+    port: 443
+    server: 172.66.214.132
+    servername: xx.jimobenpao.com
+    tls: true
+    type: vless
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    ws-opts:
+      headers:
+        Host: xx.jimobenpao.com
+      path: /
+  - alpn:
+    - http/1.1
+    client-fingerprint: chrome
+    name: "Ermaozi|🇸🇬[www.v2nodes.com] vless-SG-1... #3"
+    network: ws
+    port: 443
+    server: 104.17.139.125
+    servername: xx.jimobenpao.com
+    tls: true
+    type: vless
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    ws-opts:
+      headers:
+        Host: xx.jimobenpao.com
+      path: /

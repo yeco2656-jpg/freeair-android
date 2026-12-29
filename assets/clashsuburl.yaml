@@ -1,0 +1,164 @@
+proxies:
+    - type: vless
+      server: 13.141.36.33
+      port: 443
+      udp: true
+      uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+      packet-encoding: xudp
+      tls: true
+      reality-opts:
+        public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+        short-id: f72d4a2c7cbbacb1
+      client-fingerprint: chrome
+      servername: 80cb66x.nl13.h1clayd.click
+      network: xhttp
+      xhttp-opts:
+        path: /d610f026b146
+        host: 80cb66x.nl13.h1clayd.click
+        mode: auto
+      name: "ClashSubURL|荷兰_林堡省_01"
+    - type: vless
+      server: 132.243.65.220
+      port: 8443
+      udp: true
+      uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+      packet-encoding: none
+      tls: true
+      servername: ee3.relayhub.icu
+      client-fingerprint: chrome
+      alpn:
+        - h2
+        - http/1.1
+      network: xhttp
+      xhttp-opts:
+        path: /connect
+        mode: packet-up
+      name: "ClashSubURL|爱沙尼亚_哈尔尤县_01"
+    - type: vless
+      server: 146.75.37.242
+      port: 443
+      udp: true
+      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+      tls: true
+      servername: joyfuller-altruists.quick-cdn.net
+      client-fingerprint: chrome
+      network: ws
+      ws-opts:
+        path: /ws
+        headers:
+          Host: joyfuller-altruists.quick-cdn.net
+      name: "ClashSubURL|美国_弗吉尼亚州_01"
+    - type: vless
+      server: 196.240.5.36
+      port: 443
+      udp: true
+      uuid: 3617be38-4e8f-4f46-bbc1-4e262c562653
+      tls: true
+      servername: 3617be38.ferrin.uk
+      client-fingerprint: firefox
+      alpn:
+        - h2
+      network: xhttp
+      xhttp-opts:
+        path: /
+      name: "ClashSubURL|俄罗斯_Moscow_01"
+    - type: vless
+      server: 140.248.145.242
+      port: 443
+      udp: true
+      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+      tls: true
+      servername: piracy-android.video-streams.org
+      client-fingerprint: chrome
+      alpn:
+        - http/1.1
+      network: ws
+      ws-opts:
+        path: /ws
+        headers:
+          Host: piracy-android.video-streams.org
+      name: "ClashSubURL|美国_伊利诺伊州_01"
+    - type: vless
+      server: 151.101.161.242
+      port: 443
+      udp: true
+      uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+      packet-encoding: none
+      tls: true
+      servername: barbered-mattocks.video-streams.org
+      client-fingerprint: chrome
+      network: ws
+      ws-opts:
+        path: /ws
+        headers:
+          Host: barbered-mattocks.video-streams.org
+      name: "ClashSubURL|美国_得克萨斯州_01"
+    - type: vless
+      server: 201.24.113.15
+      port: 7443
+      udp: true
+      uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+      tls: true
+      servername: rockdash113.argonaft2.online
+      client-fingerprint: chrome
+      network: ws
+      ws-opts:
+        path: /api
+        headers:
+          Host: rockdash113.argonaft2.online
+      name: "ClashSubURL|俄罗斯联邦_Moscow_01"
+    - type: vless
+      server: 46.28.70.173
+      port: 443
+      udp: true
+      uuid: 2a32bb23-ba3c-4c61-a6ae-0a13bea2e347
+      flow: xtls-rprx-vision
+      tls: true
+      reality-opts:
+        public-key: AYWmPXv5wk39DJWgeWDYrgcDRahsirUaLmyVYGS_qTY
+        short-id: 2c15383bd35ced09
+      client-fingerprint: chrome
+      servername: www.ubuntu.com
+      name: "ClashSubURL|捷克_Prague_01"
+    - type: vless
+      server: 132.145.119.56
+      port: 21467
+      udp: true
+      uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
+      servername: 132.145.119.56
+      network: ws
+      ws-opts:
+        path: /
+      name: "ClashSubURL|日本_Tokyo_01"
+    - type: vmess
+      server: 172.67.190.164
+      port: 443
+      uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: guanwang.awsno.com
+      client-fingerprint: chrome
+      network: ws
+      ws-opts:
+        path: /hls/cctv5phd.m3u8
+        headers:
+          Host: guanwang.awsno.com
+      name: "ClashSubURL|美国_新泽西州_01"
+    - type: vmess
+      server: 188.114.99.137
+      port: 443
+      uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: guanwang.awsno.com
+      client-fingerprint: chrome
+      network: ws
+      ws-opts:
+        path: /hls/cctv5phd.m3u8
+        headers:
+          Host: guanwang.awsno.com
+      name: "ClashSubURL|美国_哥伦比亚特区_01"

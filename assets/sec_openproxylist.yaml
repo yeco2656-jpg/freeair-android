@@ -1,1 +1,4 @@
-proxies: []
+proxies:
+  - {"name":"OpenProxyList|🇭🇰[openproxylist.com] vmess-HK","type":"vmess","server":"47.86.198.75","port":80,"uuid":"f0d3987f-84f5-417d-95ad-2a2f3df2a00c","alterId":0,"cipher":"auto","udp":true,"network":"ws","ws-opts":{"path":"/spn.html","headers":{"Host":"realname.chinatelecomhk.com"}}}
+  - {"name":"OpenProxyList|🇭🇰[openproxylist.com]","type":"vless","server":"tool.toolfable.com","port":443,"uuid":"9015df98-bede-40a9-a3ea-bd7b9973b48d","udp":true,"tls":true,"skip-cert-verify":true,"servername":"tool.toolfable.com","client-fingerprint":"chrome","alpn":["http/1.1"],"network":"ws","ws-opts":{"path":"/70079ed6b1a3","headers":{"Host":"tool.toolfable.com"}}}
+  - {"name":"OpenProxyList|🇭🇰[openproxylist.com] #2","type":"ss","server":"151.247.44.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}

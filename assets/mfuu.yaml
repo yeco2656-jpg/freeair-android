@@ -1,0 +1,25 @@
+proxies:
+  - {"name":"Mfuu|🇫🇷FR法国丨yoyapai.com\\\\r","type":"trojan","server":"104.18.152.152","port":443,"password":"humanity","udp":true,"skip-cert-verify":true,"sni":"www.ignitelimit.com"}
+  - {"name":"Mfuu|🇫🇷FR法國丨yoyapai.com\\\\r","type":"trojan","server":"104.18.152.50","port":443,"password":"humanity","udp":true,"skip-cert-verify":true,"sni":"www.ignitelimit.com"}
+  - {"name":"Mfuu|🇫🇷FR法國丨yoyapai.com\\\\r #2","type":"trojan","server":"104.18.152.77","port":443,"password":"humanity","udp":true,"skip-cert-verify":true,"sni":"www.ignitelimit.com"}
+  - {"name":"Mfuu|❓未知丨yoyapai.com\\\\r","type":"trojan","server":"104.18.152.108","port":443,"password":"humanity","udp":true,"skip-cert-verify":true,"sni":"www.ignitelimit.com"}
+  - {"name":"Mfuu|🇺🇸US美國丨yoyapai.com\\\\r","type":"trojan","server":"104.16.174.22","port":443,"password":"humanity","udp":true,"skip-cert-verify":true,"sni":"www.ignitelimit.com"}
+  - {"name":"Mfuu|🇺🇸US美国丨yoyapai.com\\\\r","type":"trojan","server":"104.16.174.6","port":443,"password":"humanity","udp":true,"skip-cert-verify":true,"sni":"www.ignitelimit.com"}
+  - {"name":"Mfuu|FR法国丨yoyapai.com\\\\r","type":"trojan","server":"104.16.174.36","port":443,"password":"humanity","udp":true,"skip-cert-verify":true,"sni":"www.ignitelimit.com"}
+  - {"name":"Mfuu|🇨🇦CA加拿大丨yoyapai.com\\\\r","type":"trojan","server":"104.18.152.225","port":443,"password":"humanity","udp":true,"skip-cert-verify":true,"sni":"www.ignitelimit.com"}
+  - {"name":"Mfuu|🇨🇦CA加拿大丨yoyapai.com\\\\r #2","type":"trojan","server":"104.18.152.219","port":443,"password":"humanity","udp":true,"skip-cert-verify":true,"sni":"www.ignitelimit.com"}
+  - {"name":"Mfuu|🇹🇷TR土耳其丨yoyapai.com\\\\r","type":"trojan","server":"86.38.214.205","port":443,"password":"humanity","udp":true,"skip-cert-verify":true,"sni":"www.ignitelimit.com"}
+  - {"name":"Mfuu|🇨🇦CA加拿大丨yoyapai.com\\\\r #3","type":"trojan","server":"104.18.152.140","port":443,"password":"humanity","udp":true,"skip-cert-verify":true,"sni":"www.ignitelimit.com"}
+  - {"name":"Mfuu|🇨🇦CA加拿大丨yoyapai.com\\\\r #4","type":"trojan","server":"104.16.174.44","port":443,"password":"humanity","udp":true,"skip-cert-verify":true,"sni":"www.ignitelimit.com"}
+  - {"name":"Mfuu|🇨🇦CA加拿大丨yoyapai.com\\\\r #5","type":"trojan","server":"104.18.152.204","port":443,"password":"humanity","udp":true,"skip-cert-verify":true,"sni":"www.ignitelimit.com"}
+  - {"name":"Mfuu|🇨🇦CA加拿大丨yoyapai.com\\\\r #6","type":"trojan","server":"104.16.174.117","port":443,"password":"humanity","udp":true,"skip-cert-verify":true,"sni":"www.ignitelimit.com"}
+  - {"name":"Mfuu|🇫🇷FR法國丨yoyapai.com\\\\r #4","type":"trojan","server":"104.26.15.137","port":443,"password":"humanity","udp":true,"skip-cert-verify":true,"sni":"www.ignitelimit.com"}
+  - {"name":"Mfuu|🇨🇦CA加拿大丨yoyapai.com\\\\r #7","type":"trojan","server":"104.18.152.229","port":443,"password":"humanity","udp":true,"skip-cert-verify":true,"sni":"www.ignitelimit.com"}
+  - {"name":"Mfuu|🇨🇦CA加拿大丨yoyapai.com\\\\r #8","type":"trojan","server":"104.18.152.187","port":443,"password":"humanity","udp":true,"skip-cert-verify":true,"sni":"www.ignitelimit.com"}
+  - {"name":"Mfuu|🇺🇸US美国丨yoyapai.com\\\\r #2","type":"trojan","server":"216.24.57.7","port":443,"password":"humanity","udp":true,"skip-cert-verify":true,"sni":"www.ignitelimit.com"}
+  - {"name":"Mfuu|🇸🇬 SG新加坡","type":"vmess","server":"2001:bc8:32d7:225::3","port":55009,"uuid":"cd80d0a4-a8ef-4492-b956-da82a6cecaf9","alterId":0,"cipher":"auto","udp":true,"network":"ws","ws-opts":{"path":"/0zNW56sF","headers":{"Host":"2001:bc8:32d7:225::3"}}}
+  - {"name":"Mfuu|🇨🇦CA加拿大丨yoyapai.com\\\\r #9","type":"trojan","server":"104.18.152.208","port":443,"password":"humanity","udp":true,"skip-cert-verify":true,"sni":"www.ignitelimit.com"}
+  - {"name":"Mfuu|🇨🇦CA加拿大丨yoyapai.com\\\\r #10","type":"trojan","server":"104.18.152.133","port":443,"password":"humanity","udp":true,"skip-cert-verify":true,"sni":"www.ignitelimit.com"}
+  - {"name":"Mfuu|🇺🇸 US美国(mibei77.com 米贝节点分享) #3","type":"trojan","server":"172.66.47.18","port":443,"password":"e7TTceggMwUMg+aFN:F4","udp":true,"skip-cert-verify":true,"sni":"APkD964o1oghlTghHt0L0Of.pAgeS.Dev"}
+  - {"name":"Mfuu|🇺🇸 US美国(mibei77.com 米贝节点分享) #5","type":"trojan","server":"108.62.160.192","port":8443,"password":"790c6741-ea40-4af2-99e5-8eaf193d8acc","udp":true,"skip-cert-verify":true,"sni":"wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id"}
+  - {"name":"Mfuu|🇺🇸 US美国(mibei77.com 米贝节点分享) #6","type":"trojan","server":"104.19.9.47","port":2096,"password":"vP!XvZBNdw.e*ddSgmH!","udp":true,"skip-cert-verify":true,"sni":"N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV"}
