@@ -1,153 +1,122 @@
 proxies:
-- name: Komeiji|法国|非代理·原生|01
-  server: 193.148.253.228
-  port: 443
-  type: vless
-  uuid: 276cd6d9-d314-48b4-9834-eefb0b7b585f
-  tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: mama2a.baklajann.ru
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: mama2a.baklajann.ru
-    mode: auto
-    sc-max-each-post-bytes: 524288
+- name: Komeiji|美国|非代理·原生|01
+  type: vmess
+  server: x.wee.zategoo.top
+  port: 58739
+  uuid: fc39f456-f375-4b6d-bcfc-9b478b500615
+  alterId: 0
+  cipher: auto
   udp: true
-- name: Komeiji|德国|非代理·广播|01
-  server: img.lumenassets.top
-  port: 443
-  type: vless
-  uuid: ce93f248-c943-497e-800d-670bdaf40366
   tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: img.lumenassets.top
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /assets/e23e6cf04eeeefcc
-    host: img.lumenassets.top
-    mode: auto
-  udp: true
-- name: Komeiji|德国|非代理·广播|02
-  server: 4dc0acg.de3.brisbyne.shop
-  port: 443
-  type: vless
-  uuid: 7c60796c-3790-41ef-b415-b54857b96df2
-  tls: true
-  reality-opts:
-    public-key: YNGpL-1SzV3163AjZFtvTP9e6TGyVtxlLQ8i4eouYBM
-    short-id: c0845270f1c8c575
-  servername: 4dc0acg.de3.brisbyne.shop
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 549ae50c2f86
-  udp: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  encryption: none
-  name: Komeiji|德国|非代理·广播|03
-  network: xhttp
-  port: 443
-  server: media.lumenassets.top
-  servername: media.lumenassets.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: ce93f248-c943-497e-800d-670bdaf40366
-  xhttp-opts:
-    mode: auto
-    path: /assets/2d7fabfa0608cc00
-  xudp: true
+  network: ws
+  ws-opts:
+    path: /resource
+    headers:
+      Host: x.wee.zategoo.top
 - name: Komeiji|美国|非代理·广播|01
   type: vless
   server: 47.85.133.20
   port: 8900
   uuid: a348cc34-1655-4cc0-8c31-6ab1992c7ed9
-- name: Komeiji|保加利亚|非代理·广播|01
-  server: 185.72.146.239
-  port: 443
-  type: vless
-  uuid: d50399b4-6a8b-4487-8fff-3fe4b95147fd
+- type: hysteria
+  name: Komeiji|美国|代理·原生|01
+  server: 204.202.24.22
+  port: 35678
+  password: dongtaiwang.com
   tls: true
+  servername: www.bing.com
+  sni: www.bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '20'
+  down: '20'
+  auth-str: dongtaiwang.com
+- client-fingerprint: firefox
+  name: Komeiji|保加利亚|非代理·广播|01
+  network: xhttp
+  port: 443
+  server: 185.72.146.239
   servername: api-bl.data-media-social.org
-  client-fingerprint: firefox
+  tls: true
+  type: vless
+  udp: true
+  uuid: d50399b4-6a8b-4487-8fff-3fe4b95147fd
+  xhttp-opts:
+    mode: auto
+    path: /data/d1a6ca
+- name: Komeiji|美国|代理·原生|02
+  server: 204.202.24.21
+  port: 35678
+  type: hysteria
+  auth-str: dongtaiwang.com
+  up: 20
+  down: 20
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- name: Komeiji|美国|非代理·广播|02
+  type: vless
+  server: 95.181.173.109
+  port: 443
+  uuid: 9a0080f8-1ee8-4dac-2cbd-7e9e0441a5bd
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: OoZvP3VRjc4o8yxMoFszHNQ9nc5g6cjPmUSDAPcIZn4
+    short-id: 32393ff7e17c071e
   network: xhttp
   xhttp-opts:
-    path: /data/d1a6ca
+    path: /manifest/app
+    host: cloudflare.com
     mode: auto
-  udp: true
-- name: Komeiji|波兰|非代理·广播|01
-  server: 178.20.46.61
-  port: 2053
+- name: Komeiji|荷兰|非代理·广播|01
   type: vless
-  client-fingerprint: chrome
-  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
-  network: tcp
+  server: trust.honeycdn.org
+  port: 2096
+  uuid: 02f02e8c-8c99-4339-af2e-5cf381cc1a9a
+  udp: true
   tls: true
-  servername: spbu.ru
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ
-    short-id: be6f7f3b9e3a816c
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55
-  name: Komeiji|美国|非代理·原生|03
-  port: 45678
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  type: hysteria
+  servername: cf-nl.honeyweb.net
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cf-nl.honeyweb.net
+- name: Komeiji|荷兰|非代理·广播|02
+  type: vless
+  server: 31.207.77.90
+  port: 8443
+  uuid: cc762291-9400-426b-893d-c946555e8686
   udp: true
-  up: 11
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 50
-  name: Komeiji|美国|非代理·原生|04
+  tls: true
+  servername: sub2.veylr.org
+  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: veylr.org
+- name: Komeiji|美国|非代理·原生|04
+  server: 137.175.82.41
   port: 25673
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
   type: hysteria
-  udp: true
+  auth-str: dongtaiwang.com
   up: 10
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55
-  name: Komeiji|美国|非代理·原生|05
-  port: 25672
+  down: 50
   protocol: udp
-  server: 137.175.82.41
   skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
-- alpn:
+  alpn:
   - h3
-  auth-str: dongtaiwang.com
-  down: 20
-  name: Komeiji|美国|非代理·原生|06
-  port: 25674
-  protocol: udp
-  server: 137.175.82.41
-  skip-cert-verify: true
-  type: hysteria
   udp: true
-  up: 20
-- name: Komeiji|美国|非代理·原生|07
+- name: Komeiji|美国|非代理·原生|05
   server: 137.175.82.44
   port: 25673
   type: hysteria
@@ -159,35 +128,65 @@ proxies:
   alpn:
   - h3
   udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 55
-  name: Komeiji|美国|非代理·原生|08
-  port: 25672
-  protocol: udp
-  server: 137.175.82.43
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
-- name: Komeiji|德国|非代理·广播|05
-  server: 45.135.235.1
-  port: 443
-  type: vless
-  uuid: 61bbdd12-1ae7-42ad-9d76-b243c31e8516
-  tls: true
-  servername: permskiykray.click
-  client-fingerprint: chrome
+- client-fingerprint: chrome
+  name: Komeiji|德国|非代理·广播|01
   network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: permskiykray.click
+  port: 443
+  server: 84.38.184.32
+  servername: 84-38-184-32.sslip.io
+  tls: true
+  type: vless
   udp: true
-- name: Komeiji|美国|非代理·原生|09
-  server: 137.175.82.42
+  uuid: 9791a066-8581-443f-84f5-2b63ba1eb4f8
+  ws-opts:
+    headers:
+      Host: 84-38-184-32.sslip.io
+      User-Agent: Mozilla/5.0 (Linux; Android 5.1; A1601 Build/LMY47I) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/52.0.2743.98 Mobile Safari/537.36
+    path: /stream/video41?smf_observe=m5GmY9XyqNcJARHXRT4koBYiluxXzrWjBpSH6anHHBA
+  xudp: true
+- type: hysteria
+  name: Komeiji|美国|非代理·原生|06
+  server: 137.175.82.41
   port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- name: Komeiji|美国|非代理·原生|07
+  server: 137.175.82.41
+  port: 25671
+  type: hysteria
+  auth-str: dongtaiwang.com
+  up: 11
+  down: 55
+  protocol: udp
+  skip-cert-verify: true
+  alpn:
+  - h3
+  udp: true
+- type: hysteria
+  name: Komeiji|美国|非代理·原生|08
+  server: 137.175.82.41
+  port: 45678
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- name: Komeiji|美国|非代理·原生|09
+  server: 137.175.82.41
+  port: 25674
   type: hysteria
   auth-str: dongtaiwang.com
   up: 20
@@ -209,120 +208,63 @@ proxies:
   type: hysteria
   udp: true
   up: 20
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 20
-  name: Komeiji|美国|非代理·原生|11
-  port: 25674
-  protocol: udp
-  server: 38.174.184.195
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 20
-- name: Komeiji|美国|非代理·原生|12
-  server: 137.175.82.44
-  port: 20022
+- name: Komeiji|美国|代理·原生|03
+  server: 204.202.24.20
+  port: 35678
   type: hysteria
   auth-str: dongtaiwang.com
-  up: 11
-  down: 55
+  up: 100
+  down: 100
   protocol: udp
   skip-cert-verify: true
   alpn:
   - h3
   udp: true
 - name: Komeiji|荷兰|代理·广播|01
+  type: vless
   server: 196.240.4.36
   port: 443
-  type: vless
   uuid: 267ace9f-1195-4d04-b8b1-3e6912d273ad
+  udp: true
   tls: true
   servername: 267ace9f.ferrin.uk
   client-fingerprint: firefox
   network: xhttp
   xhttp-opts:
     path: /
-  udp: true
-- client-fingerprint: chrome
-  name: Komeiji|英国|代理·广播|01
-  network: ws
-  port: 7443
-  server: 201.24.113.15
-  servername: rockdash113.argonaft2.online
-  tls: true
-  type: vless
-  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
-  ws-opts:
-    headers:
-      Host: rockdash113.argonaft2.online
-    path: /api
+    host: 267ace9f.ferrin.uk
+    mode: auto
 - name: Komeiji|德国|代理·广播|01
-  type: ss
-  server: 47.87.184.38
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
-- name: Komeiji|德国|代理·广播|02
-  server: 47.87.179.3
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
-- name: Komeiji|德国|代理·广播|03
-  type: ss
-  server: 3.79.234.108
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: Komeiji|荷兰|代理·广播|02
-  type: ss
-  server: a-3f5364904830.cuivert.ir
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  udp: true
-- name: Komeiji|德国|代理·广播|04
-  type: ss
-  server: 47.87.184.48
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-- name: Komeiji|德国|代理·广播|05
-  type: ss
-  server: 13.37.226.36
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: Komeiji|德国|代理·广播|06
-  server: 47.87.184.200
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
-- name: Komeiji|德国|代理·广播|07
   type: ss
   server: 47.87.185.104
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
   udp: true
-- name: Komeiji|德国|代理·广播|08
-  server: 47.245.170.249
+- cipher: chacha20-ietf-poly1305
+  name: Komeiji|荷兰|代理·广播|03
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   port: 443
+  server: a-3f5364904830.cuivert.ir
   type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: Komeiji|德国|代理·广播|09
+- name: Komeiji|德国|代理·广播|02
   type: ss
-  server: 47.87.178.216
+  server: 47.87.179.3
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+- name: Komeiji|德国|代理·广播|03
+  type: ss
+  server: 47.87.184.48
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+- name: Komeiji|德国|代理·广播|04
+  type: ss
+  server: 47.87.184.200
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
@@ -344,14 +286,14 @@ proxies:
     path: /connect
     host: ee3.relayhub.icu
     mode: packet-up
-- name: Komeiji|德国|代理·广播|10
-  type: ss
-  server: 51.44.217.52
+- cipher: 2022-blake3-chacha20-poly1305
+  name: Komeiji|德国|代理·广播|05
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  server: 8.211.57.43
+  type: ss
   udp: true
-- name: Komeiji|德国|代理·广播|11
+- name: Komeiji|德国|代理·广播|06
   type: ss
   server: 47.254.130.164
   port: 443

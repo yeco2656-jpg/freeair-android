@@ -1,0 +1,13 @@
+proxies:
+- name: Shaoyou|\U0001F1E8\U0001F1E6CA_1|1.7MB/s
+  obfs: salamander
+  obfs-password: KCxd7iT2uwrrWvLM
+  password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
+  port: 8444
+  server: 66.70.179.198
+  servername: vpn.local
+  skip-cert-verify: true
+  sni: vpn.local
+  tls: true
+  type: hysteria2
+  x-toolall-mihomo: true

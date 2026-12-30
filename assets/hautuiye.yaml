@@ -1,62 +1,11 @@
 proxies:
-- name: Hautuiye|🇩🇪 德国 | DEU
+- name: Hautuiye|US - zhuhai.uk 02
   type: vless
-  server: 45.135.235.1
-  port: 443
-  uuid: 61bbdd12-1ae7-42ad-9d76-b243c31e8516
+  server: 47.85.133.20
+  port: 8900
+  uuid: a348cc34-1655-4cc0-8c31-6ab1992c7ed9
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: permskiykray.click
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: permskiykray.click
-- name: Hautuiye|🇷🇺 俄罗斯 | RUS
-  type: vless
-  server: cdn.playremote.stream
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cdn.playremote.stream
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
-- name: Hautuiye|🇯🇵 日本 | JPN
-  type: vmess
-  server: 8.211.163.140
-  port: 80
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /spn.html
-    headers:
-      Host: realname.chinatelecomhk.com
-- name: 'Hautuiye|🇩🇪 德国 | DEU #3'
-  type: ss
-  server: 47.87.184.48
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
-  skip-cert-verify: true
-- name: 'Hautuiye|🇩🇪 德国 | DEU #5'
-  type: ss
-  server: 47.87.184.38
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
-  skip-cert-verify: true
-- name: 'Hautuiye|🇳🇱 荷兰 | NLD #2'
+- name: Hautuiye|🇳🇱 荷兰 | NLD
   type: vless
   server: 196.240.4.36
   port: 443
@@ -66,9 +15,9 @@ proxies:
   skip-cert-verify: true
   servername: 267ace9f.ferrin.uk
   network: xhttp
-- name: 'Hautuiye|🇩🇪 德国 | DEU #8'
+- name: 'Hautuiye|🇩🇪 德国 | DEU #6'
   type: ss
-  server: 47.87.178.216
+  server: 47.87.184.48
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=

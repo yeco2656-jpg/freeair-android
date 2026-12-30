@@ -19,3 +19,23 @@ proxies:
   ws-opts:
     path: /resource
   x-toolall-mihomo: true
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - ir.sanich.loc.cc
+    method: GET
+    path:
+    - /google.com
+  name: 'Chengaopan|🇩🇪 德国 | DEU #8'
+  network: http
+  port: 25833
+  server: ir.sanich.loc.cc
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 38c5f7a1-c8bf-423f-b817-efb9b4f65180

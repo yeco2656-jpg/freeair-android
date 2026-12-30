@@ -12,34 +12,12 @@ proxies:
     headers:
       Host: rockdash113.argonaft2.online
     path: /api
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: Ermaozi|🇪🇪EE_1|2.8MB/s
-  network: xhttp
-  port: 8443
-  server: 132.243.65.220
-  servername: ee3.relayhub.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
-- name: Ermaozi|🇰🇿 哈萨克斯坦 | KAZ
-  server: 89.44.193.52
+- name: Ermaozi|🇩🇪 德国 | DEU 10
+  server: 47.87.184.48
   port: 443
-  type: vmess
-  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /7788/secret
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
   udp: true
 - name: Ermaozi|🇳🇱 荷兰 | NLD
   server: 196.240.4.36
@@ -86,22 +64,6 @@ proxies:
     path: /ae6ebfd243fc
     host: ad9b92x.pl4.fernpath.top
     mode: auto
-  udp: true
-- name: Ermaozi|ProxyPool | 🇺🇸 美国 | USA 4
-  server: 67.159.52.208
-  port: 443
-  type: vless
-  uuid: 85f65934-a817-4736-b9a2-9c6559733136
-  tls: true
-  reality-opts:
-    public-key: DQIMu5Brv4-8ZdF8YLlrLjTk9Tjf-V04fdJrttCafxg
-    short-id: ab8756ef42869f9a
-  servername: github.com
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /sitemap/main
-    host: github.com
   udp: true
 - name: Ermaozi|ProxyPool | 🇺🇸 美国 | USA 6
   server: 95.181.173.109

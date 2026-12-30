@@ -1,0 +1,11 @@
+proxies:
+- name: OpenProxyList|🇫🇮[openproxylist.com]
+  type: vless
+  server: s.vnexjet.ir
+  port: 9443
+  uuid: VnexVpn
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: s.vnexjet.ir
+  client-fingerprint: chrome
