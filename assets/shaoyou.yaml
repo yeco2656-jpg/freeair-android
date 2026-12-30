@@ -1,5 +1,85 @@
 proxies:
-- name: Shaoyou|\U0001F1E8\U0001F1E6CA_1|1.7MB/s
+- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    method: GET
+    path:
+    - /api/v1/stream
+  name: Shaoyou|\U0001F1E9\U0001F1EADE_2|1.1MB/s
+  network: http
+  port: 80
+  server: grs3.camellora1.ir
+  tls: false
+  type: vless
+  udp: true
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+- client-fingerprint: chrome
+  name: Shaoyou|\U0001F1F3\U0001F1F1NL_1|1.2MB/s
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+    short-id: f72d4a2c7cbbacb1
+  server: 13.141.36.33
+  servername: 80cb66x.nl13.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  xhttp-opts:
+    host: 80cb66x.nl13.h1clayd.click
+    mode: auto
+    path: /d610f026b146
+- cipher: chacha20-ietf-poly1305
+  name: Shaoyou|\U0001F1F3\U0001F1F1NL_2|1.5MB/s
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+  port: 443
+  server: a-3f5364904830.cuivert.ir
+  type: ss
+  udp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: Shaoyou|\U0001F1EA\U0001F1EAEE_1|2.3MB/s
+  network: xhttp
+  port: 443
+  server: brba.onlinevsegda.com
+  servername: brba.onlinevsegda.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8ab0ed9d-dc6f-44ff-944b-8ae53bbbb8f7
+  xhttp-opts:
+    host: brba.onlinevsegda.com
+    mode: packet-up
+    path: /assets/transport/
+    sc-max-each-post-bytes: 8192
+    seq-key: seq
+    seq-placement: query
+    session-key: session_id
+    session-placement: cookie
+    uplink-chunk-size: 2048
+    uplink-data-key: X-Data
+    uplink-data-placement: header
+    uplink-http-method: GET
+    x-padding-bytes: 100-1000
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 100
+  name: Shaoyou|\U0001F1FA\U0001F1F8US_3|1.3MB/s
+  port: 35678
+  protocol: udp
+  server: 204.202.24.20
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
+  up: 100
+- name: Shaoyou|\U0001F1E8\U0001F1E6CA_1|1.1MB/s
   obfs: salamander
   obfs-password: KCxd7iT2uwrrWvLM
   password: capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl
@@ -11,3 +91,27 @@ proxies:
   tls: true
   type: hysteria2
   x-toolall-mihomo: true
+- down: ''
+  fingerprint: ''
+  name: Shaoyou|\U0001F1EE\U0001F1F9IT_2|2.7MB/s
+  obfs: salamander
+  obfs-password: 38db7215428a2328ac66f512b3782c7d
+  password: 28b48446ccb714a831ed40b9dbd845e9
+  port: '52446'
+  server: 104.105.95.80
+  skip-cert-verify: true
+  sni: api.push.apple.com
+  type: hysteria2
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: Shaoyou|\U0001F1F3\U0001F1F1NL_6|3.5MB/s
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  port: '47751'
+  server: 172.239.240.66
+  skip-cert-verify: true
+  sni: api.push.apple.com
+  type: hysteria2
+  up: ''

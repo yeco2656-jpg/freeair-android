@@ -20,6 +20,13 @@ sniffer:
       - 443
       - 8443
 proxy-providers:
+  ariyan:
+    type: file
+    path: ./providers/ariyan.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
   chengaopan:
     type: file
     path: ./providers/chengaopan.yaml
@@ -55,16 +62,16 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
-  komeiji:
+  nodetoolbox:
     type: file
-    path: ./providers/komeiji.yaml
+    path: ./providers/nodetoolbox.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
-  nodetoolbox:
+  nomorewalls:
     type: file
-    path: ./providers/nodetoolbox.yaml
+    path: ./providers/nomorewalls.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -79,6 +86,20 @@ proxy-providers:
   openproxylist:
     type: file
     path: ./providers/openproxylist.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  pawdroid:
+    type: file
+    path: ./providers/pawdroid.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  proxypool:
+    type: file
+    path: ./providers/proxypool.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -377,15 +398,18 @@ proxy-groups:
   lazy: true
   expected-status: 204
   use:
+  - ariyan
   - chengaopan
   - clashsuburl
   - diversan
   - ermaozi
   - hautuiye
-  - komeiji
   - nodetoolbox
+  - nomorewalls
   - official
   - openproxylist
+  - pawdroid
+  - proxypool
   - ruk1ng
   - shaoyou
   proxies: []

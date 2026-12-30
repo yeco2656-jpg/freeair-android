@@ -1,4 +1,16 @@
 proxies:
+- name: 官方|🇺🇸 美国 圣何塞 · Hysteria · 20022 · 82.41
+  type: hysteria
+  server: 137.175.82.41
+  port: 20022
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
 - name: 官方|🇺🇸 美国 圣何塞 · Hysteria · 25671 · 82.42
   type: hysteria
   server: 137.175.82.42
@@ -39,6 +51,18 @@ proxies:
   type: hysteria
   server: 38.174.184.194
   port: 35678
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  protocol: udp
+  up: 20 Mbps
+  down: 20 Mbps
+- name: 官方|🇺🇸 美国 圣何塞 · Hysteria · 25674 · 184.195
+  type: hysteria
+  server: 38.174.184.195
+  port: 25674
   auth-str: dongtaiwang.com
   sni: bing.com
   skip-cert-verify: true

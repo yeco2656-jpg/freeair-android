@@ -1,11 +1,30 @@
 proxies:
-- name: OpenProxyList|🇫🇮[openproxylist.com]
+- name: 'OpenProxyList|🇫🇮[openproxylist.com] #2'
   type: vless
-  server: s.vnexjet.ir
-  port: 9443
-  uuid: VnexVpn
+  server: f-input-1.kryvento.ir
+  port: 443
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: s.vnexjet.ir
+  servername: f-output-1.kryvento.ir
   client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+- name: 'OpenProxyList|🇩🇪[openproxylist.com] #8'
+  type: ss
+  server: 47.87.184.200
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+  skip-cert-verify: true
+- name: 'OpenProxyList|🇩🇪[openproxylist.com] #9'
+  type: ss
+  server: 47.87.179.3
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+  skip-cert-verify: true

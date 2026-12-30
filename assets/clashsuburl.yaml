@@ -51,16 +51,3 @@ proxies:
   grpc-opts:
     grpc-service-name: 5b79e8a94241
   name: ClashSubURL|荷兰_林堡省_03
-- type: vless
-  server: 62.146.230.40
-  port: 443
-  udp: true
-  uuid: e36f1245-150f-41bb-a3ec-01c662c98994
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: XZVFWDs8_LVsmAsqRQxosqasifEKa7ckuc_7V6r9kkU
-    short-id: 3da6a1221cab7b2f
-  client-fingerprint: chrome
-  servername: www.ubuntu.com
-  name: ClashSubURL|美国_新泽西州_01

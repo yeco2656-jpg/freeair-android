@@ -1,7 +1,23 @@
 proxies:
+- name: Ruk1ng|D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_822eaa44
+  type: ss
+  server: 47.87.184.48
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+  skip-cert-verify: true
 - name: Ruk1ng|D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_366cf99d
   type: ss
   server: 47.87.179.3
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+  skip-cert-verify: true
+- name: Ruk1ng|D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_fbf38ae4
+  type: ss
+  server: 47.87.184.200
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
