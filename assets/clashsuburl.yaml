@@ -13,6 +13,208 @@ proxies:
       password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
       udp: true
       name: "ClashSubURL|德国_黑森州_01"
+    - type: hysteria
+      server: 137.175.82.44
+      port: 25673
+      protocol: udp
+      up: 11 Mbps
+      down: 55 Mbps
+      auth-str: dongtaiwang.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_01"
+    - type: hysteria
+      server: 38.174.184.195
+      port: 25674
+      protocol: udp
+      up: 20 Mbps
+      down: 20 Mbps
+      auth-str: dongtaiwang.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_02"
+    - type: hysteria
+      server: 137.175.82.41
+      port: 25672
+      protocol: udp
+      up: 11 Mbps
+      down: 55 Mbps
+      auth-str: dongtaiwang.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_03"
+    - type: vmess
+      server: 185.164.175.80
+      port: 1270
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      name: "ClashSubURL|意大利_Lombardy_01"
+    - type: hysteria
+      server: 137.175.82.44
+      port: 20022
+      protocol: udp
+      up: 11 Mbps
+      down: 55 Mbps
+      auth-str: dongtaiwang.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_04"
+    - type: hysteria
+      server: 38.174.184.194
+      port: 20022
+      protocol: udp
+      up: 20 Mbps
+      down: 20 Mbps
+      auth-str: dongtaiwang.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_05"
+    - type: hysteria
+      server: 137.175.82.42
+      port: 20022
+      protocol: udp
+      up: 20 Mbps
+      down: 20 Mbps
+      auth-str: dongtaiwang.com
+      sni: bing.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_06"
+    - type: hysteria
+      server: 137.175.82.41
+      port: 25674
+      protocol: udp
+      up: 20 Mbps
+      down: 20 Mbps
+      auth-str: dongtaiwang.com
+      sni: bing.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_07"
+    - type: hysteria
+      server: 137.175.82.41
+      port: 25673
+      protocol: udp
+      up: 11 Mbps
+      down: 55 Mbps
+      auth-str: dongtaiwang.com
+      sni: bing.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_09"
+    - type: hysteria
+      server: 137.175.82.41
+      port: 25671
+      protocol: udp
+      up: 11 Mbps
+      down: 55 Mbps
+      auth-str: dongtaiwang.com
+      sni: bing.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_10"
+    - type: ss
+      server: 202.50.253.56
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      udp: true
+      name: "ClashSubURL|意大利_Lombardy_02"
+    - type: hysteria
+      server: 137.175.82.43
+      port: 25672
+      protocol: udp
+      up: 11 Mbps
+      down: 55 Mbps
+      auth-str: dongtaiwang.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_11"
+    - type: ss
+      server: 202.50.253.83
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      udp: true
+      name: "ClashSubURL|意大利_Lombardy_03"
+    - type: hysteria
+      server: 137.175.82.42
+      port: 25671
+      protocol: udp
+      up: 11 Mbps
+      down: 55 Mbps
+      auth-str: dongtaiwang.com
+      sni: bing.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_14"
+    - type: hysteria
+      server: 137.175.82.43
+      port: 20022
+      protocol: udp
+      up: 20 Mbps
+      down: 20 Mbps
+      auth-str: dongtaiwang.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_15"
+    - type: hysteria2
+      server: 66.70.179.198
+      port: 8444
+      password: "capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl"
+      udp: true
+      sni: vpn.local
+      skip-cert-verify: true
+      obfs: salamander
+      obfs-password: KCxd7iT2uwrrWvLM
+      name: "ClashSubURL|加拿大_Quebec_01"
+    - type: hysteria
+      server: 137.175.82.41
+      port: 45678
+      protocol: udp
+      up: 11 Mbps
+      down: 55 Mbps
+      auth-str: dongtaiwang.com
+      sni: bing.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_16"
+    - type: ss
+      server: 202.50.253.74
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      udp: true
+      name: "ClashSubURL|意大利_Lombardy_04"
+    - type: vmess
+      server: 202.50.253.87
+      port: 11371
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      name: "ClashSubURL|意大利_Lombardy_05"
     - type: vmess
       server: 151.242.31.35
       port: 1270
@@ -24,6 +226,43 @@ proxies:
       servername: xmfhlpy.com
       skip-cert-verify: true
       name: "ClashSubURL|德国_黑森州_02"
+    - type: vless
+      server: 202.50.253.88
+      port: 52014
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      flow: xtls-rprx-vision
+      tls: true
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      client-fingerprint: random
+      servername: cloudflare.com
+      name: "ClashSubURL|意大利_Lombardy_06"
+    - type: vless
+      server: 202.50.253.79
+      port: 52014
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      flow: xtls-rprx-vision
+      tls: true
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      client-fingerprint: random
+      servername: cloudflare.com
+      name: "ClashSubURL|意大利_Lombardy_07"
+    - type: vmess
+      server: 202.50.253.78
+      port: 11371
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      name: "ClashSubURL|意大利_Lombardy_08"
     - type: vmess
       server: 64.204.147.62
       port: 1270
@@ -35,6 +274,29 @@ proxies:
       servername: xmfhlpy.com
       skip-cert-verify: true
       name: "ClashSubURL|德国_黑森州_03"
+    - type: hysteria
+      server: 137.175.82.41
+      port: 20022
+      protocol: udp
+      up: 11 Mbps
+      down: 55 Mbps
+      auth-str: dongtaiwang.com
+      sni: bing.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_19"
+    - type: vmess
+      server: 202.50.253.60
+      port: 11371
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      alterId: 0
+      cipher: auto
+      udp: true
+      tls: true
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      name: "ClashSubURL|意大利_Lombardy_09"
     - type: vless
       server: 164.37.224.249
       port: 443
@@ -71,6 +333,18 @@ proxies:
         host: 80cb66x.nl13.h1clayd.click
         mode: auto
       name: "ClashSubURL|荷兰_林堡省_02"
+    - type: hysteria
+      server: 204.202.24.20
+      port: 35678
+      protocol: udp
+      up: 100 Mbps
+      down: 100 Mbps
+      auth-str: dongtaiwang.com
+      sni: www.bing.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_20"
     - type: vless
       server: 79.182.39.16
       port: 443
@@ -87,6 +361,111 @@ proxies:
       grpc-opts:
         grpc-service-name: 5b79e8a94241
       name: "ClashSubURL|荷兰_林堡省_03"
+    - type: hysteria
+      server: 204.202.24.21
+      port: 35678
+      protocol: udp
+      up: 20 Mbps
+      down: 20 Mbps
+      auth-str: dongtaiwang.com
+      sni: www.bing.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_21"
+    - type: hysteria
+      server: 204.202.24.22
+      port: 35678
+      protocol: udp
+      up: 20 Mbps
+      down: 20 Mbps
+      auth-str: dongtaiwang.com
+      sni: www.bing.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_23"
+    - type: hysteria
+      server: 38.6.222.131
+      port: 11008
+      protocol: udp
+      up: 11 Mbps
+      down: 55 Mbps
+      auth-str: dongtaiwang.com
+      sni: bing.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_24"
+    - type: hysteria
+      server: 38.6.222.132
+      port: 11008
+      protocol: udp
+      up: 11 Mbps
+      down: 55 Mbps
+      auth-str: dongtaiwang.com
+      sni: bing.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|美国_加州_25"
+    - type: vless
+      server: 62.146.230.40
+      port: 443
+      udp: true
+      uuid: e36f1245-150f-41bb-a3ec-01c662c98994
+      flow: xtls-rprx-vision
+      tls: true
+      reality-opts:
+        public-key: XZVFWDs8_LVsmAsqRQxosqasifEKa7ckuc_7V6r9kkU
+        short-id: 3da6a1221cab7b2f
+      client-fingerprint: chrome
+      servername: www.ubuntu.com
+      name: "ClashSubURL|美国_新泽西州_01"
+    - type: hysteria
+      server: 163.172.117.163
+      port: 36699
+      protocol: udp
+      up: 11 Mbps
+      down: 55 Mbps
+      auth-str: dongtaiwang.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|法国_法兰西岛_01"
+    - type: hysteria
+      server: 62.210.70.191
+      port: 33221
+      protocol: udp
+      up: 11 Mbps
+      down: 55 Mbps
+      auth-str: dongtaiwang.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|法国_法兰西岛_02"
+    - type: hysteria
+      server: 62.210.70.191
+      port: 24667
+      protocol: udp
+      up: 11 Mbps
+      down: 55 Mbps
+      auth-str: dongtaiwang.com
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|法国_法兰西岛_04"
+    - type: hysteria
+      server: 195.154.44.227
+      port: 55668
+      protocol: udp
+      up: 20 Mbps
+      down: 20 Mbps
+      auth-str: github.com/Alvin9999-newpac/fanqiang
+      skip-cert-verify: true
+      alpn:
+        - h3
+      name: "ClashSubURL|法国_法兰西岛_05"
     - type: vless
       server: 151.243.137.69
       port: 443

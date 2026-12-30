@@ -27,13 +27,6 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
-  barryfar:
-    type: file
-    path: ./providers/barryfar.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
   chengaopan:
     type: file
     path: ./providers/chengaopan.yaml
@@ -483,7 +476,6 @@ proxy-groups:
   expected-status: 204
   use:
   - ariyan
-  - barryfar
   - chengaopan
   - clashsuburl
   - diversan

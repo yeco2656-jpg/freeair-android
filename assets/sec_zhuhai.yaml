@@ -1,30 +1,40 @@
 proxies:
-  - name: "Zhuhai|DE - zhuhai.uk"
-    type: anytls
-    server: male.windd.pics
-    port: 34027
-    password: 501360df-b016-4a2f-afad-bfc224b19253
-    udp: true
+  - name: "Zhuhai|IT - zhuhai.uk"
+    type: hysteria2
+    server: 104.105.95.126
+    port: 52446
+    password: 28b48446ccb714a831ed40b9dbd845e9
+    sni: api.push.apple.com
     skip-cert-verify: true
-  - name: "Zhuhai|BR - zhuhai.uk"
+    obfs: salamander
+    obfs-password: 38db7215428a2328ac66f512b3782c7d
+  - name: "Zhuhai|US - zhuhai.uk"
     type: vless
-    server: 151.243.137.69
+    server: 190.93.245.102
     port: 443
-    uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131
-    flow: xtls-rprx-vision
+    uuid: 448315de-a8f9-40f1-af49-d62237101c32
     tls: true
-    servername: www.ubuntu.com
+    servername: s4.subs.ccwu.cc
+    skip-cert-verify: true
     client-fingerprint: chrome
-    reality-opts:
-      public-key: N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI
-      short-id: 6e2db02bd362b772
-  - name: "Zhuhai|KR - zhuhai.uk"
-    type: anytls
-    server: h1.woyaosongwaimai.top
-    port: 55014
-    password: 9a172c5c-65b1-42a6-9d76-8e7f50e603df
-    udp: true
-    sni: atlkr1.jueduibupao.top
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: s4.subs.ccwu.cc
+  - name: "Zhuhai|KR - zhuhai.uk 02"
+    type: vless
+    server: 104.21.72.148
+    port: 443
+    uuid: f975886f-e0e5-4b19-8c2d-e837be502d1a
+    tls: true
+    servername: app1.xive.org
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/ws-d3612bae"
+      headers:
+        Host: app1.xive.org
   - name: "Zhuhai|US - zhuhai.uk 01"
     type: vless
     server: imaginary-warren.video-streams.org
@@ -39,3 +49,24 @@ proxies:
       path: "/ws"
       headers:
         Host: imaginary-warren.video-streams.org
+  - name: "Zhuhai|US - zhuhai.uk 06"
+    type: vless
+    server: barbered-mattocks.video-streams.org
+    port: 443
+    uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+    udp: true
+    network: ws
+    tls: true
+    servername: barbered-mattocks.video-streams.org
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: barbered-mattocks.video-streams.org
+  - name: "Zhuhai|DE - zhuhai.uk 01"
+    type: ss
+    server: 47.254.141.39
+    port: 443
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    udp: true

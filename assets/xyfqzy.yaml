@@ -1,4 +1,16 @@
 proxies:
+  - alpn:
+    - h3
+    auth-str: dongtaiwang.com
+    down: 55 Mbps
+    name: "XYFQZY|🇫🇷FR - udptoos.com"
+    port: 33221
+    protocol: udp
+    server: 62.210.70.191
+    skip-cert-verify: true
+    sni: bing.com
+    type: hysteria
+    up: 11 Mbps
   - client-fingerprint: chrome
     name: "XYFQZY|🇷🇺RU - udptoos.com"
     network: ws
@@ -12,6 +24,116 @@ proxies:
       headers:
         Host: rockdash113.argonaft2.online
       path: /api
+  - cipher: 2022-blake3-chacha20-poly1305
+    name: "XYFQZY|🇩🇪DE - udptoos.com"
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    port: 443
+    server: 8.209.118.36
+    type: ss
+    udp: true
+  - client-fingerprint: firefox
+    name: "XYFQZY|🇱🇻LV - udptoos.com"
+    network: ws
+    port: 2083
+    server: 31.76.104.19
+    servername: onecloudstream.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
+    ws-opts:
+      path: /vless-ws
+  - alpn:
+    - h3
+    auth-str: dongtaiwang.com
+    auth_str: dongtaiwang.com
+    down: 55
+    name: "XYFQZY|🇺🇸US - udptoos.com #2"
+    port: 25672
+    protocol: udp
+    server: 137.175.82.41
+    skip-cert-verify: true
+    type: hysteria
+    udp: true
+    up: 11
+  - alpn:
+    - h3
+    auth-str: dongtaiwang.com
+    auth_str: dongtaiwang.com
+    down: 55
+    name: "XYFQZY|🇺🇸US - udptoos.com #3"
+    port: 25672
+    protocol: udp
+    server: 137.175.82.43
+    skip-cert-verify: true
+    type: hysteria
+    udp: true
+    up: 11
+  - alpn:
+    - h3
+    auth-str: dongtaiwang.com
+    auth_str: dongtaiwang.com
+    down: 20
+    name: "XYFQZY|🇺🇸US - udptoos.com #4"
+    port: 25674
+    protocol: udp
+    server: 38.174.184.195
+    skip-cert-verify: true
+    type: hysteria
+    udp: true
+    up: 20
+  - alpn:
+    - h3
+    auth-str: dongtaiwang.com
+    auth_str: dongtaiwang.com
+    down: 20
+    name: "XYFQZY|🇺🇸US - udptoos.com #5"
+    port: 25674
+    protocol: udp
+    server: 137.175.82.41
+    skip-cert-verify: true
+    type: hysteria
+    udp: true
+    up: 20
+  - alpn:
+    - h3
+    auth-str: dongtaiwang.com
+    auth_str: dongtaiwang.com
+    down: 55
+    name: "XYFQZY|🇺🇸US - udptoos.com #6"
+    port: 45678
+    protocol: udp
+    server: 137.175.82.41
+    skip-cert-verify: true
+    type: hysteria
+    udp: true
+    up: 11
+  - alpn:
+    - h3
+    auth-str: dongtaiwang.com
+    auth_str: dongtaiwang.com
+    down: 50
+    name: "XYFQZY|🇺🇸US - udptoos.com #7"
+    port: 25673
+    protocol: udp
+    server: 137.175.82.41
+    skip-cert-verify: true
+    type: hysteria
+    udp: true
+    up: 10
+  - alpn:
+    - h3
+    auth-str: dongtaiwang.com
+    auth_str: dongtaiwang.com
+    down: 55
+    name: "XYFQZY|🇺🇸US - udptoos.com #8"
+    port: 25671
+    protocol: udp
+    server: 137.175.82.41
+    skip-cert-verify: true
+    type: hysteria
+    udp: true
+    up: 11
   - client-fingerprint: chrome
     flow: xtls-rprx-vision
     name: "XYFQZY|🇧🇷BR - udptoos.com"
@@ -82,3 +204,16 @@ proxies:
       path: /
       x-padding-bytes: 100-500
     xudp: true
+  - alpn:
+    - h3
+    auth_str: dongtaiwang.com
+    down: '20'
+    name: "XYFQZY|🇺🇸US - udptoos.com #9"
+    obfs: ''
+    port: '35678'
+    protocol: ''
+    server: 204.202.24.21
+    skip-cert-verify: true
+    sni: www.bing.com
+    type: hysteria
+    up: '20'

@@ -1,12 +1,1 @@
-proxies:
-    - type: anytls
-      server: male.windd.pics
-      port: 34027
-      password: 501360df-b016-4a2f-afad-bfc224b19253
-      udp: true
-      client-fingerprint: chrome
-      idle-session-check-interval: 30
-      idle-session-timeout: 30
-      min-idle-session: 1
-      skip-cert-verify: true
-      name: "NodeToolbox|台湾_台北市_01"
+proxies: []

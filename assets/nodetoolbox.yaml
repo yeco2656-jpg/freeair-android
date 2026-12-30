@@ -6,13 +6,6 @@ proxies:
       password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
       udp: true
       name: "NodeToolbox|德国_黑森州_01"
-    - type: ss
-      server: 34.254.180.71
-      port: 443
-      cipher: 2022-blake3-chacha20-poly1305
-      password: N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=
-      udp: true
-      name: "NodeToolbox|爱尔兰共和国_倫斯特省_01"
     - type: vless
       server: 164.37.224.249
       port: 443
@@ -72,14 +65,28 @@ proxies:
       skip-cert-verify: true
       name: "NodeToolbox|德国_黑森州_03"
     - type: vless
-      server: aisplay.ais.co.th
-      port: 80
+      server: 202.50.253.79
+      port: 52014
       udp: true
-      uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-      servername: aisplay.ais.co.th
-      network: ws
-      ws-opts:
-        path: /yay
-        headers:
-          Host: d37bawnvqx75hf.cloudfront.net
-      name: "NodeToolbox|美国_纽约州_01"
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+      flow: xtls-rprx-vision
+      tls: true
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      client-fingerprint: random
+      servername: cloudflare.com
+      name: "NodeToolbox|意大利_Lombardy_09"
+    - type: vless
+      server: 151.243.137.69
+      port: 443
+      udp: true
+      uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131
+      flow: xtls-rprx-vision
+      tls: true
+      reality-opts:
+        public-key: N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI
+        short-id: 6e2db02bd362b772
+      client-fingerprint: chrome
+      servername: www.ubuntu.com
+      name: "NodeToolbox|巴西_圣保罗州_01"

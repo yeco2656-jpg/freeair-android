@@ -1,4 +1,1 @@
-proxies:
-  - {"name":"TGParse|T.me/Vpn_Mafia 🇭🇰","type":"vmess","server":"47.244.120.197","port":23026,"uuid":"b9de1bc9-baa7-41ac-86f7-ccd59695cb21","alterId":0,"cipher":"auto","udp":true,"network":"ws","ws-opts":{"path":"/arki","headers":{"Host":"47.244.120.197"}}}
-  - {"name":"TGParse|🇹🇼","type":"vless","server":"151.242.189.2","port":8443,"uuid":"e99235e6-0ee7-4594-a773-f81babf69c23","udp":true,"tls":true,"skip-cert-verify":true,"servername":"vps.gwaa.cc","flow":"xtls-rprx-vision"}
-  - {"name":"TGParse|@monix_shop8 🇭🇰","type":"vmess","server":"47.83.171.176","port":20292,"uuid":"57f5c2bd-bb79-4fd8-eea1-a84d1ddf3a21","alterId":0,"cipher":"auto","udp":true,"network":"ws","ws-opts":{"path":"/"}}
+proxies: []
