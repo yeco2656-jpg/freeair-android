@@ -1,1 +1,4 @@
-proxies: []
+proxies:
+  - {"name":"BarryFar|T.me/Vpn_Mafia 🇭🇰","type":"vmess","server":"47.244.120.197","port":23026,"uuid":"b9de1bc9-baa7-41ac-86f7-ccd59695cb21","alterId":0,"cipher":"auto","udp":true,"network":"ws","ws-opts":{"path":"/arki","headers":{"Host":"47.244.120.197"}}}
+  - {"name":"BarryFar|🇹🇼TW-136.176.200.9-0333","type":"ss","server":"136.176.200.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"BarryFar|🇭🇰 Join+Telegram:@Farah_VPN 🇭🇰","type":"vmess","server":"47.86.198.75","port":80,"uuid":"f0d3987f-84f5-417d-95ad-2a2f3df2a00c","alterId":0,"cipher":"auto","udp":true,"network":"ws","ws-opts":{"path":"/spn.html","headers":{"Host":"realname.chinatelecomhk.com"}}}

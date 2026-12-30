@@ -62,9 +62,30 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
+  hautuiye:
+    type: file
+    path: ./providers/hautuiye.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  komeiji:
+    type: file
+    path: ./providers/komeiji.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
   mfuu:
     type: file
     path: ./providers/mfuu.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  mfuuv2:
+    type: file
+    path: ./providers/mfuuv2.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -114,6 +135,20 @@ proxy-providers:
   proxypool:
     type: file
     path: ./providers/proxypool.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  ruk1ng:
+    type: file
+    path: ./providers/ruk1ng.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  shaoyou:
+    type: file
+    path: ./providers/shaoyou.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -453,7 +488,10 @@ proxy-groups:
   - clashsuburl
   - diversan
   - ermaozi
+  - hautuiye
+  - komeiji
   - mfuu
+  - mfuuv2
   - multiproxy
   - nodetoolbox
   - nomorewalls
@@ -461,6 +499,8 @@ proxy-groups:
   - openproxylist
   - pawdroid
   - proxypool
+  - ruk1ng
+  - shaoyou
   - solispirit_ss
   - solispirit_vmess
   - splatedk

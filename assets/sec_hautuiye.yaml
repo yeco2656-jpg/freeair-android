@@ -1,1 +1,9 @@
-proxies: []
+proxies:
+  - {"name":"Hautuiye|🇭🇰 香港 | HKG","type":"vless","server":"tool.toolfable.com","port":443,"uuid":"9015df98-bede-40a9-a3ea-bd7b9973b48d","udp":true,"tls":true,"skip-cert-verify":true,"servername":"tool.toolfable.com","network":"ws","ws-opts":{"path":"/70079ed6b1a3","headers":{"Host":"tool.toolfable.com"}}}
+  - {"name":"Hautuiye|台湾2|@ripaojiedian","type":"vless","server":"130.94.36.68","port":443,"uuid":"1e95ba10-cae4-4ecc-b8c9-f170fb71e401","udp":true,"tls":true,"skip-cert-verify":true,"servername":"www.ubuntu.com","flow":"xtls-rprx-vision"}
+  - {"name":"Hautuiye|🇭🇰 香港 | HKG #2","type":"vmess","server":"47.86.198.75","port":80,"uuid":"f0d3987f-84f5-417d-95ad-2a2f3df2a00c","alterId":0,"cipher":"auto","udp":true,"network":"ws","ws-opts":{"path":"/spn.html","headers":{"Host":"realname.chinatelecomhk.com"}}}
+  - {"name":"Hautuiye|HK - zhuhai.uk 02","type":"vless","server":"187.54.49.211","port":25811,"uuid":"55fb4769-ff1d-4262-87e0-db263d319699","udp":true,"network":"ws","ws-opts":{"path":"/04235e8c-cea8-4f16-8934-b704a89b40cb.live238.m3u8","headers":{"Host":"www.baidu.com"}}}
+  - {"name":"Hautuiye|🇭🇰 香港 | HKG #1","type":"vless","server":"202.85.53.7","port":48826,"uuid":"c190fa36-269d-4de8-9a34-79125242f061","udp":true,"network":"ws","ws-opts":{"path":"/?ed=2560fp=chrome","headers":{"Host":"202.85.53.7"}}}
+  - {"name":"Hautuiye|🇭🇰[www.v2nodes.com] ss-HK-1625...","type":"ss","server":"151.247.44.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
+  - {"name":"Hautuiye|香港|@ripaojiedian","type":"vless","server":"hk-2.fzvip1.com","port":24131,"uuid":"bd596c57-76fe-4da7-8832-4fa46c67d02d","udp":true,"tls":true,"skip-cert-verify":true,"servername":"www.lamer.com.hk","flow":"xtls-rprx-vision"}
+  - {"name":"Hautuiye|TW TROJAN-29 | free-nodes","type":"trojan","server":"zephyr-tw2.bpca2026.top","port":443,"password":"2c366360-0333-4738-9423-6d5b378e3594","udp":true,"skip-cert-verify":true,"sni":"zephyr-tw2.bpca2026.top","network":"ws","ws-opts":{"path":"/images","headers":{"Host":"zephyr-tw2.bpca2026.top"}}}

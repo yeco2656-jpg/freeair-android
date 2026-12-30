@@ -1,15 +1,12 @@
 proxies:
-  - name: "NoMoreWalls|Telegram@vpnjey #1"
-    obfs: salamander
-    obfs-password: Telegram@vpnjey
-    password: vPNJEY
-    port: 5707
-    server: 2a0f:5707:aaf1:11a6::1
-    skip-cert-verify: true
-    sni: de2.jey.cc.cd
+  - name: "NoMoreWalls|🇳🇱253837 | ⚡️Telegram = t.me/S..."
+    password: OD6gGbGU9a
+    port: 443
+    server: 195.133.24.124
+    sni: hys26.wba-pn.ru
     tls: false
     type: hysteria2
-  - name: "NoMoreWalls|🇸🇬[www.v2nodes.com] vless-SG-2... #1"
+  - name: "NoMoreWalls|🇸🇬[www.v2nodes.com] vless-SG-2... #2"
     network: ws
     port: 8080
     server: 104.26.13.31
@@ -22,14 +19,13 @@ proxies:
         Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
       path: /
   - client-fingerprint: chrome
-    name: "NoMoreWalls|🇬🇧 英国 | GBR #4"
+    name: "NoMoreWalls|🇬🇧[www.v2nodes.com] vless-GB-1... #1"
     network: ws
     port: 7443
     server: 201.24.113.15
     servername: rockdash113.argonaft2.online
     tls: true
     type: vless
-    udp: true
     uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
     ws-opts:
       headers:
@@ -41,36 +37,18 @@ proxies:
     tls: false
     type: vless
     uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
-  - alpn:
-    - http/1.1
-    client-fingerprint: chrome
-    name: "NoMoreWalls|🇸🇬[www.v2nodes.com] vless-SG-1... #2"
+  - name: "NoMoreWalls|🇸🇬[www.v2nodes.com] vless-SG-1... #6"
     network: ws
     port: 443
-    server: 172.66.214.132
-    servername: xx.jimobenpao.com
+    server: 104.19.0.1
+    servername: orc.a56.me
     tls: true
     type: vless
-    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
     ws-opts:
       headers:
-        Host: xx.jimobenpao.com
-      path: /
-  - alpn:
-    - http/1.1
-    client-fingerprint: chrome
-    name: "NoMoreWalls|🇸🇬[www.v2nodes.com] vless-SG-1... #3"
-    network: ws
-    port: 443
-    server: 104.17.139.125
-    servername: xx.jimobenpao.com
-    tls: true
-    type: vless
-    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-    ws-opts:
-      headers:
-        Host: xx.jimobenpao.com
-      path: /
+        Host: orc.a56.me
+      path: /cdnws
   - name: "NoMoreWalls|🇸🇬[www.v2nodes.com] vless-SG-2..."
     network: ws
     port: 2052
@@ -82,24 +60,132 @@ proxies:
       headers:
         Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
       path: /Telegram-XV2ry2?ed=2048
-  - alpn:
-    - h2
-    client-fingerprint: chrome
-    name: "NoMoreWalls|🇬🇧 英国 | GBR #1"
+  - name: "NoMoreWalls|🇹🇭[www.v2nodes.com] vless-TH-1..."
+    network: ws
+    port: 80
+    server: aisplay.ais.co.th
+    servername: aisplay.ais.co.th
+    tls: false
+    type: vless
+    uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+    ws-opts:
+      headers:
+        Host: ds6fb3q8fg3nh.cloudfront.net
+      path: /put
+  - client-fingerprint: chrome
+    encryption: none
+    name: "NoMoreWalls|🇪🇸ES_1|1.5MB/s"
     network: xhttp
-    port: 2053
-    server: 179.253.95.188
-    servername: streamlive.portal-guard.com
+    port: 443
+    server: es1.efv.me
+    servername: es1.efv.me
+    skip-cert-verify: false
     tls: true
     type: vless
     udp: true
-    uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
+    uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
+    ws-opts:
+      headers:
+        Host: es1.efv.me
+      path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
     xhttp-opts:
-      host: streamlive.portal-guard.com
-      mode: auto
-      path: /assets/stream-7e92c4/
+      host: es1.efv.me
+      mode: stream-one
+      path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
+    xudp: true
   - client-fingerprint: chrome
-    name: "NoMoreWalls|🇵🇱PL_2|2.1MB/s"
+    name: "NoMoreWalls|🇺🇸 美国 | USA #3"
+    network: ws
+    packet-encoding: xudp
+    port: 443
+    server: 217.12.207.246
+    servername: shazam.wbciran.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: b538377e-c372-414d-bd02-becfed21852f
+    ws-opts:
+      headers:
+        Host: shazam.wbciran.com
+      path: /u7HtaBd
+  - name: "NoMoreWalls|🇸🇬[www.v2nodes.com] trojan-SG-..."
+    network: ws
+    password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+    port: 8443
+    server: www.wto.org
+    skip-cert-verify: true
+    sni: jiangjc.pages.dev
+    type: trojan
+    ws-opts:
+      headers:
+        Host: jiangjc.pages.dev
+      path: /
+  - name: "NoMoreWalls|美国5|@ripaojiedian"
+    network: tcp
+    password: fa44af33-4a12-4967-838a-23cbf2c1b21f
+    port: 22301
+    server: 38.106.19.247
+    skip-cert-verify: true
+    sni: qwec35.sadmartini.com
+    type: trojan
+    udp: true
+  - cipher: aes-256-gcm
+    name: "NoMoreWalls|🇮🇹 意大利 | ITA #3"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.83
+    type: ss
+    udp: true
+  - client-fingerprint: chrome
+    encryption: none
+    name: "NoMoreWalls|🇸🇪SE_1|3.4MB/s"
+    network: xhttp
+    port: 443
+    server: 52.84.150.167
+    servername: sh.zyrpaketsalam.online
+    tls: true
+    type: vless
+    udp: true
+    uuid: 65e817bd-d972-489d-865c-1a165dee79df
+    xhttp-opts:
+      host: sh.zyrpaketsalam.online
+      mode: packet-up
+      path: /api/sync/v3
+    xudp: true
+  - alpn:
+    - h2
+    client-fingerprint: firefox
+    encryption: none
+    name: "NoMoreWalls|🇳🇱NL_2|1.9MB/s"
+    network: xhttp
+    port: 443
+    server: 196.240.7.7
+    servername: bc28780a.ferrin.uk
+    tls: true
+    type: vless
+    udp: true
+    uuid: bc28780a-98a3-409f-9343-70bf2260f31e
+    xhttp-opts:
+      mode: auto
+      path: /
+    xudp: true
+  - encryption: none
+    http-opts:
+      headers:
+        Host:
+        - newde2.setmedia.ir
+      path:
+      - /digikala
+    name: "NoMoreWalls|🇩🇪DE_2|4.0MB/s"
+    network: http
+    port: 8080
+    server: 178.83.46.80
+    type: vless
+    udp: true
+    uuid: e103ec4c-8ce5-4ba4-b511-cd05008b9249
+    xudp: true
+  - client-fingerprint: chrome
+    name: "NoMoreWalls|🇵🇱PL_1|3.0MB/s"
     network: xhttp
     port: 2053
     server: 179.253.95.160
@@ -114,11 +200,134 @@ proxies:
       path: /assets/stream-7e92c4/
   - alpn:
     - h2
+    - http/1.1
     client-fingerprint: chrome
-    name: "NoMoreWalls|🇵🇱PL_4|1.7MB/s"
+    name: "NoMoreWalls|🇪🇪EE_1|2.8MB/s"
+    network: xhttp
+    port: 8443
+    server: 132.243.65.220
+    servername: ee3.relayhub.icu
+    tls: true
+    type: vless
+    udp: true
+    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+    xhttp-opts:
+      mode: packet-up
+      path: /connect
+  - cipher: 2022-blake3-chacha20-poly1305
+    name: "NoMoreWalls|🇩🇪DE_9|1.2MB/s"
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    port: 443
+    server: 8.211.49.41
+    type: ss
+    udp: true
+  - client-fingerprint: chrome
+    name: "NoMoreWalls|🇺🇸US_42|4.1MB/s"
+    network: ws
+    port: 443
+    server: 104.17.74.134
+    servername: s2.subs.ccwu.cc
+    tls: true
+    type: vless
+    udp: true
+    uuid: d812bb31-0b21-4fb8-8c61-4034f6f42a74
+    ws-opts:
+      headers:
+        Host: s2.subs.ccwu.cc
+        User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/57.0.2987.133 Safari/537.36
+      path: /?ed=2048
+    xudp: true
+  - cipher: 2022-blake3-chacha20-poly1305
+    name: "NoMoreWalls|🇩🇪 德国 | DEU #2"
+    password: N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=
+    port: 443
+    server: 34.254.180.71
+    type: ss
+    udp: true
+  - encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+    http-opts:
+      headers:
+        Host:
+        - tgju.org
+      method: GET
+      path:
+      - /api/v1/stream
+    name: "NoMoreWalls|🇩🇪 德国 | DEU #5"
+    network: http
+    port: 80
+    server: grs2.camellora1.ir
+    tls: false
+    type: vless
+    udp: true
+    uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+  - alterId: 0
+    cipher: auto
+    name: "NoMoreWalls|🇩🇪 德国 | DEU 7"
+    port: 1270
+    server: 151.242.31.35
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+    http-opts:
+      headers:
+        Host:
+        - tgju.org
+      method: GET
+      path:
+      - /api/v1/stream
+    name: "NoMoreWalls|🇩🇪 德国 | DEU #8"
+    network: http
+    port: 80
+    server: grs3.camellora1.ir
+    tls: false
+    type: vless
+    udp: true
+    uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+  - client-fingerprint: firefox
+    encryption: mlkem768x25519plus.native.0rtt.L5jXw-7wN-AfP8yL2ZAcXrjC-ExaHJuPnOB6Q2p6BTg
+    name: "NoMoreWalls|🇩🇪 德国 | DEU #10"
+    network: ws
+    port: 443
+    server: zhenti.zalize.com
+    servername: ded1.ircdn.lat
+    tls: true
+    type: vless
+    udp: true
+    uuid: 97ff65fa-ce80-42ed-b546-1514829c4ce1
+    ws-opts:
+      headers:
+        Host: ded1.ircdn.lat
+      path: /30262/api
+  - alterId: 0
+    cipher: auto
+    name: "NoMoreWalls|🇩🇪 德国 | DEU 11"
+    port: 1270
+    server: 64.204.147.62
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  - cipher: 2022-blake3-chacha20-poly1305
+    name: "NoMoreWalls|🇩🇪 德国 | DEU #12"
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    port: 443
+    server: 8.209.96.89
+    type: ss
+    udp: true
+  - alpn:
+    - h2
+    client-fingerprint: chrome
+    name: "NoMoreWalls|🇬🇧 英国 | GBR #1"
     network: xhttp
     port: 2053
-    server: 179.253.95.179
+    server: 179.253.95.183
     servername: streamlive.portal-guard.com
     tls: true
     type: vless
@@ -131,23 +340,27 @@ proxies:
   - alpn:
     - h2
     client-fingerprint: chrome
-    encryption: none
-    name: "NoMoreWalls|🇳🇱NL_7|2.1MB/s"
+    name: "NoMoreWalls|🇬🇧 英国 | GBR #2"
     network: xhttp
-    port: 443
-    server: 196.240.7.9
-    servername: bc28780a.ferrin.uk
+    port: 2053
+    server: 179.253.95.179
+    servername: streamlive.portal-guard.com
     tls: true
     type: vless
     udp: true
-    uuid: bc28780a-98a3-409f-9343-70bf2260f31e
+    uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
     xhttp-opts:
+      host: streamlive.portal-guard.com
       mode: auto
-    xudp: true
-  - cipher: chacha20-ietf-poly1305
-    name: "NoMoreWalls|🇰🇷KR_1|1017KB/s"
-    password: NGmZZD-VDMrdpAkaML3pxBfL
-    port: 2056
-    server: 177.2.185.199
-    type: ss
+      path: /assets/stream-7e92c4/
+  - alterId: 0
+    cipher: auto
+    name: "NoMoreWalls|🇮🇹 意大利 | ITA 8"
+    port: 1270
+    server: 185.164.175.80
+    servername: xmfhlpy.com
+    skip-cert-verify: true
+    tls: true
+    type: vmess
     udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

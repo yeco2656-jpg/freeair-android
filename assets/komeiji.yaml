@@ -1,0 +1,260 @@
+proxies:
+  - name: "Komeiji|美国|非代理·原生|01"
+    type: vmess
+    server: 172.67.190.164
+    port: 443
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    alterId: 0
+    cipher: auto
+    udp: true
+    tls: true
+    servername: guanwang.awsno.com
+    network: ws
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - type: vmess
+    name: "Komeiji|美国|非代理·原生|02"
+    server: 188.114.99.137
+    port: 443
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    cipher: auto
+    alterId: 0
+    tls: true
+    servername: guanwang.awsno.com
+    sni: guanwang.awsno.com
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+  - name: "Komeiji|德国|非代理·原生|01"
+    type: vless
+    server: gc.honeycdn.org
+    port: 443
+    uuid: 358e7bc9-9de1-4906-bdab-396c77e32d0a
+    udp: true
+    tls: true
+    servername: gc-ws.honeybestshop.net
+    client-fingerprint: chrome
+    alpn:
+    - http/1.1
+    network: ws
+    ws-opts:
+      path: /2974715056e0
+      headers:
+        Host: gc-ws.honeybestshop.net
+  - name: "Komeiji|美国|非代理·原生|13"
+    server: 62.146.230.40
+    port: 443
+    type: vless
+    uuid: e36f1245-150f-41bb-a3ec-01c662c98994
+    tls: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: XZVFWDs8_LVsmAsqRQxosqasifEKa7ckuc_7V6r9kkU
+      short-id: 3da6a1221cab7b2f
+    servername: www.ubuntu.com
+    client-fingerprint: chrome
+    network: tcp
+    udp: true
+  - name: "Komeiji|波兰|非代理·广播|01"
+    server: 179.253.95.160
+    port: 2053
+    type: vless
+    uuid: 803f82ac-82e6-46e1-9eec-845324aa63c6
+    tls: true
+    servername: streamlive.portal-guard.com
+    client-fingerprint: chrome
+    network: xhttp
+    xhttp-opts:
+      path: /assets/stream-7e92c4/
+      host: streamlive.portal-guard.com
+      mode: auto
+    udp: true
+  - name: "Komeiji|波兰|非代理·广播|02"
+    server: 178.20.46.61
+    port: 2053
+    type: vless
+    client-fingerprint: chrome
+    uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
+    network: tcp
+    tls: true
+    servername: spbu.ru
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ
+      short-id: be6f7f3b9e3a816c
+  - name: "Komeiji|荷兰|非代理·广播|01"
+    server: amer.4x0.ir
+    port: 443
+    type: vless
+    uuid: ec1ad754-4ac8-4ed2-af70-2994fa95b1ea
+    tls: true
+    alpn:
+    - h2
+    - http/1.1
+    servername: amer.4x0.ir
+    client-fingerprint: chrome
+    network: tcp
+    udp: true
+  - name: "Komeiji|德国|非代理·广播|01"
+    server: 178.83.46.80
+    port: 8080
+    type: vless
+    uuid: e103ec4c-8ce5-4ba4-b511-cd05008b9249
+    tls: false
+    network: http
+    http-opts:
+      method: GET
+      path:
+      - /digikala
+      headers:
+        Host:
+        - newde2.setmedia.ir
+    udp: true
+  - name: "Komeiji|德国|非代理·广播|02"
+    server: de2.lalibobi.online
+    port: 443
+    type: vless
+    uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
+    tls: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+      short-id: 569eb4ca6edbd45f
+    servername: rheinmode.rtxownerez.com
+    client-fingerprint: chrome
+    network: tcp
+    udp: true
+  - name: "Komeiji|日本|未知|01"
+    type: vless
+    server: node1.565651.xyz
+    port: 2053
+    uuid: bbeb1d86-f4a6-46c3-adcb-e67290d95ad7
+    flow: xtls-rprx-vision
+    tls: true
+    servername: www.cloudflare.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
+      short-id: 4cec9735d61bb53e
+  - type: vless
+    name: "Komeiji|德国|非代理·广播|04"
+    server: 130.17.13.115
+    port: 443
+    uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+    udp: true
+    tls: true
+    servername: app-base-njw3ky.pages.dev
+    sni: app-base-njw3ky.pages.dev
+    skip-cert-verify: true
+    alpn:
+    - http/1.1
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /ws?ip=130.17.13.115:443
+      headers:
+        Host: app-base-njw3ky.pages.dev
+  - name: "Komeiji|德国|非代理·广播|05"
+    type: vless
+    server: 84.38.184.32
+    port: 443
+    uuid: 9791a066-8581-443f-84f5-2b63ba1eb4f8
+    udp: true
+    tls: true
+    servername: 84-38-184-32.sslip.io
+    network: ws
+    ws-opts:
+      path: /stream/video41?smf_observe=m5GmY9XyqNcJARHXRT4koBYiluxXzrWjBpSH6anHHBA
+      headers:
+        Host: 84-38-184-32.sslip.io
+  - name: "Komeiji|爱沙尼亚|非代理·广播|01"
+    type: vless
+    server: 132.243.65.220
+    port: 8443
+    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+    udp: true
+    tls: true
+    servername: ee3.relayhub.icu
+    client-fingerprint: chrome
+    alpn:
+    - h2
+    - http/1.1
+    network: xhttp
+    xhttp-opts:
+      path: /connect
+      host: ee3.relayhub.icu
+      mode: packet-up
+  - alpn:
+    - h2
+    client-fingerprint: firefox
+    encryption: none
+    name: "Komeiji|德国|非代理·广播|07"
+    network: xhttp
+    port: 443
+    server: nz.bot.nu
+    servername: nz.bot.nu
+    tls: true
+    type: vless
+    udp: true
+    uuid: 789b6cbf-9b4a-4a89-826e-f341b1b83542
+    xhttp-opts:
+      host: nz.bot.nu
+      mode: auto
+      path: /media/stream/chunk/v2/
+      reuse-settings:
+        c-max-reuse-times: 128-256
+        h-max-request-times: 600-900
+        h-max-reusable-secs: 1800-3000
+      seq-key: id
+      seq-placement: query
+      session-key: session
+      session-length: '12'
+      session-placement: path
+      session-table: Base62
+      x-padding-bytes: 5-15
+      x-padding-header: api-v2
+      x-padding-key: sideKey
+      x-padding-method: tokenish
+      x-padding-obfs-mode: true
+      x-padding-placement: query
+    xudp: true
+  - name: "Komeiji|英国|未知|01"
+    type: vless
+    server: 46.28.70.173
+    port: 443
+    uuid: 2a32bb23-ba3c-4c61-a6ae-0a13bea2e347
+    flow: xtls-rprx-vision
+    tls: true
+    servername: www.ubuntu.com
+    skip-cert-verify: true
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: AYWmPXv5wk39DJWgeWDYrgcDRahsirUaLmyVYGS_qTY
+      short-id: 2c15383bd35ced09
+  - type: vless
+    name: "Komeiji|新加坡|非代理·广播|01"
+    server: 27.50.48.102
+    port: 443
+    uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
+    udp: true
+    tls: true
+    servername: vless2-8vx.pages.dev
+    sni: vless2-8vx.pages.dev
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: vless2-8vx.pages.dev
+  - name: "Komeiji|德国|代理·原生|01"
+    server: 47.87.178.216
+    port: 443
+    type: ss
+    cipher: 2022-blake3-chacha20-poly1305
+    password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+    udp: true
