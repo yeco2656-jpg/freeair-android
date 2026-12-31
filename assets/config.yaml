@@ -309,6 +309,57 @@ proxy-groups:
   use:
   - official
   proxies: []
+- name: GoogleUS
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  tolerance: 80
+  timeout: 8000
+  max-failed-times: 3
+  lazy: true
+  expected-status: 204
+  filter: "(?i:美国|united states|usa|(?<![A-Za-z])US(?![A-Za-z]))"
+  use:
+  - official
+  - sec_alvinwiki
+  - sec_amirvoid
+  - sec_ariyan
+  - sec_bahemmat
+  - sec_barryfar
+  - sec_caa
+  - sec_cfen
+  - sec_chengaopan
+  - sec_clashmint
+  - sec_clashsuburl
+  - sec_diversan
+  - sec_ermaozi
+  - sec_hautuiye
+  - sec_komeiji
+  - sec_mfuu
+  - sec_mfuuv2
+  - sec_multiproxy
+  - sec_nodetoolbox
+  - sec_nomorewalls
+  - sec_official
+  - sec_openproxylist
+  - sec_pawdroid
+  - sec_proxypool
+  - sec_radikal
+  - sec_ripaojiedian
+  - sec_ruk1ng
+  - sec_shaoyou
+  - sec_shifeiquan
+  - sec_solispirit_ss
+  - sec_solispirit_vmess
+  - sec_splatedk
+  - sec_subcrawler
+  - sec_sylphnet
+  - sec_tgparse
+  - sec_vestranet
+  - sec_xyfqzy
+  - sec_zhuhai
+  - sec_zxcursed
+  proxies: []
 - name: FreeAirSecondary
   type: url-test
   url: https://www.google.com/generate_204
@@ -377,6 +428,12 @@ rules:
 - IP-CIDR6,fe80::/10,DIRECT,no-resolve
 - IP-CIDR6,ff00::/8,DIRECT,no-resolve
 - DOMAIN-SUFFIX,local,DIRECT
+- DOMAIN-SUFFIX,google.com,GoogleUS
+- DOMAIN-SUFFIX,googleapis.com,GoogleUS
+- DOMAIN-SUFFIX,gstatic.com,GoogleUS
+- "DOMAIN-SUFFIX,googleusercontent.com,GoogleUS"
+- DOMAIN-SUFFIX,gemini.google.com,GoogleUS
+- "DOMAIN-SUFFIX,generativelanguage.googleapis.com,GoogleUS"
 - GEOSITE,cn,DIRECT
 - GEOIP,CN,DIRECT,no-resolve
 - MATCH,FreeAirOut
