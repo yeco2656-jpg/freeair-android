@@ -1,2 +1,1 @@
-proxies:
-  - {"name":"BarryFar|🇭🇰HK-🚀@VPNine1","type":"vmess","server":"dog-tw.kunlun01dns.com","port":21035,"uuid":"9464ca40-dd75-3742-a628-d931a9f413b2","alterId":0,"cipher":"auto","udp":true}
+proxies: []

@@ -1,0 +1,21 @@
+proxies:
+- name: ProxyPool|🇩🇪 德国 | DEU 4
+  server: 47.87.181.176
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+- name: ProxyPool|🇩🇪 德国 | DEU 5
+  server: 84.21.189.167
+  port: 8443
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  tls: true
+  servername: de3.relaysurf.icu
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /connect
+    mode: packet-up
+  udp: true

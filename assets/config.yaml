@@ -20,9 +20,72 @@ sniffer:
       - 443
       - 8443
 proxy-providers:
+  diversan:
+    type: file
+    path: ./providers/diversan.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  ermaozi:
+    type: file
+    path: ./providers/ermaozi.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  komeiji:
+    type: file
+    path: ./providers/komeiji.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  nodetoolbox:
+    type: file
+    path: ./providers/nodetoolbox.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  nomorewalls:
+    type: file
+    path: ./providers/nomorewalls.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
   official:
     type: file
     path: ./providers/official.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  openproxylist:
+    type: file
+    path: ./providers/openproxylist.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  proxypool:
+    type: file
+    path: ./providers/proxypool.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  ruk1ng:
+    type: file
+    path: ./providers/ruk1ng.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  shaoyou:
+    type: file
+    path: ./providers/shaoyou.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -307,7 +370,16 @@ proxy-groups:
   lazy: true
   expected-status: 204
   use:
+  - diversan
+  - ermaozi
+  - komeiji
+  - nodetoolbox
+  - nomorewalls
   - official
+  - openproxylist
+  - proxypool
+  - ruk1ng
+  - shaoyou
   proxies: []
 - name: GoogleUS
   type: url-test
@@ -321,7 +393,16 @@ proxy-groups:
   filter: "(?i:美国|united states|usa|(?<![A-Za-z])US(?![A-Za-z]))"
   exclude-filter: Mieru|52889|Zhuhai\|US
   use:
+  - diversan
+  - ermaozi
+  - komeiji
+  - nodetoolbox
+  - nomorewalls
   - official
+  - openproxylist
+  - proxypool
+  - ruk1ng
+  - shaoyou
   - sec_alvinwiki
   - sec_amirvoid
   - sec_ariyan

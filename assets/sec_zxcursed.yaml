@@ -1,2 +1,1 @@
-proxies:
-  - {"name":"ZXCursed|🇭🇰 Hong Kong | TG: @HardVpn_robot #2","type":"vless","server":"e3b2d8x.ch1.h1clayd.click","port":443,"uuid":"e3a5bf36-5607-4fc7-bd56-a11d335e204b","udp":true,"tls":true,"skip-cert-verify":true,"servername":"e3b2d8x.ch1.h1clayd.click","reality-opts":{"public-key":"KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE","short-id":"c898929c408fec52"},"network":"xhttp"}
+proxies: []
