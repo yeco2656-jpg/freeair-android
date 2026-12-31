@@ -319,6 +319,7 @@ proxy-groups:
   lazy: false
   expected-status: 204
   filter: "(?i:美国|united states|usa|(?<![A-Za-z])US(?![A-Za-z]))"
+  exclude-filter: Mieru|52889|Zhuhai\|US
   use:
   - official
   - sec_alvinwiki

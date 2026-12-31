@@ -1369,11 +1369,8 @@ proxy-groups:
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.21
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.22
   - 官方|🇺🇸 美国 圣何塞 · ShadowQUIC · 25443 · 0.165
-  - 官方|🇺🇸 美国 洛杉矶 · ShadowQUIC · 52889 · 37.83
-  - 官方|🇺🇸 美国 圣何塞 · Mieru · 55334 · 57.141
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.131
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.132
-  - Zhuhai|US - zhuhai.uk 02
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
