@@ -1354,10 +1354,10 @@ proxy-groups:
   type: url-test
   url: https://www.google.com/generate_204
   interval: 180
-  tolerance: 50
+  tolerance: 0
   timeout: 8000
   max-failed-times: 3
-  lazy: true
+  lazy: false
   expected-status: 204
   proxies:
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 20022 · 82.41

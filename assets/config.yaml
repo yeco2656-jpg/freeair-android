@@ -312,11 +312,11 @@ proxy-groups:
 - name: GoogleUS
   type: url-test
   url: https://www.google.com/generate_204
-  interval: 300
-  tolerance: 80
+  interval: 180
+  tolerance: 0
   timeout: 8000
   max-failed-times: 3
-  lazy: true
+  lazy: false
   expected-status: 204
   filter: "(?i:美国|united states|usa|(?<![A-Za-z])US(?![A-Za-z]))"
   use:
