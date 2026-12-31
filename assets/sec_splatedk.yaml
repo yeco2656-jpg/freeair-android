@@ -1,1 +1,3 @@
-proxies: []
+proxies:
+    - {"name": "Splatedk|🇭🇰 Гонконг #1 | 263ms | 19.7 Mbps", "type": "hysteria2", "server": "149.104.3.16", "port": 43474, "password": "vhujj2s8lhdqi0i5", "sni": "149.104.3.16", "obfs": "salamander", "obfs-password": "sk5qeik477no18ep"}
+    - {"name": "Splatedk|🇭🇰 Гонконг #2 | 295ms | 11.0 Mbps", "type": "hysteria2", "server": "38.180.95.5", "port": 22881, "password": "052933f5-18d3-4590-84e0-cb0d2a48d529", "sni": "hk1031yd.luoyun2.com", "obfs": "salamander", "obfs-password": "w8uG5sRFPzP6Gb3B"}

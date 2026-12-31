@@ -24,442 +24,6 @@ profile:
   store-selected: true
   store-fake-ip: true
 proxies:
-- name: Diversan|🇺🇸 [BL] Сервер 151
-  type: vless
-  server: 178.214.127.50
-  port: 443
-  uuid: 4e20435d-755d-49b5-894c-5e068b21389a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: s4z21lap4a.mail.ru
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg
-    short-id: 208fcaa5883d97bb
-- client-fingerprint: chrome
-  name: 'Ermaozi|🇬🇧[www.v2nodes.com] vless-GB-1... #1'
-  network: ws
-  port: 7443
-  server: 201.24.113.15
-  servername: rockdash113.argonaft2.online
-  tls: true
-  type: vless
-  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
-  ws-opts:
-    headers:
-      Host: rockdash113.argonaft2.online
-    path: /api
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 'Ermaozi|🇩🇪 德国 | DEU #4'
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.181.176
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: 'Ermaozi|🇩🇪 德国 | DEU #5'
-  network: xhttp
-  port: 8443
-  server: 84.21.189.167
-  servername: de3.relaysurf.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
-- name: Ermaozi|🇳🇱 荷兰 | NLD 4
-  server: 79.182.39.16
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q
-    short-id: 2d2598d60447a967
-  servername: e60833x.nl7.h1clayd.click
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /d20896a4ce30
-    host: e60833x.nl7.h1clayd.click
-    mode: auto
-  udp: true
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    method: GET
-    path:
-    - /api/v1/stream
-  name: Komeiji|德国|非代理·原生|01
-  network: http
-  port: 80
-  server: grs2.camellora1.ir
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- name: Komeiji|美国|非代理·原生|03
-  server: 137.175.82.41
-  port: 25671
-  type: hysteria
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: Komeiji|美国|代理·原生|01
-  server: 204.202.24.21
-  port: 35678
-  type: hysteria
-  auth-str: dongtaiwang.com
-  up: 20
-  down: 20
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- type: hysteria
-  name: Komeiji|美国|非代理·原生|04
-  server: 137.175.82.44
-  port: 25673
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- name: Komeiji|芬兰|非代理·广播|01
-  type: vless
-  server: cdn.playremote.stream
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  servername: cdn.playremote.stream
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
-- name: Komeiji|美国|非代理·原生|05
-  server: 137.175.82.41
-  port: 45678
-  type: hysteria
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: Komeiji|西班牙|非代理·广播|01
-  type: vless
-  server: es1.efv.me
-  port: 443
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  udp: true
-  tls: true
-  servername: es1.efv.me
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
-    host: es1.efv.me
-    mode: stream-one
-- name: Komeiji|美国|非代理·原生|06
-  server: 137.175.82.41
-  port: 25672
-  type: hysteria
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- type: hysteria
-  name: Komeiji|美国|代理·原生|02
-  server: 204.202.24.20
-  port: 35678
-  password: dongtaiwang.com
-  tls: true
-  servername: www.bing.com
-  sni: www.bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '100'
-  down: '100'
-  auth-str: dongtaiwang.com
-- name: Komeiji|美国|非代理·原生|08
-  server: 137.175.82.41
-  port: 25674
-  type: hysteria
-  auth-str: dongtaiwang.com
-  up: 20
-  down: 20
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: Komeiji|美国|非代理·原生|09
-  server: 137.175.82.43
-  port: 25672
-  type: hysteria
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- type: hysteria
-  name: Komeiji|美国|非代理·原生|10
-  server: 137.175.82.42
-  port: 25671
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- name: Komeiji|美国|非代理·原生|11
-  server: 38.174.184.195
-  port: 25674
-  type: hysteria
-  auth-str: dongtaiwang.com
-  up: 20
-  down: 20
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- type: hysteria
-  name: Komeiji|美国|非代理·原生|12
-  server: 137.175.82.42
-  port: 20022
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '20'
-  down: '20'
-  auth-str: dongtaiwang.com
-- type: hysteria
-  name: Komeiji|美国|非代理·原生|13
-  server: 137.175.82.41
-  port: 20022
-  password: dongtaiwang.com
-  tls: true
-  servername: bing.com
-  sni: bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '11'
-  down: '55'
-  auth-str: dongtaiwang.com
-- alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  down: '55'
-  name: Komeiji|美国|非代理·原生|14
-  port: 22335
-  server: 198.200.57.142
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- type: hysteria
-  name: Komeiji|美国|代理·原生|03
-  server: 204.202.24.22
-  port: 35678
-  password: dongtaiwang.com
-  tls: true
-  servername: www.bing.com
-  sni: www.bing.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  up: '20'
-  down: '20'
-  auth-str: dongtaiwang.com
-- name: Komeiji|美国|非代理·原生|16
-  server: 38.6.222.131
-  port: 11008
-  type: hysteria
-  auth-str: dongtaiwang.com
-  up: 11
-  down: 55
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- name: Komeiji|美国|非代理·原生|17
-  server: 137.175.82.41
-  port: 25673
-  type: hysteria
-  auth-str: dongtaiwang.com
-  up: 10
-  down: 50
-  protocol: udp
-  skip-cert-verify: true
-  alpn:
-  - h3
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: 20
-  name: Komeiji|美国|非代理·原生|18
-  port: 20022
-  protocol: udp
-  server: 137.175.82.43
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 20
-- name: Komeiji|荷兰|代理·广播|01
-  type: ss
-  server: a-3f5364904830.cuivert.ir
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  udp: true
-- name: Komeiji|德国|代理·广播|01
-  type: ss
-  server: 47.87.181.176
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
-- type: ss
-  server: 47.87.181.176
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
-  name: NodeToolbox|8元老牌专线机场：cczzuu.top
-- type: vless
-  server: 177.202.71.170
-  port: 443
-  udp: true
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
-    short-id: 58b281371fb21d07
-  client-fingerprint: firefox
-  servername: plcdn-a1.msemse.ru
-  name: NodeToolbox|波兰_Mazovia_01
-- type: vless
-  server: 132.243.65.220
-  port: 8443
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  packet-encoding: none
-  tls: true
-  servername: ee3.relayhub.icu
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    mode: packet-up
-  name: NodeToolbox|爱沙尼亚_哈尔尤县_01
-- type: vless
-  server: 201.24.113.15
-  port: 7443
-  udp: true
-  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
-  tls: true
-  servername: rockdash113.argonaft2.online
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /api
-    headers:
-      Host: rockdash113.argonaft2.online
-  name: NodeToolbox|俄罗斯联邦_Moscow_01
-- client-fingerprint: chrome
-  name: 'NoMoreWalls|🇬🇧[www.v2nodes.com] vless-GB-1... #1'
-  network: ws
-  port: 7443
-  server: 201.24.113.15
-  servername: rockdash113.argonaft2.online
-  tls: true
-  type: vless
-  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
-  ws-opts:
-    headers:
-      Host: rockdash113.argonaft2.online
-    path: /api
-- cipher: 2022-blake3-chacha20-poly1305
-  name: NoMoreWalls|🇩🇪DE_3|4.3MB/s
-  password: 7AzUzgElI3AdOBdWqALZ8iUzJHSxGHBx3lr3MH32CFk=
-  port: 443
-  server: 108.129.248.177
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: NoMoreWalls|🇩🇪DE_4|1.9MB/s
-  password: crQ/u2yhYOftKw1W41dny4lMF2Zhsb31kBK3OgaNCd8=
-  port: 443
-  server: 34.245.193.127
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 'NoMoreWalls|🇩🇪 德国 | DEU #4'
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.181.176
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: 'NoMoreWalls|🇩🇪 德国 | DEU #5'
-  network: xhttp
-  port: 8443
-  server: 84.21.189.167
-  servername: de3.relaysurf.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
 - name: 官方|🇺🇸 美国 圣何塞 · Hysteria · 20022 · 82.41
   type: hysteria
   server: 137.175.82.41
@@ -586,68 +150,684 @@ proxies:
   congestion-controller: bbr
   zero-rtt: true
   udp-over-stream: false
-- name: OpenProxyList|🇳🇱[openproxylist.com]
-  type: ss
-  server: a-3f5364904830.cuivert.ir
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  udp: true
-  skip-cert-verify: true
-- name: ProxyPool|🇩🇪 德国 | DEU 4
-  server: 47.87.181.176
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
-- name: ProxyPool|🇩🇪 德国 | DEU 5
-  server: 84.21.189.167
-  port: 8443
-  type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  tls: true
-  servername: de3.relaysurf.icu
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    mode: packet-up
-  udp: true
-- name: Ruk1ng|D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_24666798
-  type: ss
-  server: 47.87.181.176
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
-  skip-cert-verify: true
-- name: Ruk1ng|A🟢🇳🇱res[🤖💬🔮🎵]_dokng.com_da838674
-  type: ss
-  server: a-3f5364904830.cuivert.ir
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  udp: true
-  skip-cert-verify: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: Shaoyou|\U0001F1E9\U0001F1EADE_1|1.1MB/s
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  port: '443'
-  server: 51.44.165.15
-  type: ss
-  udp: true
-- alpn:
+- name: 官方|🇺🇸 美国 洛杉矶 · ShadowQUIC · 52889 · 37.83
+  type: shadowquic
+  server: 142.249.37.83
+  port: 52889
+  username: dongtaiwang.com
+  password: dongtaiwang.com
+  sni: www.yahoo.com
+  alpn:
   - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: Shaoyou|\U0001F1FA\U0001F1F8US_3|1.1MB/s
-  port: 35678
-  server: 204.202.24.22
+  congestion-controller: bbr
+  zero-rtt: true
+  udp-over-stream: false
+- name: 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 4
+  type: hysteria2
+  server: 2001:bc8:32d7:17b::4
+  port: 22000
+  password: dongtaiwang.com
+  sni: www.microsoft.com
   skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 5
+  type: hysteria2
+  server: 2001:bc8:32d7:17b::5
+  port: 22000
+  password: dongtaiwang.com
+  sni: www.microsoft.com
+  skip-cert-verify: true
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 官方|🇮🇳 印度 · VLESS · 18959 · 223.44
+  type: vless
+  server: 157.254.223.44
+  port: 18959
+  uuid: d0b3e27d-bbfc-4a3b-8e60-6973de8fcefa
+  network: tcp
+  tls: true
+  skip-cert-verify: true
+  udp: true
+  servername: itunes.apple.com
+  reality-opts:
+    public-key: -hwVEdgFkvjku8ESuDoAA7id5yGGv_zXBvBW_RdhmHA
+    short-id: d557c6895d014075
+  client-fingerprint: chrome
+- cipher: aes-256-gcm
+  name: Chengaopan|🇭🇰[www.v2nodes.com] ss-HK-1625...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
+- name: Chengaopan|🇹🇼 台湾2|@ripaojiedian
+  network: ws
+  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
+  port: 443
+  server: zephyr-tw1.bpca2026.top
+  skip-cert-verify: true
+  sni: zephyr-tw1.bpca2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: zephyr-tw1.bpca2026.top
+    path: /images
+- name: 'Chengaopan|🇭🇰 香港 | HKG #3'
+  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: Diversan|🇭🇰 [BL] Сервер 71
+  type: vless
+  server: 103.238.227.211
+  port: 21001
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: b6dfd5c750351c57
+- name: Diversan|🇹🇼 [BL] Сервер 79
+  type: vless
+  server: 35.236.181.93
+  port: 443
+  uuid: e3c64d9b-ae65-4c95-b262-0821b77d0b69
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U
+    short-id: af7c64
+- name: Diversan|🇹🇼 [BL] Сервер 398
+  type: vless
+  server: 130.94.36.68
+  port: 443
+  uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.ubuntu.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs
+    short-id: 5d8f27f6f68c50ed
+- name: Diversan|🇭🇰 [BL] Сервер 414
+  type: vless
+  server: 156.226.168.221
+  port: 35193
+  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE
+    short-id: e8daed2d
+- name: Diversan|🇭🇰 [BL] Сервер 415
+  type: vless
+  server: hk3n.wxgqlfx.vip
+  port: 35193
+  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE
+    short-id: e8daed2d
+- name: Diversan|🇹🇼 [BL] Сервер 420
+  type: vless
+  server: 154.9.247.40
+  port: 443
+  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
+    short-id: 67e88077ab331caa
+- name: Diversan|🇭🇰 [BL] Сервер 510
+  type: vless
+  server: 181.215.18.22
+  port: 443
+  uuid: b0f584cf-d5a1-41db-92a5-aa5b22b24bed
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.ubuntu.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: nN-dapb9wZH7U5qxQ4PyJUnftMJO1KQK6pUqA_1feHE
+    short-id: fac2b6838ebd77f9
+- name: 'Hautuiye|🇭🇰[www.v2nodes.com] vless-HK-1... #2'
+  type: vless
+  server: tool.toolfable.com
+  port: 443
+  uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: tool.toolfable.com
+  network: ws
+  ws-opts:
+    path: /70079ed6b1a3fp=chrome
+    headers:
+      Host: tool.toolfable.com
+- name: 'Hautuiye|🇭🇰 香港 | HKG #1'
+  type: vless
+  server: 8.210.92.38
+  port: 443
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.ebay.com
+  flow: xtls-rprx-vision
+- name: Hautuiye|香港2|@ripaojiedian
+  type: vless
+  server: 191.223.39.187
+  port: 443
+  uuid: 940fe5ca-aabe-476b-8670-1eb50ceb325e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.17173.com
+  flow: xtls-rprx-vision
+- name: 'Hautuiye|🇭🇰 香港 | HKG #2'
+  type: vless
+  server: 8.217.1.203
+  port: 8443
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+- name: Hautuiye|🇹🇼[www.v2nodes.com] vless-TW-1...
+  type: vless
+  server: prem-n1.go-cdn.dev
+  port: 34038
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0556
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: prem.pythoncdn.com
+  flow: xtls-rprx-vision
+- name: 'Hautuiye|🇭🇰 香港 | HKG #3'
+  type: trojan
+  server: 152.175.12.244
+  port: 55619
+  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
+  udp: true
+  skip-cert-verify: true
+  sni: www.biliimg.com
+- name: MfuuV2|🇭🇰HK香港丨yoyapai.com\\r
+  type: trojan
+  server: sclass-00.catcat321.com
+  port: 20103
+  password: d9064589-74af-432a-9390-5d8a9da281bf
+  udp: true
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+- name: 4n0nymou3|🇭🇰 46 - HK - VMess/TLS - 1270
+  type: vmess
+  server: 151.247.88.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: '4n0nymou3|🇭🇰 #4'
+  type: ss
+  server: 151.242.20.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: 4n0nymou3|🇭🇰 1215 - HK - VMess/TLS - 11371
+  type: vmess
+  server: 157.254.25.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: '4n0nymou3|🇭🇰 #12'
+  type: hysteria2
+  server: 202.146.222.89
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  skip-cert-verify: true
+  sni: https%2525253a%2525252f%2525252ft.me%2525252fclashv8%252525f0%2525259f%25252587%252525a8%252525f0%2525259f%25252587%252525b3
+- name: '4n0nymou3|🇹🇼 #2'
+  type: hysteria2
+  server: 160.187.100.109
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  skip-cert-verify: true
+  sni: 127.0.0.1
+- name: 4n0nymou3|🇭🇰 57 - HK - VMess/TLS - 1270
+  type: vmess
+  server: 151.247.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 39 - HK - VMess/TLS - 1270
+  type: vmess
+  server: 151.247.78.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 37 - HK - VMess/TLS - 11371
+  type: vmess
+  server: 151.247.88.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 24 - HK - VMess/TLS - 11371
+  type: vmess
+  server: 151.242.20.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 40 - HK - VMess/TLS - 11371
+  type: vmess
+  server: 151.247.88.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 51 - HK - VMess/TLS - 1270
+  type: vmess
+  server: 151.247.88.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 33 - HK - VMess/TLS - 11371
+  type: vmess
+  server: 151.247.78.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 32 - HK - VMess/TLS - 1270
+  type: vmess
+  server: 151.247.78.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 43 - HK - VMess/TLS - 1270
+  type: vmess
+  server: 151.247.78.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: '4n0nymou3|🇹🇼 #3'
+  type: hysteria2
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  skip-cert-verify: true
+  sni: t.me
+- name: 4n0nymou3|🇭🇰 36 - HK - VMess/TLS - 11371
+  type: vmess
+  server: 151.247.78.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 1194 - HK - VMess/TLS - 1270
+  type: vmess
+  server: 151.247.88.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 48 - HK - VMess/TLS - 1270
+  type: vmess
+  server: 151.247.88.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 1193 - HK - VMess/TLS - 1270
+  type: vmess
+  server: 151.247.78.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 59 - HK - VMess/TLS - 1270
+  type: vmess
+  server: 157.254.25.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 1059 - HK - VMess/TLS - 1270
+  type: vmess
+  server: 95.134.118.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: '4n0nymou3|🇭🇰 #9'
+  type: vless
+  server: 8.217.1.203
+  port: 8443
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
+- name: 4n0nymou3|🇭🇰 52 - HK - VMess/TLS - 1270
+  type: vmess
+  server: 151.247.88.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 56 - HK - VMess/TLS - 1270
+  type: vmess
+  server: 151.247.88.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 66 - HK - VMess/TLS - 1270
+  type: vmess
+  server: 151.242.20.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 47 - HK - VMess/TLS - 11371
+  type: vmess
+  server: 151.247.88.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 35 - HK - VMess/TLS - 1270
+  type: vmess
+  server: 151.247.78.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 1197 - HK - VMess/TLS - 11371
+  type: vmess
+  server: 151.247.88.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: '4n0nymou3|🇭🇰 #3'
+  type: ss
+  server: 151.242.20.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: '4n0nymou3|🇭🇰 #11'
+  type: hysteria2
+  server: 202.146.222.54
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  skip-cert-verify: true
+  sni: vpn-hk-004.fastervpn.world
+- name: 4n0nymou3|🇭🇰 1080 - HK - VMess/WS - 56780
+  type: vmess
+  server: 103.225.22.54
+  port: 56780
+  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
+    headers:
+      Host: www.bing.com
+- name: 4n0nymou3|🇭🇰 58 - HK - VMess/TLS - 11371
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: '4n0nymou3|🇭🇰 #7'
+  type: ss
+  server: 157.254.25.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: 4n0nymou3|🇭🇰 60 - HK - VMess/TLS - 1270
+  type: vmess
+  server: 95.134.118.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 53 - HK - VMess/TLS - 1270
+  type: vmess
+  server: 151.247.88.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 821 - HK - VMess/WS - 80
+  type: vmess
+  server: 47.86.198.75
+  port: 80
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /spn.html
+    headers:
+      Host: realname.chinatelecomhk.com
+- name: 4n0nymou3|🇭🇰 28 - HK - VMess/TLS - 11371
+  type: vmess
+  server: 151.242.20.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 29 - HK - VMess/TLS - 11371
+  type: vmess
+  server: 151.242.20.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: '4n0nymou3|🇭🇰 #10'
+  type: hysteria2
+  server: 202.146.222.29
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  skip-cert-verify: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25ef%25a3%25bf%25c3%25bc%25c3%25a1
+- name: 4n0nymou3|🇭🇰 50 - HK - VMess/TLS - 11371
+  type: vmess
+  server: 151.247.88.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 42 - HK - VMess/TLS - 1270
+  type: vmess
+  server: 151.247.78.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 4n0nymou3|🇭🇰 34 - HK - VMess/TLS - 1270
+  type: vmess
+  server: 157.254.25.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.131
   type: hysteria
   server: 38.6.222.131
@@ -660,48 +840,197 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
+- name: 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 3
+  type: hysteria2
+  server: 2001:bc8:32d7:17b::3
+  port: 22000
+  password: dongtaiwang.com
+  sni: www.microsoft.com
+  skip-cert-verify: true
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 官方|🇫🇷 法国 巴黎 · Hysteria · 33221 · 70.191
+  type: hysteria
+  server: 62.210.70.191
+  port: 33221
+  skip-cert-verify: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  alpn:
+  - h3
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.132
+  type: hysteria
+  server: 38.6.222.132
+  port: 11008
+  skip-cert-verify: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  alpn:
+  - h3
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
+- name: 官方|🇺🇸 美国 圣何塞 · Mieru · 55334 · 57.141
+  type: mieru
+  server: 198.200.57.141
+  port: 55334
+  transport: TCP
+  username: alvin9999.com
+  password: alvin9999.com
+  multiplexing: MULTIPLEXING_LOW
+- name: OpenProxyList|🇭🇰[openproxylist.com]
+  type: ss
+  server: 151.247.44.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: 'OpenProxyList|🇭🇰[openproxylist.com] #2'
+  type: ss
+  server: 38.207.142.92
+  port: 3443
+  cipher: chacha20-ietf-poly1305
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  udp: true
+  skip-cert-verify: true
+- name: 'Splatedk|🇭🇰 Гонконг #1 | 263ms | 19.7 Mbps'
+  type: hysteria2
+  server: 149.104.3.16
+  port: 43474
+  password: vhujj2s8lhdqi0i5
+  sni: 149.104.3.16
+  obfs: salamander
+  obfs-password: sk5qeik477no18ep
+- name: 'Splatedk|🇭🇰 Гонконг #2 | 295ms | 11.0 Mbps'
+  type: hysteria2
+  server: 38.180.95.5
+  port: 22881
+  password: 052933f5-18d3-4590-84e0-cb0d2a48d529
+  sni: hk1031yd.luoyun2.com
+  obfs: salamander
+  obfs-password: w8uG5sRFPzP6Gb3B
+- name: SubCrawler|香港_123112001 L0
+  type: vmess
+  server: 47.86.198.75
+  port: 80
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /spn.html
+    headers:
+      Host: realname.chinatelecomhk.com
+- name: SubCrawler|香港_123112002 L0
+  type: vmess
+  server: 103.225.22.54
+  port: 56780
+  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
+    headers:
+      Host: www.bing.com
+- name: Zhuhai|SE - zhuhai.uk
+  type: hysteria2
+  server: 104.105.96.100
+  port: 31443
+  password: 04c4700a3651e49d3504ecb345220e1a979b74740c7e7eb8e75a29aa61f4471b
+  sni: api.push.apple.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 6fVTIiYlXO9n11yNt-VhOa6lRTcIoplD
+- name: Zhuhai|JP - zhuhai.uk 02
+  type: trojan
+  server: jp008.421421.xyz
+  port: 20230
+  password: 062d5dc4-1831-4902-b9ad-db45c5cf6db7
+  tls: true
+  sni: www.alibaba.com
+  skip-cert-verify: true
+  network: ws
+  ws-opts: null
+- name: Zhuhai|BR - zhuhai.uk 01
+  type: vless
+  server: 151.243.137.69
+  port: 443
+  uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI
+    short-id: 6e2db02bd362b772
+- name: Zhuhai|LV - zhuhai.uk 01
+  type: vless
+  server: 31.76.104.19
+  port: 2083
+  uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
+  udp: true
+  network: ws
+  tls: true
+  servername: onecloudstream.com
+  client-fingerprint: firefox
+  ws-opts:
+    path: /vless-ws
+- name: Zhuhai|GB - zhuhai.uk 01
+  type: vless
+  server: 201.24.113.15
+  port: 7443
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+  udp: true
+  network: ws
+  tls: true
+  servername: rockdash113.argonaft2.online
+  client-fingerprint: chrome
+  ws-opts:
+    path: /api
+    headers:
+      Host: rockdash113.argonaft2.online
+- name: 'ZXCursed|🇭🇰 Hong Kong | TG: @HardVpn_robot'
+  type: vless
+  server: 82.24.145.119
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 8cc3e3t.us14.garnetvale.icu
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: 0fce982486ad9e62
+- name: 'ZXCursed|🇭🇰 Hong Kong | TG: @HardVpn_robot #2'
+  type: vless
+  server: e3b2d8x.ch1.h1clayd.click
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: e3b2d8x.ch1.h1clayd.click
+  reality-opts:
+    public-key: KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE
+    short-id: c898929c408fec52
+  network: xhttp
 proxy-groups:
 - name: FreeAirOut
   type: select
   proxies:
   - FreeAirAuto
   - FreeAirSecondary
-  - Diversan|🇺🇸 [BL] Сервер 151
-  - 'Ermaozi|🇬🇧[www.v2nodes.com] vless-GB-1... #1'
-  - 'Ermaozi|🇩🇪 德国 | DEU #4'
-  - 'Ermaozi|🇩🇪 德国 | DEU #5'
-  - Ermaozi|🇳🇱 荷兰 | NLD 4
-  - Komeiji|德国|非代理·原生|01
-  - Komeiji|美国|非代理·原生|03
-  - Komeiji|美国|代理·原生|01
-  - Komeiji|美国|非代理·原生|04
-  - Komeiji|芬兰|非代理·广播|01
-  - Komeiji|美国|非代理·原生|05
-  - Komeiji|西班牙|非代理·广播|01
-  - Komeiji|美国|非代理·原生|06
-  - Komeiji|美国|代理·原生|02
-  - Komeiji|美国|非代理·原生|08
-  - Komeiji|美国|非代理·原生|09
-  - Komeiji|美国|非代理·原生|10
-  - Komeiji|美国|非代理·原生|11
-  - Komeiji|美国|非代理·原生|12
-  - Komeiji|美国|非代理·原生|13
-  - Komeiji|美国|非代理·原生|14
-  - Komeiji|美国|代理·原生|03
-  - Komeiji|美国|非代理·原生|16
-  - Komeiji|美国|非代理·原生|17
-  - Komeiji|美国|非代理·原生|18
-  - Komeiji|荷兰|代理·广播|01
-  - Komeiji|德国|代理·广播|01
-  - NodeToolbox|8元老牌专线机场：cczzuu.top
-  - NodeToolbox|波兰_Mazovia_01
-  - NodeToolbox|爱沙尼亚_哈尔尤县_01
-  - NodeToolbox|俄罗斯联邦_Moscow_01
-  - 'NoMoreWalls|🇬🇧[www.v2nodes.com] vless-GB-1... #1'
-  - NoMoreWalls|🇩🇪DE_3|4.3MB/s
-  - NoMoreWalls|🇩🇪DE_4|1.9MB/s
-  - 'NoMoreWalls|🇩🇪 德国 | DEU #4'
-  - 'NoMoreWalls|🇩🇪 德国 | DEU #5'
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 20022 · 82.41
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25671 · 82.42
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25672 · 82.43
@@ -712,14 +1041,87 @@ proxy-groups:
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.22
   - 官方|🇫🇷 法国 巴黎 · VLESS · 37783 · 14
   - 官方|🇺🇸 美国 圣何塞 · ShadowQUIC · 25443 · 0.165
-  - OpenProxyList|🇳🇱[openproxylist.com]
-  - ProxyPool|🇩🇪 德国 | DEU 4
-  - ProxyPool|🇩🇪 德国 | DEU 5
-  - Ruk1ng|D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_24666798
-  - Ruk1ng|A🟢🇳🇱res[🤖💬🔮🎵]_dokng.com_da838674
-  - Shaoyou|\U0001F1E9\U0001F1EADE_1|1.1MB/s
-  - Shaoyou|\U0001F1FA\U0001F1F8US_3|1.1MB/s
+  - 官方|🇺🇸 美国 洛杉矶 · ShadowQUIC · 52889 · 37.83
+  - 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 4
+  - 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 5
+  - 官方|🇮🇳 印度 · VLESS · 18959 · 223.44
+  - Chengaopan|🇭🇰[www.v2nodes.com] ss-HK-1625...
+  - Chengaopan|🇹🇼 台湾2|@ripaojiedian
+  - 'Chengaopan|🇭🇰 香港 | HKG #3'
+  - Diversan|🇭🇰 [BL] Сервер 71
+  - Diversan|🇹🇼 [BL] Сервер 79
+  - Diversan|🇹🇼 [BL] Сервер 398
+  - Diversan|🇭🇰 [BL] Сервер 414
+  - Diversan|🇭🇰 [BL] Сервер 415
+  - Diversan|🇹🇼 [BL] Сервер 420
+  - Diversan|🇭🇰 [BL] Сервер 510
+  - 'Hautuiye|🇭🇰[www.v2nodes.com] vless-HK-1... #2'
+  - 'Hautuiye|🇭🇰 香港 | HKG #1'
+  - Hautuiye|香港2|@ripaojiedian
+  - 'Hautuiye|🇭🇰 香港 | HKG #2'
+  - Hautuiye|🇹🇼[www.v2nodes.com] vless-TW-1...
+  - 'Hautuiye|🇭🇰 香港 | HKG #3'
+  - MfuuV2|🇭🇰HK香港丨yoyapai.com\\r
+  - 4n0nymou3|🇭🇰 46 - HK - VMess/TLS - 1270
+  - '4n0nymou3|🇭🇰 #4'
+  - 4n0nymou3|🇭🇰 1215 - HK - VMess/TLS - 11371
+  - '4n0nymou3|🇭🇰 #12'
+  - '4n0nymou3|🇹🇼 #2'
+  - 4n0nymou3|🇭🇰 57 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 39 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 37 - HK - VMess/TLS - 11371
+  - 4n0nymou3|🇭🇰 24 - HK - VMess/TLS - 11371
+  - 4n0nymou3|🇭🇰 40 - HK - VMess/TLS - 11371
+  - 4n0nymou3|🇭🇰 51 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 33 - HK - VMess/TLS - 11371
+  - 4n0nymou3|🇭🇰 32 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 43 - HK - VMess/TLS - 1270
+  - '4n0nymou3|🇹🇼 #3'
+  - 4n0nymou3|🇭🇰 36 - HK - VMess/TLS - 11371
+  - 4n0nymou3|🇭🇰 1194 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 48 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 1193 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 59 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 1059 - HK - VMess/TLS - 1270
+  - '4n0nymou3|🇭🇰 #9'
+  - 4n0nymou3|🇭🇰 52 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 56 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 66 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 47 - HK - VMess/TLS - 11371
+  - 4n0nymou3|🇭🇰 35 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 1197 - HK - VMess/TLS - 11371
+  - '4n0nymou3|🇭🇰 #3'
+  - '4n0nymou3|🇭🇰 #11'
+  - 4n0nymou3|🇭🇰 1080 - HK - VMess/WS - 56780
+  - 4n0nymou3|🇭🇰 58 - HK - VMess/TLS - 11371
+  - '4n0nymou3|🇭🇰 #7'
+  - 4n0nymou3|🇭🇰 60 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 53 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 821 - HK - VMess/WS - 80
+  - 4n0nymou3|🇭🇰 28 - HK - VMess/TLS - 11371
+  - 4n0nymou3|🇭🇰 29 - HK - VMess/TLS - 11371
+  - '4n0nymou3|🇭🇰 #10'
+  - 4n0nymou3|🇭🇰 50 - HK - VMess/TLS - 11371
+  - 4n0nymou3|🇭🇰 42 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 34 - HK - VMess/TLS - 1270
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.131
+  - 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 3
+  - 官方|🇫🇷 法国 巴黎 · Hysteria · 33221 · 70.191
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.132
+  - 官方|🇺🇸 美国 圣何塞 · Mieru · 55334 · 57.141
+  - OpenProxyList|🇭🇰[openproxylist.com]
+  - 'OpenProxyList|🇭🇰[openproxylist.com] #2'
+  - 'Splatedk|🇭🇰 Гонконг #1 | 263ms | 19.7 Mbps'
+  - 'Splatedk|🇭🇰 Гонконг #2 | 295ms | 11.0 Mbps'
+  - SubCrawler|香港_123112001 L0
+  - SubCrawler|香港_123112002 L0
+  - Zhuhai|SE - zhuhai.uk
+  - Zhuhai|JP - zhuhai.uk 02
+  - Zhuhai|BR - zhuhai.uk 01
+  - Zhuhai|LV - zhuhai.uk 01
+  - Zhuhai|GB - zhuhai.uk 01
+  - 'ZXCursed|🇭🇰 Hong Kong | TG: @HardVpn_robot'
+  - 'ZXCursed|🇭🇰 Hong Kong | TG: @HardVpn_robot #2'
 - name: FreeAirAuto
   type: url-test
   url: https://www.google.com/generate_204
@@ -730,42 +1132,6 @@ proxy-groups:
   lazy: true
   expected-status: 204
   proxies:
-  - Diversan|🇺🇸 [BL] Сервер 151
-  - 'Ermaozi|🇬🇧[www.v2nodes.com] vless-GB-1... #1'
-  - 'Ermaozi|🇩🇪 德国 | DEU #4'
-  - 'Ermaozi|🇩🇪 德国 | DEU #5'
-  - Ermaozi|🇳🇱 荷兰 | NLD 4
-  - Komeiji|德国|非代理·原生|01
-  - Komeiji|美国|非代理·原生|03
-  - Komeiji|美国|代理·原生|01
-  - Komeiji|美国|非代理·原生|04
-  - Komeiji|芬兰|非代理·广播|01
-  - Komeiji|美国|非代理·原生|05
-  - Komeiji|西班牙|非代理·广播|01
-  - Komeiji|美国|非代理·原生|06
-  - Komeiji|美国|代理·原生|02
-  - Komeiji|美国|非代理·原生|08
-  - Komeiji|美国|非代理·原生|09
-  - Komeiji|美国|非代理·原生|10
-  - Komeiji|美国|非代理·原生|11
-  - Komeiji|美国|非代理·原生|12
-  - Komeiji|美国|非代理·原生|13
-  - Komeiji|美国|非代理·原生|14
-  - Komeiji|美国|代理·原生|03
-  - Komeiji|美国|非代理·原生|16
-  - Komeiji|美国|非代理·原生|17
-  - Komeiji|美国|非代理·原生|18
-  - Komeiji|荷兰|代理·广播|01
-  - Komeiji|德国|代理·广播|01
-  - NodeToolbox|8元老牌专线机场：cczzuu.top
-  - NodeToolbox|波兰_Mazovia_01
-  - NodeToolbox|爱沙尼亚_哈尔尤县_01
-  - NodeToolbox|俄罗斯联邦_Moscow_01
-  - 'NoMoreWalls|🇬🇧[www.v2nodes.com] vless-GB-1... #1'
-  - NoMoreWalls|🇩🇪DE_3|4.3MB/s
-  - NoMoreWalls|🇩🇪DE_4|1.9MB/s
-  - 'NoMoreWalls|🇩🇪 德国 | DEU #4'
-  - 'NoMoreWalls|🇩🇪 德国 | DEU #5'
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 20022 · 82.41
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25671 · 82.42
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25672 · 82.43
@@ -776,13 +1142,10 @@ proxy-groups:
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.22
   - 官方|🇫🇷 法国 巴黎 · VLESS · 37783 · 14
   - 官方|🇺🇸 美国 圣何塞 · ShadowQUIC · 25443 · 0.165
-  - OpenProxyList|🇳🇱[openproxylist.com]
-  - ProxyPool|🇩🇪 德国 | DEU 4
-  - ProxyPool|🇩🇪 德国 | DEU 5
-  - Ruk1ng|D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_24666798
-  - Ruk1ng|A🟢🇳🇱res[🤖💬🔮🎵]_dokng.com_da838674
-  - Shaoyou|\U0001F1E9\U0001F1EADE_1|1.1MB/s
-  - Shaoyou|\U0001F1FA\U0001F1F8US_3|1.1MB/s
+  - 官方|🇺🇸 美国 洛杉矶 · ShadowQUIC · 52889 · 37.83
+  - 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 4
+  - 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 5
+  - 官方|🇮🇳 印度 · VLESS · 18959 · 223.44
 - name: FreeAirSecondary
   type: url-test
   url: https://www.google.com/generate_204
@@ -793,7 +1156,83 @@ proxy-groups:
   lazy: true
   expected-status: 204
   proxies:
+  - Chengaopan|🇭🇰[www.v2nodes.com] ss-HK-1625...
+  - Chengaopan|🇹🇼 台湾2|@ripaojiedian
+  - 'Chengaopan|🇭🇰 香港 | HKG #3'
+  - Diversan|🇭🇰 [BL] Сервер 71
+  - Diversan|🇹🇼 [BL] Сервер 79
+  - Diversan|🇹🇼 [BL] Сервер 398
+  - Diversan|🇭🇰 [BL] Сервер 414
+  - Diversan|🇭🇰 [BL] Сервер 415
+  - Diversan|🇹🇼 [BL] Сервер 420
+  - Diversan|🇭🇰 [BL] Сервер 510
+  - 'Hautuiye|🇭🇰[www.v2nodes.com] vless-HK-1... #2'
+  - 'Hautuiye|🇭🇰 香港 | HKG #1'
+  - Hautuiye|香港2|@ripaojiedian
+  - 'Hautuiye|🇭🇰 香港 | HKG #2'
+  - Hautuiye|🇹🇼[www.v2nodes.com] vless-TW-1...
+  - 'Hautuiye|🇭🇰 香港 | HKG #3'
+  - MfuuV2|🇭🇰HK香港丨yoyapai.com\\r
+  - 4n0nymou3|🇭🇰 46 - HK - VMess/TLS - 1270
+  - '4n0nymou3|🇭🇰 #4'
+  - 4n0nymou3|🇭🇰 1215 - HK - VMess/TLS - 11371
+  - '4n0nymou3|🇭🇰 #12'
+  - '4n0nymou3|🇹🇼 #2'
+  - 4n0nymou3|🇭🇰 57 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 39 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 37 - HK - VMess/TLS - 11371
+  - 4n0nymou3|🇭🇰 24 - HK - VMess/TLS - 11371
+  - 4n0nymou3|🇭🇰 40 - HK - VMess/TLS - 11371
+  - 4n0nymou3|🇭🇰 51 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 33 - HK - VMess/TLS - 11371
+  - 4n0nymou3|🇭🇰 32 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 43 - HK - VMess/TLS - 1270
+  - '4n0nymou3|🇹🇼 #3'
+  - 4n0nymou3|🇭🇰 36 - HK - VMess/TLS - 11371
+  - 4n0nymou3|🇭🇰 1194 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 48 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 1193 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 59 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 1059 - HK - VMess/TLS - 1270
+  - '4n0nymou3|🇭🇰 #9'
+  - 4n0nymou3|🇭🇰 52 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 56 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 66 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 47 - HK - VMess/TLS - 11371
+  - 4n0nymou3|🇭🇰 35 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 1197 - HK - VMess/TLS - 11371
+  - '4n0nymou3|🇭🇰 #3'
+  - '4n0nymou3|🇭🇰 #11'
+  - 4n0nymou3|🇭🇰 1080 - HK - VMess/WS - 56780
+  - 4n0nymou3|🇭🇰 58 - HK - VMess/TLS - 11371
+  - '4n0nymou3|🇭🇰 #7'
+  - 4n0nymou3|🇭🇰 60 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 53 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 821 - HK - VMess/WS - 80
+  - 4n0nymou3|🇭🇰 28 - HK - VMess/TLS - 11371
+  - 4n0nymou3|🇭🇰 29 - HK - VMess/TLS - 11371
+  - '4n0nymou3|🇭🇰 #10'
+  - 4n0nymou3|🇭🇰 50 - HK - VMess/TLS - 11371
+  - 4n0nymou3|🇭🇰 42 - HK - VMess/TLS - 1270
+  - 4n0nymou3|🇭🇰 34 - HK - VMess/TLS - 1270
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.131
+  - 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 3
+  - 官方|🇫🇷 法国 巴黎 · Hysteria · 33221 · 70.191
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.132
+  - 官方|🇺🇸 美国 圣何塞 · Mieru · 55334 · 57.141
+  - OpenProxyList|🇭🇰[openproxylist.com]
+  - 'OpenProxyList|🇭🇰[openproxylist.com] #2'
+  - 'Splatedk|🇭🇰 Гонконг #1 | 263ms | 19.7 Mbps'
+  - 'Splatedk|🇭🇰 Гонконг #2 | 295ms | 11.0 Mbps'
+  - SubCrawler|香港_123112001 L0
+  - SubCrawler|香港_123112002 L0
+  - Zhuhai|SE - zhuhai.uk
+  - Zhuhai|JP - zhuhai.uk 02
+  - Zhuhai|BR - zhuhai.uk 01
+  - Zhuhai|LV - zhuhai.uk 01
+  - Zhuhai|GB - zhuhai.uk 01
+  - 'ZXCursed|🇭🇰 Hong Kong | TG: @HardVpn_robot'
+  - 'ZXCursed|🇭🇰 Hong Kong | TG: @HardVpn_robot #2'
 - name: GoogleUS
   type: url-test
   url: https://www.google.com/generate_204
@@ -804,23 +1243,6 @@ proxy-groups:
   lazy: false
   expected-status: 204
   proxies:
-  - Komeiji|美国|非代理·原生|03
-  - Komeiji|美国|代理·原生|01
-  - Komeiji|美国|非代理·原生|04
-  - Komeiji|美国|非代理·原生|05
-  - Komeiji|美国|非代理·原生|06
-  - Komeiji|美国|代理·原生|02
-  - Komeiji|美国|非代理·原生|08
-  - Komeiji|美国|非代理·原生|09
-  - Komeiji|美国|非代理·原生|10
-  - Komeiji|美国|非代理·原生|11
-  - Komeiji|美国|非代理·原生|12
-  - Komeiji|美国|非代理·原生|13
-  - Komeiji|美国|非代理·原生|14
-  - Komeiji|美国|代理·原生|03
-  - Komeiji|美国|非代理·原生|16
-  - Komeiji|美国|非代理·原生|17
-  - Komeiji|美国|非代理·原生|18
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 20022 · 82.41
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25671 · 82.42
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25672 · 82.43
@@ -830,8 +1252,8 @@ proxy-groups:
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.21
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.22
   - 官方|🇺🇸 美国 圣何塞 · ShadowQUIC · 25443 · 0.165
-  - Shaoyou|\U0001F1FA\U0001F1F8US_3|1.1MB/s
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.131
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.132
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
