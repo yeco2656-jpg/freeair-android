@@ -1,4 +1,16 @@
 proxies:
+- name: Zhuhai|DE - zhuhai.uk
+  type: vless
+  server: 31.70.206.203
+  port: 443
+  uuid: cb50423e-92a1-4afb-b767-8bd6bc435b67
+  flow: xtls-rprx-vision
+  tls: true
+  servername: storage.yandexcloud.net
+  client-fingerprint: safari
+  reality-opts:
+    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
+    short-id: c44bcdb731f12c41
 - name: Zhuhai|JP - zhuhai.uk 04
   type: vmess
   server: 129.225.236.29
@@ -11,29 +23,3 @@ proxies:
     path: /8a2fb1ed-0a9f-4de4-b16e-41c6014db025-vm
     headers:
       Host: www.bing.com
-- name: Zhuhai|CL - zhuhai.uk 01
-  type: vless
-  server: 207.210.103.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: Zhuhai|DE - zhuhai.uk 01
-  type: vless
-  server: 48.102.236.10
-  port: 2083
-  uuid: e0e7d2a0-e6a7-4d36-9d47-9c294ee7f072
-  udp: true
-  network: ws
-  tls: true
-  servername: speedtestmark.com
-  client-fingerprint: chrome
-  ws-opts:
-    path: /vless-ws

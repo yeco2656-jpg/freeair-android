@@ -1,68 +1,79 @@
 proxies:
-- client-fingerprint: firefox
-  encryption: none
-  name: Shaoyou|\U0001F1FA\U0001F1F8US_4|2.5MB/s
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-    short-id: db04ce8bdb8900f1
-  server: 2.27.197.1
-  servername: 1.1.1.1
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
-  xudp: true
 - client-fingerprint: chrome
   encryption: none
+  grpc-opts:
+    grpc-service-name: 27275890f08a
+  name: Shaoyou|\U0001F1FA\U0001F1F8US_1|1.0MB/s
+  network: grpc
+  port: '443'
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
+  server: 82.24.145.119
+  servername: a67a39g.us14.garnetvale.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  xudp: true
+- alpn:
+  - h3
+  auth-str: github.com/Alvin9999-newpac/fanqiang
+  down: '20'
+  name: Shaoyou|\U0001F1EB\U0001F1F7FR_1|1.0MB/s
+  port: 55668
+  protocol: udp
+  server: 195.154.44.227
+  skip-cert-verify: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1F8\U0001F1EASE_1|1.3MB/s
+  name: Shaoyou|\U0001F1FA\U0001F1F8US_2|1.1MB/s
   network: tcp
   port: '443'
   reality-opts:
-    public-key: bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU
-    short-id: 227f99523234d6c5
-  server: 212.2.36.103
-  servername: aa4de5t.se-p1.hopnode.icu
+    public-key: BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE
+    short-id: 051f20c2344a2dfd
+  server: c67s2.portablesubmarines.com
+  servername: portal.citygrainla.com
   tls: true
   type: vless
   udp: true
-  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
+  uuid: 050c401e-3814-4a74-8685-63593439a342
   xudp: true
 - alpn:
-  - h3
-  client-fingerprint: chrome
-  encryption: none
-  name: Shaoyou|\U0001F1EC\U0001F1E7GB_1|1.1MB/s
-  network: xhttp
-  port: '443'
-  server: 18.239.83.176
-  servername: uk.marzex-special.sbs
-  tls: true
-  type: vless
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: Shaoyou|\U0001F1E8\U0001F1E6CA_1|1.3MB/s
+  network: ws
+  port: '22000'
+  server: ca.vpn.guardxvpn.com
+  skip-cert-verify: false
+  tls: false
+  type: vmess
   udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  xhttp-opts:
-    host: uk.marzex-special.sbs
-    mode: packet-up
-    path: /
+  uuid: c1742547-b479-4af2-b037-af7756734ca3
+  ws-opts:
+    headers: {}
+    path: /vynox-ca-vmess-86cc9aaf
   xudp: true
 - alpn:
-  - h3
+  - h2
   client-fingerprint: chrome
   encryption: none
-  name: Shaoyou|\U0001F1EC\U0001F1E7GB_2|1.4MB/s
+  name: Shaoyou|\U0001F1F3\U0001F1F1NL_1|1.7MB/s
   network: xhttp
-  port: '443'
-  server: 18.239.83.5
-  servername: uk.marzex-special.sbs
+  port: '8443'
+  server: gcgliii.figlimigli.ink
+  servername: gcgliii.figlimigli.ink
   tls: true
   type: vless
   udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  uuid: 65844f14-b9b4-4c2f-9565-66bda6266ff7
   xhttp-opts:
-    host: uk.marzex-special.sbs
-    mode: packet-up
-    path: /
+    mode: stream-up
+    path: /orbit/acb41978d52a339771d00d9337ae4402
   xudp: true

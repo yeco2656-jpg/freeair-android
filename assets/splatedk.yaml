@@ -1,4 +1,17 @@
 proxies:
+- name: 'Splatedk|🇩🇪 Германия #9 | 137ms | 19.1 Mbps'
+  type: vless
+  server: 49.13.48.97
+  port: 6655
+  uuid: 6ca382d7-4d2d-4982-8d1b-4152e5858761
+  udp: true
+  network: tcp
+  tls: true
+  servername: tgju.org
+  client-fingerprint: edge
+  reality-opts:
+    public-key: Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE
+    short-id: 6ab3373ea7da156f
 - name: 'Splatedk|🇩🇪 Германия #10 | 145ms | 20.6 Mbps'
   type: vless
   server: 152.53.198.117
@@ -13,32 +26,19 @@ proxies:
   reality-opts:
     public-key: g_pecjKJRPvpZJMYpacMN_Dz1_h5i8gVZtJZJrS2JQE
     short-id: a1b2c3d4e5f60718
-- name: 'Splatedk|🇺🇸 США #3 | 208ms | 10.5 Mbps'
+- name: 'Splatedk|🇯🇵 Япония #4 | 224ms | 11.7 Mbps'
   type: vless
-  server: 194.140.197.253
-  port: 443
-  uuid: ce53d853-e470-e0ac-b15b-d5b1ea4cda7a
-  udp: true
-  network: ws
-  tls: true
-  servername: xray-2-vclru8tb-seewhy.cloady.io
-  client-fingerprint: firefox
-  ws-opts:
-    path: /587d589ef047dbd4
-    headers:
-      Host: xray-2-vclru8tb-seewhy.cloady.io
-- name: 'Splatedk|🇯🇵 Япония #3 | 223ms | 11.5 Mbps'
-  type: vless
-  server: 74.82.201.79
-  port: 443
-  uuid: c6f04954-8187-4f9a-a6d8-ed981fcc338b
+  server: 43.167.222.161
+  port: 8443
+  uuid: cc3e05f7-7971-4e82-bf03-f02feee5bb56
   udp: true
   network: tcp
+  flow: xtls-rprx-vision
   tls: true
-  servername: www.samsung.com
+  servername: www.cloudflare.com
   client-fingerprint: firefox
   reality-opts:
-    public-key: 6DZ_e4S_Lf9jkxja-p655ol9kndIB4vdkz9y2EGVsjg
+    public-key: mXhU1DPXD32ff2fenSVr87c-SvWcbXgdaPNVoNMT8AY
     short-id: 0123456789abcdef
 - name: 'Splatedk|🇺🇸 США #17 | 247ms | 10.3 Mbps'
   type: vless
@@ -75,13 +75,6 @@ proxies:
   reality-opts:
     public-key: 2qI9UnDWuu_nPLZ-00Amu-Kj4eWK5wvL19p96HWMUT4
     short-id: 24aec0f90c10846c
-- name: 'Splatedk|🇺🇸 США #21 | 253ms | 9.0 Mbps'
-  type: ss
-  server: 146.235.237.121
-  port: 8443
-  cipher: chacha20-ietf-poly1305
-  password: lYutIulo4X7YAcYDGLgl
-  udp: true
 - name: 'Splatedk|🇺🇸 США #25 | 255ms | 8.3 Mbps'
   type: ss
   server: 38.150.35.70
@@ -89,34 +82,13 @@ proxies:
   cipher: 2022-blake3-aes-128-gcm
   password: GzDq2RhPrmHZZfKXYXntzw==
   udp: true
-- name: 'Splatedk|🇺🇸 США #26 | 257ms | 10.6 Mbps'
-  type: vless
-  server: 192.220.35.23
-  port: 443
-  uuid: 7f23e991-37ac-4714-9abb-e5b1bf8b1161
+- name: 'Splatedk|🇺🇸 США #27 | 257ms | 10.3 Mbps'
+  type: ss
+  server: 163.192.30.21
+  port: 8388
+  cipher: 2022-blake3-aes-128-gcm
+  password: ZEXY2Jahagw2U08uUVxFcA==
   udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: eqsVdvVdKt-E9SrP8jPaQSVE6f0oPYjNJWTxKGkXPRI
-    short-id: 6eb42a46a2e0564e
-- name: 'Splatedk|🇺🇸 США #35 | 269ms | 9.5 Mbps'
-  type: vless
-  server: 38.209.64.214
-  port: 443
-  uuid: 485829d2-c6eb-4bb3-8bda-8908eb788111
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: gateway.icloud.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 4J4L04NXFR0OsaPmIxEY9v_y9L8n4h9f8cyHLiw9pWk
-    short-id: 3ca6567e259adc8f
 - name: 'Splatedk|🇸🇬 Сингапур #3 | 282ms | 8.7 Mbps'
   type: vless
   server: 134.209.100.253
@@ -172,6 +144,19 @@ proxies:
     path: /8a2fb1ed-0a9f-4de4-b16e-41c6014db025-vm
     headers:
       Host: www.bing.com
+- name: 'Splatedk|🇯🇵 Япония #6 | 350ms | 7.4 Mbps'
+  type: vmess
+  server: 129.225.213.140
+  port: 2095
+  uuid: e6812c30-39d1-486c-9f43-93a18141c120
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /e6812c30-39d1-486c-9f43-93a18141c120-vm
+    headers:
+      Host: www.bing.com
 - name: 'Splatedk|🇯🇵 Япония #7 | 352ms | 7.2 Mbps'
   type: hysteria2
   server: 141.11.138.75
@@ -180,20 +165,6 @@ proxies:
   sni: jp2-hy2.yuzakitsukasa.top
   obfs: salamander
   obfs-password: pqB5vngXlBmrlwih
-- name: 'Splatedk|🇯🇵 Япония #8 | 355ms | 5.9 Mbps'
-  type: vless
-  server: 35.213.73.162
-  port: 443
-  uuid: 42fef488-b331-4982-9ac3-5fd7c99488e4
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.microsoft.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 6UNSN4hLXOl_meGB4VbOLvV8MdrJex-UqTrfQ2iT2xY
-    short-id: a93c74ba2bd41e5f
 - name: 'Splatedk|🇬🇧 Великобритания #3 | 435ms | 9.3 Mbps'
   type: vless
   server: 177.202.94.5
@@ -214,17 +185,3 @@ proxies:
   cipher: aes-256-gcm
   password: 5aUzhw8fGV8xRvVz
   udp: true
-- name: 'Splatedk|🇺🇸 США #41 | 505ms | 7.3 Mbps'
-  type: vless
-  server: 217.156.49.65
-  port: 2053
-  uuid: 0fa4488b-6ab4-479f-affa-4c44fc768ddd
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.amazon.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: sRl2ihqJifTgR03Y8sFuP3ZFSeYUKKJ_m5wOv38p9xw
-    short-id: bdb78459

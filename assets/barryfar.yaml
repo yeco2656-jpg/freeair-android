@@ -1,0 +1,25 @@
+proxies:
+- name: 'BarryFar|Channel #6'
+  type: vless
+  server: 82.24.145.119
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: a67a39g.us14.garnetvale.icu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 27275890f08a
+- name: 'BarryFar|@monix_shop8 #5'
+  type: ss
+  server: 114.55.105.182
+  port: 6789
+  cipher: chacha20-ietf-poly1305
+  password: YangAndGuo115214.
+  udp: true
+  skip-cert-verify: true

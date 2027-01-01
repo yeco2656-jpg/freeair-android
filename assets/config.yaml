@@ -27,16 +27,16 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
-  chengaopan:
+  barryfar:
     type: file
-    path: ./providers/chengaopan.yaml
+    path: ./providers/barryfar.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
-  clashsuburl:
+  chengaopan:
     type: file
-    path: ./providers/clashsuburl.yaml
+    path: ./providers/chengaopan.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -121,13 +121,6 @@ proxy-providers:
   shaoyou:
     type: file
     path: ./providers/shaoyou.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  solispirit_ss:
-    type: file
-    path: ./providers/solispirit_ss.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -448,8 +441,8 @@ proxy-groups:
   expected-status: 204
   use:
   - ariyan
+  - barryfar
   - chengaopan
-  - clashsuburl
   - diversan
   - ermaozi
   - hautuiye
@@ -462,7 +455,6 @@ proxy-groups:
   - pawdroid
   - proxypool
   - shaoyou
-  - solispirit_ss
   - solispirit_vmess
   - splatedk
   - subcrawler
@@ -482,8 +474,8 @@ proxy-groups:
   exclude-filter: Mieru|52889|Zhuhai\|US
   use:
   - ariyan
+  - barryfar
   - chengaopan
-  - clashsuburl
   - diversan
   - ermaozi
   - hautuiye
@@ -496,7 +488,6 @@ proxy-groups:
   - pawdroid
   - proxypool
   - shaoyou
-  - solispirit_ss
   - solispirit_vmess
   - splatedk
   - subcrawler
