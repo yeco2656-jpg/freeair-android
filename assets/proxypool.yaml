@@ -1,11 +1,14 @@
 proxies:
-- name: ProxyPool|🇫🇷 法国 | FRA 3
-  server: ip5.934618.xyz
-  port: 55001
-  type: anytls
-  password: dongtaiwang.com
-  sni: ip5.934618.xyz
+- name: ProxyPool|🇫🇷 法国 | FRA
+  server: 38.109.228.106
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
   skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: ProxyPool|🇬🇧 英国 | GBR
   server: 18.239.83.168
   port: 443
@@ -24,22 +27,6 @@ proxies:
   udp: true
 - name: ProxyPool|🇬🇧 英国 | GBR 2
   server: 18.239.83.214
-  port: 443
-  type: vless
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  tls: true
-  alpn:
-  - h3
-  servername: uk.marzex-special.sbs
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: uk.marzex-special.sbs
-    mode: packet-up
-  udp: true
-- name: ProxyPool|🇬🇧 英国 | GBR 3
-  server: 18.239.83.225
   port: 443
   type: vless
   uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
@@ -118,38 +105,19 @@ proxies:
     host: uk.marzex-special.sbs
     mode: packet-up
   udp: true
-- name: ProxyPool|🇳🇱 荷兰 | NLD 5
-  server: 18.239.83.198
-  port: 443
+- name: ProxyPool|🇳🇱 荷兰 | NLD
+  server: 95.155.131.115
+  port: 52014
   type: vless
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
-  alpn:
-  - h3
-  servername: uk.marzex-special.sbs
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: uk.marzex-special.sbs
-    mode: packet-up
-  udp: true
-- name: ProxyPool|🇳🇱 荷兰 | NLD 7
-  server: 18.239.83.226
-  port: 443
-  type: vless
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  tls: true
-  alpn:
-  - h3
-  servername: uk.marzex-special.sbs
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: uk.marzex-special.sbs
-    mode: packet-up
-  udp: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
 - name: ProxyPool|🇳🇱 荷兰 | NLD 8
   server: 18.239.83.65
   port: 443
@@ -201,13 +169,3 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: ProxyPool|🇺🇸 美国 | USA 21
-  server: yukari.leeinx.com
-  port: 443
-  type: hysteria2
-  password: wJWujd2BF6RNGvAVemJgUYDTcUgS5GzvOl6ynpx6tvJ1ZvqPdQmFkTsedhHyStd-
-  auth: wJWujd2BF6RNGvAVemJgUYDTcUgS5GzvOl6ynpx6tvJ1ZvqPdQmFkTsedhHyStd-
-  sni: yukari.leeinx.com
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: BD3BPJD7nH9xwVpq5flKpxK7p2q_7s1g2RPdCUH3b6B5NAcvmR8Hl-EjReSGD3hC

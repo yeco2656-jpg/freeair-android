@@ -27,13 +27,6 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
-  barryfar:
-    type: file
-    path: ./providers/barryfar.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
   chengaopan:
     type: file
     path: ./providers/chengaopan.yaml
@@ -100,6 +93,13 @@ proxy-providers:
   official:
     type: file
     path: ./providers/official.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  openproxylist:
+    type: file
+    path: ./providers/openproxylist.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -448,7 +448,6 @@ proxy-groups:
   expected-status: 204
   use:
   - ariyan
-  - barryfar
   - chengaopan
   - clashsuburl
   - diversan
@@ -459,6 +458,7 @@ proxy-groups:
   - nodetoolbox
   - nomorewalls
   - official
+  - openproxylist
   - pawdroid
   - proxypool
   - shaoyou
@@ -482,7 +482,6 @@ proxy-groups:
   exclude-filter: Mieru|52889|Zhuhai\|US
   use:
   - ariyan
-  - barryfar
   - chengaopan
   - clashsuburl
   - diversan
@@ -493,6 +492,7 @@ proxy-groups:
   - nodetoolbox
   - nomorewalls
   - official
+  - openproxylist
   - pawdroid
   - proxypool
   - shaoyou

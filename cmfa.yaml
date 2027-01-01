@@ -24,7 +24,7 @@ profile:
   store-selected: true
   store-fake-ip: true
 proxies:
-- name: Ariyan|configraygan
+- name: Ariyan|Telegram 👉🏼 @planB_net  • 04
   type: vless
   server: 31.70.206.203
   port: 443
@@ -38,54 +38,20 @@ proxies:
   reality-opts:
     public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
     short-id: c44bcdb731f12c41
-- name: Ariyan|Tel-@ProxyMtAlpha🚙 10
-  type: ss
-  server: 8.211.49.18
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-  skip-cert-verify: true
-- name: 'BarryFar|Tel@MARAMBASHI #16'
+- name: 'Ariyan|@fastkanfig #13'
   type: vless
-  server: 31.70.206.203
-  port: 443
-  uuid: cb50423e-92a1-4afb-b767-8bd6bc435b67
+  server: 144.31.179.112
+  port: 2053
+  uuid: 3be8be9d-5afc-481b-966f-ab683914ce59
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: storage.yandexcloud.net
+  servername: www.samsung.com
   flow: xtls-rprx-vision
   client-fingerprint: chrome
   reality-opts:
-    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
-    short-id: c44bcdb731f12c41
-- name: 'BarryFar|🔵@chillguy_vpn #13'
-  type: vmess
-  server: tun.fxhunter.ir
-  port: 6856
-  uuid: ff02ec68-1936-4d62-8604-361d479bb93a
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: '/Fredxhunter '
-    headers:
-      Host: tun.fxhunter.ir
-- alterId: '0'
-  cipher: auto
-  name: Chengaopan|🇳🇱NL_1|1.7MB/s
-  network: tcp
-  port: 11371
-  server: 82.23.165.33
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
+    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
+    short-id: cc981b746a300649
 - alterId: '0'
   cipher: auto
   name: Chengaopan|🇧🇬BG_1|1.1MB/s
@@ -112,17 +78,6 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- alterId: 0
-  cipher: auto
-  name: Chengaopan|🇺🇸 美国 | USA 11
-  port: 1270
-  server: 38.91.100.217
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - type: vless
   server: 50.7.41.78
   port: 443
@@ -140,9 +95,9 @@ proxies:
     path: /account/verify
     host: cloudflarestatus.com
   name: ClashSubURL|荷兰_北荷兰省_01
-- name: Diversan|🇷🇺 [WL] Сервер 19
+- name: Diversan|🇷🇺 [WL] Сервер 13
   type: vless
-  server: cdn.playremote.stream
+  server: 95.129.236.176
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
   udp: true
@@ -150,26 +105,14 @@ proxies:
   skip-cert-verify: true
   servername: cdn.playremote.stream
   client-fingerprint: chrome
+  alpn:
+  - http/1.1
   network: ws
   ws-opts:
     path: /session-ws
     headers:
       Host: cdn.playremote.stream
-- name: Diversan|🇺🇸 [BL] Сервер 168
-  type: vless
-  server: 178.214.127.50
-  port: 443
-  uuid: 4e20435d-755d-49b5-894c-5e068b21389a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: s4z21lap4a.mail.ru
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg
-    short-id: 208fcaa5883d97bb
-- name: Diversan|🇺🇸 [BL] Сервер 169
+- name: Diversan|🇺🇸 [BL] Сервер 153
   type: vless
   server: 178.214.127.51
   port: 443
@@ -183,24 +126,7 @@ proxies:
   reality-opts:
     public-key: nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg
     short-id: 208fcaa5883d97bb
-- name: Diversan|🇬🇪 [BL] Сервер 211
-  type: vless
-  server: 2.26.191.124
-  port: 443
-  uuid: c6084f8c-9018-426c-b796-99cc01f5488b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: hl-api-04.please-ne-bante.site
-  client-fingerprint: firefox
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /upload
-    headers:
-      Host: hl-api-04.please-ne-bante.site
-- name: Diversan|🇨🇭 [BL/AI] Сервер 221
+- name: Diversan|🇨🇭 [BL] Сервер 198
   type: vless
   server: 185.186.76.37
   port: 443
@@ -214,38 +140,7 @@ proxies:
   reality-opts:
     public-key: 8-DLo66aDgcliFsdGULhe5QYOJf0cG6WpHvRF8i_h2E
     short-id: fcea5dee
-- name: Diversan|🇧🇩 [BL] Сервер 363
-  type: vless
-  server: 155.117.215.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: Diversan|🇦🇹 [BL] Сервер 379
-  type: vless
-  server: hl-api-05.please-ne-bante.site
-  port: 443
-  uuid: c6084f8c-9018-426c-b796-99cc01f5488b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: hl-api-05.please-ne-bante.site
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /upload
-    headers:
-      Host: hl-api-05.please-ne-bante.site
-- name: Diversan|🇨🇱 [BL] Сервер 410
+- name: Diversan|🇨🇱 [BL] Сервер 202
   type: vless
   server: 207.210.103.16
   port: 52014
@@ -259,15 +154,15 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: Diversan|🇺🇸 [BL] Сервер 436
+- name: Diversan|🇺🇸 [BL] Сервер 272
   type: vless
-  server: grimness-backlogs.cdn-content.com
+  server: 140.248.149.242
   port: 443
-  uuid: 7ca746f8-4b6d-48f6-a344-aff7bf836388
+  uuid: ad19e43c-362d-42cb-9c2b-a6955cbc6af0
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: grimness-backlogs.cdn-content.com
+  servername: ghosts-spasm.quick-cdn.net
   client-fingerprint: chrome
   alpn:
   - http/1.1
@@ -275,8 +170,8 @@ proxies:
   ws-opts:
     path: /ws
     headers:
-      Host: grimness-backlogs.cdn-content.com
-- name: Diversan|🇺🇸 [BL] Сервер 443
+      Host: ghosts-spasm.quick-cdn.net
+- name: Diversan|🇺🇸 [BL] Сервер 281
   type: vless
   server: 38.91.106.78
   port: 52014
@@ -290,7 +185,21 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: Diversan|🇿🇦 [BL] Сервер 473
+- name: Diversan|🇧🇩 [BL] Сервер 293
+  type: vless
+  server: 155.117.215.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: Diversan|🇿🇦 [BL] Сервер 337
   type: vless
   server: 217.217.207.16
   port: 52014
@@ -304,7 +213,35 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: Diversan|🇷🇴 [BL] Сервер 495
+- name: Diversan|🇬🇧 [BL] Сервер 355
+  type: vless
+  server: 140.225.209.136
+  port: 24443
+  uuid: 0d9f2665-9672-40a0-9bf8-3c7e551ffe6b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.onecloudstream.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
+    short-id: 630ef6ed156efe69
+- name: Diversan|🇮🇳 [BL] Сервер 408
+  type: vless
+  server: 155.117.141.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: Diversan|🇷🇴 [BL] Сервер 416
   type: vless
   server: 82.148.239.211
   port: 443
@@ -322,21 +259,21 @@ proxies:
     path: /entry/aleque/de10
     headers:
       Host: de10-ru.node.aleque-cdn.net
-- name: Diversan|🇬🇧 [BL] Сервер 526
+- name: Diversan|🇺🇸 [BL] Сервер 432
   type: vless
-  server: 140.225.209.136
-  port: 24443
-  uuid: 0d9f2665-9672-40a0-9bf8-3c7e551ffe6b
+  server: 23.238.36.72
+  port: 443
+  uuid: 05618594-885a-4c9d-91f2-39e3c59a597d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: cdn.onecloudstream.com
+  servername: www.microsoft.com
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
-    short-id: 630ef6ed156efe69
-- name: Diversan|🇺🇸 [BL] Сервер 581
+    public-key: bOtgtp93iOasGrybAzLs50xivbZWbmReT2zD7k7-G10
+    short-id: 6b15fd7d569bef61
+- name: Diversan|🇺🇸 [BL] Сервер 500
   type: vless
   server: 2.27.197.1
   port: 443
@@ -349,21 +286,174 @@ proxies:
   reality-opts:
     public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
     short-id: db04ce8bdb8900f1
-- name: Diversan|🇺🇸 [BL] Сервер 606
+- name: Diversan|🇯🇵 [BL/AI] Сервер 552
   type: vless
-  server: 192.255.149.219
+  server: 35.213.73.162
   port: 443
-  uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
+  uuid: 42fef488-b331-4982-9ac3-5fd7c99488e4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 6UNSN4hLXOl_meGB4VbOLvV8MdrJex-UqTrfQ2iT2xY
+    short-id: a93c74ba2bd41e5f
+- name: Diversan|🇺🇸 [BL/AI] Сервер 553
+  type: vless
+  server: 38.209.64.214
+  port: 443
+  uuid: 485829d2-c6eb-4bb3-8bda-8908eb788111
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: gateway.icloud.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 4J4L04NXFR0OsaPmIxEY9v_y9L8n4h9f8cyHLiw9pWk
+    short-id: 3ca6567e259adc8f
+- name: Diversan|🇺🇸 [BL/AI] Сервер 554
+  type: vless
+  server: 192.220.35.23
+  port: 443
+  uuid: 7f23e991-37ac-4714-9abb-e5b1bf8b1161
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: eqsVdvVdKt-E9SrP8jPaQSVE6f0oPYjNJWTxKGkXPRI
+    short-id: 6eb42a46a2e0564e
+- name: Diversan|🇯🇵 [BL/AI] Сервер 556
+  type: vless
+  server: 74.82.201.79
+  port: 443
+  uuid: c6f04954-8187-4f9a-a6d8-ed981fcc338b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.samsung.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 6DZ_e4S_Lf9jkxja-p655ol9kndIB4vdkz9y2EGVsjg
+    short-id: 0123456789abcdef
+- name: Diversan|🇯🇵 [BL/AI] Сервер 557
+  type: vless
+  server: 43.167.222.161
+  port: 8443
+  uuid: cc3e05f7-7971-4e82-bf03-f02feee5bb56
   udp: true
   tls: true
   skip-cert-verify: true
   servername: www.cloudflare.com
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   reality-opts:
-    public-key: 18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk
-    short-id: 96c3071ad2ae0e73
-- name: Diversan|🇺🇸 [BL] Сервер 682
+    public-key: mXhU1DPXD32ff2fenSVr87c-SvWcbXgdaPNVoNMT8AY
+    short-id: 0123456789abcdef
+- name: Diversan|🇺🇸 [BL/AI] Сервер 558
+  type: vless
+  server: 192.204.39.35
+  port: 443
+  uuid: cff8a6c7-0a3f-44b1-a933-6cdf7c33e344
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.amazon.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 2qI9UnDWuu_nPLZ-00Amu-Kj4eWK5wvL19p96HWMUT4
+    short-id: 24aec0f90c10846c
+- name: Diversan|🇸🇬 [BL/AI] Сервер 559
+  type: vless
+  server: 134.209.100.253
+  port: 443
+  uuid: defe027c-1f00-417a-9417-0b74151b7db9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: gy-cyFwu_qIvPE6KI4FM466KD2TOZgr9pTSmxT5JlXY
+    short-id: 1a3ecc610f3960ad
+- name: Diversan|🇺🇸 [BL/AI] Сервер 560
+  type: vless
+  server: 207.246.105.132
+  port: 443
+  uuid: e2fa823f-8f00-4e09-af90-3af643de8561
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.yahoo.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: vJzOC1zUr_AmQ9jrOuApIoSBXHkv0OgxcVULkyV1G2I
+    short-id: 68c5f14e
+- name: Diversan|🇺🇸 [BL/AI] Сервер 561
+  type: vless
+  server: 137.175.100.108
+  port: 443
+  uuid: ef739806-3059-47d0-abc6-9a7d85c6f224
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: FW8vs23wRi1U9TUcuDWELyiZYjbmHjOwc1GEojlnK0s
+    short-id: 138b8b7095503302
+- name: Diversan|🇺🇸 [BL/AI] Сервер 562
+  type: vless
+  server: 154.17.21.235
+  port: 35795
+  uuid: fa973e3e-6f64-4369-a62d-400be9c9264d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: WWxMGvyz48PsV4CbPiZGtlJ2-5oRumfnQcY2sUtNIxs
+    short-id: 88b4157d98d29e28
+- name: Diversan|🇩🇪 [BL/AI] Сервер 575
+  type: vless
+  server: 152.53.198.117
+  port: 443
+  uuid: 0a0f5105-92d5-4718-97f3-3c8818490032
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.tesla.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: g_pecjKJRPvpZJMYpacMN_Dz1_h5i8gVZtJZJrS2JQE
+    short-id: a1b2c3d4e5f60718
+- name: Diversan|🇺🇸 [BL/AI] Сервер 576
+  type: vless
+  server: 217.156.49.65
+  port: 443
+  uuid: 8a5b9c7c-669e-4bc4-b163-9ef0629027c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.amazon.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: mA-WWKB9AMzUj8CIJVAwVWN0vE23iXHiVdWbulyppRE
+    short-id: 95e1d85b
+- name: Diversan|🇺🇸 [BL] Сервер 621
   type: vless
   server: 144.225.240.85
   port: 443
@@ -377,36 +467,139 @@ proxies:
   reality-opts:
     public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
     short-id: a1b2c3d4e5f6
-- name: Ermaozi|ProxyPool | 🇫🇷 法国 | FRA
-  server: 38.109.228.106
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: none
+  name: Ermaozi|🇷🇺RU_1|1.8MB/s
+  network: xhttp
+  port: 8444
+  server: 185.126.66.103
+  servername: ru-366-72e2.tunel-to-russia.site
   tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: Ermaozi|ProxyPool | 🇫🇷 法国 | FRA 3
-  server: ip5.934618.xyz
-  port: 55001
-  type: anytls
-  password: dongtaiwang.com
-  sni: ip5.934618.xyz
-  skip-cert-verify: true
-- name: Ermaozi|🇳🇱 荷兰 | NLD
-  server: 95.155.131.115
-  port: 52014
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+  xhttp-opts:
+    host: ru-366-72e2.tunel-to-russia.site
+    mode: auto
+    path: /xh
+  xudp: true
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: Ermaozi|🇬🇧GB_2|2.4MB/s
+  network: xhttp
+  port: 443
+  server: 18.239.83.49
+  servername: uk.marzex-special.sbs
   tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
+  type: vless
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xhttp-opts:
+    host: uk.marzex-special.sbs
+    mode: packet-up
+    path: /
+  xudp: true
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: Ermaozi|🇬🇧GB_3|2.1MB/s
+  network: xhttp
+  port: 443
+  server: 18.239.83.34
+  servername: uk.marzex-special.sbs
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xhttp-opts:
+    host: uk.marzex-special.sbs
+    mode: packet-up
+    path: /
+  xudp: true
+- name: Ermaozi|🇬🇧 英国 | GBR
+  server: 18.239.83.168
+  port: 443
+  type: vless
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  tls: true
+  alpn:
+  - h3
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: uk.marzex-special.sbs
+    mode: packet-up
+  udp: true
+- name: Ermaozi|🇬🇧 英国 | GBR 3
+  server: 18.239.83.225
+  port: 443
+  type: vless
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  tls: true
+  alpn:
+  - h3
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: uk.marzex-special.sbs
+    mode: packet-up
+  udp: true
+- name: Ermaozi|🇬🇧 英国 | GBR 5
+  server: 18.239.83.57
+  port: 443
+  type: vless
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  tls: true
+  alpn:
+  - h3
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: uk.marzex-special.sbs
+    mode: packet-up
+  udp: true
+- name: Ermaozi|🇬🇧 英国 | GBR 6
+  server: 18.239.83.186
+  port: 443
+  type: vless
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  tls: true
+  alpn:
+  - h3
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: uk.marzex-special.sbs
+    mode: packet-up
+  udp: true
+- name: Ermaozi|🇬🇧 英国 | GBR 10
+  server: 18.239.83.102
+  port: 443
+  type: vless
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  tls: true
+  alpn:
+  - h3
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: uk.marzex-special.sbs
+    mode: packet-up
+  udp: true
 - name: Ermaozi|🇵🇱 波兰 | POL
   server: 82.41.162.99
   port: 443
@@ -431,17 +624,6 @@ proxies:
   udp: true
   sni: www.microsoft.com
   skip-cert-verify: true
-- name: Ermaozi|ProxyPool | 🇺🇸 美国 | USA 11
-  server: 38.91.100.217
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
 - name: 'Hautuiye|🇺🇸 美国 | USA #9'
   type: vmess
   server: 38.91.100.217
@@ -452,88 +634,65 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: 'Hautuiye|🇫🇷 法国 | FRA #2'
+- name: Hautuiye|JP - zhuhai.uk 04
   type: vmess
-  server: 38.109.228.106
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 129.225.236.29
+  port: 26965
+  uuid: 8a2fb1ed-0a9f-4de4-b16e-41c6014db025
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
-  skip-cert-verify: true
-- client-fingerprint: chrome
-  name: Komeiji|美国|非代理·原生|01
-  password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
-  port: 443
-  server: 216.167.38.175
-  skip-cert-verify: false
-  sni: 216-167-38-175.sslip.io
-  type: trojan
+  network: ws
+  ws-opts:
+    path: /8a2fb1ed-0a9f-4de4-b16e-41c6014db025-vm
+    headers:
+      Host: www.bing.com
+- name: Hautuiye|美国+华盛顿Cogent通信公司
+  type: ss
+  server: 38.109.228.106
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: Komeiji|美国|非代理·原生|02
-  type: vless
+  skip-cert-verify: true
+- name: Komeiji|美国|非代理·原生|01
   server: 23.238.36.72
   port: 443
+  type: vless
+  client-fingerprint: chrome
   uuid: 05618594-885a-4c9d-91f2-39e3c59a597d
-  udp: true
+  network: tcp
   tls: true
   servername: www.microsoft.com
-  client-fingerprint: firefox
   flow: xtls-rprx-vision
   reality-opts:
     public-key: bOtgtp93iOasGrybAzLs50xivbZWbmReT2zD7k7-G10
     short-id: 6b15fd7d569bef61
-- client-fingerprint: firefox
-  name: Komeiji|罗马尼亚|非代理·原生|01
-  network: ws
+- name: Komeiji|美国|非代理·原生|04
+  server: 144.225.240.85
   port: 443
-  server: 82.148.239.211
-  servername: de10-ru.node.aleque-cdn.net
-  tls: true
   type: vless
-  udp: true
-  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /entry/aleque/de10
-  xudp: true
-- alpn:
-  - h2
   client-fingerprint: chrome
-  encryption: none
-  name: Komeiji|荷兰|非代理·广播|01
-  network: xhttp
-  port: 8443
-  server: gcgliii.figlimigli.ink
-  servername: gcgliii.figlimigli.ink
+  uuid: 755fc463-e20f-40ee-88c6-2783f85da778
+  network: tcp
   tls: true
-  type: vless
-  udp: true
-  uuid: 65844f14-b9b4-4c2f-9565-66bda6266ff7
-  xhttp-opts:
-    mode: stream-up
-    path: /orbit/acb41978d52a339771d00d9337ae4402
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: Komeiji|德国|非代理·广播|01
+  servername: fin.linkroute.ru
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
+    short-id: a1b2c3d4e5f6
+- name: Komeiji|日本|非代理·广播|02
+  type: vmess
+  server: 129.225.236.29
+  port: 26965
+  uuid: 8a2fb1ed-0a9f-4de4-b16e-41c6014db025
+  alterId: 0
+  cipher: auto
   network: ws
-  port: 2083
-  server: 48.102.236.10
-  servername: speedtestmark.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: e0e7d2a0-e6a7-4d36-9d47-9c294ee7f072
   ws-opts:
+    path: /8a2fb1ed-0a9f-4de4-b16e-41c6014db025-vm
     headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.101 Safari/537.36
-    path: /vless-ws
-  xudp: true
+      Host: www.bing.com
 - encryption: none
   http-opts:
     headers:
@@ -549,7 +708,51 @@ proxies:
   udp: true
   uuid: e14a2bb2-bb30-4054-bb62-1a85b834ab7b
   xudp: true
+- name: Komeiji|德国|非代理·广播|01
+  type: vless
+  server: 48.102.236.10
+  port: 2083
+  uuid: e0e7d2a0-e6a7-4d36-9d47-9c294ee7f072
+  udp: true
+  network: ws
+  tls: true
+  servername: speedtestmark.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /vless-ws
 - name: Komeiji|美国|非代理·广播|01
+  server: 178.214.127.50
+  port: 443
+  type: vless
+  client-fingerprint: chrome
+  uuid: 4e20435d-755d-49b5-894c-5e068b21389a
+  network: tcp
+  tls: true
+  servername: s4z21lap4a.mail.ru
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg
+    short-id: 208fcaa5883d97bb
+- name: Komeiji|美国|非代理·广播|02
+  server: 178.214.127.51
+  port: 443
+  type: vless
+  client-fingerprint: chrome
+  uuid: 4e20435d-755d-49b5-894c-5e068b21389a
+  network: tcp
+  tls: true
+  servername: s4z21lap4a.mail.ru
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg
+    short-id: 208fcaa5883d97bb
+- name: Komeiji|法国|非代理·广播|02
+  server: 169.58.46.72
+  port: 8388
+  type: ss
+  cipher: aes-256-gcm
+  password: rkNqU6U3TSbqsET81+XXz2omLJrPEStpZrO4+waMn2c=
+- name: Komeiji|美国|非代理·广播|03
   server: 192.238.239.218
   port: 8444
   type: anytls
@@ -557,35 +760,187 @@ proxies:
   udp: true
   sni: www.microsoft.com
   skip-cert-verify: true
-- alpn:
+- name: Komeiji|美国|代理·原生|03
+  server: 151.101.73.242
+  port: 443
+  type: vless
+  client-fingerprint: chrome
+  uuid: 7d7c2c1a-5220-431e-afb0-3b588baffb83
+  network: ws
+  alpn:
+  - http/1.1
+  tls: true
+  servername: grimness-backlogs.cdn-content.com
+  ws-opts:
+    path: /ws
+    headers:
+      Host: grimness-backlogs.cdn-content.com
+- name: Komeiji|美国|代理·原生|05
+  server: 140.248.149.242
+  port: 443
+  type: vless
+  client-fingerprint: chrome
+  uuid: ad19e43c-362d-42cb-9c2b-a6955cbc6af0
+  network: ws
+  alpn:
+  - http%2F1.1
+  tls: true
+  servername: ghosts-spasm.quick-cdn.net
+  ws-opts:
+    path: '%2Fws'
+    headers:
+      Host: ghosts-spasm.quick-cdn.net
+- name: Komeiji|英国|非代理·广播|01
+  type: vless
+  server: 31.70.206.203
+  port: 443
+  uuid: cb50423e-92a1-4afb-b767-8bd6bc435b67
+  flow: xtls-rprx-vision
+  tls: true
+  servername: storage.yandexcloud.net
+  client-fingerprint: safari
+  reality-opts:
+    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
+    short-id: c44bcdb731f12c41
+- name: Komeiji|俄罗斯|非代理·广播|03
+  type: vless
+  server: 185.126.66.103
+  port: 8444
+  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+  udp: true
+  tls: true
+  servername: ru-366-72e2.tunel-to-russia.site
+  client-fingerprint: firefox
+  alpn:
   - h2
   - http/1.1
-  client-fingerprint: firefox
-  encryption: none
-  name: Komeiji|俄罗斯|非代理·广播|01
   network: xhttp
-  port: 8444
-  server: 185.126.66.103
-  servername: ru-366-72e2.tunel-to-russia.site
+  xhttp-opts:
+    path: /xh
+    host: ru-366-72e2.tunel-to-russia.site
+    mode: auto
+- name: Komeiji|英国|非代理·广播|02
+  server: 18.239.83.116
+  port: 443
+  type: vless
+  client-fingerprint: chrome
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  network: xhttp
+  alpn:
+  - h3
+  tls: true
+  servername: uk.marzex-special.sbs
+- name: Komeiji|美国|代理·原生|07
+  server: 146.75.37.242
+  port: 443
+  type: vless
+  client-fingerprint: chrome
+  uuid: daed3ca3-6b04-44e3-bd55-a9995e88d70b
+  network: ws
+  alpn:
+  - http%2F1.1
+  tls: true
+  servername: minimize-evenness.cdn-content.com
+  ws-opts:
+    path: '%2Fws'
+    headers:
+      Host: minimize-evenness.cdn-content.com
+- name: Komeiji|英国|非代理·广播|03
+  server: 18.239.83.213
+  port: 443
+  type: vless
+  client-fingerprint: chrome
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  network: xhttp
+  alpn:
+  - h3
+  tls: true
+  servername: uk.marzex-special.sbs
+- name: Komeiji|瑞典|代理·广播|01
+  server: 144.31.179.135
+  port: 2053
+  type: vless
+  client-fingerprint: chrome
+  uuid: 3be8be9d-5afc-481b-966f-ab683914ce59
+  tls: true
+  servername: www.samsung.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
+    short-id: cc981b746a300649
+- name: Komeiji|英国|非代理·广播|04
+  server: 18.239.83.180
+  port: 443
+  type: vless
+  client-fingerprint: chrome
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  network: xhttp
+  alpn:
+  - h3
+  tls: true
+  servername: uk.marzex-special.sbs
+- name: Komeiji|土耳其|VPN·广播|01
+  client-fingerprint: chrome
+  encryption: none
+  network: xhttp
+  port: 443
+  server: 185.132.55.139
+  sub_tag: B007-260618
   tls: true
   type: vless
   udp: true
-  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
   xhttp-opts:
-    host: ru-366-72e2.tunel-to-russia.site
-    mode: auto
-    path: /xh
+    headers:
+      Accept: application/vnd.api+json,+application/json,+text/plain,+*/*
+      Accept-Language: ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7
+      Cache-Control: no-cache
+      Pragma: no-cache
+    host: 185.132.55.139
+    mode: packet-up
+    path: /api/v4/media/session/poll
+    reuse-settings:
+      c-max-reuse-times: 128-256
+      h-keep-alive-period: 30
+      h-max-request-times: 600-1000
+      h-max-reusable-secs: 1800-3600
+      max-concurrency: 8-16
+      max-connections: '0'
+    seq-key: offset
+    seq-placement: query
+    session-key: media_sid
+    session-placement: path
+    uplink-data-key: X-Playback-Token
+    uplink-data-placement: header
+    uplink-http-method: GET
+    x-padding-bytes: 48-320
+    x-padding-key: q
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: query
   xudp: true
-- name: Komeiji|德国|代理·广播|04
-  type: ss
-  server: 8.211.49.18
+  packet-encoding: xudp
+  servername: 185.132.55.139
+- name: Komeiji|荷兰|代理·广播|01
+  type: vless
+  server: 50.7.41.78
   port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
+  uuid: b8268b48-dc57-44b7-9c27-c1baa65329af
   udp: true
-- name: 4n0nymou3|🇳🇱 1057 - NL - VMess/TLS - 11371
+  tls: true
+  servername: cloudflarestatus.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 7eBcYafWQgihIs2N94IwsLESV3GKZvS-ODPduBx5mAM
+    short-id: b89bbfb5ea84da89
+  network: xhttp
+  xhttp-opts:
+    path: /account/verify
+    host: cloudflarestatus.com
+    mode: auto
+- name: 4n0nymou3|🇬🇧 322 - GB - VMess/TLS - 11371
   type: vmess
-  server: 95.155.131.132
+  server: 82.110.60.60
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -594,10 +949,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 4n0nymou3|🇰🇷 374 - KR - VMess/TLS - 11371
+- name: 4n0nymou3|🇩🇪 240 - DE - VMess/TLS - 1270
   type: vmess
-  server: 31.56.102.33
-  port: 11371
+  server: 82.22.99.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -622,13 +977,6 @@ proxies:
     path: /account/verify
     host: cloudflarestatus.com
   name: NodeToolbox|荷兰_北荷兰省_01
-- name: NoMoreWalls|🇫🇷 法国 | FRA 3
-  password: dongtaiwang.com
-  port: 55001
-  server: ip5.934618.xyz
-  skip-cert-verify: true
-  sni: ip5.934618.xyz
-  type: anytls
 - alpn:
   - h3
   client-fingerprint: chrome
@@ -636,22 +984,6 @@ proxies:
   network: xhttp
   port: 443
   server: 18.239.83.102
-  servername: uk.marzex-special.sbs
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  xhttp-opts:
-    host: uk.marzex-special.sbs
-    mode: packet-up
-    path: /
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: 'NoMoreWalls|🇳🇱 荷兰 | NLD #5'
-  network: xhttp
-  port: 443
-  server: 18.239.83.198
   servername: uk.marzex-special.sbs
   tls: true
   type: vless
@@ -683,12 +1015,31 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
 - alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: none
+  name: NoMoreWalls|🇷🇺RU_1|1.2MB/s
+  network: xhttp
+  port: 8444
+  server: 185.126.66.103
+  servername: ru-366-72e2.tunel-to-russia.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+  xhttp-opts:
+    host: ru-366-72e2.tunel-to-russia.site
+    mode: auto
+    path: /xh
+  xudp: true
+- alpn:
   - h3
   client-fingerprint: chrome
-  name: NoMoreWalls|🇬🇧GB_4|1.8MB/s
+  name: NoMoreWalls|🇬🇧GB_5|1.3MB/s
   network: xhttp
   port: 443
-  server: 18.239.83.25
+  server: 18.239.83.49
   servername: uk.marzex-special.sbs
   tls: true
   type: vless
@@ -698,6 +1049,21 @@ proxies:
     host: uk.marzex-special.sbs
     mode: packet-up
     path: /
+  xudp: true
+- encryption: none
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    path:
+    - /@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---
+  name: NoMoreWalls|🇫🇮FI_1|2.6MB/s
+  network: http
+  port: 6070
+  server: 49.13.185.107
+  type: vless
+  udp: true
+  uuid: e14a2bb2-bb30-4054-bb62-1a85b834ab7b
   xudp: true
 - alpn:
   - h3
@@ -734,25 +1100,6 @@ proxies:
     mode: packet-up
     path: /
   xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: NoMoreWalls|🇩🇪DE_5|1.2MB/s
-  network: ws
-  port: 8443
-  server: sub2.veylr.org
-  servername: sub2.veylr.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: dac794b9-5b6a-4015-9efc-df2f1b3a82f8
-  ws-opts:
-    headers:
-      Host: veylr.org
-      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /api/v2/updates?ed=2560
-  xudp: true
 - client-fingerprint: chrome
   name: NoMoreWalls|🇺🇸US_27|4.0MB/s
   password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
@@ -762,22 +1109,21 @@ proxies:
   sni: 216-167-38-175.sslip.io
   type: trojan
   udp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: none
-  name: NoMoreWalls|🇳🇱NL_8|2.1MB/s
-  network: xhttp
-  port: 8443
-  server: gcgliii.figlimigli.ink
-  servername: gcgliii.figlimigli.ink
+- client-fingerprint: firefox
+  name: NoMoreWalls|🇷🇴RO_2|3.1MB/s
+  network: ws
+  port: 443
+  server: 82.148.239.211
+  servername: de10-ru.node.aleque-cdn.net
   tls: true
   type: vless
   udp: true
-  uuid: 65844f14-b9b4-4c2f-9565-66bda6266ff7
-  xhttp-opts:
-    mode: stream-up
-    path: /orbit/acb41978d52a339771d00d9337ae4402
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /entry/aleque/de10
   xudp: true
 - alpn:
   - h3
@@ -814,6 +1160,16 @@ proxies:
     mode: packet-up
     path: /
   xudp: true
+- alterId: 0
+  cipher: auto
+  name: NoMoreWalls|🇫🇷 法国 | FRA
+  port: 1270
+  server: 38.109.228.106
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alpn:
   - h3
   client-fingerprint: chrome
@@ -897,10 +1253,10 @@ proxies:
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: 'NoMoreWalls|🇳🇱 荷兰 | NLD #7'
+  name: 'NoMoreWalls|🇬🇧 英国 | GBR #7'
   network: xhttp
   port: 443
-  server: 18.239.83.226
+  server: 18.239.83.88
   servername: uk.marzex-special.sbs
   tls: true
   type: vless
@@ -1021,18 +1377,6 @@ proxies:
   protocol: udp
   up: 20 Mbps
   down: 20 Mbps
-- name: 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.22
-  type: hysteria
-  server: 204.202.24.22
-  port: 35678
-  skip-cert-verify: true
-  auth-str: dongtaiwang.com
-  sni: www.bing.com
-  alpn:
-  - h3
-  protocol: udp
-  up: 20 Mbps
-  down: 20 Mbps
 - name: 官方|🇫🇷 法国 巴黎 · VLESS · 37783 · 14
   type: vless
   server: 2001:bc8:32d7:302::14
@@ -1075,40 +1419,41 @@ proxies:
   congestion-controller: bbr
   zero-rtt: true
   udp-over-stream: false
-- name: Pawdroid|北美地区+V2CROSS.COM
-  type: ss
-  server: 169.197.141.221
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- name: Pawdroid|美国+麻省理工学院
+- name: OpenProxyList|🇳🇱[openproxylist.com]
   type: vless
-  server: 18.239.83.57
-  port: 443
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  server: 95.155.131.115
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: uk.marzex-special.sbs
-  client-fingerprint: chrome
-  alpn:
-  - h3
-  network: xhttp
-- name: 'Pawdroid|美国+麻省理工学院 #2'
-  type: vless
-  server: 18.239.83.198
-  port: 443
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: OpenProxyList|🇫🇷[openproxylist.com] vmess-FR
+  type: vmess
+  server: 38.109.228.106
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: uk.marzex-special.sbs
-  client-fingerprint: chrome
-  alpn:
-  - h3
-  network: xhttp
+- name: OpenProxyList|🇳🇱[openproxylist.com] vmess-NL
+  type: vmess
+  server: 95.155.131.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: Pawdroid|荷兰+V2CROSS.COM
   type: vless
   server: 95.155.131.115
@@ -1123,9 +1468,9 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 'Pawdroid|美国+麻省理工学院 #3'
+- name: Pawdroid|美国+麻省理工学院
   type: vless
-  server: 18.239.83.88
+  server: 18.239.83.214
   port: 443
   uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
   udp: true
@@ -1136,13 +1481,16 @@ proxies:
   alpn:
   - h3
   network: xhttp
-- name: ProxyPool|🇫🇷 法国 | FRA 3
-  server: ip5.934618.xyz
-  port: 55001
-  type: anytls
-  password: dongtaiwang.com
-  sni: ip5.934618.xyz
+- name: ProxyPool|🇫🇷 法国 | FRA
+  server: 38.109.228.106
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
   skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: ProxyPool|🇬🇧 英国 | GBR
   server: 18.239.83.168
   port: 443
@@ -1161,22 +1509,6 @@ proxies:
   udp: true
 - name: ProxyPool|🇬🇧 英国 | GBR 2
   server: 18.239.83.214
-  port: 443
-  type: vless
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  tls: true
-  alpn:
-  - h3
-  servername: uk.marzex-special.sbs
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: uk.marzex-special.sbs
-    mode: packet-up
-  udp: true
-- name: ProxyPool|🇬🇧 英国 | GBR 3
-  server: 18.239.83.225
   port: 443
   type: vless
   uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
@@ -1255,38 +1587,19 @@ proxies:
     host: uk.marzex-special.sbs
     mode: packet-up
   udp: true
-- name: ProxyPool|🇳🇱 荷兰 | NLD 5
-  server: 18.239.83.198
-  port: 443
+- name: ProxyPool|🇳🇱 荷兰 | NLD
+  server: 95.155.131.115
+  port: 52014
   type: vless
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
-  alpn:
-  - h3
-  servername: uk.marzex-special.sbs
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: uk.marzex-special.sbs
-    mode: packet-up
-  udp: true
-- name: ProxyPool|🇳🇱 荷兰 | NLD 7
-  server: 18.239.83.226
-  port: 443
-  type: vless
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  tls: true
-  alpn:
-  - h3
-  servername: uk.marzex-special.sbs
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: uk.marzex-special.sbs
-    mode: packet-up
-  udp: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
 - name: ProxyPool|🇳🇱 荷兰 | NLD 8
   server: 18.239.83.65
   port: 443
@@ -1338,94 +1651,45 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: ProxyPool|🇺🇸 美国 | USA 21
-  server: yukari.leeinx.com
-  port: 443
-  type: hysteria2
-  password: wJWujd2BF6RNGvAVemJgUYDTcUgS5GzvOl6ynpx6tvJ1ZvqPdQmFkTsedhHyStd-
-  auth: wJWujd2BF6RNGvAVemJgUYDTcUgS5GzvOl6ynpx6tvJ1ZvqPdQmFkTsedhHyStd-
-  sni: yukari.leeinx.com
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: BD3BPJD7nH9xwVpq5flKpxK7p2q_7s1g2RPdCUH3b6B5NAcvmR8Hl-EjReSGD3hC
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: Shaoyou|\U0001F1EC\U0001F1E7GB_1|1.6MB/s
-  network: xhttp
-  port: 443
-  server: 18.239.83.65
-  servername: uk.marzex-special.sbs
+- client-fingerprint: firefox
+  encryption: none
+  name: Shaoyou|\U0001F1FA\U0001F1F8US_4|2.5MB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  server: 2.27.197.1
+  servername: 1.1.1.1
   tls: true
   type: vless
   udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  xhttp-opts:
-    host: uk.marzex-special.sbs
-    mode: packet-up
-    path: /
+  uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
+  xudp: true
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1F3\U0001F1F4NO_1|1.9MB/s
+  name: Shaoyou|\U0001F1F8\U0001F1EASE_1|1.3MB/s
   network: tcp
-  port: '52014'
+  port: '443'
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 84.75.165.25
-  servername: cloudflare.com
+    public-key: bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU
+    short-id: 227f99523234d6c5
+  server: 212.2.36.103
+  servername: aa4de5t.se-p1.hopnode.icu
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: Shaoyou|\U0001F1F3\U0001F1F1NL_1|1.7MB/s
-  network: tcp
-  port: '11371'
-  server: 82.23.165.33
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: Shaoyou|\U0001F1E7\U0001F1ECBG_1|1.1MB/s
-  network: tcp
-  port: 1270
-  server: 82.22.99.17
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: Shaoyou|\U0001F1F3\U0001F1F1NL_2|2.2MB/s
-  network: tcp
-  port: 11371
-  server: 95.155.131.132
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
   xudp: true
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: Shaoyou|\U0001F1EC\U0001F1E7GB_3|1.2MB/s
+  encryption: none
+  name: Shaoyou|\U0001F1EC\U0001F1E7GB_1|1.1MB/s
   network: xhttp
   port: '443'
-  server: 18.239.83.73
+  server: 18.239.83.176
   servername: uk.marzex-special.sbs
   tls: true
   type: vless
@@ -1436,55 +1700,25 @@ proxies:
     mode: packet-up
     path: /
   xudp: true
-- client-fingerprint: firefox
-  name: Shaoyou|\U0001F1F7\U0001F1F4RO_1|1.4MB/s
-  network: ws
-  port: '443'
-  server: 82.148.239.211
-  servername: de10-ru.node.aleque-cdn.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-  ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
-    path: /entry/aleque/de10
-  xudp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1F3\U0001F1F1NL_3|1.1MB/s
-  network: tcp
-  port: '52014'
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 95.155.131.25
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
 - alpn:
-  - h2
+  - h3
   client-fingerprint: chrome
   encryption: none
-  name: Shaoyou|\U0001F1F3\U0001F1F1NL_4|1.1MB/s
+  name: Shaoyou|\U0001F1EC\U0001F1E7GB_2|1.4MB/s
   network: xhttp
-  port: '8443'
-  server: gcgliii.figlimigli.ink
-  servername: gcgliii.figlimigli.ink
+  port: '443'
+  server: 18.239.83.5
+  servername: uk.marzex-special.sbs
   tls: true
   type: vless
   udp: true
-  uuid: 65844f14-b9b4-4c2f-9565-66bda6266ff7
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
   xhttp-opts:
-    mode: stream-up
-    path: /orbit/acb41978d52a339771d00d9337ae4402
+    host: uk.marzex-special.sbs
+    mode: packet-up
+    path: /
   xudp: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #66'
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #60'
   type: ss
   server: 8.211.49.18
   port: 443
@@ -1492,15 +1726,66 @@ proxies:
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
   skip-cert-verify: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #134'
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #298'
   type: ss
-  server: ca-mn-002.superfast-vpn.com
-  port: 31358
-  cipher: 2022-blake3-aes-256-gcm
-  password: Dy541HxbJNx1Dymsz9Zmz7vFgR8i3o446hD8sxOKdh8=
+  server: 114.55.105.182
+  port: 6789
+  cipher: chacha20-ietf-poly1305
+  password: YangAndGuo115214.
   udp: true
   skip-cert-verify: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #687'
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #114'
+  type: ss
+  server: 47.87.185.136
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+  skip-cert-verify: true
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #274'
+  type: vmess
+  server: 82.110.60.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #997'
+  type: vmess
+  server: 31.56.102.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #347'
+  type: vmess
+  server: 82.23.165.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1746'
+  type: vmess
+  server: 95.155.131.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #680'
   type: vmess
   server: 172.245.106.236
   port: 23567
@@ -1515,7 +1800,18 @@ proxies:
     headers:
       Host:
       - down-cdn.dingtalk.com
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #686'
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1228'
+  type: vmess
+  server: 82.22.99.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #679'
   type: vmess
   server: 172.245.106.236
   port: 52080
@@ -1530,54 +1826,202 @@ proxies:
     headers:
       Host:
       - down-cdn.dingtalk.com
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #351'
-  type: vmess
-  server: 82.23.165.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 'Splatedk|🇩🇪 Германия #10 | 145ms | 20.6 Mbps'
+  type: vless
+  server: 152.53.198.117
+  port: 443
+  uuid: 0a0f5105-92d5-4718-97f3-3c8818490032
   udp: true
+  network: tcp
+  flow: xtls-rprx-vision
   tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #278'
-  type: vmess
-  server: 82.110.60.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  servername: www.tesla.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: g_pecjKJRPvpZJMYpacMN_Dz1_h5i8gVZtJZJrS2JQE
+    short-id: a1b2c3d4e5f60718
+- name: 'Splatedk|🇺🇸 США #3 | 208ms | 10.5 Mbps'
+  type: vless
+  server: 194.140.197.253
+  port: 443
+  uuid: ce53d853-e470-e0ac-b15b-d5b1ea4cda7a
   udp: true
+  network: ws
   tls: true
-  skip-cert-verify: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1003'
-  type: vmess
-  server: 31.56.102.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #459'
-  type: vmess
-  server: 107.175.76.215
-  port: 1288
-  uuid: 29a72eac-a4d1-4526-8fa0-d3ecc4e38b44
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: http
-  http-opts:
-    path:
-    - /QQqun-737805443
+  servername: xray-2-vclru8tb-seewhy.cloady.io
+  client-fingerprint: firefox
+  ws-opts:
+    path: /587d589ef047dbd4
     headers:
-      Host:
-      - down-cdn.dingtalk.com
-- name: 'Splatedk|🇬🇧 Великобритания #2 | 139ms | 20.5 Mbps'
+      Host: xray-2-vclru8tb-seewhy.cloady.io
+- name: 'Splatedk|🇯🇵 Япония #3 | 223ms | 11.5 Mbps'
+  type: vless
+  server: 74.82.201.79
+  port: 443
+  uuid: c6f04954-8187-4f9a-a6d8-ed981fcc338b
+  udp: true
+  network: tcp
+  tls: true
+  servername: www.samsung.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 6DZ_e4S_Lf9jkxja-p655ol9kndIB4vdkz9y2EGVsjg
+    short-id: 0123456789abcdef
+- name: 'Splatedk|🇺🇸 США #17 | 247ms | 10.3 Mbps'
+  type: vless
+  server: 154.17.21.235
+  port: 35795
+  uuid: fa973e3e-6f64-4369-a62d-400be9c9264d
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: WWxMGvyz48PsV4CbPiZGtlJ2-5oRumfnQcY2sUtNIxs
+    short-id: 88b4157d98d29e28
+- name: 'Splatedk|🇺🇸 США #18 | 249ms | 7.0 Mbps'
+  type: ss
+  server: 186.244.210.86
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 4sIdEb9TScUFhlEu3Dg-R99pqkcJ-iOVwp6tWffVkQc
+  udp: true
+- name: 'Splatedk|🇺🇸 США #19 | 251ms | 10.6 Mbps'
+  type: vless
+  server: 192.204.39.35
+  port: 443
+  uuid: cff8a6c7-0a3f-44b1-a933-6cdf7c33e344
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.amazon.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 2qI9UnDWuu_nPLZ-00Amu-Kj4eWK5wvL19p96HWMUT4
+    short-id: 24aec0f90c10846c
+- name: 'Splatedk|🇺🇸 США #21 | 253ms | 9.0 Mbps'
+  type: ss
+  server: 146.235.237.121
+  port: 8443
+  cipher: chacha20-ietf-poly1305
+  password: lYutIulo4X7YAcYDGLgl
+  udp: true
+- name: 'Splatedk|🇺🇸 США #25 | 255ms | 8.3 Mbps'
+  type: ss
+  server: 38.150.35.70
+  port: 8444
+  cipher: 2022-blake3-aes-128-gcm
+  password: GzDq2RhPrmHZZfKXYXntzw==
+  udp: true
+- name: 'Splatedk|🇺🇸 США #26 | 257ms | 10.6 Mbps'
+  type: vless
+  server: 192.220.35.23
+  port: 443
+  uuid: 7f23e991-37ac-4714-9abb-e5b1bf8b1161
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: eqsVdvVdKt-E9SrP8jPaQSVE6f0oPYjNJWTxKGkXPRI
+    short-id: 6eb42a46a2e0564e
+- name: 'Splatedk|🇺🇸 США #35 | 269ms | 9.5 Mbps'
+  type: vless
+  server: 38.209.64.214
+  port: 443
+  uuid: 485829d2-c6eb-4bb3-8bda-8908eb788111
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: gateway.icloud.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 4J4L04NXFR0OsaPmIxEY9v_y9L8n4h9f8cyHLiw9pWk
+    short-id: 3ca6567e259adc8f
+- name: 'Splatedk|🇸🇬 Сингапур #3 | 282ms | 8.7 Mbps'
+  type: vless
+  server: 134.209.100.253
+  port: 443
+  uuid: defe027c-1f00-417a-9417-0b74151b7db9
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: gy-cyFwu_qIvPE6KI4FM466KD2TOZgr9pTSmxT5JlXY
+    short-id: 1a3ecc610f3960ad
+- name: 'Splatedk|🇺🇸 США #38 | 292ms | 9.0 Mbps'
+  type: vless
+  server: 137.175.100.108
+  port: 443
+  uuid: ef739806-3059-47d0-abc6-9a7d85c6f224
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.microsoft.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: FW8vs23wRi1U9TUcuDWELyiZYjbmHjOwc1GEojlnK0s
+    short-id: 138b8b7095503302
+- name: 'Splatedk|🇺🇸 США #39 | 337ms | 10.1 Mbps'
+  type: vless
+  server: 207.246.105.132
+  port: 443
+  uuid: e2fa823f-8f00-4e09-af90-3af643de8561
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.yahoo.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: vJzOC1zUr_AmQ9jrOuApIoSBXHkv0OgxcVULkyV1G2I
+    short-id: 68c5f14e
+- name: 'Splatedk|🇯🇵 Япония #5 | 348ms | 5.6 Mbps'
+  type: vmess
+  server: 129.225.236.29
+  port: 26965
+  uuid: 8a2fb1ed-0a9f-4de4-b16e-41c6014db025
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /8a2fb1ed-0a9f-4de4-b16e-41c6014db025-vm
+    headers:
+      Host: www.bing.com
+- name: 'Splatedk|🇯🇵 Япония #7 | 352ms | 7.2 Mbps'
+  type: hysteria2
+  server: 141.11.138.75
+  port: 443
+  password: ev98SLmY6ryn9ojNIcwt
+  sni: jp2-hy2.yuzakitsukasa.top
+  obfs: salamander
+  obfs-password: pqB5vngXlBmrlwih
+- name: 'Splatedk|🇯🇵 Япония #8 | 355ms | 5.9 Mbps'
+  type: vless
+  server: 35.213.73.162
+  port: 443
+  uuid: 42fef488-b331-4982-9ac3-5fd7c99488e4
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.microsoft.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 6UNSN4hLXOl_meGB4VbOLvV8MdrJex-UqTrfQ2iT2xY
+    short-id: a93c74ba2bd41e5f
+- name: 'Splatedk|🇬🇧 Великобритания #3 | 435ms | 9.3 Mbps'
   type: vless
   server: 177.202.94.5
   port: 443
@@ -1590,70 +2034,43 @@ proxies:
   reality-opts:
     public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
     short-id: db04ce8bdb8900f1
-- name: 'Splatedk|🇺🇸 США #16 | 221ms | 11.9 Mbps'
-  type: vless
-  server: wryly-messiest.video-streams.org
-  port: 443
-  uuid: 59eb24db-e2ed-480d-8d3b-59df746984f6
-  udp: true
-  network: ws
-  tls: true
-  servername: wryly-messiest.video-streams.org
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: wryly-messiest.video-streams.org
-- name: 'Splatedk|🇺🇸 США #17 | 222ms | 23.3 Mbps'
-  type: vless
-  server: adheres-scruple.quick-cdn.net
-  port: 443
-  uuid: 0f0e6a6c-f448-4931-b5a3-0fcdcd6dacec
-  udp: true
-  network: ws
-  tls: true
-  servername: adheres-scruple.quick-cdn.net
-  client-fingerprint: chrome
-  ws-opts:
-    path: /ws
-    headers:
-      Host: adheres-scruple.quick-cdn.net
-- name: 'Splatedk|🇺🇸 США #34 | 251ms | 6.5 Mbps'
-  type: ss
-  server: 186.244.210.86
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 4sIdEb9TScUFhlEu3Dg-R99pqkcJ-iOVwp6tWffVkQc
-  udp: true
-- name: 'Splatedk|🇺🇸 США #42 | 260ms | 10.0 Mbps'
-  type: ss
-  server: 38.150.35.70
-  port: 8444
-  cipher: 2022-blake3-aes-128-gcm
-  password: GzDq2RhPrmHZZfKXYXntzw==
-  udp: true
-- name: 'Splatedk|🇲🇾 MY #1 | 305ms | 9.2 Mbps'
-  type: ss
-  server: 128.108.222.23
-  port: 33804
-  cipher: aes-256-gcm
-  password: Qo0sXQqA7tj9QcuZuM4M
-  udp: true
-- name: 'Splatedk|🇯🇵 Япония #4 | 343ms | 5.1 Mbps'
-  type: hysteria2
-  server: 141.11.138.75
-  port: 443
-  password: ev98SLmY6ryn9ojNIcwt
-  sni: jp2-hy2.yuzakitsukasa.top
-  obfs: salamander
-  obfs-password: pqB5vngXlBmrlwih
-- name: 'Splatedk|🇺🇸 США #58 | 500ms | 9.6 Mbps'
+- name: 'Splatedk|🇺🇸 США #40 | 459ms | 10.4 Mbps'
   type: ss
   server: 172.96.194.51
   port: 18760
   cipher: aes-256-gcm
   password: 5aUzhw8fGV8xRvVz
   udp: true
+- name: 'Splatedk|🇺🇸 США #41 | 505ms | 7.3 Mbps'
+  type: vless
+  server: 217.156.49.65
+  port: 2053
+  uuid: 0fa4488b-6ab4-479f-affa-4c44fc768ddd
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.amazon.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: sRl2ihqJifTgR03Y8sFuP3ZFSeYUKKJ_m5wOv38p9xw
+    short-id: bdb78459
+- name: SubCrawler|美国_0101126299+L2
+  type: ss
+  server: 172.96.194.51
+  port: 18760
+  cipher: aes-256-gcm
+  password: 5aUzhw8fGV8xRvVz
+  udp: true
+  skip-cert-verify: true
+- name: SubCrawler|巴西_010112187+L0
+  type: ss
+  server: 186.244.210.86
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 4sIdEb9TScUFhlEu3Dg-R99pqkcJ-iOVwp6tWffVkQc
+  udp: true
+  skip-cert-verify: true
 - name: SubCrawler|美国_0101126292+L13
   type: ss
   server: 169.58.46.72
@@ -1662,45 +2079,83 @@ proxies:
   password: rkNqU6U3TSbqsET81+XXz2omLJrPEStpZrO4+waMn2c=
   udp: true
   skip-cert-verify: true
-- name: SubCrawler|法国_010112303+M66
+- name: 'TGParse|Tel@MARAMBASHI #17'
+  type: vless
+  server: 31.70.206.203
+  port: 443
+  uuid: cb50423e-92a1-4afb-b767-8bd6bc435b67
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: storage.yandexcloud.net
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
+    short-id: c44bcdb731f12c41
+- name: TGParse|@TurboConfigs🇫🇮tunnel
+  type: vless
+  server: 49.13.185.107
+  port: 6070
+  uuid: e14a2bb2-bb30-4054-bb62-1a85b834ab7b
+  udp: true
+  network: http
+  http-opts:
+    path:
+    - /@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---
+    headers:
+      Host:
+      - tgju.org
+- name: 'TGParse|@filembad #8'
+  type: vless
+  server: 23.238.36.72
+  port: 443
+  uuid: 05618594-885a-4c9d-91f2-39e3c59a597d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: bOtgtp93iOasGrybAzLs50xivbZWbmReT2zD7k7-G10
+    short-id: 6b15fd7d569bef61
+- name: TGParse|8.211.49.18:443
   type: ss
-  server: 38.109.228.106
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 8.211.49.18
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
   skip-cert-verify: true
-- name: 'TGParse|🔵@chillguy_vpn #13'
-  type: vmess
-  server: tun.fxhunter.ir
-  port: 6856
-  uuid: ff02ec68-1936-4d62-8604-361d479bb93a
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: '/Fredxhunter '
-    headers:
-      Host: tun.fxhunter.ir
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: XYFQZY|🇪🇪EE - udptoos.com
-  network: xhttp
-  port: '8443'
-  server: 132.243.65.220
-  servername: ee3.relayhub.icu
-  tls: true
+- name: TGParse|[223469]
   type: vless
+  server: 185.186.76.37
+  port: 443
+  uuid: ef52d135-09a8-4a4d-990b-c63a1df4dda1
   udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
-  xudp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.googletagmanager.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 8-DLo66aDgcliFsdGULhe5QYOJf0cG6WpHvRF8i_h2E
+    short-id: fcea5dee
+- name: 'TGParse|@VPsave #67'
+  type: vless
+  server: 38.91.100.217
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - alpn:
   - http/1.1
   client-fingerprint: chrome
@@ -1720,25 +2175,22 @@ proxies:
       User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.101 Safari/537.36
     path: /vless-ws
   xudp: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  encryption: none
-  name: XYFQZY|🇱🇻LV - udptoos.com
+- client-fingerprint: chrome
+  name: XYFQZY|🇸🇪SE - udptoos.com
   network: xhttp
-  port: '8444'
-  server: 185.126.66.103
-  servername: ru-366-72e2.tunel-to-russia.site
+  port: 443
+  reality-opts:
+    public-key: ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM
+    short-id: 466cbc3ae8aac71c
+  server: 82.41.162.99
+  servername: 19636dx.pl15.hollins.pics
   tls: true
   type: vless
   udp: true
-  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+  uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
   xhttp-opts:
-    host: ru-366-72e2.tunel-to-russia.site
-    mode: auto
-    path: /xh
-  xudp: true
+    host: 19636dx.pl15.hollins.pics
+    path: /b8781628721c
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: 'XYFQZY|🇺🇸US - udptoos.com #6'
@@ -1807,16 +2259,16 @@ proxies:
   username: alvin9999.com
   password: alvin9999.com
   multiplexing: MULTIPLEXING_LOW
-- name: Zhuhai|JP - zhuhai.uk
+- name: Zhuhai|JP - zhuhai.uk 04
   type: vmess
-  server: 129.225.213.140
-  port: 2095
-  uuid: e6812c30-39d1-486c-9f43-93a18141c120
+  server: 129.225.236.29
+  port: 26965
+  uuid: 8a2fb1ed-0a9f-4de4-b16e-41c6014db025
   alterId: 0
   cipher: auto
   network: ws
   ws-opts:
-    path: /e6812c30-39d1-486c-9f43-93a18141c120-vm
+    path: /8a2fb1ed-0a9f-4de4-b16e-41c6014db025-vm
     headers:
       Host: www.bing.com
 - name: Zhuhai|CL - zhuhai.uk 01
@@ -1833,76 +2285,110 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+- name: Zhuhai|DE - zhuhai.uk 01
+  type: vless
+  server: 48.102.236.10
+  port: 2083
+  uuid: e0e7d2a0-e6a7-4d36-9d47-9c294ee7f072
+  udp: true
+  network: ws
+  tls: true
+  servername: speedtestmark.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /vless-ws
 proxy-groups:
 - name: FreeAirOut
   type: select
   proxies:
   - FreeAirAuto
   - FreeAirSecondary
-  - Ariyan|configraygan
-  - Ariyan|Tel-@ProxyMtAlpha🚙 10
-  - 'BarryFar|Tel@MARAMBASHI #16'
-  - 'BarryFar|🔵@chillguy_vpn #13'
-  - Chengaopan|🇳🇱NL_1|1.7MB/s
+  - Ariyan|Telegram 👉🏼 @planB_net  • 04
+  - 'Ariyan|@fastkanfig #13'
   - Chengaopan|🇧🇬BG_1|1.1MB/s
   - Chengaopan|🇳🇱NL_2|2.2MB/s
-  - Chengaopan|🇺🇸 美国 | USA 11
   - ClashSubURL|荷兰_北荷兰省_01
-  - Diversan|🇷🇺 [WL] Сервер 19
-  - Diversan|🇺🇸 [BL] Сервер 168
-  - Diversan|🇺🇸 [BL] Сервер 169
-  - Diversan|🇬🇪 [BL] Сервер 211
-  - Diversan|🇨🇭 [BL/AI] Сервер 221
-  - Diversan|🇧🇩 [BL] Сервер 363
-  - Diversan|🇦🇹 [BL] Сервер 379
-  - Diversan|🇨🇱 [BL] Сервер 410
-  - Diversan|🇺🇸 [BL] Сервер 436
-  - Diversan|🇺🇸 [BL] Сервер 443
-  - Diversan|🇿🇦 [BL] Сервер 473
-  - Diversan|🇷🇴 [BL] Сервер 495
-  - Diversan|🇬🇧 [BL] Сервер 526
-  - Diversan|🇺🇸 [BL] Сервер 581
-  - Diversan|🇺🇸 [BL] Сервер 606
-  - Diversan|🇺🇸 [BL] Сервер 682
-  - Ermaozi|ProxyPool | 🇫🇷 法国 | FRA
-  - Ermaozi|ProxyPool | 🇫🇷 法国 | FRA 3
-  - Ermaozi|🇳🇱 荷兰 | NLD
+  - Diversan|🇷🇺 [WL] Сервер 13
+  - Diversan|🇺🇸 [BL] Сервер 153
+  - Diversan|🇨🇭 [BL] Сервер 198
+  - Diversan|🇨🇱 [BL] Сервер 202
+  - Diversan|🇺🇸 [BL] Сервер 272
+  - Diversan|🇺🇸 [BL] Сервер 281
+  - Diversan|🇧🇩 [BL] Сервер 293
+  - Diversan|🇿🇦 [BL] Сервер 337
+  - Diversan|🇬🇧 [BL] Сервер 355
+  - Diversan|🇮🇳 [BL] Сервер 408
+  - Diversan|🇷🇴 [BL] Сервер 416
+  - Diversan|🇺🇸 [BL] Сервер 432
+  - Diversan|🇺🇸 [BL] Сервер 500
+  - Diversan|🇯🇵 [BL/AI] Сервер 552
+  - Diversan|🇺🇸 [BL/AI] Сервер 553
+  - Diversan|🇺🇸 [BL/AI] Сервер 554
+  - Diversan|🇯🇵 [BL/AI] Сервер 556
+  - Diversan|🇯🇵 [BL/AI] Сервер 557
+  - Diversan|🇺🇸 [BL/AI] Сервер 558
+  - Diversan|🇸🇬 [BL/AI] Сервер 559
+  - Diversan|🇺🇸 [BL/AI] Сервер 560
+  - Diversan|🇺🇸 [BL/AI] Сервер 561
+  - Diversan|🇺🇸 [BL/AI] Сервер 562
+  - Diversan|🇩🇪 [BL/AI] Сервер 575
+  - Diversan|🇺🇸 [BL/AI] Сервер 576
+  - Diversan|🇺🇸 [BL] Сервер 621
+  - Ermaozi|🇷🇺RU_1|1.8MB/s
+  - Ermaozi|🇬🇧GB_2|2.4MB/s
+  - Ermaozi|🇬🇧GB_3|2.1MB/s
+  - Ermaozi|🇬🇧 英国 | GBR
+  - Ermaozi|🇬🇧 英国 | GBR 3
+  - Ermaozi|🇬🇧 英国 | GBR 5
+  - Ermaozi|🇬🇧 英国 | GBR 6
+  - Ermaozi|🇬🇧 英国 | GBR 10
   - Ermaozi|🇵🇱 波兰 | POL
   - Ermaozi|🇺🇸 美国 | USA 2
-  - Ermaozi|ProxyPool | 🇺🇸 美国 | USA 11
   - 'Hautuiye|🇺🇸 美国 | USA #9'
-  - 'Hautuiye|🇫🇷 法国 | FRA #2'
+  - Hautuiye|JP - zhuhai.uk 04
+  - Hautuiye|美国+华盛顿Cogent通信公司
   - Komeiji|美国|非代理·原生|01
-  - Komeiji|美国|非代理·原生|02
-  - Komeiji|罗马尼亚|非代理·原生|01
-  - Komeiji|荷兰|非代理·广播|01
-  - Komeiji|德国|非代理·广播|01
+  - Komeiji|美国|非代理·原生|04
+  - Komeiji|日本|非代理·广播|02
   - Komeiji|芬兰|非代理·广播|01
+  - Komeiji|德国|非代理·广播|01
   - Komeiji|美国|非代理·广播|01
-  - Komeiji|俄罗斯|非代理·广播|01
-  - Komeiji|德国|代理·广播|04
-  - 4n0nymou3|🇳🇱 1057 - NL - VMess/TLS - 11371
-  - 4n0nymou3|🇰🇷 374 - KR - VMess/TLS - 11371
+  - Komeiji|美国|非代理·广播|02
+  - Komeiji|法国|非代理·广播|02
+  - Komeiji|美国|非代理·广播|03
+  - Komeiji|美国|代理·原生|03
+  - Komeiji|美国|代理·原生|05
+  - Komeiji|英国|非代理·广播|01
+  - Komeiji|俄罗斯|非代理·广播|03
+  - Komeiji|英国|非代理·广播|02
+  - Komeiji|美国|代理·原生|07
+  - Komeiji|英国|非代理·广播|03
+  - Komeiji|瑞典|代理·广播|01
+  - Komeiji|英国|非代理·广播|04
+  - Komeiji|土耳其|VPN·广播|01
+  - Komeiji|荷兰|代理·广播|01
+  - 4n0nymou3|🇬🇧 322 - GB - VMess/TLS - 11371
+  - 4n0nymou3|🇩🇪 240 - DE - VMess/TLS - 1270
   - NodeToolbox|荷兰_北荷兰省_01
-  - NoMoreWalls|🇫🇷 法国 | FRA 3
   - 'NoMoreWalls|🇬🇧 英国 | GBR #10'
-  - 'NoMoreWalls|🇳🇱 荷兰 | NLD #5'
   - NoMoreWalls|🇺🇸 美国 | USA 2
   - NoMoreWalls|🇳🇱NL_5|1.2MB/s
-  - NoMoreWalls|🇬🇧GB_4|1.8MB/s
+  - NoMoreWalls|🇷🇺RU_1|1.2MB/s
+  - NoMoreWalls|🇬🇧GB_5|1.3MB/s
+  - NoMoreWalls|🇫🇮FI_1|2.6MB/s
   - NoMoreWalls|🇬🇧GB_6|1.9MB/s
   - NoMoreWalls|🇬🇧GB_7|2.4MB/s
-  - NoMoreWalls|🇩🇪DE_5|1.2MB/s
   - NoMoreWalls|🇺🇸US_27|4.0MB/s
-  - NoMoreWalls|🇳🇱NL_8|2.1MB/s
+  - NoMoreWalls|🇷🇴RO_2|3.1MB/s
   - NoMoreWalls|🇬🇧GB_9|2.5MB/s
   - NoMoreWalls|🇬🇧GB_10|1.9MB/s
+  - NoMoreWalls|🇫🇷 法国 | FRA
   - 'NoMoreWalls|🇬🇧 英国 | GBR #1'
   - 'NoMoreWalls|🇬🇧 英国 | GBR #2'
   - 'NoMoreWalls|🇬🇧 英国 | GBR #3'
   - 'NoMoreWalls|🇬🇧 英国 | GBR #5'
   - 'NoMoreWalls|🇬🇧 英国 | GBR #6'
-  - 'NoMoreWalls|🇳🇱 荷兰 | NLD #7'
+  - 'NoMoreWalls|🇬🇧 英国 | GBR #7'
   - 'NoMoreWalls|🇳🇱 荷兰 | NLD #8'
   - NoMoreWalls|🇺🇸 美国 | USA 11
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 20022 · 82.41
@@ -1912,69 +2398,79 @@ proxy-groups:
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 184.194
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25674 · 184.195
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.21
-  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.22
   - 官方|🇫🇷 法国 巴黎 · VLESS · 37783 · 14
   - 官方|🇺🇸 美国 圣何塞 · ShadowQUIC · 25443 · 0.165
   - 官方|🇺🇸 美国 洛杉矶 · ShadowQUIC · 52889 · 37.83
-  - Pawdroid|北美地区+V2CROSS.COM
-  - Pawdroid|美国+麻省理工学院
-  - 'Pawdroid|美国+麻省理工学院 #2'
+  - OpenProxyList|🇳🇱[openproxylist.com]
+  - OpenProxyList|🇫🇷[openproxylist.com] vmess-FR
+  - OpenProxyList|🇳🇱[openproxylist.com] vmess-NL
   - Pawdroid|荷兰+V2CROSS.COM
-  - 'Pawdroid|美国+麻省理工学院 #3'
-  - ProxyPool|🇫🇷 法国 | FRA 3
+  - Pawdroid|美国+麻省理工学院
+  - ProxyPool|🇫🇷 法国 | FRA
   - ProxyPool|🇬🇧 英国 | GBR
   - ProxyPool|🇬🇧 英国 | GBR 2
-  - ProxyPool|🇬🇧 英国 | GBR 3
   - ProxyPool|🇬🇧 英国 | GBR 5
   - ProxyPool|🇬🇧 英国 | GBR 6
   - ProxyPool|🇬🇧 英国 | GBR 7
   - ProxyPool|🇬🇧 英国 | GBR 10
-  - ProxyPool|🇳🇱 荷兰 | NLD 5
-  - ProxyPool|🇳🇱 荷兰 | NLD 7
+  - ProxyPool|🇳🇱 荷兰 | NLD
   - ProxyPool|🇳🇱 荷兰 | NLD 8
   - ProxyPool|🇵🇱 波兰 | POL
   - ProxyPool|🇺🇸 美国 | USA 2
   - ProxyPool|🇺🇸 美国 | USA 11
-  - ProxyPool|🇺🇸 美国 | USA 21
-  - Shaoyou|\U0001F1EC\U0001F1E7GB_1|1.6MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F4NO_1|1.9MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_1|1.7MB/s
-  - Shaoyou|\U0001F1E7\U0001F1ECBG_1|1.1MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_2|2.2MB/s
-  - Shaoyou|\U0001F1EC\U0001F1E7GB_3|1.2MB/s
-  - Shaoyou|\U0001F1F7\U0001F1F4RO_1|1.4MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_3|1.1MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_4|1.1MB/s
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #66'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #134'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #687'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #686'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #351'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #278'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1003'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #459'
-  - 'Splatedk|🇬🇧 Великобритания #2 | 139ms | 20.5 Mbps'
-  - 'Splatedk|🇺🇸 США #16 | 221ms | 11.9 Mbps'
-  - 'Splatedk|🇺🇸 США #17 | 222ms | 23.3 Mbps'
-  - 'Splatedk|🇺🇸 США #34 | 251ms | 6.5 Mbps'
-  - 'Splatedk|🇺🇸 США #42 | 260ms | 10.0 Mbps'
-  - 'Splatedk|🇲🇾 MY #1 | 305ms | 9.2 Mbps'
-  - 'Splatedk|🇯🇵 Япония #4 | 343ms | 5.1 Mbps'
-  - 'Splatedk|🇺🇸 США #58 | 500ms | 9.6 Mbps'
+  - Shaoyou|\U0001F1FA\U0001F1F8US_4|2.5MB/s
+  - Shaoyou|\U0001F1F8\U0001F1EASE_1|1.3MB/s
+  - Shaoyou|\U0001F1EC\U0001F1E7GB_1|1.1MB/s
+  - Shaoyou|\U0001F1EC\U0001F1E7GB_2|1.4MB/s
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #60'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #298'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #114'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #274'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #997'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #347'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1746'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #680'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1228'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #679'
+  - 'Splatedk|🇩🇪 Германия #10 | 145ms | 20.6 Mbps'
+  - 'Splatedk|🇺🇸 США #3 | 208ms | 10.5 Mbps'
+  - 'Splatedk|🇯🇵 Япония #3 | 223ms | 11.5 Mbps'
+  - 'Splatedk|🇺🇸 США #17 | 247ms | 10.3 Mbps'
+  - 'Splatedk|🇺🇸 США #18 | 249ms | 7.0 Mbps'
+  - 'Splatedk|🇺🇸 США #19 | 251ms | 10.6 Mbps'
+  - 'Splatedk|🇺🇸 США #21 | 253ms | 9.0 Mbps'
+  - 'Splatedk|🇺🇸 США #25 | 255ms | 8.3 Mbps'
+  - 'Splatedk|🇺🇸 США #26 | 257ms | 10.6 Mbps'
+  - 'Splatedk|🇺🇸 США #35 | 269ms | 9.5 Mbps'
+  - 'Splatedk|🇸🇬 Сингапур #3 | 282ms | 8.7 Mbps'
+  - 'Splatedk|🇺🇸 США #38 | 292ms | 9.0 Mbps'
+  - 'Splatedk|🇺🇸 США #39 | 337ms | 10.1 Mbps'
+  - 'Splatedk|🇯🇵 Япония #5 | 348ms | 5.6 Mbps'
+  - 'Splatedk|🇯🇵 Япония #7 | 352ms | 7.2 Mbps'
+  - 'Splatedk|🇯🇵 Япония #8 | 355ms | 5.9 Mbps'
+  - 'Splatedk|🇬🇧 Великобритания #3 | 435ms | 9.3 Mbps'
+  - 'Splatedk|🇺🇸 США #40 | 459ms | 10.4 Mbps'
+  - 'Splatedk|🇺🇸 США #41 | 505ms | 7.3 Mbps'
+  - SubCrawler|美国_0101126299+L2
+  - SubCrawler|巴西_010112187+L0
   - SubCrawler|美国_0101126292+L13
-  - SubCrawler|法国_010112303+M66
-  - 'TGParse|🔵@chillguy_vpn #13'
-  - XYFQZY|🇪🇪EE - udptoos.com
+  - 'TGParse|Tel@MARAMBASHI #17'
+  - TGParse|@TurboConfigs🇫🇮tunnel
+  - 'TGParse|@filembad #8'
+  - TGParse|8.211.49.18:443
+  - TGParse|[223469]
+  - 'TGParse|@VPsave #67'
   - XYFQZY|🇦🇷AR - udptoos.com
-  - XYFQZY|🇱🇻LV - udptoos.com
+  - XYFQZY|🇸🇪SE - udptoos.com
   - 'XYFQZY|🇺🇸US - udptoos.com #6'
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.131
   - 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 3
   - 官方|🇫🇷 法国 巴黎 · Hysteria · 33221 · 70.191
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.132
   - 官方|🇺🇸 美国 圣何塞 · Mieru · 55334 · 57.141
-  - Zhuhai|JP - zhuhai.uk
+  - Zhuhai|JP - zhuhai.uk 04
   - Zhuhai|CL - zhuhai.uk 01
+  - Zhuhai|DE - zhuhai.uk 01
 - name: FreeAirAuto
   type: url-test
   url: https://www.google.com/generate_204
@@ -1985,70 +2481,92 @@ proxy-groups:
   lazy: true
   expected-status: 204
   proxies:
-  - Ariyan|configraygan
-  - Ariyan|Tel-@ProxyMtAlpha🚙 10
-  - 'BarryFar|Tel@MARAMBASHI #16'
-  - 'BarryFar|🔵@chillguy_vpn #13'
-  - Chengaopan|🇳🇱NL_1|1.7MB/s
+  - Ariyan|Telegram 👉🏼 @planB_net  • 04
+  - 'Ariyan|@fastkanfig #13'
   - Chengaopan|🇧🇬BG_1|1.1MB/s
   - Chengaopan|🇳🇱NL_2|2.2MB/s
-  - Chengaopan|🇺🇸 美国 | USA 11
   - ClashSubURL|荷兰_北荷兰省_01
-  - Diversan|🇷🇺 [WL] Сервер 19
-  - Diversan|🇺🇸 [BL] Сервер 168
-  - Diversan|🇺🇸 [BL] Сервер 169
-  - Diversan|🇬🇪 [BL] Сервер 211
-  - Diversan|🇨🇭 [BL/AI] Сервер 221
-  - Diversan|🇧🇩 [BL] Сервер 363
-  - Diversan|🇦🇹 [BL] Сервер 379
-  - Diversan|🇨🇱 [BL] Сервер 410
-  - Diversan|🇺🇸 [BL] Сервер 436
-  - Diversan|🇺🇸 [BL] Сервер 443
-  - Diversan|🇿🇦 [BL] Сервер 473
-  - Diversan|🇷🇴 [BL] Сервер 495
-  - Diversan|🇬🇧 [BL] Сервер 526
-  - Diversan|🇺🇸 [BL] Сервер 581
-  - Diversan|🇺🇸 [BL] Сервер 606
-  - Diversan|🇺🇸 [BL] Сервер 682
-  - Ermaozi|ProxyPool | 🇫🇷 法国 | FRA
-  - Ermaozi|ProxyPool | 🇫🇷 法国 | FRA 3
-  - Ermaozi|🇳🇱 荷兰 | NLD
+  - Diversan|🇷🇺 [WL] Сервер 13
+  - Diversan|🇺🇸 [BL] Сервер 153
+  - Diversan|🇨🇭 [BL] Сервер 198
+  - Diversan|🇨🇱 [BL] Сервер 202
+  - Diversan|🇺🇸 [BL] Сервер 272
+  - Diversan|🇺🇸 [BL] Сервер 281
+  - Diversan|🇧🇩 [BL] Сервер 293
+  - Diversan|🇿🇦 [BL] Сервер 337
+  - Diversan|🇬🇧 [BL] Сервер 355
+  - Diversan|🇮🇳 [BL] Сервер 408
+  - Diversan|🇷🇴 [BL] Сервер 416
+  - Diversan|🇺🇸 [BL] Сервер 432
+  - Diversan|🇺🇸 [BL] Сервер 500
+  - Diversan|🇯🇵 [BL/AI] Сервер 552
+  - Diversan|🇺🇸 [BL/AI] Сервер 553
+  - Diversan|🇺🇸 [BL/AI] Сервер 554
+  - Diversan|🇯🇵 [BL/AI] Сервер 556
+  - Diversan|🇯🇵 [BL/AI] Сервер 557
+  - Diversan|🇺🇸 [BL/AI] Сервер 558
+  - Diversan|🇸🇬 [BL/AI] Сервер 559
+  - Diversan|🇺🇸 [BL/AI] Сервер 560
+  - Diversan|🇺🇸 [BL/AI] Сервер 561
+  - Diversan|🇺🇸 [BL/AI] Сервер 562
+  - Diversan|🇩🇪 [BL/AI] Сервер 575
+  - Diversan|🇺🇸 [BL/AI] Сервер 576
+  - Diversan|🇺🇸 [BL] Сервер 621
+  - Ermaozi|🇷🇺RU_1|1.8MB/s
+  - Ermaozi|🇬🇧GB_2|2.4MB/s
+  - Ermaozi|🇬🇧GB_3|2.1MB/s
+  - Ermaozi|🇬🇧 英国 | GBR
+  - Ermaozi|🇬🇧 英国 | GBR 3
+  - Ermaozi|🇬🇧 英国 | GBR 5
+  - Ermaozi|🇬🇧 英国 | GBR 6
+  - Ermaozi|🇬🇧 英国 | GBR 10
   - Ermaozi|🇵🇱 波兰 | POL
   - Ermaozi|🇺🇸 美国 | USA 2
-  - Ermaozi|ProxyPool | 🇺🇸 美国 | USA 11
   - 'Hautuiye|🇺🇸 美国 | USA #9'
-  - 'Hautuiye|🇫🇷 法国 | FRA #2'
+  - Hautuiye|JP - zhuhai.uk 04
+  - Hautuiye|美国+华盛顿Cogent通信公司
   - Komeiji|美国|非代理·原生|01
-  - Komeiji|美国|非代理·原生|02
-  - Komeiji|罗马尼亚|非代理·原生|01
-  - Komeiji|荷兰|非代理·广播|01
-  - Komeiji|德国|非代理·广播|01
+  - Komeiji|美国|非代理·原生|04
+  - Komeiji|日本|非代理·广播|02
   - Komeiji|芬兰|非代理·广播|01
+  - Komeiji|德国|非代理·广播|01
   - Komeiji|美国|非代理·广播|01
-  - Komeiji|俄罗斯|非代理·广播|01
-  - Komeiji|德国|代理·广播|04
-  - 4n0nymou3|🇳🇱 1057 - NL - VMess/TLS - 11371
-  - 4n0nymou3|🇰🇷 374 - KR - VMess/TLS - 11371
+  - Komeiji|美国|非代理·广播|02
+  - Komeiji|法国|非代理·广播|02
+  - Komeiji|美国|非代理·广播|03
+  - Komeiji|美国|代理·原生|03
+  - Komeiji|美国|代理·原生|05
+  - Komeiji|英国|非代理·广播|01
+  - Komeiji|俄罗斯|非代理·广播|03
+  - Komeiji|英国|非代理·广播|02
+  - Komeiji|美国|代理·原生|07
+  - Komeiji|英国|非代理·广播|03
+  - Komeiji|瑞典|代理·广播|01
+  - Komeiji|英国|非代理·广播|04
+  - Komeiji|土耳其|VPN·广播|01
+  - Komeiji|荷兰|代理·广播|01
+  - 4n0nymou3|🇬🇧 322 - GB - VMess/TLS - 11371
+  - 4n0nymou3|🇩🇪 240 - DE - VMess/TLS - 1270
   - NodeToolbox|荷兰_北荷兰省_01
-  - NoMoreWalls|🇫🇷 法国 | FRA 3
   - 'NoMoreWalls|🇬🇧 英国 | GBR #10'
-  - 'NoMoreWalls|🇳🇱 荷兰 | NLD #5'
   - NoMoreWalls|🇺🇸 美国 | USA 2
   - NoMoreWalls|🇳🇱NL_5|1.2MB/s
-  - NoMoreWalls|🇬🇧GB_4|1.8MB/s
+  - NoMoreWalls|🇷🇺RU_1|1.2MB/s
+  - NoMoreWalls|🇬🇧GB_5|1.3MB/s
+  - NoMoreWalls|🇫🇮FI_1|2.6MB/s
   - NoMoreWalls|🇬🇧GB_6|1.9MB/s
   - NoMoreWalls|🇬🇧GB_7|2.4MB/s
-  - NoMoreWalls|🇩🇪DE_5|1.2MB/s
   - NoMoreWalls|🇺🇸US_27|4.0MB/s
-  - NoMoreWalls|🇳🇱NL_8|2.1MB/s
+  - NoMoreWalls|🇷🇴RO_2|3.1MB/s
   - NoMoreWalls|🇬🇧GB_9|2.5MB/s
   - NoMoreWalls|🇬🇧GB_10|1.9MB/s
+  - NoMoreWalls|🇫🇷 法国 | FRA
   - 'NoMoreWalls|🇬🇧 英国 | GBR #1'
   - 'NoMoreWalls|🇬🇧 英国 | GBR #2'
   - 'NoMoreWalls|🇬🇧 英国 | GBR #3'
   - 'NoMoreWalls|🇬🇧 英国 | GBR #5'
   - 'NoMoreWalls|🇬🇧 英国 | GBR #6'
-  - 'NoMoreWalls|🇳🇱 荷兰 | NLD #7'
+  - 'NoMoreWalls|🇬🇧 英国 | GBR #7'
   - 'NoMoreWalls|🇳🇱 荷兰 | NLD #8'
   - NoMoreWalls|🇺🇸 美国 | USA 11
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 20022 · 82.41
@@ -2058,61 +2576,70 @@ proxy-groups:
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 184.194
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25674 · 184.195
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.21
-  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.22
   - 官方|🇫🇷 法国 巴黎 · VLESS · 37783 · 14
   - 官方|🇺🇸 美国 圣何塞 · ShadowQUIC · 25443 · 0.165
   - 官方|🇺🇸 美国 洛杉矶 · ShadowQUIC · 52889 · 37.83
-  - Pawdroid|北美地区+V2CROSS.COM
-  - Pawdroid|美国+麻省理工学院
-  - 'Pawdroid|美国+麻省理工学院 #2'
+  - OpenProxyList|🇳🇱[openproxylist.com]
+  - OpenProxyList|🇫🇷[openproxylist.com] vmess-FR
+  - OpenProxyList|🇳🇱[openproxylist.com] vmess-NL
   - Pawdroid|荷兰+V2CROSS.COM
-  - 'Pawdroid|美国+麻省理工学院 #3'
-  - ProxyPool|🇫🇷 法国 | FRA 3
+  - Pawdroid|美国+麻省理工学院
+  - ProxyPool|🇫🇷 法国 | FRA
   - ProxyPool|🇬🇧 英国 | GBR
   - ProxyPool|🇬🇧 英国 | GBR 2
-  - ProxyPool|🇬🇧 英国 | GBR 3
   - ProxyPool|🇬🇧 英国 | GBR 5
   - ProxyPool|🇬🇧 英国 | GBR 6
   - ProxyPool|🇬🇧 英国 | GBR 7
   - ProxyPool|🇬🇧 英国 | GBR 10
-  - ProxyPool|🇳🇱 荷兰 | NLD 5
-  - ProxyPool|🇳🇱 荷兰 | NLD 7
+  - ProxyPool|🇳🇱 荷兰 | NLD
   - ProxyPool|🇳🇱 荷兰 | NLD 8
   - ProxyPool|🇵🇱 波兰 | POL
   - ProxyPool|🇺🇸 美国 | USA 2
   - ProxyPool|🇺🇸 美国 | USA 11
-  - ProxyPool|🇺🇸 美国 | USA 21
-  - Shaoyou|\U0001F1EC\U0001F1E7GB_1|1.6MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F4NO_1|1.9MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_1|1.7MB/s
-  - Shaoyou|\U0001F1E7\U0001F1ECBG_1|1.1MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_2|2.2MB/s
-  - Shaoyou|\U0001F1EC\U0001F1E7GB_3|1.2MB/s
-  - Shaoyou|\U0001F1F7\U0001F1F4RO_1|1.4MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_3|1.1MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_4|1.1MB/s
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #66'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #134'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #687'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #686'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #351'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #278'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1003'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #459'
-  - 'Splatedk|🇬🇧 Великобритания #2 | 139ms | 20.5 Mbps'
-  - 'Splatedk|🇺🇸 США #16 | 221ms | 11.9 Mbps'
-  - 'Splatedk|🇺🇸 США #17 | 222ms | 23.3 Mbps'
-  - 'Splatedk|🇺🇸 США #34 | 251ms | 6.5 Mbps'
-  - 'Splatedk|🇺🇸 США #42 | 260ms | 10.0 Mbps'
-  - 'Splatedk|🇲🇾 MY #1 | 305ms | 9.2 Mbps'
-  - 'Splatedk|🇯🇵 Япония #4 | 343ms | 5.1 Mbps'
-  - 'Splatedk|🇺🇸 США #58 | 500ms | 9.6 Mbps'
+  - Shaoyou|\U0001F1FA\U0001F1F8US_4|2.5MB/s
+  - Shaoyou|\U0001F1F8\U0001F1EASE_1|1.3MB/s
+  - Shaoyou|\U0001F1EC\U0001F1E7GB_1|1.1MB/s
+  - Shaoyou|\U0001F1EC\U0001F1E7GB_2|1.4MB/s
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #60'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #298'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #114'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #274'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #997'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #347'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1746'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #680'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1228'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #679'
+  - 'Splatedk|🇩🇪 Германия #10 | 145ms | 20.6 Mbps'
+  - 'Splatedk|🇺🇸 США #3 | 208ms | 10.5 Mbps'
+  - 'Splatedk|🇯🇵 Япония #3 | 223ms | 11.5 Mbps'
+  - 'Splatedk|🇺🇸 США #17 | 247ms | 10.3 Mbps'
+  - 'Splatedk|🇺🇸 США #18 | 249ms | 7.0 Mbps'
+  - 'Splatedk|🇺🇸 США #19 | 251ms | 10.6 Mbps'
+  - 'Splatedk|🇺🇸 США #21 | 253ms | 9.0 Mbps'
+  - 'Splatedk|🇺🇸 США #25 | 255ms | 8.3 Mbps'
+  - 'Splatedk|🇺🇸 США #26 | 257ms | 10.6 Mbps'
+  - 'Splatedk|🇺🇸 США #35 | 269ms | 9.5 Mbps'
+  - 'Splatedk|🇸🇬 Сингапур #3 | 282ms | 8.7 Mbps'
+  - 'Splatedk|🇺🇸 США #38 | 292ms | 9.0 Mbps'
+  - 'Splatedk|🇺🇸 США #39 | 337ms | 10.1 Mbps'
+  - 'Splatedk|🇯🇵 Япония #5 | 348ms | 5.6 Mbps'
+  - 'Splatedk|🇯🇵 Япония #7 | 352ms | 7.2 Mbps'
+  - 'Splatedk|🇯🇵 Япония #8 | 355ms | 5.9 Mbps'
+  - 'Splatedk|🇬🇧 Великобритания #3 | 435ms | 9.3 Mbps'
+  - 'Splatedk|🇺🇸 США #40 | 459ms | 10.4 Mbps'
+  - 'Splatedk|🇺🇸 США #41 | 505ms | 7.3 Mbps'
+  - SubCrawler|美国_0101126299+L2
+  - SubCrawler|巴西_010112187+L0
   - SubCrawler|美国_0101126292+L13
-  - SubCrawler|法国_010112303+M66
-  - 'TGParse|🔵@chillguy_vpn #13'
-  - XYFQZY|🇪🇪EE - udptoos.com
+  - 'TGParse|Tel@MARAMBASHI #17'
+  - TGParse|@TurboConfigs🇫🇮tunnel
+  - 'TGParse|@filembad #8'
+  - TGParse|8.211.49.18:443
+  - TGParse|[223469]
+  - 'TGParse|@VPsave #67'
   - XYFQZY|🇦🇷AR - udptoos.com
-  - XYFQZY|🇱🇻LV - udptoos.com
+  - XYFQZY|🇸🇪SE - udptoos.com
   - 'XYFQZY|🇺🇸US - udptoos.com #6'
 - name: FreeAirSecondary
   type: url-test
@@ -2129,8 +2656,9 @@ proxy-groups:
   - 官方|🇫🇷 法国 巴黎 · Hysteria · 33221 · 70.191
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.132
   - 官方|🇺🇸 美国 圣何塞 · Mieru · 55334 · 57.141
-  - Zhuhai|JP - zhuhai.uk
+  - Zhuhai|JP - zhuhai.uk 04
   - Zhuhai|CL - zhuhai.uk 01
+  - Zhuhai|DE - zhuhai.uk 01
 - name: GoogleUS
   type: url-test
   url: https://www.google.com/generate_204
@@ -2141,13 +2669,17 @@ proxy-groups:
   lazy: false
   expected-status: 204
   proxies:
-  - Chengaopan|🇺🇸 美国 | USA 11
   - Ermaozi|🇺🇸 美国 | USA 2
-  - Ermaozi|ProxyPool | 🇺🇸 美国 | USA 11
   - 'Hautuiye|🇺🇸 美国 | USA #9'
+  - Hautuiye|美国+华盛顿Cogent通信公司
   - Komeiji|美国|非代理·原生|01
-  - Komeiji|美国|非代理·原生|02
+  - Komeiji|美国|非代理·原生|04
   - Komeiji|美国|非代理·广播|01
+  - Komeiji|美国|非代理·广播|02
+  - Komeiji|美国|非代理·广播|03
+  - Komeiji|美国|代理·原生|03
+  - Komeiji|美国|代理·原生|05
+  - Komeiji|美国|代理·原生|07
   - NoMoreWalls|🇺🇸 美国 | USA 2
   - NoMoreWalls|🇺🇸US_27|4.0MB/s
   - NoMoreWalls|🇺🇸 美国 | USA 11
@@ -2158,14 +2690,12 @@ proxy-groups:
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 184.194
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25674 · 184.195
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.21
-  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.22
   - 官方|🇺🇸 美国 圣何塞 · ShadowQUIC · 25443 · 0.165
   - Pawdroid|美国+麻省理工学院
-  - 'Pawdroid|美国+麻省理工学院 #2'
-  - 'Pawdroid|美国+麻省理工学院 #3'
   - ProxyPool|🇺🇸 美国 | USA 2
   - ProxyPool|🇺🇸 美国 | USA 11
-  - ProxyPool|🇺🇸 美国 | USA 21
+  - Shaoyou|\U0001F1FA\U0001F1F8US_4|2.5MB/s
+  - SubCrawler|美国_0101126299+L2
   - SubCrawler|美国_0101126292+L13
   - 'XYFQZY|🇺🇸US - udptoos.com #6'
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.131

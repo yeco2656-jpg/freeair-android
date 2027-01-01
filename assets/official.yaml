@@ -83,18 +83,6 @@ proxies:
   protocol: udp
   up: 20 Mbps
   down: 20 Mbps
-- name: 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.22
-  type: hysteria
-  server: 204.202.24.22
-  port: 35678
-  skip-cert-verify: true
-  auth-str: dongtaiwang.com
-  sni: www.bing.com
-  alpn:
-  - h3
-  protocol: udp
-  up: 20 Mbps
-  down: 20 Mbps
 - name: 官方|🇫🇷 法国 巴黎 · VLESS · 37783 · 14
   type: vless
   server: 2001:bc8:32d7:302::14

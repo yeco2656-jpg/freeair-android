@@ -1,76 +1,42 @@
 proxies:
-- client-fingerprint: chrome
-  name: Komeiji|美国|非代理·原生|01
-  password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
-  port: 443
-  server: 216.167.38.175
-  skip-cert-verify: false
-  sni: 216-167-38-175.sslip.io
-  type: trojan
-  udp: true
-- name: Komeiji|美国|非代理·原生|02
-  type: vless
+- name: Komeiji|美国|非代理·原生|01
   server: 23.238.36.72
   port: 443
+  type: vless
+  client-fingerprint: chrome
   uuid: 05618594-885a-4c9d-91f2-39e3c59a597d
-  udp: true
+  network: tcp
   tls: true
   servername: www.microsoft.com
-  client-fingerprint: firefox
   flow: xtls-rprx-vision
   reality-opts:
     public-key: bOtgtp93iOasGrybAzLs50xivbZWbmReT2zD7k7-G10
     short-id: 6b15fd7d569bef61
-- client-fingerprint: firefox
-  name: Komeiji|罗马尼亚|非代理·原生|01
-  network: ws
+- name: Komeiji|美国|非代理·原生|04
+  server: 144.225.240.85
   port: 443
-  server: 82.148.239.211
-  servername: de10-ru.node.aleque-cdn.net
-  tls: true
   type: vless
-  udp: true
-  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /entry/aleque/de10
-  xudp: true
-- alpn:
-  - h2
   client-fingerprint: chrome
-  encryption: none
-  name: Komeiji|荷兰|非代理·广播|01
-  network: xhttp
-  port: 8443
-  server: gcgliii.figlimigli.ink
-  servername: gcgliii.figlimigli.ink
+  uuid: 755fc463-e20f-40ee-88c6-2783f85da778
+  network: tcp
   tls: true
-  type: vless
-  udp: true
-  uuid: 65844f14-b9b4-4c2f-9565-66bda6266ff7
-  xhttp-opts:
-    mode: stream-up
-    path: /orbit/acb41978d52a339771d00d9337ae4402
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: Komeiji|德国|非代理·广播|01
+  servername: fin.linkroute.ru
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
+    short-id: a1b2c3d4e5f6
+- name: Komeiji|日本|非代理·广播|02
+  type: vmess
+  server: 129.225.236.29
+  port: 26965
+  uuid: 8a2fb1ed-0a9f-4de4-b16e-41c6014db025
+  alterId: 0
+  cipher: auto
   network: ws
-  port: 2083
-  server: 48.102.236.10
-  servername: speedtestmark.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: e0e7d2a0-e6a7-4d36-9d47-9c294ee7f072
   ws-opts:
+    path: /8a2fb1ed-0a9f-4de4-b16e-41c6014db025-vm
     headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.101 Safari/537.36
-    path: /vless-ws
-  xudp: true
+      Host: www.bing.com
 - encryption: none
   http-opts:
     headers:
@@ -86,7 +52,51 @@ proxies:
   udp: true
   uuid: e14a2bb2-bb30-4054-bb62-1a85b834ab7b
   xudp: true
+- name: Komeiji|德国|非代理·广播|01
+  type: vless
+  server: 48.102.236.10
+  port: 2083
+  uuid: e0e7d2a0-e6a7-4d36-9d47-9c294ee7f072
+  udp: true
+  network: ws
+  tls: true
+  servername: speedtestmark.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /vless-ws
 - name: Komeiji|美国|非代理·广播|01
+  server: 178.214.127.50
+  port: 443
+  type: vless
+  client-fingerprint: chrome
+  uuid: 4e20435d-755d-49b5-894c-5e068b21389a
+  network: tcp
+  tls: true
+  servername: s4z21lap4a.mail.ru
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg
+    short-id: 208fcaa5883d97bb
+- name: Komeiji|美国|非代理·广播|02
+  server: 178.214.127.51
+  port: 443
+  type: vless
+  client-fingerprint: chrome
+  uuid: 4e20435d-755d-49b5-894c-5e068b21389a
+  network: tcp
+  tls: true
+  servername: s4z21lap4a.mail.ru
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg
+    short-id: 208fcaa5883d97bb
+- name: Komeiji|法国|非代理·广播|02
+  server: 169.58.46.72
+  port: 8388
+  type: ss
+  cipher: aes-256-gcm
+  password: rkNqU6U3TSbqsET81+XXz2omLJrPEStpZrO4+waMn2c=
+- name: Komeiji|美国|非代理·广播|03
   server: 192.238.239.218
   port: 8444
   type: anytls
@@ -94,29 +104,181 @@ proxies:
   udp: true
   sni: www.microsoft.com
   skip-cert-verify: true
-- alpn:
+- name: Komeiji|美国|代理·原生|03
+  server: 151.101.73.242
+  port: 443
+  type: vless
+  client-fingerprint: chrome
+  uuid: 7d7c2c1a-5220-431e-afb0-3b588baffb83
+  network: ws
+  alpn:
+  - http/1.1
+  tls: true
+  servername: grimness-backlogs.cdn-content.com
+  ws-opts:
+    path: /ws
+    headers:
+      Host: grimness-backlogs.cdn-content.com
+- name: Komeiji|美国|代理·原生|05
+  server: 140.248.149.242
+  port: 443
+  type: vless
+  client-fingerprint: chrome
+  uuid: ad19e43c-362d-42cb-9c2b-a6955cbc6af0
+  network: ws
+  alpn:
+  - http%2F1.1
+  tls: true
+  servername: ghosts-spasm.quick-cdn.net
+  ws-opts:
+    path: '%2Fws'
+    headers:
+      Host: ghosts-spasm.quick-cdn.net
+- name: Komeiji|英国|非代理·广播|01
+  type: vless
+  server: 31.70.206.203
+  port: 443
+  uuid: cb50423e-92a1-4afb-b767-8bd6bc435b67
+  flow: xtls-rprx-vision
+  tls: true
+  servername: storage.yandexcloud.net
+  client-fingerprint: safari
+  reality-opts:
+    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
+    short-id: c44bcdb731f12c41
+- name: Komeiji|俄罗斯|非代理·广播|03
+  type: vless
+  server: 185.126.66.103
+  port: 8444
+  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+  udp: true
+  tls: true
+  servername: ru-366-72e2.tunel-to-russia.site
+  client-fingerprint: firefox
+  alpn:
   - h2
   - http/1.1
-  client-fingerprint: firefox
-  encryption: none
-  name: Komeiji|俄罗斯|非代理·广播|01
   network: xhttp
-  port: 8444
-  server: 185.126.66.103
-  servername: ru-366-72e2.tunel-to-russia.site
+  xhttp-opts:
+    path: /xh
+    host: ru-366-72e2.tunel-to-russia.site
+    mode: auto
+- name: Komeiji|英国|非代理·广播|02
+  server: 18.239.83.116
+  port: 443
+  type: vless
+  client-fingerprint: chrome
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  network: xhttp
+  alpn:
+  - h3
+  tls: true
+  servername: uk.marzex-special.sbs
+- name: Komeiji|美国|代理·原生|07
+  server: 146.75.37.242
+  port: 443
+  type: vless
+  client-fingerprint: chrome
+  uuid: daed3ca3-6b04-44e3-bd55-a9995e88d70b
+  network: ws
+  alpn:
+  - http%2F1.1
+  tls: true
+  servername: minimize-evenness.cdn-content.com
+  ws-opts:
+    path: '%2Fws'
+    headers:
+      Host: minimize-evenness.cdn-content.com
+- name: Komeiji|英国|非代理·广播|03
+  server: 18.239.83.213
+  port: 443
+  type: vless
+  client-fingerprint: chrome
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  network: xhttp
+  alpn:
+  - h3
+  tls: true
+  servername: uk.marzex-special.sbs
+- name: Komeiji|瑞典|代理·广播|01
+  server: 144.31.179.135
+  port: 2053
+  type: vless
+  client-fingerprint: chrome
+  uuid: 3be8be9d-5afc-481b-966f-ab683914ce59
+  tls: true
+  servername: www.samsung.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
+    short-id: cc981b746a300649
+- name: Komeiji|英国|非代理·广播|04
+  server: 18.239.83.180
+  port: 443
+  type: vless
+  client-fingerprint: chrome
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  network: xhttp
+  alpn:
+  - h3
+  tls: true
+  servername: uk.marzex-special.sbs
+- name: Komeiji|土耳其|VPN·广播|01
+  client-fingerprint: chrome
+  encryption: none
+  network: xhttp
+  port: 443
+  server: 185.132.55.139
+  sub_tag: B007-260618
   tls: true
   type: vless
   udp: true
-  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
   xhttp-opts:
-    host: ru-366-72e2.tunel-to-russia.site
-    mode: auto
-    path: /xh
+    headers:
+      Accept: application/vnd.api+json,+application/json,+text/plain,+*/*
+      Accept-Language: ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7
+      Cache-Control: no-cache
+      Pragma: no-cache
+    host: 185.132.55.139
+    mode: packet-up
+    path: /api/v4/media/session/poll
+    reuse-settings:
+      c-max-reuse-times: 128-256
+      h-keep-alive-period: 30
+      h-max-request-times: 600-1000
+      h-max-reusable-secs: 1800-3600
+      max-concurrency: 8-16
+      max-connections: '0'
+    seq-key: offset
+    seq-placement: query
+    session-key: media_sid
+    session-placement: path
+    uplink-data-key: X-Playback-Token
+    uplink-data-placement: header
+    uplink-http-method: GET
+    x-padding-bytes: 48-320
+    x-padding-key: q
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: query
   xudp: true
-- name: Komeiji|德国|代理·广播|04
-  type: ss
-  server: 8.211.49.18
+  packet-encoding: xudp
+  servername: 185.132.55.139
+- name: Komeiji|荷兰|代理·广播|01
+  type: vless
+  server: 50.7.41.78
   port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
+  uuid: b8268b48-dc57-44b7-9c27-c1baa65329af
   udp: true
+  tls: true
+  servername: cloudflarestatus.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 7eBcYafWQgihIs2N94IwsLESV3GKZvS-ODPduBx5mAM
+    short-id: b89bbfb5ea84da89
+  network: xhttp
+  xhttp-opts:
+    path: /account/verify
+    host: cloudflarestatus.com
+    mode: auto

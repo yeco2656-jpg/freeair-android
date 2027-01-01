@@ -1,14 +1,78 @@
 proxies:
-- name: 'TGParse|🔵@chillguy_vpn #13'
-  type: vmess
-  server: tun.fxhunter.ir
-  port: 6856
-  uuid: ff02ec68-1936-4d62-8604-361d479bb93a
-  alterId: 0
-  cipher: auto
+- name: 'TGParse|Tel@MARAMBASHI #17'
+  type: vless
+  server: 31.70.206.203
+  port: 443
+  uuid: cb50423e-92a1-4afb-b767-8bd6bc435b67
   udp: true
-  network: ws
-  ws-opts:
-    path: '/Fredxhunter '
+  tls: true
+  skip-cert-verify: true
+  servername: storage.yandexcloud.net
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
+    short-id: c44bcdb731f12c41
+- name: TGParse|@TurboConfigs🇫🇮tunnel
+  type: vless
+  server: 49.13.185.107
+  port: 6070
+  uuid: e14a2bb2-bb30-4054-bb62-1a85b834ab7b
+  udp: true
+  network: http
+  http-opts:
+    path:
+    - /@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---
     headers:
-      Host: tun.fxhunter.ir
+      Host:
+      - tgju.org
+- name: 'TGParse|@filembad #8'
+  type: vless
+  server: 23.238.36.72
+  port: 443
+  uuid: 05618594-885a-4c9d-91f2-39e3c59a597d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: bOtgtp93iOasGrybAzLs50xivbZWbmReT2zD7k7-G10
+    short-id: 6b15fd7d569bef61
+- name: TGParse|8.211.49.18:443
+  type: ss
+  server: 8.211.49.18
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+  skip-cert-verify: true
+- name: TGParse|[223469]
+  type: vless
+  server: 185.186.76.37
+  port: 443
+  uuid: ef52d135-09a8-4a4d-990b-c63a1df4dda1
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.googletagmanager.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 8-DLo66aDgcliFsdGULhe5QYOJf0cG6WpHvRF8i_h2E
+    short-id: fcea5dee
+- name: 'TGParse|@VPsave #67'
+  type: vless
+  server: 38.91.100.217
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5

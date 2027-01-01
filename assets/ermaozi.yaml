@@ -1,34 +1,137 @@
 proxies:
-- name: Ermaozi|ProxyPool | 🇫🇷 法国 | FRA
-  server: 38.109.228.106
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: none
+  name: Ermaozi|🇷🇺RU_1|1.8MB/s
+  network: xhttp
+  port: 8444
+  server: 185.126.66.103
+  servername: ru-366-72e2.tunel-to-russia.site
   tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: Ermaozi|ProxyPool | 🇫🇷 法国 | FRA 3
-  server: ip5.934618.xyz
-  port: 55001
-  type: anytls
-  password: dongtaiwang.com
-  sni: ip5.934618.xyz
-  skip-cert-verify: true
-- name: Ermaozi|🇳🇱 荷兰 | NLD
-  server: 95.155.131.115
-  port: 52014
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+  xhttp-opts:
+    host: ru-366-72e2.tunel-to-russia.site
+    mode: auto
+    path: /xh
+  xudp: true
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: Ermaozi|🇬🇧GB_2|2.4MB/s
+  network: xhttp
+  port: 443
+  server: 18.239.83.49
+  servername: uk.marzex-special.sbs
   tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
+  type: vless
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xhttp-opts:
+    host: uk.marzex-special.sbs
+    mode: packet-up
+    path: /
+  xudp: true
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: Ermaozi|🇬🇧GB_3|2.1MB/s
+  network: xhttp
+  port: 443
+  server: 18.239.83.34
+  servername: uk.marzex-special.sbs
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xhttp-opts:
+    host: uk.marzex-special.sbs
+    mode: packet-up
+    path: /
+  xudp: true
+- name: Ermaozi|🇬🇧 英国 | GBR
+  server: 18.239.83.168
+  port: 443
+  type: vless
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  tls: true
+  alpn:
+  - h3
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: uk.marzex-special.sbs
+    mode: packet-up
+  udp: true
+- name: Ermaozi|🇬🇧 英国 | GBR 3
+  server: 18.239.83.225
+  port: 443
+  type: vless
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  tls: true
+  alpn:
+  - h3
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: uk.marzex-special.sbs
+    mode: packet-up
+  udp: true
+- name: Ermaozi|🇬🇧 英国 | GBR 5
+  server: 18.239.83.57
+  port: 443
+  type: vless
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  tls: true
+  alpn:
+  - h3
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: uk.marzex-special.sbs
+    mode: packet-up
+  udp: true
+- name: Ermaozi|🇬🇧 英国 | GBR 6
+  server: 18.239.83.186
+  port: 443
+  type: vless
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  tls: true
+  alpn:
+  - h3
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: uk.marzex-special.sbs
+    mode: packet-up
+  udp: true
+- name: Ermaozi|🇬🇧 英国 | GBR 10
+  server: 18.239.83.102
+  port: 443
+  type: vless
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  tls: true
+  alpn:
+  - h3
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: uk.marzex-special.sbs
+    mode: packet-up
+  udp: true
 - name: Ermaozi|🇵🇱 波兰 | POL
   server: 82.41.162.99
   port: 443
@@ -53,14 +156,3 @@ proxies:
   udp: true
   sni: www.microsoft.com
   skip-cert-verify: true
-- name: Ermaozi|ProxyPool | 🇺🇸 美国 | USA 11
-  server: 38.91.100.217
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true

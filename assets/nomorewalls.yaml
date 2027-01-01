@@ -1,11 +1,4 @@
 proxies:
-- name: NoMoreWalls|🇫🇷 法国 | FRA 3
-  password: dongtaiwang.com
-  port: 55001
-  server: ip5.934618.xyz
-  skip-cert-verify: true
-  sni: ip5.934618.xyz
-  type: anytls
 - alpn:
   - h3
   client-fingerprint: chrome
@@ -13,22 +6,6 @@ proxies:
   network: xhttp
   port: 443
   server: 18.239.83.102
-  servername: uk.marzex-special.sbs
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
-  xhttp-opts:
-    host: uk.marzex-special.sbs
-    mode: packet-up
-    path: /
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: 'NoMoreWalls|🇳🇱 荷兰 | NLD #5'
-  network: xhttp
-  port: 443
-  server: 18.239.83.198
   servername: uk.marzex-special.sbs
   tls: true
   type: vless
@@ -60,12 +37,31 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
 - alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: none
+  name: NoMoreWalls|🇷🇺RU_1|1.2MB/s
+  network: xhttp
+  port: 8444
+  server: 185.126.66.103
+  servername: ru-366-72e2.tunel-to-russia.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+  xhttp-opts:
+    host: ru-366-72e2.tunel-to-russia.site
+    mode: auto
+    path: /xh
+  xudp: true
+- alpn:
   - h3
   client-fingerprint: chrome
-  name: NoMoreWalls|🇬🇧GB_4|1.8MB/s
+  name: NoMoreWalls|🇬🇧GB_5|1.3MB/s
   network: xhttp
   port: 443
-  server: 18.239.83.25
+  server: 18.239.83.49
   servername: uk.marzex-special.sbs
   tls: true
   type: vless
@@ -75,6 +71,21 @@ proxies:
     host: uk.marzex-special.sbs
     mode: packet-up
     path: /
+  xudp: true
+- encryption: none
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    path:
+    - /@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---
+  name: NoMoreWalls|🇫🇮FI_1|2.6MB/s
+  network: http
+  port: 6070
+  server: 49.13.185.107
+  type: vless
+  udp: true
+  uuid: e14a2bb2-bb30-4054-bb62-1a85b834ab7b
   xudp: true
 - alpn:
   - h3
@@ -111,25 +122,6 @@ proxies:
     mode: packet-up
     path: /
   xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: NoMoreWalls|🇩🇪DE_5|1.2MB/s
-  network: ws
-  port: 8443
-  server: sub2.veylr.org
-  servername: sub2.veylr.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: dac794b9-5b6a-4015-9efc-df2f1b3a82f8
-  ws-opts:
-    headers:
-      Host: veylr.org
-      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /api/v2/updates?ed=2560
-  xudp: true
 - client-fingerprint: chrome
   name: NoMoreWalls|🇺🇸US_27|4.0MB/s
   password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
@@ -139,22 +131,21 @@ proxies:
   sni: 216-167-38-175.sslip.io
   type: trojan
   udp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: none
-  name: NoMoreWalls|🇳🇱NL_8|2.1MB/s
-  network: xhttp
-  port: 8443
-  server: gcgliii.figlimigli.ink
-  servername: gcgliii.figlimigli.ink
+- client-fingerprint: firefox
+  name: NoMoreWalls|🇷🇴RO_2|3.1MB/s
+  network: ws
+  port: 443
+  server: 82.148.239.211
+  servername: de10-ru.node.aleque-cdn.net
   tls: true
   type: vless
   udp: true
-  uuid: 65844f14-b9b4-4c2f-9565-66bda6266ff7
-  xhttp-opts:
-    mode: stream-up
-    path: /orbit/acb41978d52a339771d00d9337ae4402
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /entry/aleque/de10
   xudp: true
 - alpn:
   - h3
@@ -191,6 +182,16 @@ proxies:
     mode: packet-up
     path: /
   xudp: true
+- alterId: 0
+  cipher: auto
+  name: NoMoreWalls|🇫🇷 法国 | FRA
+  port: 1270
+  server: 38.109.228.106
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alpn:
   - h3
   client-fingerprint: chrome
@@ -274,10 +275,10 @@ proxies:
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: 'NoMoreWalls|🇳🇱 荷兰 | NLD #7'
+  name: 'NoMoreWalls|🇬🇧 英国 | GBR #7'
   network: xhttp
   port: 443
-  server: 18.239.83.226
+  server: 18.239.83.88
   servername: uk.marzex-special.sbs
   tls: true
   type: vless
