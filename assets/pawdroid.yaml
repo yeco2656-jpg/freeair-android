@@ -1,15 +1,7 @@
 proxies:
-- name: Pawdroid|美国+华盛顿Cogent通信公司
-  type: ss
-  server: 38.109.228.106
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- name: 'Pawdroid|美国+华盛顿Cogent通信公司 #2'
+- name: Pawdroid|美国+V2CROSS.COM
   type: vless
-  server: 38.91.100.217
+  server: 68.67.199.70
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -17,20 +9,21 @@ proxies:
   skip-cert-verify: true
   servername: cloudflare.com
   flow: xtls-rprx-vision
-  client-fingerprint: random
+  client-fingerprint: chrome
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: Pawdroid|印度+V2CROSS.COM
+- name: 'Pawdroid|美国+V2CROSS.COM #5'
   type: vless
-  server: static5.cnavippanel.com
-  port: 6655
-  uuid: 6ca382d7-4d2d-4982-8d1b-4152e5858761
+  server: 144.31.150.26
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: tgju.org
-  client-fingerprint: edge
+  servername: fi-outgress.cdn.msemse.ru
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
   reality-opts:
-    public-key: Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE
-    short-id: 6ab3373ea7da156f
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf

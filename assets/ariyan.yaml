@@ -1,0 +1,23 @@
+proxies:
+- name: Ariyan|🇩🇪@v2ray_configs_pools🎖سرور3
+  type: ss
+  server: 47.87.185.136
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+  skip-cert-verify: true
+- name: 'Ariyan|@fastkanfig #5'
+  type: vless
+  server: 144.31.179.112
+  port: 2053
+  uuid: 3be8be9d-5afc-481b-966f-ab683914ce59
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.samsung.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
+    short-id: cc981b746a300649

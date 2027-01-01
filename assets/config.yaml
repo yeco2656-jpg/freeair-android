@@ -20,6 +20,13 @@ sniffer:
       - 443
       - 8443
 proxy-providers:
+  ariyan:
+    type: file
+    path: ./providers/ariyan.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
   barryfar:
     type: file
     path: ./providers/barryfar.yaml
@@ -132,6 +139,13 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
+  shaoyou:
+    type: file
+    path: ./providers/shaoyou.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
   solispirit_ss:
     type: file
     path: ./providers/solispirit_ss.yaml
@@ -163,13 +177,6 @@ proxy-providers:
   tgparse:
     type: file
     path: ./providers/tgparse.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  xyfqzy:
-    type: file
-    path: ./providers/xyfqzy.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -461,6 +468,7 @@ proxy-groups:
   lazy: true
   expected-status: 204
   use:
+  - ariyan
   - barryfar
   - chengaopan
   - clashsuburl
@@ -477,12 +485,12 @@ proxy-groups:
   - openproxylist
   - pawdroid
   - proxypool
+  - shaoyou
   - solispirit_ss
   - solispirit_vmess
   - splatedk
   - subcrawler
   - tgparse
-  - xyfqzy
   - zxcursed
   proxies: []
 - name: GoogleUS
@@ -497,6 +505,7 @@ proxy-groups:
   filter: "(?i:美国|united states|usa|(?<![A-Za-z])US(?![A-Za-z]))"
   exclude-filter: Mieru|52889|Zhuhai\|US
   use:
+  - ariyan
   - barryfar
   - chengaopan
   - clashsuburl
@@ -513,12 +522,12 @@ proxy-groups:
   - openproxylist
   - pawdroid
   - proxypool
+  - shaoyou
   - solispirit_ss
   - solispirit_vmess
   - splatedk
   - subcrawler
   - tgparse
-  - xyfqzy
   - zxcursed
   - sec_alvinwiki
   - sec_amirvoid

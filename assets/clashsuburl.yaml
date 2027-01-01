@@ -1,24 +1,4 @@
 proxies:
-- type: ss
-  server: 169.197.141.221
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  name: ClashSubURL|美国_纽约州_01
-- type: vless
-  server: 31.70.206.203
-  port: 443
-  udp: true
-  uuid: cb50423e-92a1-4afb-b767-8bd6bc435b67
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
-    short-id: c44bcdb731f12c41
-  client-fingerprint: safari
-  servername: storage.yandexcloud.net
-  name: ClashSubURL|德国_北莱茵-威斯特法伦_01
 - type: vmess
   server: 95.155.131.132
   port: 11371
@@ -42,6 +22,37 @@ proxies:
   client-fingerprint: random
   servername: cloudflare.com
   name: ClashSubURL|荷兰_北荷兰省_02
+- type: vmess
+  server: 82.22.99.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: ClashSubURL|保加利亚_Sofia-Capital_01
+- type: vmess
+  server: 38.91.100.217
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  name: ClashSubURL|美国_纽约州_02
+- type: vmess
+  server: 82.23.165.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  name: ClashSubURL|荷兰_北荷兰省_06
 - type: vless
   server: 207.210.103.16
   port: 52014

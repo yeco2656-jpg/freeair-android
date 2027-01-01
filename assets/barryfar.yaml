@@ -1,7 +1,15 @@
 proxies:
-- name: 'BarryFar|@V2ray_confiig #47'
+- name: BarryFar|vpnbaz
+  type: ss
+  server: 47.87.185.136
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+  skip-cert-verify: true
+- name: 'BarryFar|@VPsave #64'
   type: vless
-  server: 185.164.175.134
+  server: 38.91.100.217
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true

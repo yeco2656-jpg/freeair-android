@@ -1,9 +1,17 @@
 proxies:
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #115'
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #184'
   type: ss
-  server: 47.87.185.136
+  server: 2a10:c943:100::663
+  port: 8444
+  cipher: chacha20-ietf-poly1305
+  password: tunnel-astrovpn_official
+  udp: true
+  skip-cert-verify: true
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #284'
+  type: ss
+  server: 169.197.141.84
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  cipher: chacha20-ietf-poly1305
+  password: TyWIy6paiFUX
   udp: true
   skip-cert-verify: true

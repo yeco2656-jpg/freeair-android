@@ -1,7 +1,17 @@
 proxies:
-- name: OpenProxyList|🇺🇸[openproxylist.com] vmess-US
+- name: 'OpenProxyList|🇺🇸[openproxylist.com] vmess-US #2'
   type: vmess
-  server: 31.56.102.33
+  server: 38.91.100.217
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: OpenProxyList|🇦🇹[openproxylist.com] vmess-AT
+  type: vmess
+  server: 82.110.60.60
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -9,4 +19,3 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com

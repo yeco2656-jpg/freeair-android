@@ -1,14 +1,4 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: NoMoreWalls|🇫🇷 法国 | FRA
-  port: 1270
-  server: 38.109.228.106
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: NoMoreWalls|🇺🇸 美国 | USA 2
   password: 36a06b00fd6590f1
   port: 8444

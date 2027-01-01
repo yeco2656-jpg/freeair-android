@@ -1,22 +1,24 @@
 proxies:
-- name: '4n0nymou3|🇩🇪 #12'
-  type: vless
-  server: 31.70.206.203
-  port: 443
-  uuid: cb50423e-92a1-4afb-b767-8bd6bc435b67
+- name: 4n0nymou3|🇺🇸 1370 - US - VMess/WS/TLS - 8443
+  type: vmess
+  server: 216.167.38.175
+  port: 8443
+  uuid: dc59711e-f5c9-4c4f-a5e7-502a0c785561
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: storage.yandexcloud.net
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
-    short-id: c44bcdb731f12c41
-- name: 4n0nymou3|🇩🇪 1009 - DE - VMess/TLS - 1270
+  servername: 216-167-38-175.sslip.io
+  network: ws
+  ws-opts:
+    path: /vm8ws
+    headers:
+      Host: 216-167-38-175.sslip.io
+- name: 4n0nymou3|🇬🇧 274 - GB - VMess/TLS - 11371
   type: vmess
-  server: 82.22.99.17
-  port: 1270
+  server: 82.110.60.60
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -24,31 +26,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 4n0nymou3|🇩🇪
-  type: vless
-  server: 140.225.209.136
-  port: 24443
-  uuid: 0d9f2665-9672-40a0-9bf8-3c7e551ffe6b
+- name: 4n0nymou3|🇰🇷 318 - KR - VMess/TLS - 11371
+  type: vmess
+  server: 31.56.102.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: cdn.onecloudstream.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
-    short-id: 630ef6ed156efe69
-- name: '4n0nymou3|🇸🇪 #3'
-  type: vless
-  server: 144.31.179.112
-  port: 2053
-  uuid: 3be8be9d-5afc-481b-966f-ab683914ce59
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: www.samsung.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
-    short-id: cc981b746a300649
+  servername: xmfhlpy.com

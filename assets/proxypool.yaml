@@ -1,4 +1,28 @@
 proxies:
+- name: ProxyPool|🇩🇪 德国 | DEU 3
+  server: 144.31.150.26
+  port: 443
+  type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf
+  servername: fi-outgress.cdn.msemse.ru
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: ProxyPool|🇫🇷 法国 | FRA
+  server: 38.109.228.106
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: ProxyPool|🇳🇱 荷兰 | NLD
   server: 95.155.131.115
   port: 52014

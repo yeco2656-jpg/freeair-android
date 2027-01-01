@@ -1,16 +1,4 @@
 proxies:
-- name: Zhuhai|DE - zhuhai.uk
-  type: vless
-  server: 31.70.206.203
-  port: 443
-  uuid: cb50423e-92a1-4afb-b767-8bd6bc435b67
-  flow: xtls-rprx-vision
-  tls: true
-  servername: storage.yandexcloud.net
-  client-fingerprint: safari
-  reality-opts:
-    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
-    short-id: c44bcdb731f12c41
 - name: Zhuhai|CL - zhuhai.uk 01
   type: vless
   server: 207.210.103.16
