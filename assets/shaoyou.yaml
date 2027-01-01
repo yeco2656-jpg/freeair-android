@@ -1,9 +1,43 @@
 proxies:
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: Shaoyou|\U0001F1F5\U0001F1F1PL_1|2.4MB/s
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
+  server: 177.202.71.170
+  servername: plcdn-a1.msemse.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  xudp: true
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.random.0rtt.GdOIY4aWLxkAK8IFF4mpehETCloYQkfBBkEFKuetTKyo41qDNiygh7CUFNc50doXUJu4hIyK-oWG-MgjMrQZRzkJBKqmGdK_QxiDSERyYYak8_usliZfy1Bs7nYYcaUgBPB2HoE_FXxjKmOdPHMSESh4XLcj49S5-3yCDIwn7wJQTxNixPPEsIGRlRVlayyeO2ebRXwCynSXmCCCAA2QN1cTN-tb7SKlVuexDDI_bHsgmjJkyOXCRrV6uQqtkgAFdPYn88IVnOU7xXqmu7V7U1ckw9uu9Zc3p7tgIYiRr6JF4napPskDVLlNIPrL-yMzmJjDlzgphHJTJaACGhF_fEKgzky5ipgavFsik3ynPjfMFjtwmIkPYlqN6qRPZmulaKkVjrOUFMK6hzQAI2l06NUec2Q8YixRUBopc-Vc5SCkakPCzCQg9ygkSfyV2IwQI6Gc-iZLw1sk7mRZyRhHVbFu0nyZgFiM8ZWujoR1SgYVQQJX_2VCtJjGG3C77YBx8KAcr-KAN9q-fEMiHSrOfJsG6mDN-bHOwOhpESA3-jhshQQW-GKGnecMQGibh0iE-qC3z9ugpdE3KeFpzYHH4lJ2zYelDntS53Wd9JI44RtptnOlHruC8YZ9bxKfSQqBwyoF9ve1EKJsuzaCydOVhKpm88lEyXdf4uC9hpRswwxCBCc87xqVAgdcB5SqSmSfUAwcbRCmeyq8oNYF8WaV9NEqisgbijlYrBOekpxIxdADf7E-m5ZMbRu8GMBWnkiWGQdOtpMlHpUnv8c8x3qlMDkspvY5TleN9bmHphOssxYDJgYfJ1EW5RLAWmYVXokPl1WuSahRxgyENyMFewPMl3m5slBZnXaY4Sa05QZbf5mMZxiSxPtYSmEJxOJE7tFCkoF_tXFMXkc3tTuzF1Ohs9QA6qjN5Rms_3dPd3V_OiEkhqIQoFW0PgZWy-VuxHt_jVI9q5muXjIxU8lJAzgBnhZlIjILqnNSRnETY3dY2Fol1cwtLht-r5CzFqw9FWcYJBvPA1ib_7pxYNRq9-yMM8XB0eeStxdvB-GMqOxGXQuvrKWamdcmCwSbo4dYxXiBAzqV6uwTIoSp44w2kpSMkQdiVoI6AoVLsHNf2Da-n6OiePG7fkJi8IVUR6S-r7lRtuVn-wpBNSJVPHtv1iSAWsNEeEwPRLcT71yv3gsBF9MQWbx_zDtP0FNajlQEPJGt-SsZqstxoJjOgXKxitUmHyDDegK7x_sB0Lw_AgUaD8Y102Cr4nulwIuPO4mxa2gI_ze-IxJ8JegG3vd__YK11merHfaBo-tfNvpmu2Mr6WArIaWxp2lJHwq74RyWJJOs1-o9IVWhdLYUgIclUZGC9gwxjDtzUiw7hfAK-BW0F0k7qlAYIDlRa5A9WVDNQfl7LqNGiSGrMGE-i7q7EuW5Vtc7YGy2MUoTbpiqc5McuWulFBsM_RIKyyZ1zSe10mC1xhAbc6I095IePfwhHdawsgS34ceCqzHOb9y066JYqFu6VbpccSAQlTkLcvMWxFud2ouHbw35PpciJEIdisdS8foRDTeBGUGRbhOnhcqZ0J4
+  fingerprint: cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e
+  name: Shaoyou|\U0001F1E9\U0001F1EADE_1|2.5MB/s
+  network: xhttp
+  port: '443'
+  server: 90.98.13.151
+  servername: Www.office.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0a78f93f-2fd9-4e98-af61-1f5f4c08dc21
+  xhttp-opts:
+    host: myron.global.ssl.fastly.net
+    mode: packet-up
+  xudp: true
 - client-fingerprint: chrome
   encryption: none
   grpc-opts:
     grpc-service-name: 27275890f08a
-  name: Shaoyou|\U0001F1FA\U0001F1F8US_3|2.4MB/s
+  name: Shaoyou|\U0001F1FA\U0001F1F8US_3|1.7MB/s
   network: grpc
   port: '443'
   reality-opts:
@@ -16,71 +50,48 @@ proxies:
   udp: true
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
   xudp: true
-- client-fingerprint: chrome
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
   encryption: none
-  flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1EE\U0001F1F9IT_1|1.8MB/s
-  network: tcp
-  port: '52014'
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 185.164.175.134
-  servername: cloudflare.com
+  name: Shaoyou|\U0001F1EA\U0001F1EAEE_1|1.9MB/s
+  network: xhttp
+  port: '8443'
+  server: 132.243.65.220
+  servername: ee3.relayhub.icu
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: Shaoyou|\U0001F1E6\U0001F1F9AT_1|1.6MB/s
-  network: tcp
-  port: '11371'
-  server: 82.110.60.60
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: Shaoyou|\U0001F1FA\U0001F1F8US_4|1.7MB/s
-  network: tcp
-  port: '11371'
-  server: 31.56.102.33
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
   xudp: true
 - alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: Shaoyou|\U0001F1FA\U0001F1F8US_5|2.7MB/s
-  network: ws
-  port: '8443'
-  server: 216.167.38.175
-  servername: 216-167-38-175.sslip.io
-  skip-cert-verify: false
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: none
+  name: Shaoyou|\U0001F1F7\U0001F1FARU_1|1.0MB/s
+  network: xhttp
+  port: 8444
+  server: 185.126.66.103
+  servername: ru-366-72e2.tunel-to-russia.site
   tls: true
-  type: vmess
+  type: vless
   udp: true
-  uuid: dc59711e-f5c9-4c4f-a5e7-502a0c785561
-  ws-opts:
-    headers:
-      Host: 216-167-38-175.sslip.io
-    path: /vm8ws
+  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+  xhttp-opts:
+    host: ru-366-72e2.tunel-to-russia.site
+    mode: auto
+    path: /xh
   xudp: true
 - client-fingerprint: chrome
+  encryption: none
   flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1FA\U0001F1F8US_34|2.7MB/s
-  network: raw
+  name: Shaoyou|\U0001F1FA\U0001F1F8US_38|3.4MB/s
+  network: tcp
   port: '52014'
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -94,103 +105,54 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: Shaoyou|\U0001F1EC\U0001F1E7GB_2|2.0MB/s
-  network: tcp
-  port: 1270
-  server: 136.176.68.252
+  name: Shaoyou|\U0001F1FA\U0001F1F8US_41|1.8MB/s
+  port: 11371
+  server: 31.56.102.33
   servername: xmfhlpy.com
-  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- client-fingerprint: chrome
+- client-fingerprint: firefox
   encryption: none
-  flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1F5\U0001F1F1PL_1|3.8MB/s
+  name: Shaoyou|\U0001F1FA\U0001F1F8US_44|3.2MB/s
   network: tcp
   port: '443'
   reality-opts:
     public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
     short-id: db04ce8bdb8900f1
-  server: 191.217.253.12
-  servername: 191.217.253.12
+  server: 2.27.197.1
+  servername: 1.1.1.1
   tls: true
   type: vless
   udp: true
-  uuid: c9dcf142-10a2-4864-8359-71d4a211b512
+  uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
   xudp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1F8\U0001F1ECSG_3|1.4MB/s
-  network: tcp
-  port: '52014'
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 164.37.216.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1F8\U0001F1ECSG_4|1.4MB/s
-  network: tcp
-  port: '52014'
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 155.117.141.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-- client-fingerprint: chrome
-  name: Shaoyou|\U0001F1F5\U0001F1F1PL_3|1.6MB/s
-  network: xhttp
-  port: '2053'
-  server: 179.253.95.172
-  servername: streamlive.portal-guard.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: f1e1ac72-7611-4438-acd3-e33454773620
-  xhttp-opts:
-    host: streamlive.portal-guard.com
-    mode: auto
-    path: /assets/stream-7e92c4/
-  xudp: true
-- client-fingerprint: firefox
+- client-fingerprint: random
   encryption: none
   flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1FA\U0001F1F8US_54|1.9MB/s
+  name: Shaoyou|\U0001F1E9\U0001F1EADE_4|1.7MB/s
   network: tcp
-  port: '443'
+  port: '52014'
   reality-opts:
-    public-key: nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg
-    short-id: 208fcaa5883d97bb
-  server: 178.214.127.51
-  servername: s4z21lap4a.mail.ru
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 87.86.210.7
+  servername: cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: 4e20435d-755d-49b5-894c-5e068b21389a
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1E8\U0001F1F1CL_1|1.6MB/s
+  name: Shaoyou|\U0001F1E8\U0001F1EDCH_1|2.6MB/s
   network: tcp
   port: '52014'
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 207.210.103.16
+  server: 178.83.209.88
   servername: cloudflare.com
   tls: true
   type: vless
@@ -200,7 +162,7 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1E8\U0001F1EDCH_1|2.2MB/s
+  name: Shaoyou|\U0001F1E8\U0001F1EDCH_2|2.8MB/s
   network: tcp
   port: '52014'
   reality-opts:
@@ -212,4 +174,33 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  encryption: mlkem768x25519plus.native.0rtt.rbhFdIHGKXpkijBkGcCosIyruqVKBYienxI5cGKvsBHAvmJAWgE_uBcqwyqN_iJKWUaS5AoEHNoAFggnZzggC4W5P4O5W8N-X8goeILFI1AfyChoTMaJRJQ2IIsBDFlxH1SgtXEXmKUm8GiYJRB5ZLGIqHS3w0ZNJFY4CPahxlBljQK0jOpbzuAM0Kx8wlRrUgqglBkvAXxL9ph-hjt9xQJnbmaGoOcFRYvA6beh_cSZCltcMZGLcKhukvBt_YWT0fkLiOPH5ocKmrxvWmU8pNAPm4Mm-zkZWRW6hwqapsuNH8wrOikNsaG8zPiu8aOmSJV0iRSiCIFW8FalXDOd6XO0U4sg6qHCZOdauBGPYbsXftKeznEGkZnE0Wg37EgEd3tX_qCzbxuieMpiq0fHoTBUD_Oyf6uMHxEYJQMPr8rNhQcKG4mMjIWMfVZnBSmIbtg-E7WDFgZ4sGKsvmpN9PW1Ema8nyOhy3d1mUUknYwAiWuXndmuOAerMMl3zPEsjxZm3oNWCraJMHCpCVcbgJqzt9gSo4RhN_I7rdRbTotvGkoXmaVrEtsfO1l52qDGA1RqFUZa3zK6UqNyLpJE7rpBrHwyKXSzYkweEeSe1raeSnshtgsfsJbBByJEaUmQlHg7xgap23wtFKImdcSiakA6N6cO76qntoV74huuMLvJx6oVE4ZipDqPb7qFSIqcSAGtm4B637h9MUrMkFq9nsRl7bDPM8HB18e-pcmHvVY5qsmnqVcGa_GO6FsJGfmjKnd7pFwJquMGS4PAlfuxI8ly58uQaVl2SYkEs9UhvnbLt9HHyarKIMUtnDurvsGAHzVZPBEmDiezHPCLKhcKYbHBaUXIMVNieMeY39o7bCBgElEYSuRvhUPFpRqnVwZ7lmNGifqIavl3vEsUwvycb5KBTLuJYKZ6YaSUPXqUWTNe4oyUHvJtbfsErFa257HHx5jNxUczR4KEiygXw9LPiqWiRQKjDTucjwfCsTWqEAk9YXiYwFqBp4MLfHFtX4m7LhE64MUbQrIIPJwhsoVur_PAklG-gflYRXURAEIjtNtSB2KZvdc0VKdvT7WCrLjF3vkQMlVsK0xs6-ZkLJrKgLhR4GioqyGRkVt541NJnri8BCgQrplKuoUuGrwgZmpCBhJyOXsQdfa1OAee8EejjCmFpCRi25uziPqAWmNOWrEkulXKXra1-kqFEOS_D3aLHCsVEwytRvvKRKKwpHmrM6wNqvlg4hAeNOhs4hSb25zOnPeTt-tfTjYn9sYY1fJcAClGiJuqOFW24QNsovlrZCGB4awmiXFZwjGJNiduOGDHPMME1lmaLfuYJNc5QRMmIzQDFHBQ80MdACGA9gIIb-pqi0lqHde7VfskM7SYDkMywyiq_jyLSCgOXwJkj5JsvyJ86MlT3HEf53KgO5uGadqlPOgOxKdZtBfDQLB_CzmHz6t63lodgCh4p7GEeaK10KVHp2hdsTutShmksXQ9SMDBuPbGV1N1eyZVhOeNH0cPnOQqW3JjZGoXYMdXrwg7VTRuzNUB9YTQi5TVScZr8tMyK1sn8Kt2_WXdKZbl-gA
+  name: Shaoyou|\U0001F1F8\U0001F1EASE_1|1.4MB/s
+  network: xhttp
+  port: '443'
+  server: 198.202.24.70
+  servername: api.sk33t.lol
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8e45bf00-1479-42fc-93b4-2afea7940557
+  xhttp-opts:
+    host: api.sk33t.lol
+    mode: packet-up
+    no-grpc-header: true
+    path: /assets/app.38a2f1.js
+    seq-placement: path
+    session-length: 24-32
+    session-placement: path
+    session-table: hex
+    uplink-http-method: GET
+    x-padding-bytes: 36-96
+    x-padding-header: X-Correlation-Id
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: header
   xudp: true

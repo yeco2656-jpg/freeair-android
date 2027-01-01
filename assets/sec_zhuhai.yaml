@@ -1,15 +1,22 @@
 proxies:
-- name: Zhuhai|CL - zhuhai.uk 01
+- name: Zhuhai|US - zhuhai.uk 06
+  type: vmess
+  server: 38.91.100.217
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: Zhuhai|KR - zhuhai.uk
   type: vless
-  server: 207.210.103.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
+  server: 72.155.88.50
+  port: 443
+  uuid: 679ac476-f488-4491-983e-c916c0972bbc
   flow: xtls-rprx-vision
   tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+    public-key: s0MV-5CfLpqjx0-lGaYOuLZYoUDIX1RPsOfu2ieHuk4
+    short-id: b78b992ea8516674

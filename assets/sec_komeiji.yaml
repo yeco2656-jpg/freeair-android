@@ -1,8 +1,18 @@
 proxies:
-  - name: "Komeiji|香港|非代理·广播|01"
-    type: ss
-    server: 189.24.64.89
-    port: 2083
-    cipher: chacha20-ietf-poly1305
-    password: BlVvk95dnon/ucoERBhqow==
-    udp: true
+- name: Komeiji|香港|代理·广播|01
+  type: vless
+  server: 162.159.141.236
+  port: 8443
+  uuid: 1d0e8e53-6999-4752-ac21-c0c54ff5bc09
+  udp: true
+  tls: true
+  servername: hktk.210z.dev
+  client-fingerprint: chrome
+  alpn:
+  - h3
+  - h2
+  network: xhttp
+  xhttp-opts:
+    path: /tiktok
+    host: hktk.210z.dev
+    mode: auto

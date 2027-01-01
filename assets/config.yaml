@@ -76,20 +76,6 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
-  mfuu:
-    type: file
-    path: ./providers/mfuu.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
-  mfuuv2:
-    type: file
-    path: ./providers/mfuuv2.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
   multiproxy:
     type: file
     path: ./providers/multiproxy.yaml
@@ -476,8 +462,6 @@ proxy-groups:
   - ermaozi
   - hautuiye
   - komeiji
-  - mfuu
-  - mfuuv2
   - multiproxy
   - nodetoolbox
   - nomorewalls
@@ -513,8 +497,6 @@ proxy-groups:
   - ermaozi
   - hautuiye
   - komeiji
-  - mfuu
-  - mfuuv2
   - multiproxy
   - nodetoolbox
   - nomorewalls

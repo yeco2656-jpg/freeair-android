@@ -1,5 +1,13 @@
 proxies:
-- name: Pawdroid|美国+V2CROSS.COM
+- name: Pawdroid|北美地区+V2CROSS.COM
+  type: ss
+  server: 169.197.141.149
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: 'Pawdroid|美国+V2CROSS.COM #2'
   type: vless
   server: 68.67.199.70
   port: 52014
@@ -13,17 +21,29 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 'Pawdroid|美国+V2CROSS.COM #5'
-  type: vless
-  server: 144.31.150.26
-  port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
+- name: Pawdroid|美国 布莱德利大学
+  type: vmess
+  server: 136.176.68.252
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: fi-outgress.cdn.msemse.ru
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- name: Pawdroid|美国+华盛顿Cogent通信公司
+  type: vless
+  server: 38.91.100.217
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cloudflare.com
   flow: xtls-rprx-vision
-  client-fingerprint: firefox
+  client-fingerprint: random
   reality-opts:
-    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
-    short-id: 56cf3d9448b626bf
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5

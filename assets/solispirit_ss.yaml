@@ -1,5 +1,13 @@
 proxies:
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #184'
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1219'
+  type: ss
+  server: 169.58.46.72
+  port: 8388
+  cipher: aes-256-gcm
+  password: rkNqU6U3TSbqsET81+XXz2omLJrPEStpZrO4+waMn2c=
+  udp: true
+  skip-cert-verify: true
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #185'
   type: ss
   server: 2a10:c943:100::663
   port: 8444
@@ -7,11 +15,19 @@ proxies:
   password: tunnel-astrovpn_official
   udp: true
   skip-cert-verify: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #284'
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #46'
   type: ss
-  server: 169.197.141.84
+  server: 47.245.177.97
   port: 443
-  cipher: chacha20-ietf-poly1305
-  password: TyWIy6paiFUX
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+  skip-cert-verify: true
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #93'
+  type: ss
+  server: 47.87.185.136
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
   udp: true
   skip-cert-verify: true

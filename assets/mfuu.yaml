@@ -1,9 +1,0 @@
-proxies:
-- name: Mfuu|🇺🇸 美国 华盛顿Cogent通信公司
-  type: ss
-  server: 38.109.228.106
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true

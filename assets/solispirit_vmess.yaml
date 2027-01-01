@@ -1,16 +1,5 @@
 proxies:
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1067'
-  type: vmess
-  server: 31.56.102.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1088'
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #954'
   type: vmess
   server: 38.91.100.217
   port: 1270
@@ -20,51 +9,24 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #451'
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #418'
   type: vmess
-  server: 95.155.131.132
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1559'
-  type: vmess
-  server: 216.167.38.175
-  port: 8443
-  uuid: dc59711e-f5c9-4c4f-a5e7-502a0c785561
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 216-167-38-175.sslip.io
-  network: ws
-  ws-opts:
-    path: /vm8ws
-    headers:
-      Host: 216-167-38-175.sslip.io
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #719'
-  type: vmess
-  server: 172.245.106.236
-  port: 23567
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  server: 107.175.76.215
+  port: 1288
+  uuid: 29a72eac-a4d1-4526-8fa0-d3ecc4e38b44
   alterId: 0
   cipher: auto
   udp: true
   network: http
   http-opts:
     path:
-    - /x
+    - /QQqun-737805443
     headers:
       Host:
       - down-cdn.dingtalk.com
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1264'
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #836'
   type: vmess
-  server: 82.22.99.17
+  server: 185.222.203.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
