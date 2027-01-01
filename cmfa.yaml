@@ -1464,6 +1464,7 @@ proxy-groups:
 - name: FreeAirOut
   type: select
   proxies:
+  - FreeAirPro
   - FreeAirAuto
   - FreeAirSecondary
   - 'Ariyan|@fastkanfig #13'
@@ -1702,6 +1703,27 @@ proxy-groups:
   - XYFQZY|🇸🇪SE - udptoos.com
   - XYFQZY|🇱🇻LV - udptoos.com
   - 'XYFQZY|🇺🇸US - udptoos.com #6'
+- name: FreeAirPro
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 180
+  tolerance: 50
+  timeout: 8000
+  max-failed-times: 3
+  lazy: false
+  expected-status: 204
+  proxies:
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 20022 · 82.41
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25671 · 82.42
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25672 · 82.43
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25673 · 82.44
+  - 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 8
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 184.194
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25674 · 184.195
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.21
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.22
+  - 官方|🇺🇸 美国 圣何塞 · ShadowQUIC · 25443 · 0.165
+  - 官方|🇺🇸 美国 洛杉矶 · ShadowQUIC · 52889 · 37.83
 - name: FreeAirSecondary
   type: url-test
   url: https://www.google.com/generate_204
