@@ -1,3 +1,1 @@
-proxies:
-  - {"name":"OpenProxyList|🇭🇰[openproxylist.com]","type":"ss","server":"151.247.44.9","port":19999,"cipher":"aes-256-gcm","password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","udp":true,"skip-cert-verify":true}
-  - {"name":"OpenProxyList|🇭🇰[openproxylist.com] #2","type":"ss","server":"38.207.142.92","port":3443,"cipher":"chacha20-ietf-poly1305","password":"woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM","udp":true,"skip-cert-verify":true}
+proxies: []

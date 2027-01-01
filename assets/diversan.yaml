@@ -1,0 +1,238 @@
+proxies:
+- name: Diversan|🇷🇺 [WL] Сервер 19
+  type: vless
+  server: cdn.playremote.stream
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.playremote.stream
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
+- name: Diversan|🇺🇸 [BL] Сервер 168
+  type: vless
+  server: 178.214.127.50
+  port: 443
+  uuid: 4e20435d-755d-49b5-894c-5e068b21389a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: s4z21lap4a.mail.ru
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg
+    short-id: 208fcaa5883d97bb
+- name: Diversan|🇺🇸 [BL] Сервер 169
+  type: vless
+  server: 178.214.127.51
+  port: 443
+  uuid: 4e20435d-755d-49b5-894c-5e068b21389a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: s4z21lap4a.mail.ru
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg
+    short-id: 208fcaa5883d97bb
+- name: Diversan|🇬🇪 [BL] Сервер 211
+  type: vless
+  server: 2.26.191.124
+  port: 443
+  uuid: c6084f8c-9018-426c-b796-99cc01f5488b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: hl-api-04.please-ne-bante.site
+  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /upload
+    headers:
+      Host: hl-api-04.please-ne-bante.site
+- name: Diversan|🇨🇭 [BL/AI] Сервер 221
+  type: vless
+  server: 185.186.76.37
+  port: 443
+  uuid: ef52d135-09a8-4a4d-990b-c63a1df4dda1
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.googletagmanager.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 8-DLo66aDgcliFsdGULhe5QYOJf0cG6WpHvRF8i_h2E
+    short-id: fcea5dee
+- name: Diversan|🇧🇩 [BL] Сервер 363
+  type: vless
+  server: 155.117.215.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: Diversan|🇦🇹 [BL] Сервер 379
+  type: vless
+  server: hl-api-05.please-ne-bante.site
+  port: 443
+  uuid: c6084f8c-9018-426c-b796-99cc01f5488b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: hl-api-05.please-ne-bante.site
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /upload
+    headers:
+      Host: hl-api-05.please-ne-bante.site
+- name: Diversan|🇨🇱 [BL] Сервер 410
+  type: vless
+  server: 207.210.103.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: Diversan|🇺🇸 [BL] Сервер 436
+  type: vless
+  server: grimness-backlogs.cdn-content.com
+  port: 443
+  uuid: 7ca746f8-4b6d-48f6-a344-aff7bf836388
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: grimness-backlogs.cdn-content.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: grimness-backlogs.cdn-content.com
+- name: Diversan|🇺🇸 [BL] Сервер 443
+  type: vless
+  server: 38.91.106.78
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: Diversan|🇿🇦 [BL] Сервер 473
+  type: vless
+  server: 217.217.207.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: Diversan|🇷🇴 [BL] Сервер 495
+  type: vless
+  server: 82.148.239.211
+  port: 443
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: de10-ru.node.aleque-cdn.net
+  client-fingerprint: firefox
+  alpn:
+  - h2
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /entry/aleque/de10
+    headers:
+      Host: de10-ru.node.aleque-cdn.net
+- name: Diversan|🇬🇧 [BL] Сервер 526
+  type: vless
+  server: 140.225.209.136
+  port: 24443
+  uuid: 0d9f2665-9672-40a0-9bf8-3c7e551ffe6b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.onecloudstream.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
+    short-id: 630ef6ed156efe69
+- name: Diversan|🇺🇸 [BL] Сервер 581
+  type: vless
+  server: 2.27.197.1
+  port: 443
+  uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 1.1.1.1
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+- name: Diversan|🇺🇸 [BL] Сервер 606
+  type: vless
+  server: 192.255.149.219
+  port: 443
+  uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk
+    short-id: 96c3071ad2ae0e73
+- name: Diversan|🇺🇸 [BL] Сервер 682
+  type: vless
+  server: 144.225.240.85
+  port: 443
+  uuid: 755fc463-e20f-40ee-88c6-2783f85da778
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: fin.linkroute.ru
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
+    short-id: a1b2c3d4e5f6

@@ -1,7 +1,1 @@
-proxies:
-  - {"name":"Hautuiye|🇭🇰[www.v2nodes.com] vless-HK-1... #2","type":"vless","server":"tool.toolfable.com","port":443,"uuid":"9015df98-bede-40a9-a3ea-bd7b9973b48d","udp":true,"tls":true,"skip-cert-verify":true,"servername":"tool.toolfable.com","network":"ws","ws-opts":{"path":"/70079ed6b1a3fp=chrome","headers":{"Host":"tool.toolfable.com"}}}
-  - {"name":"Hautuiye|🇭🇰 香港 | HKG #1","type":"vless","server":"8.210.92.38","port":443,"uuid":"4fc9dc3d-0d57-49e7-9bc0-e323165241bf","udp":true,"tls":true,"skip-cert-verify":true,"servername":"www.ebay.com","flow":"xtls-rprx-vision"}
-  - {"name":"Hautuiye|香港2|@ripaojiedian","type":"vless","server":"191.223.39.187","port":443,"uuid":"940fe5ca-aabe-476b-8670-1eb50ceb325e","udp":true,"tls":true,"skip-cert-verify":true,"servername":"www.17173.com","flow":"xtls-rprx-vision"}
-  - {"name":"Hautuiye|🇭🇰 香港 | HKG #2","type":"vless","server":"8.217.1.203","port":8443,"uuid":"8b17beac-b143-447d-aa68-14cbb121a602","udp":true,"tls":true,"skip-cert-verify":true,"servername":"www.apple.com","flow":"xtls-rprx-vision"}
-  - {"name":"Hautuiye|🇹🇼[www.v2nodes.com] vless-TW-1...","type":"vless","server":"prem-n1.go-cdn.dev","port":34038,"uuid":"E236E279-7C1B-4A20-9AD6-DA0E067D0556","udp":true,"tls":true,"skip-cert-verify":true,"servername":"prem.pythoncdn.com","flow":"xtls-rprx-vision"}
-  - {"name":"Hautuiye|🇭🇰 香港 | HKG #3","type":"trojan","server":"152.175.12.244","port":55619,"password":"02e79dc6-40ed-41f6-b810-1c59980da3fe","udp":true,"skip-cert-verify":true,"sni":"www.biliimg.com"}
+proxies: []

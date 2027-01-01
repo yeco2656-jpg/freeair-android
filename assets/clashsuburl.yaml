@@ -1,0 +1,18 @@
+proxies:
+- type: vless
+  server: 50.7.41.78
+  port: 443
+  udp: true
+  uuid: b8268b48-dc57-44b7-9c27-c1baa65329af
+  packet-encoding: none
+  tls: true
+  reality-opts:
+    public-key: 7eBcYafWQgihIs2N94IwsLESV3GKZvS-ODPduBx5mAM
+    short-id: b89bbfb5ea84da89
+  client-fingerprint: chrome
+  servername: cloudflarestatus.com
+  network: xhttp
+  xhttp-opts:
+    path: /account/verify
+    host: cloudflarestatus.com
+  name: ClashSubURL|荷兰_北荷兰省_01

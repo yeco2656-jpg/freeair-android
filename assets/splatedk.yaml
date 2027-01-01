@@ -1,0 +1,78 @@
+proxies:
+- name: 'Splatedk|🇬🇧 Великобритания #2 | 139ms | 20.5 Mbps'
+  type: vless
+  server: 177.202.94.5
+  port: 443
+  uuid: f1dbff03-6b63-47aa-b7e9-9722beb5d9c6
+  udp: true
+  network: tcp
+  tls: true
+  servername: 1.1.1.1
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+- name: 'Splatedk|🇺🇸 США #16 | 221ms | 11.9 Mbps'
+  type: vless
+  server: wryly-messiest.video-streams.org
+  port: 443
+  uuid: 59eb24db-e2ed-480d-8d3b-59df746984f6
+  udp: true
+  network: ws
+  tls: true
+  servername: wryly-messiest.video-streams.org
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: wryly-messiest.video-streams.org
+- name: 'Splatedk|🇺🇸 США #17 | 222ms | 23.3 Mbps'
+  type: vless
+  server: adheres-scruple.quick-cdn.net
+  port: 443
+  uuid: 0f0e6a6c-f448-4931-b5a3-0fcdcd6dacec
+  udp: true
+  network: ws
+  tls: true
+  servername: adheres-scruple.quick-cdn.net
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: adheres-scruple.quick-cdn.net
+- name: 'Splatedk|🇺🇸 США #34 | 251ms | 6.5 Mbps'
+  type: ss
+  server: 186.244.210.86
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 4sIdEb9TScUFhlEu3Dg-R99pqkcJ-iOVwp6tWffVkQc
+  udp: true
+- name: 'Splatedk|🇺🇸 США #42 | 260ms | 10.0 Mbps'
+  type: ss
+  server: 38.150.35.70
+  port: 8444
+  cipher: 2022-blake3-aes-128-gcm
+  password: GzDq2RhPrmHZZfKXYXntzw==
+  udp: true
+- name: 'Splatedk|🇲🇾 MY #1 | 305ms | 9.2 Mbps'
+  type: ss
+  server: 128.108.222.23
+  port: 33804
+  cipher: aes-256-gcm
+  password: Qo0sXQqA7tj9QcuZuM4M
+  udp: true
+- name: 'Splatedk|🇯🇵 Япония #4 | 343ms | 5.1 Mbps'
+  type: hysteria2
+  server: 141.11.138.75
+  port: 443
+  password: ev98SLmY6ryn9ojNIcwt
+  sni: jp2-hy2.yuzakitsukasa.top
+  obfs: salamander
+  obfs-password: pqB5vngXlBmrlwih
+- name: 'Splatedk|🇺🇸 США #58 | 500ms | 9.6 Mbps'
+  type: ss
+  server: 172.96.194.51
+  port: 18760
+  cipher: aes-256-gcm
+  password: 5aUzhw8fGV8xRvVz
+  udp: true

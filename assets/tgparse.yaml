@@ -1,0 +1,14 @@
+proxies:
+- name: 'TGParse|🔵@chillguy_vpn #13'
+  type: vmess
+  server: tun.fxhunter.ir
+  port: 6856
+  uuid: ff02ec68-1936-4d62-8604-361d479bb93a
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: '/Fredxhunter '
+    headers:
+      Host: tun.fxhunter.ir

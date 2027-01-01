@@ -1,0 +1,213 @@
+proxies:
+- name: ProxyPool|🇫🇷 法国 | FRA 3
+  server: ip5.934618.xyz
+  port: 55001
+  type: anytls
+  password: dongtaiwang.com
+  sni: ip5.934618.xyz
+  skip-cert-verify: true
+- name: ProxyPool|🇬🇧 英国 | GBR
+  server: 18.239.83.168
+  port: 443
+  type: vless
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  tls: true
+  alpn:
+  - h3
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: uk.marzex-special.sbs
+    mode: packet-up
+  udp: true
+- name: ProxyPool|🇬🇧 英国 | GBR 2
+  server: 18.239.83.214
+  port: 443
+  type: vless
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  tls: true
+  alpn:
+  - h3
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: uk.marzex-special.sbs
+    mode: packet-up
+  udp: true
+- name: ProxyPool|🇬🇧 英国 | GBR 3
+  server: 18.239.83.225
+  port: 443
+  type: vless
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  tls: true
+  alpn:
+  - h3
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: uk.marzex-special.sbs
+    mode: packet-up
+  udp: true
+- name: ProxyPool|🇬🇧 英国 | GBR 5
+  server: 18.239.83.57
+  port: 443
+  type: vless
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  tls: true
+  alpn:
+  - h3
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: uk.marzex-special.sbs
+    mode: packet-up
+  udp: true
+- name: ProxyPool|🇬🇧 英国 | GBR 6
+  server: 18.239.83.186
+  port: 443
+  type: vless
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  tls: true
+  alpn:
+  - h3
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: uk.marzex-special.sbs
+    mode: packet-up
+  udp: true
+- name: ProxyPool|🇬🇧 英国 | GBR 7
+  server: 18.239.83.88
+  port: 443
+  type: vless
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  tls: true
+  alpn:
+  - h3
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: uk.marzex-special.sbs
+    mode: packet-up
+  udp: true
+- name: ProxyPool|🇬🇧 英国 | GBR 10
+  server: 18.239.83.102
+  port: 443
+  type: vless
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  tls: true
+  alpn:
+  - h3
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: uk.marzex-special.sbs
+    mode: packet-up
+  udp: true
+- name: ProxyPool|🇳🇱 荷兰 | NLD 5
+  server: 18.239.83.198
+  port: 443
+  type: vless
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  tls: true
+  alpn:
+  - h3
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: uk.marzex-special.sbs
+    mode: packet-up
+  udp: true
+- name: ProxyPool|🇳🇱 荷兰 | NLD 7
+  server: 18.239.83.226
+  port: 443
+  type: vless
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  tls: true
+  alpn:
+  - h3
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: uk.marzex-special.sbs
+    mode: packet-up
+  udp: true
+- name: ProxyPool|🇳🇱 荷兰 | NLD 8
+  server: 18.239.83.65
+  port: 443
+  type: vless
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  tls: true
+  alpn:
+  - h3
+  servername: uk.marzex-special.sbs
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: uk.marzex-special.sbs
+    mode: packet-up
+  udp: true
+- name: ProxyPool|🇵🇱 波兰 | POL
+  server: 82.41.162.99
+  port: 443
+  type: vless
+  uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
+  tls: true
+  reality-opts:
+    public-key: ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM
+    short-id: 466cbc3ae8aac71c
+  servername: 19636dx.pl15.hollins.pics
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /b8781628721c
+    host: 19636dx.pl15.hollins.pics
+  udp: true
+- name: ProxyPool|🇺🇸 美国 | USA 2
+  server: 192.238.239.218
+  port: 8444
+  type: anytls
+  password: 36a06b00fd6590f1
+  udp: true
+  sni: www.microsoft.com
+  skip-cert-verify: true
+- name: ProxyPool|🇺🇸 美国 | USA 11
+  server: 38.91.100.217
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+  udp: true
+- name: ProxyPool|🇺🇸 美国 | USA 21
+  server: yukari.leeinx.com
+  port: 443
+  type: hysteria2
+  password: wJWujd2BF6RNGvAVemJgUYDTcUgS5GzvOl6ynpx6tvJ1ZvqPdQmFkTsedhHyStd-
+  auth: wJWujd2BF6RNGvAVemJgUYDTcUgS5GzvOl6ynpx6tvJ1ZvqPdQmFkTsedhHyStd-
+  sni: yukari.leeinx.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: BD3BPJD7nH9xwVpq5flKpxK7p2q_7s1g2RPdCUH3b6B5NAcvmR8Hl-EjReSGD3hC

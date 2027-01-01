@@ -1,0 +1,122 @@
+proxies:
+- client-fingerprint: chrome
+  name: Komeiji|美国|非代理·原生|01
+  password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
+  port: 443
+  server: 216.167.38.175
+  skip-cert-verify: false
+  sni: 216-167-38-175.sslip.io
+  type: trojan
+  udp: true
+- name: Komeiji|美国|非代理·原生|02
+  type: vless
+  server: 23.238.36.72
+  port: 443
+  uuid: 05618594-885a-4c9d-91f2-39e3c59a597d
+  udp: true
+  tls: true
+  servername: www.microsoft.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: bOtgtp93iOasGrybAzLs50xivbZWbmReT2zD7k7-G10
+    short-id: 6b15fd7d569bef61
+- client-fingerprint: firefox
+  name: Komeiji|罗马尼亚|非代理·原生|01
+  network: ws
+  port: 443
+  server: 82.148.239.211
+  servername: de10-ru.node.aleque-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /entry/aleque/de10
+  xudp: true
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: Komeiji|荷兰|非代理·广播|01
+  network: xhttp
+  port: 8443
+  server: gcgliii.figlimigli.ink
+  servername: gcgliii.figlimigli.ink
+  tls: true
+  type: vless
+  udp: true
+  uuid: 65844f14-b9b4-4c2f-9565-66bda6266ff7
+  xhttp-opts:
+    mode: stream-up
+    path: /orbit/acb41978d52a339771d00d9337ae4402
+  xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: Komeiji|德国|非代理·广播|01
+  network: ws
+  port: 2083
+  server: 48.102.236.10
+  servername: speedtestmark.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: e0e7d2a0-e6a7-4d36-9d47-9c294ee7f072
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/41.0.2272.101 Safari/537.36
+    path: /vless-ws
+  xudp: true
+- encryption: none
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    path:
+    - /@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs---@TurboConfigs--@TurboConfigs---@TurboConfigs---@TurboConfigs---
+  name: Komeiji|芬兰|非代理·广播|01
+  network: http
+  port: 6070
+  server: 49.13.185.107
+  type: vless
+  udp: true
+  uuid: e14a2bb2-bb30-4054-bb62-1a85b834ab7b
+  xudp: true
+- name: Komeiji|美国|非代理·广播|01
+  server: 192.238.239.218
+  port: 8444
+  type: anytls
+  password: 36a06b00fd6590f1
+  udp: true
+  sni: www.microsoft.com
+  skip-cert-verify: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: none
+  name: Komeiji|俄罗斯|非代理·广播|01
+  network: xhttp
+  port: 8444
+  server: 185.126.66.103
+  servername: ru-366-72e2.tunel-to-russia.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+  xhttp-opts:
+    host: ru-366-72e2.tunel-to-russia.site
+    mode: auto
+    path: /xh
+  xudp: true
+- name: Komeiji|德国|代理·广播|04
+  type: ss
+  server: 8.211.49.18
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
