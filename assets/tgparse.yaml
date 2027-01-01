@@ -1,31 +1,29 @@
 proxies:
-- name: 'TGParse|Tel@MARAMBASHI #17'
+- name: 'TGParse|@V2ray_confiig #47'
   type: vless
-  server: 31.70.206.203
-  port: 443
-  uuid: cb50423e-92a1-4afb-b767-8bd6bc435b67
+  server: 185.164.175.134
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: storage.yandexcloud.net
+  servername: cloudflare.com
   flow: xtls-rprx-vision
   client-fingerprint: chrome
   reality-opts:
-    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
-    short-id: c44bcdb731f12c41
-- name: 'TGParse|Channel #9'
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 'TGParse|@fastkanfig #26'
   type: vless
-  server: 82.24.145.119
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  server: 144.31.179.112
+  port: 2053
+  uuid: 3be8be9d-5afc-481b-966f-ab683914ce59
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: a67a39g.us14.garnetvale.icu
+  servername: www.samsung.com
+  flow: xtls-rprx-vision
   client-fingerprint: chrome
   reality-opts:
-    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
-    short-id: 28b99a1914c6d218
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 27275890f08a
+    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
+    short-id: cc981b746a300649

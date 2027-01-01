@@ -1,0 +1,9 @@
+proxies:
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #115'
+  type: ss
+  server: 47.87.185.136
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+  skip-cert-verify: true

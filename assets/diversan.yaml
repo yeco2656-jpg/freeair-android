@@ -1,19 +1,19 @@
 proxies:
-- name: Diversan|🇺🇸 [BL] Сервер 127
+- name: Diversan|🇱🇻 [WL] Сервер 54
   type: vless
-  server: 180.131.145.30
+  server: 185.242.105.30
   port: 443
-  uuid: 53bda1a6-82d2-44e1-a1fe-47b9065e96bc
+  uuid: 37587a50-8615-454f-8024-a62519353c56
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: www.cloudflare.com
+  servername: git.wetkiss.ru
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: Pq9IZOCAjF_TuwdqVoGTr0pbZkCsMdhLoFb7P0PtjS4
-    short-id: 1357c0a9ac12743a
-- name: Diversan|🇿🇦 [BL] Сервер 213
+    public-key: tmzm3LLGT2PtgDh-mUrJxVSaUKWOHsFLR66U1I8DDEM
+    short-id: 1cc933544e5a3344
+- name: Diversan|🇿🇦 [BL] Сервер 192
   type: vless
   server: 217.217.207.16
   port: 52014
@@ -27,7 +27,35 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: Diversan|🇧🇩 [BL] Сервер 241
+- name: Diversan|🇩🇪 [BL/AI] Сервер 221
+  type: vless
+  server: 151.242.147.246
+  port: 51232
+  uuid: 588e0a5a-ef19-46c1-813e-c8680905bb73
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: convertvideo123.online
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: d65__PaXZYRNK299s5gQ2ZZGud1Crc72Xx9_Y-zrS1I
+    short-id: f651e2ef48d492ad
+- name: Diversan|🇩🇪 [BL/AI] Сервер 222
+  type: vless
+  server: 109.176.91.137
+  port: 443
+  uuid: 588e0a5a-ef19-46c1-813e-c8680905bb73
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: convertvideo123.online
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: d65__PaXZYRNK299s5gQ2ZZGud1Crc72Xx9_Y-zrS1I
+    short-id: f651e2ef48d492ad
+- name: Diversan|🇧🇩 [BL] Сервер 279
   type: vless
   server: 155.117.215.16
   port: 52014
@@ -41,35 +69,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: Diversan|🇮🇳 [BL] Сервер 347
-  type: vless
-  server: 155.117.141.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: Diversan|🇺🇸 [BL] Сервер 355
-  type: vless
-  server: 38.91.106.78
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: Diversan|🇨🇱 [BL] Сервер 361
+- name: Diversan|🇨🇱 [BL] Сервер 375
   type: vless
   server: 207.210.103.16
   port: 52014
@@ -83,21 +83,21 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: Diversan|🇩🇪 [BL] Сервер 411
+- name: Diversan|🇪🇪 [BL] Сервер 413
   type: vless
-  server: 152.53.198.117
+  server: 144.31.172.157
   port: 443
-  uuid: 0a0f5105-92d5-4718-97f3-3c8818490032
+  uuid: 04ba63b1-be37-4feb-b7b4-d1cba7b94e15
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: www.tesla.com
+  servername: git.wetkiss.ru
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: g_pecjKJRPvpZJMYpacMN_Dz1_h5i8gVZtJZJrS2JQE
-    short-id: a1b2c3d4e5f60718
-- name: Diversan|🇺🇸 [BL] Сервер 412
+    public-key: NIcKKR3vzjGF-VfOr7WATFr_PhiV3StVl3gaxy8LExA
+    short-id: d27809ab7c93561d
+- name: Diversan|🇺🇸 [BL] Сервер 416
   type: vless
   server: 137.175.100.108
   port: 443
@@ -111,104 +111,7 @@ proxies:
   reality-opts:
     public-key: FW8vs23wRi1U9TUcuDWELyiZYjbmHjOwc1GEojlnK0s
     short-id: 138b8b7095503302
-- name: Diversan|🇺🇸 [BL] Сервер 413
-  type: vless
-  server: 38.209.64.214
-  port: 443
-  uuid: 485829d2-c6eb-4bb3-8bda-8908eb788111
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: gateway.icloud.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 4J4L04NXFR0OsaPmIxEY9v_y9L8n4h9f8cyHLiw9pWk
-    short-id: 3ca6567e259adc8f
-- name: Diversan|🇺🇸 [BL] Сервер 414
-  type: vless
-  server: 154.17.21.235
-  port: 35795
-  uuid: fa973e3e-6f64-4369-a62d-400be9c9264d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: www.apple.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: WWxMGvyz48PsV4CbPiZGtlJ2-5oRumfnQcY2sUtNIxs
-    short-id: 88b4157d98d29e28
-- name: Diversan|🇬🇧 [BL] Сервер 454
-  type: vless
-  server: 140.225.209.136
-  port: 24443
-  uuid: 0d9f2665-9672-40a0-9bf8-3c7e551ffe6b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cdn.onecloudstream.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
-    short-id: 630ef6ed156efe69
-- name: Diversan|🇺🇸 [BL] Сервер 492
-  type: vless
-  server: 2.27.197.1
-  port: 443
-  uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 1.1.1.1
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-    short-id: db04ce8bdb8900f1
-- name: Diversan|🇸🇪 [BL] Сервер 495
-  type: vless
-  server: 144.31.179.112
-  port: 2053
-  uuid: 3be8be9d-5afc-481b-966f-ab683914ce59
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: www.samsung.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
-    short-id: cc981b746a300649
-- name: Diversan|🇸🇪 [BL] Сервер 496
-  type: vless
-  server: 144.31.179.135
-  port: 2053
-  uuid: 3be8be9d-5afc-481b-966f-ab683914ce59
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: www.samsung.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
-    short-id: cc981b746a300649
-- name: Diversan|🇺🇸 [BL] Сервер 514
-  type: vless
-  server: 192.255.149.219
-  port: 443
-  uuid: 9346a2f7-193d-4a9f-a64a-2386f530068e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: www.cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk
-    short-id: 96c3071ad2ae0e73
-- name: Diversan|🇯🇵 [BL] Сервер 539
+- name: Diversan|🇯🇵 [BL] Сервер 421
   type: vless
   server: 35.213.73.162
   port: 443
@@ -222,73 +125,31 @@ proxies:
   reality-opts:
     public-key: 6UNSN4hLXOl_meGB4VbOLvV8MdrJex-UqTrfQ2iT2xY
     short-id: a93c74ba2bd41e5f
-- name: Diversan|🇯🇵 [BL] Сервер 540
+- name: Diversan|🇬🇧 [BL] Сервер 445
   type: vless
-  server: 43.167.222.161
-  port: 8443
-  uuid: cc3e05f7-7971-4e82-bf03-f02feee5bb56
+  server: 140.225.209.136
+  port: 24443
+  uuid: 0d9f2665-9672-40a0-9bf8-3c7e551ffe6b
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: www.cloudflare.com
+  servername: cdn.onecloudstream.com
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: mXhU1DPXD32ff2fenSVr87c-SvWcbXgdaPNVoNMT8AY
-    short-id: 0123456789abcdef
-- name: Diversan|🇺🇸 [BL] Сервер 541
+    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
+    short-id: 630ef6ed156efe69
+- name: Diversan|🇷🇸 [BL] Сервер 584
   type: vless
-  server: 192.204.39.35
-  port: 443
-  uuid: cff8a6c7-0a3f-44b1-a933-6cdf7c33e344
+  server: 87.86.210.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: www.amazon.com
+  servername: cloudflare.com
   flow: xtls-rprx-vision
-  client-fingerprint: firefox
+  client-fingerprint: random
   reality-opts:
-    public-key: 2qI9UnDWuu_nPLZ-00Amu-Kj4eWK5wvL19p96HWMUT4
-    short-id: 24aec0f90c10846c
-- name: Diversan|🇺🇸 [BL] Сервер 545
-  type: vless
-  server: 217.156.49.65
-  port: 443
-  uuid: 8a5b9c7c-669e-4bc4-b163-9ef0629027c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: www.amazon.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: mA-WWKB9AMzUj8CIJVAwVWN0vE23iXHiVdWbulyppRE
-    short-id: 95e1d85b
-- name: Diversan|🇬🇧 [BL] Сервер 550
-  type: vless
-  server: 45.147.159.56
-  port: 443
-  uuid: c9c623f7-3e54-496d-beea-112ec6b506da
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: mama1a.baklajann.ru
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  network: xhttp
-- name: Diversan|🇺🇸 [BL] Сервер 589
-  type: vless
-  server: 144.225.240.85
-  port: 443
-  uuid: 755fc463-e20f-40ee-88c6-2783f85da778
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: fin.linkroute.ru
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
-    short-id: a1b2c3d4e5f6
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5

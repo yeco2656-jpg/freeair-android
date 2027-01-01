@@ -20,13 +20,6 @@ sniffer:
       - 443
       - 8443
 proxy-providers:
-  ariyan:
-    type: file
-    path: ./providers/ariyan.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
   barryfar:
     type: file
     path: ./providers/barryfar.yaml
@@ -37,6 +30,13 @@ proxy-providers:
   chengaopan:
     type: file
     path: ./providers/chengaopan.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  clashsuburl:
+    type: file
+    path: ./providers/clashsuburl.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -65,6 +65,20 @@ proxy-providers:
   komeiji:
     type: file
     path: ./providers/komeiji.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  mfuu:
+    type: file
+    path: ./providers/mfuu.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  mfuuv2:
+    type: file
+    path: ./providers/mfuuv2.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -118,9 +132,9 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
-  shaoyou:
+  solispirit_ss:
     type: file
-    path: ./providers/shaoyou.yaml
+    path: ./providers/solispirit_ss.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -156,6 +170,13 @@ proxy-providers:
   xyfqzy:
     type: file
     path: ./providers/xyfqzy.yaml
+    health-check:
+      enable: false
+      url: https://www.google.com/generate_204
+      interval: 600
+  zxcursed:
+    type: file
+    path: ./providers/zxcursed.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -440,13 +461,15 @@ proxy-groups:
   lazy: true
   expected-status: 204
   use:
-  - ariyan
   - barryfar
   - chengaopan
+  - clashsuburl
   - diversan
   - ermaozi
   - hautuiye
   - komeiji
+  - mfuu
+  - mfuuv2
   - multiproxy
   - nodetoolbox
   - nomorewalls
@@ -454,12 +477,13 @@ proxy-groups:
   - openproxylist
   - pawdroid
   - proxypool
-  - shaoyou
+  - solispirit_ss
   - solispirit_vmess
   - splatedk
   - subcrawler
   - tgparse
   - xyfqzy
+  - zxcursed
   proxies: []
 - name: GoogleUS
   type: url-test
@@ -473,13 +497,15 @@ proxy-groups:
   filter: "(?i:美国|united states|usa|(?<![A-Za-z])US(?![A-Za-z]))"
   exclude-filter: Mieru|52889|Zhuhai\|US
   use:
-  - ariyan
   - barryfar
   - chengaopan
+  - clashsuburl
   - diversan
   - ermaozi
   - hautuiye
   - komeiji
+  - mfuu
+  - mfuuv2
   - multiproxy
   - nodetoolbox
   - nomorewalls
@@ -487,12 +513,13 @@ proxy-groups:
   - openproxylist
   - pawdroid
   - proxypool
-  - shaoyou
+  - solispirit_ss
   - solispirit_vmess
   - splatedk
   - subcrawler
   - tgparse
   - xyfqzy
+  - zxcursed
   - sec_alvinwiki
   - sec_amirvoid
   - sec_ariyan

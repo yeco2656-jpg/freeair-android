@@ -1,0 +1,9 @@
+proxies:
+- name: Mfuu|🇺🇸 北美地区 V2CROSS.COM
+  type: ss
+  server: 169.197.141.221
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true

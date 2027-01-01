@@ -40,3 +40,15 @@ proxies:
   username: alvin9999.com
   password: alvin9999.com
   multiplexing: MULTIPLEXING_LOW
+- name: 官方|🇫🇷 法国 巴黎 · Hysteria · 33221 · 70.191
+  type: hysteria
+  server: 62.210.70.191
+  port: 33221
+  skip-cert-verify: true
+  auth-str: dongtaiwang.com
+  sni: bing.com
+  alpn:
+  - h3
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
