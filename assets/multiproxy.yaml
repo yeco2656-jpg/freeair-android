@@ -1,32 +1,16 @@
 proxies:
-- name: 4n0nymou3|🇳🇱 111 - NL - VMess/TLS - 11371
-  type: vmess
-  server: 95.155.131.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: '4n0nymou3|🇬🇧 #32'
+  type: vless
+  server: 141.0.187.228
+  port: 2083
+  uuid: 71b9b927-f2bd-4443-bd61-85518410be69
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 4n0nymou3|🇰🇷 966 - KR - VMess/TLS - 11371
-  type: vmess
-  server: 31.56.102.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: '4n0nymou3|🇫🇮 #3'
-  type: hysteria2
-  server: 95.85.251.241
-  port: 443
-  password: 8e45bf00-1479-42fc-93b4-2afea7940557
-  skip-cert-verify: true
-  sni: fi.sk33t.lol
-  alpn:
-  - h3
+  servername: speedtestmark.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 141.0.187.228

@@ -20,13 +20,6 @@ sniffer:
       - 443
       - 8443
 proxy-providers:
-  ariyan:
-    type: file
-    path: ./providers/ariyan.yaml
-    health-check:
-      enable: false
-      url: https://www.google.com/generate_204
-      interval: 600
   barryfar:
     type: file
     path: ./providers/barryfar.yaml
@@ -454,7 +447,6 @@ proxy-groups:
   lazy: true
   expected-status: 204
   use:
-  - ariyan
   - barryfar
   - chengaopan
   - clashsuburl
@@ -489,7 +481,6 @@ proxy-groups:
   filter: "(?i:美国|united states|usa|(?<![A-Za-z])US(?![A-Za-z]))"
   exclude-filter: Mieru|52889|Zhuhai\|US
   use:
-  - ariyan
   - barryfar
   - chengaopan
   - clashsuburl

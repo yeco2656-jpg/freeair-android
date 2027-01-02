@@ -1,8 +1,1 @@
-proxies:
-  - name: "Komeiji|香港|非代理·广播|01"
-    type: ss
-    server: 189.24.64.89
-    port: 2083
-    cipher: chacha20-ietf-poly1305
-    password: BlVvk95dnon/ucoERBhqow==
-    udp: true
+proxies: []

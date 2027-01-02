@@ -1,204 +1,33 @@
 proxies:
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '20'
-  name: XYFQZY|🇺🇸US - udptoos.com
-  obfs: ''
-  port: '20022'
-  protocol: udp
-  server: 137.175.82.42
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria
-  up: '20'
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '55'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #2'
-  obfs: ''
-  port: '25673'
-  protocol: ''
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria
-  up: '11'
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '55'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #3'
-  obfs: ''
-  port: '25671'
-  protocol: ''
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: '11'
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '20'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #5'
-  obfs: ''
-  port: '25674'
-  protocol: ''
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: '20'
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '55'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #8'
-  obfs: ''
-  port: '25672'
-  protocol: ''
-  server: 137.175.82.43
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: '11'
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '20'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #9'
-  obfs: ''
-  port: '25674'
-  protocol: ''
-  server: 38.174.184.195
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria
-  up: '20'
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '55'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #10'
-  obfs: ''
-  port: '45678'
-  protocol: ''
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria
-  up: '11'
-- cipher: chacha20-ietf-poly1305
-  name: XYFQZY|🇳🇱NL - udptoos.com
-  password: bAXUAxdMDugtgSGpm2JAzD
-  port: '21853'
-  server: 213.109.147.121
-  type: ss
-  udp: true
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '55'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #13'
-  obfs: ''
-  port: '25671'
-  protocol: ''
-  server: 137.175.82.42
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria
-  up: '11'
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '100'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #14'
-  obfs: ''
-  port: '35678'
-  protocol: ''
-  server: 204.202.24.20
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria
-  up: '100'
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '55'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #15'
-  obfs: ''
-  port: '25673'
-  protocol: ''
-  server: 137.175.82.44
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: '11'
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    path:
-    - /api/v1/stream
-  name: XYFQZY|🇩🇪DE - udptoos.com
-  network: http
-  port: '80'
-  server: grs2.camellora1.ir
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-  xudp: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: XYFQZY|🇪🇪EE - udptoos.com
-  network: xhttp
-  port: '8443'
-  server: 132.243.65.220
-  servername: ee3.relayhub.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
-  xudp: true
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '20'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #18'
-  obfs: ''
-  port: '35678'
-  protocol: ''
-  server: 204.202.24.21
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria
-  up: '20'
-- cipher: aes-256-gcm
-  name: 'XYFQZY|🇺🇸US - udptoos.com #20'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: '19999'
-  server: 169.197.141.149
-  type: ss
-  udp: true
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '55'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #21'
-  obfs: ''
-  port: '25672'
-  protocol: ''
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: '11'
+  - cipher: chacha20-ietf-poly1305
+    name: "XYFQZY|🇳🇱NL - udptoos.com"
+    password: bAXUAxdMDugtgSGpm2JAzD
+    port: '21853'
+    server: 213.109.147.121
+    type: ss
+    udp: true
+  - alpn:
+    - h2
+    - http/1.1
+    client-fingerprint: chrome
+    encryption: none
+    name: "XYFQZY|🇪🇪EE - udptoos.com"
+    network: xhttp
+    port: '8443'
+    server: 132.243.65.220
+    servername: ee3.relayhub.icu
+    tls: true
+    type: vless
+    udp: true
+    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+    xhttp-opts:
+      mode: packet-up
+      path: /connect
+    xudp: true
+  - cipher: aes-256-gcm
+    name: "XYFQZY|🇺🇸US - udptoos.com #20"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: '19999'
+    server: 169.197.141.149
+    type: ss
+    udp: true

@@ -34,16 +34,6 @@ proxies:
   client-fingerprint: firefox
   servername: 1.1.1.1
   name: ClashSubURL|美国_犹他州_01
-- type: vmess
-  server: 38.91.100.217
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: ClashSubURL|美国_纽约州_03
 - type: vless
   server: 82.41.162.99
   port: 443
@@ -61,13 +51,6 @@ proxies:
     path: /b8781628721c
     host: 19636dx.pl15.hollins.pics
   name: ClashSubURL|瑞典_乌普萨拉省_01
-- type: ss
-  server: 213.109.147.121
-  port: 21853
-  cipher: chacha20-ietf-poly1305
-  password: bAXUAxdMDugtgSGpm2JAzD
-  udp: true
-  name: ClashSubURL|荷兰_NorthHolland_01
 - type: vless
   server: 82.22.41.57
   port: 443
@@ -96,19 +79,6 @@ proxies:
   client-fingerprint: random
   servername: cloudflare.com
   name: ClashSubURL|美国_纽约州_05
-- type: vless
-  server: 95.155.131.115
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  servername: cloudflare.com
-  name: ClashSubURL|荷兰_北荷兰省_01
 - type: vless
   server: 47.251.172.5
   port: 443

@@ -24,72 +24,39 @@ profile:
   store-selected: true
   store-fake-ip: true
 proxies:
-- name: Ariyan|🇩🇪@v2ray_configs_pools🎖سرور3
-  type: ss
-  server: 47.87.185.136
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
-  skip-cert-verify: true
-- name: BarryFar|US 🇺🇸 | @jojo_config | 876D58
-  type: vmess
-  server: 31.56.102.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: BarryFar|🇳🇱NL-🚀@VPNine1
+- name: 'BarryFar|@FarazV2ray #14'
   type: vless
-  server: 95.155.131.115
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: 82.22.41.57
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: cloudflare.com
+  servername: usher.ttvnw.net
   flow: xtls-rprx-vision
   client-fingerprint: chrome
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    path:
-    - /x
-  name: Chengaopan|🇺🇸US_5|3.4MB/s
-  network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: false
-  tls: false
-  type: vmess
+    public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
+    short-id: db6c5ea1b87e1f59
+- name: BarryFar|🇫🇷01
+  type: ss
+  server: 169.58.46.72
+  port: 8388
+  cipher: aes-256-gcm
+  password: rkNqU6U3TSbqsET81+XXz2omLJrPEStpZrO4+waMn2c=
   udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-  xudp: true
-- alterId: '0'
+  skip-cert-verify: true
+- alterId: 0
   cipher: auto
-  name: Chengaopan|🇵🇹PT_1|1.7MB/s
-  network: tcp
+  name: Chengaopan|🇺🇸 美国 | USA 11
   port: 1270
-  server: 185.222.203.17
+  server: 38.91.100.217
   servername: xmfhlpy.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
 - type: ss
   server: 169.197.141.149
   port: 19999
@@ -125,16 +92,6 @@ proxies:
   client-fingerprint: firefox
   servername: 1.1.1.1
   name: ClashSubURL|美国_犹他州_01
-- type: vmess
-  server: 38.91.100.217
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: ClashSubURL|美国_纽约州_03
 - type: vless
   server: 82.41.162.99
   port: 443
@@ -152,13 +109,6 @@ proxies:
     path: /b8781628721c
     host: 19636dx.pl15.hollins.pics
   name: ClashSubURL|瑞典_乌普萨拉省_01
-- type: ss
-  server: 213.109.147.121
-  port: 21853
-  cipher: chacha20-ietf-poly1305
-  password: bAXUAxdMDugtgSGpm2JAzD
-  udp: true
-  name: ClashSubURL|荷兰_NorthHolland_01
 - type: vless
   server: 82.22.41.57
   port: 443
@@ -188,19 +138,6 @@ proxies:
   servername: cloudflare.com
   name: ClashSubURL|美国_纽约州_05
 - type: vless
-  server: 95.155.131.115
-  port: 52014
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  servername: cloudflare.com
-  name: ClashSubURL|荷兰_北荷兰省_01
-- type: vless
   server: 47.251.172.5
   port: 443
   udp: true
@@ -214,7 +151,24 @@ proxies:
   servername: www.intel.com
   skip-cert-verify: true
   name: ClashSubURL|美国_加州_19
-- name: Diversan|🇵🇹 [WL] Сервер 5
+- name: Diversan|🇳🇱 [WL] Сервер 2
+  type: vless
+  server: 31.177.111.173
+  port: 443
+  uuid: 98582180-51b5-4d51-88c7-a6b56ad9217c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: sigmacaspi.com
+  client-fingerprint: qq
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /2deee175bc8715b3ws
+    headers:
+      Host: sigmacaspi.com
+- name: Diversan|🇵🇹 [WL] Сервер 10
   type: vless
   server: 185.222.203.16
   port: 52014
@@ -228,222 +182,111 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: Diversan|🇷🇺 [WL] Сервер 37
+- name: Diversan|🇳🇱 [BL] Сервер 92
   type: vless
-  server: 95.129.236.176
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cdn.playremote.stream
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
-- name: Diversan|🇫🇮 [WL/AI] Сервер 53
-  type: vless
-  server: 159.194.244.131
-  port: 443
-  uuid: 421a2938-9450-0003-8631-8a9955f47138
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: box.lotosvpn.com
-  client-fingerprint: edge
-  alpn:
-  - h2
-  network: grpc
-  grpc-opts:
-    grpc-service-name: UpdateService
-- name: Diversan|🇷🇴 [BL] Сервер 185
-  type: vless
-  server: 82.148.239.211
-  port: 443
-  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: de10-ru.node.aleque-cdn.net
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /entry/aleque/de10
-    headers:
-      Host: 82.148.239.211
-- name: Diversan|🇩🇪 [BL/AI] Сервер 195
-  type: vless
-  server: 217.60.187.14
-  port: 443
-  uuid: fbc1ecbf-bebf-4c7e-aca4-e49eb9979be3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ger.milas.click
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: pJpaRasoceUeRDJTXEZNnKT3yW5IocPXudB_B7_rBR0
-    short-id: 4fa44664f6a566d3
-- name: Diversan|🇬🇧 [BL] Сервер 338
-  type: vless
-  server: 5.222.245.183
+  server: 144.31.173.195
   port: 8443
-  uuid: 7acfbdc8-7065-475a-8320-955f39e0a3c4
+  uuid: 8f3e293d-4462-46c5-b5f4-c263ca889d93
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: static.11.15.98.91.clients.your-server.de
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-- name: Diversan|🇵🇪 [BL] Сервер 409
-  type: vless
-  server: 82.47.13.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: Diversan|🇿🇦 [BL] Сервер 413
-  type: vless
-  server: 217.217.207.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: Diversan|🇺🇸 [BL] Сервер 431
-  type: vless
-  server: 38.209.64.214
-  port: 443
-  uuid: 485829d2-c6eb-4bb3-8bda-8908eb788111
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: gateway.icloud.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 4J4L04NXFR0OsaPmIxEY9v_y9L8n4h9f8cyHLiw9pWk
-    short-id: 3ca6567e259adc8f
-- name: Diversan|🇸🇬 [BL] Сервер 438
-  type: vless
-  server: 134.209.100.253
-  port: 443
-  uuid: defe027c-1f00-417a-9417-0b74151b7db9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: www.cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: gy-cyFwu_qIvPE6KI4FM466KD2TOZgr9pTSmxT5JlXY
-    short-id: 1a3ecc610f3960ad
-- name: Diversan|🇵🇱 [BL] Сервер 465
-  type: vless
-  server: 82.22.41.57
-  port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: usher.ttvnw.net
+  servername: ligastavok.ru
   flow: xtls-rprx-vision
   client-fingerprint: chrome
   reality-opts:
-    public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
-    short-id: db6c5ea1b87e1f59
-- name: Diversan|🇯🇵 [BL] Сервер 473
+    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
+    short-id: f28145401b4f633a
+- name: Diversan|🇪🇪 [BL] Сервер 254
   type: vless
-  server: 141.11.138.36
-  port: 443
-  uuid: a06acf13-33f2-4c78-bb0d-78d054e8e223
+  server: 141.0.187.228
+  port: 2083
+  uuid: 71b9b927-f2bd-4443-bd61-85518410be69
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: gateway.icloud.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: ZRDHK8b7p9OY-9M3PsTeWQR4zdDVib0S7rMIpH4IPyU
-    short-id: b7f66c21
-- name: Diversan|🇵🇱 [BL] Сервер 491
-  type: vless
-  server: 177.202.71.170
-  port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: plcdn-a1.msemse.ru
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
-    short-id: 58b281371fb21d07
-- name: Diversan|🇬🇧 [BL] Сервер 603
-  type: vless
-  server: 45.147.159.56
-  port: 443
-  uuid: da4b7a34-2382-4d87-a37c-835fb9e4e3db
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: mama1a.baklajann.ru
+  servername: speedtestmark.com
   client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  network: xhttp
-- name: Diversan|🇷🇴 [BL/AI] Сервер 611
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 141.0.187.228
+- name: Diversan|🇺🇸 [BL] Сервер 396
   type: vless
-  server: 82.41.119.247
-  port: 8443
-  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+  server: 146.75.37.242
+  port: 443
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: cdn-static.aleque-cdn.net
+  servername: anecdotal-part.video-streams.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: anecdotal-part.video-streams.org
+- name: Diversan|🇺🇸 [BL] Сервер 397
+  type: vless
+  server: 140.248.149.242
+  port: 443
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: anecdotal-part.video-streams.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: anecdotal-part.video-streams.org
+- name: Diversan|🇪🇪 [BL] Сервер 455
+  type: vless
+  server: 89.105.212.7
+  port: 443
+  uuid: f05abbe5-07a0-423b-b80f-a68bafda56e0
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: metrics.wetkiss.ru
+  flow: xtls-rprx-vision
   client-fingerprint: firefox
+  reality-opts:
+    public-key: NIcKKR3vzjGF-VfOr7WATFr_PhiV3StVl3gaxy8LExA
+    short-id: d27809ab7c93561d
+- name: Diversan|🇪🇪 [BL] Сервер 469
+  type: vless
+  server: 144.31.172.12
+  port: 24443
+  uuid: 88bd71c3-78ec-41a4-b250-f8b8e6fe7071
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cdn.onecloudstream.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
+    short-id: 630ef6ed156efe69
+- name: Diversan|🇨🇿 [BL] Сервер 554
+  type: vless
+  server: 153.76.190.31
+  port: 2083
+  uuid: d65fb384-5029-4edf-bdc7-0f5960600e3d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speedtestmark.com
+  client-fingerprint: chrome
   alpn:
   - http/1.1
   network: ws
   ws-opts:
-    path: /entry/aleque/xzone
+    path: /vless-ws
     headers:
-      Host: cdn-static.aleque-cdn.net
-- name: Diversan|🇫🇷 [BL/AI] Сервер 612
-  type: vless
-  server: 179.253.173.51
-  port: 10018
-  uuid: 5fdf3491-03cf-42fc-bee6-e01769ee3010
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: a.safepathh.uk
-  flow: xtls-rprx-vision
-  client-fingerprint: qq
-  alpn:
-  - h2
-  - http/1.1
-- name: Diversan|🇷🇴 [BL] Сервер 655
+      Host: 153.76.190.31
+- name: Diversan|🇷🇴 [BL] Сервер 635
   type: vless
   server: 172.111.130.7
   port: 52014
@@ -457,63 +300,6 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.random.0rtt.GdOIY4aWLxkAK8IFF4mpehETCloYQkfBBkEFKuetTKyo41qDNiygh7CUFNc50doXUJu4hIyK-oWG-MgjMrQZRzkJBKqmGdK_QxiDSERyYYak8_usliZfy1Bs7nYYcaUgBPB2HoE_FXxjKmOdPHMSESh4XLcj49S5-3yCDIwn7wJQTxNixPPEsIGRlRVlayyeO2ebRXwCynSXmCCCAA2QN1cTN-tb7SKlVuexDDI_bHsgmjJkyOXCRrV6uQqtkgAFdPYn88IVnOU7xXqmu7V7U1ckw9uu9Zc3p7tgIYiRr6JF4napPskDVLlNIPrL-yMzmJjDlzgphHJTJaACGhF_fEKgzky5ipgavFsik3ynPjfMFjtwmIkPYlqN6qRPZmulaKkVjrOUFMK6hzQAI2l06NUec2Q8YixRUBopc-Vc5SCkakPCzCQg9ygkSfyV2IwQI6Gc-iZLw1sk7mRZyRhHVbFu0nyZgFiM8ZWujoR1SgYVQQJX_2VCtJjGG3C77YBx8KAcr-KAN9q-fEMiHSrOfJsG6mDN-bHOwOhpESA3-jhshQQW-GKGnecMQGibh0iE-qC3z9ugpdE3KeFpzYHH4lJ2zYelDntS53Wd9JI44RtptnOlHruC8YZ9bxKfSQqBwyoF9ve1EKJsuzaCydOVhKpm88lEyXdf4uC9hpRswwxCBCc87xqVAgdcB5SqSmSfUAwcbRCmeyq8oNYF8WaV9NEqisgbijlYrBOekpxIxdADf7E-m5ZMbRu8GMBWnkiWGQdOtpMlHpUnv8c8x3qlMDkspvY5TleN9bmHphOssxYDJgYfJ1EW5RLAWmYVXokPl1WuSahRxgyENyMFewPMl3m5slBZnXaY4Sa05QZbf5mMZxiSxPtYSmEJxOJE7tFCkoF_tXFMXkc3tTuzF1Ohs9QA6qjN5Rms_3dPd3V_OiEkhqIQoFW0PgZWy-VuxHt_jVI9q5muXjIxU8lJAzgBnhZlIjILqnNSRnETY3dY2Fol1cwtLht-r5CzFqw9FWcYJBvPA1ib_7pxYNRq9-yMM8XB0eeStxdvB-GMqOxGXQuvrKWamdcmCwSbo4dYxXiBAzqV6uwTIoSp44w2kpSMkQdiVoI6AoVLsHNf2Da-n6OiePG7fkJi8IVUR6S-r7lRtuVn-wpBNSJVPHtv1iSAWsNEeEwPRLcT71yv3gsBF9MQWbx_zDtP0FNajlQEPJGt-SsZqstxoJjOgXKxitUmHyDDegK7x_sB0Lw_AgUaD8Y102Cr4nulwIuPO4mxa2gI_ze-IxJ8JegG3vd__YK11merHfaBo-tfNvpmu2Mr6WArIaWxp2lJHwq74RyWJJOs1-o9IVWhdLYUgIclUZGC9gwxjDtzUiw7hfAK-BW0F0k7qlAYIDlRa5A9WVDNQfl7LqNGiSGrMGE-i7q7EuW5Vtc7YGy2MUoTbpiqc5McuWulFBsM_RIKyyZ1zSe10mC1xhAbc6I095IePfwhHdawsgS34ceCqzHOb9y066JYqFu6VbpccSAQlTkLcvMWxFud2ouHbw35PpciJEIdisdS8foRDTeBGUGRbhOnhcqZ0J4
-  fingerprint: cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e
-  name: Ermaozi|🇩🇪DE_1|2.5MB/s
-  network: xhttp
-  port: 443
-  server: 90.98.13.151
-  servername: Www.office.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0a78f93f-2fd9-4e98-af61-1f5f4c08dc21
-  xhttp-opts:
-    host: myron.global.ssl.fastly.net
-    mode: packet-up
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: Ermaozi|🇺🇸US_41|1.8MB/s
-  port: 11371
-  server: 31.56.102.33
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  encryption: mlkem768x25519plus.native.0rtt.rbhFdIHGKXpkijBkGcCosIyruqVKBYienxI5cGKvsBHAvmJAWgE_uBcqwyqN_iJKWUaS5AoEHNoAFggnZzggC4W5P4O5W8N-X8goeILFI1AfyChoTMaJRJQ2IIsBDFlxH1SgtXEXmKUm8GiYJRB5ZLGIqHS3w0ZNJFY4CPahxlBljQK0jOpbzuAM0Kx8wlRrUgqglBkvAXxL9ph-hjt9xQJnbmaGoOcFRYvA6beh_cSZCltcMZGLcKhukvBt_YWT0fkLiOPH5ocKmrxvWmU8pNAPm4Mm-zkZWRW6hwqapsuNH8wrOikNsaG8zPiu8aOmSJV0iRSiCIFW8FalXDOd6XO0U4sg6qHCZOdauBGPYbsXftKeznEGkZnE0Wg37EgEd3tX_qCzbxuieMpiq0fHoTBUD_Oyf6uMHxEYJQMPr8rNhQcKG4mMjIWMfVZnBSmIbtg-E7WDFgZ4sGKsvmpN9PW1Ema8nyOhy3d1mUUknYwAiWuXndmuOAerMMl3zPEsjxZm3oNWCraJMHCpCVcbgJqzt9gSo4RhN_I7rdRbTotvGkoXmaVrEtsfO1l52qDGA1RqFUZa3zK6UqNyLpJE7rpBrHwyKXSzYkweEeSe1raeSnshtgsfsJbBByJEaUmQlHg7xgap23wtFKImdcSiakA6N6cO76qntoV74huuMLvJx6oVE4ZipDqPb7qFSIqcSAGtm4B637h9MUrMkFq9nsRl7bDPM8HB18e-pcmHvVY5qsmnqVcGa_GO6FsJGfmjKnd7pFwJquMGS4PAlfuxI8ly58uQaVl2SYkEs9UhvnbLt9HHyarKIMUtnDurvsGAHzVZPBEmDiezHPCLKhcKYbHBaUXIMVNieMeY39o7bCBgElEYSuRvhUPFpRqnVwZ7lmNGifqIavl3vEsUwvycb5KBTLuJYKZ6YaSUPXqUWTNe4oyUHvJtbfsErFa257HHx5jNxUczR4KEiygXw9LPiqWiRQKjDTucjwfCsTWqEAk9YXiYwFqBp4MLfHFtX4m7LhE64MUbQrIIPJwhsoVur_PAklG-gflYRXURAEIjtNtSB2KZvdc0VKdvT7WCrLjF3vkQMlVsK0xs6-ZkLJrKgLhR4GioqyGRkVt541NJnri8BCgQrplKuoUuGrwgZmpCBhJyOXsQdfa1OAee8EejjCmFpCRi25uziPqAWmNOWrEkulXKXra1-kqFEOS_D3aLHCsVEwytRvvKRKKwpHmrM6wNqvlg4hAeNOhs4hSb25zOnPeTt-tfTjYn9sYY1fJcAClGiJuqOFW24QNsovlrZCGB4awmiXFZwjGJNiduOGDHPMME1lmaLfuYJNc5QRMmIzQDFHBQ80MdACGA9gIIb-pqi0lqHde7VfskM7SYDkMywyiq_jyLSCgOXwJkj5JsvyJ86MlT3HEf53KgO5uGadqlPOgOxKdZtBfDQLB_CzmHz6t63lodgCh4p7GEeaK10KVHp2hdsTutShmksXQ9SMDBuPbGV1N1eyZVhOeNH0cPnOQqW3JjZGoXYMdXrwg7VTRuzNUB9YTQi5TVScZr8tMyK1sn8Kt2_WXdKZbl-gA
-  name: Ermaozi|🇸🇪SE_1|1.4MB/s
-  network: xhttp
-  port: 443
-  server: 198.202.24.70
-  servername: api.sk33t.lol
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8e45bf00-1479-42fc-93b4-2afea7940557
-  xhttp-opts:
-    host: api.sk33t.lol
-    mode: packet-up
-    no-grpc-header: true
-    path: /assets/app.38a2f1.js
-    seq-placement: path
-    session-length: 24-32
-    session-placement: path
-    session-table: hex
-    uplink-http-method: GET
-    x-padding-bytes: 36-96
-    x-padding-header: X-Correlation-Id
-    x-padding-method: tokenish
-    x-padding-obfs-mode: true
-    x-padding-placement: header
-  xudp: true
 - alterId: 0
   cipher: auto
   name: Ermaozi|🇺🇸 美国 | USA 11
@@ -538,6 +324,22 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
+- name: Ermaozi|🇵🇱 波兰 | POL
+  server: 82.41.162.99
+  port: 443
+  type: vless
+  uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
+  tls: true
+  reality-opts:
+    public-key: ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM
+    short-id: 466cbc3ae8aac71c
+  servername: 19636dx.pl15.hollins.pics
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /b8781628721c
+    host: 19636dx.pl15.hollins.pics
+  udp: true
 - name: Hautuiye|🇺🇸 美国 | USA 11
   type: vmess
   server: 38.91.100.217
@@ -549,85 +351,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: Hautuiye|🇺🇸US_41|1.8MB/s
-  type: vmess
-  server: 31.56.102.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: Komeiji|日本|非代理·广播|01
+  type: anytls
+  server: 168.110.45.7
+  port: 8444
+  password: d97d007d55ba3d5ce8184c626c036550
   udp: true
-  tls: true
+  sni: www.bing.com
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: Komeiji|罗马尼亚|非代理·原生|01
-  type: vless
-  server: 82.148.239.211
-  port: 443
-  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-  udp: true
-  tls: true
-  servername: de10-ru.node.aleque-cdn.net
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /entry/aleque/de10
-    headers:
-      Host: de10-ru.node.aleque-cdn.net
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.random.0rtt.GdOIY4aWLxkAK8IFF4mpehETCloYQkfBBkEFKuetTKyo41qDNiygh7CUFNc50doXUJu4hIyK-oWG-MgjMrQZRzkJBKqmGdK_QxiDSERyYYak8_usliZfy1Bs7nYYcaUgBPB2HoE_FXxjKmOdPHMSESh4XLcj49S5-3yCDIwn7wJQTxNixPPEsIGRlRVlayyeO2ebRXwCynSXmCCCAA2QN1cTN-tb7SKlVuexDDI_bHsgmjJkyOXCRrV6uQqtkgAFdPYn88IVnOU7xXqmu7V7U1ckw9uu9Zc3p7tgIYiRr6JF4napPskDVLlNIPrL-yMzmJjDlzgphHJTJaACGhF_fEKgzky5ipgavFsik3ynPjfMFjtwmIkPYlqN6qRPZmulaKkVjrOUFMK6hzQAI2l06NUec2Q8YixRUBopc-Vc5SCkakPCzCQg9ygkSfyV2IwQI6Gc-iZLw1sk7mRZyRhHVbFu0nyZgFiM8ZWujoR1SgYVQQJX_2VCtJjGG3C77YBx8KAcr-KAN9q-fEMiHSrOfJsG6mDN-bHOwOhpESA3-jhshQQW-GKGnecMQGibh0iE-qC3z9ugpdE3KeFpzYHH4lJ2zYelDntS53Wd9JI44RtptnOlHruC8YZ9bxKfSQqBwyoF9ve1EKJsuzaCydOVhKpm88lEyXdf4uC9hpRswwxCBCc87xqVAgdcB5SqSmSfUAwcbRCmeyq8oNYF8WaV9NEqisgbijlYrBOekpxIxdADf7E-m5ZMbRu8GMBWnkiWGQdOtpMlHpUnv8c8x3qlMDkspvY5TleN9bmHphOssxYDJgYfJ1EW5RLAWmYVXokPl1WuSahRxgyENyMFewPMl3m5slBZnXaY4Sa05QZbf5mMZxiSxPtYSmEJxOJE7tFCkoF_tXFMXkc3tTuzF1Ohs9QA6qjN5Rms_3dPd3V_OiEkhqIQoFW0PgZWy-VuxHt_jVI9q5muXjIxU8lJAzgBnhZlIjILqnNSRnETY3dY2Fol1cwtLht-r5CzFqw9FWcYJBvPA1ib_7pxYNRq9-yMM8XB0eeStxdvB-GMqOxGXQuvrKWamdcmCwSbo4dYxXiBAzqV6uwTIoSp44w2kpSMkQdiVoI6AoVLsHNf2Da-n6OiePG7fkJi8IVUR6S-r7lRtuVn-wpBNSJVPHtv1iSAWsNEeEwPRLcT71yv3gsBF9MQWbx_zDtP0FNajlQEPJGt-SsZqstxoJjOgXKxitUmHyDDegK7x_sB0Lw_AgUaD8Y102Cr4nulwIuPO4mxa2gI_ze-IxJ8JegG3vd__YK11merHfaBo-tfNvpmu2Mr6WArIaWxp2lJHwq74RyWJJOs1-o9IVWhdLYUgIclUZGC9gwxjDtzUiw7hfAK-BW0F0k7qlAYIDlRa5A9WVDNQfl7LqNGiSGrMGE-i7q7EuW5Vtc7YGy2MUoTbpiqc5McuWulFBsM_RIKyyZ1zSe10mC1xhAbc6I095IePfwhHdawsgS34ceCqzHOb9y066JYqFu6VbpccSAQlTkLcvMWxFud2ouHbw35PpciJEIdisdS8foRDTeBGUGRbhOnhcqZ0J4
-  fingerprint: cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e
-  name: Komeiji|德国|非代理·原生|03
-  network: xhttp
-  port: 443
-  server: 90.98.13.151
-  servername: Www.office.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0a78f93f-2fd9-4e98-af61-1f5f4c08dc21
-  xhttp-opts:
-    host: myron.global.ssl.fastly.net
-    mode: packet-up
-  xudp: true
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  encryption: mlkem768x25519plus.native.0rtt.rbhFdIHGKXpkijBkGcCosIyruqVKBYienxI5cGKvsBHAvmJAWgE_uBcqwyqN_iJKWUaS5AoEHNoAFggnZzggC4W5P4O5W8N-X8goeILFI1AfyChoTMaJRJQ2IIsBDFlxH1SgtXEXmKUm8GiYJRB5ZLGIqHS3w0ZNJFY4CPahxlBljQK0jOpbzuAM0Kx8wlRrUgqglBkvAXxL9ph-hjt9xQJnbmaGoOcFRYvA6beh_cSZCltcMZGLcKhukvBt_YWT0fkLiOPH5ocKmrxvWmU8pNAPm4Mm-zkZWRW6hwqapsuNH8wrOikNsaG8zPiu8aOmSJV0iRSiCIFW8FalXDOd6XO0U4sg6qHCZOdauBGPYbsXftKeznEGkZnE0Wg37EgEd3tX_qCzbxuieMpiq0fHoTBUD_Oyf6uMHxEYJQMPr8rNhQcKG4mMjIWMfVZnBSmIbtg-E7WDFgZ4sGKsvmpN9PW1Ema8nyOhy3d1mUUknYwAiWuXndmuOAerMMl3zPEsjxZm3oNWCraJMHCpCVcbgJqzt9gSo4RhN_I7rdRbTotvGkoXmaVrEtsfO1l52qDGA1RqFUZa3zK6UqNyLpJE7rpBrHwyKXSzYkweEeSe1raeSnshtgsfsJbBByJEaUmQlHg7xgap23wtFKImdcSiakA6N6cO76qntoV74huuMLvJx6oVE4ZipDqPb7qFSIqcSAGtm4B637h9MUrMkFq9nsRl7bDPM8HB18e-pcmHvVY5qsmnqVcGa_GO6FsJGfmjKnd7pFwJquMGS4PAlfuxI8ly58uQaVl2SYkEs9UhvnbLt9HHyarKIMUtnDurvsGAHzVZPBEmDiezHPCLKhcKYbHBaUXIMVNieMeY39o7bCBgElEYSuRvhUPFpRqnVwZ7lmNGifqIavl3vEsUwvycb5KBTLuJYKZ6YaSUPXqUWTNe4oyUHvJtbfsErFa257HHx5jNxUczR4KEiygXw9LPiqWiRQKjDTucjwfCsTWqEAk9YXiYwFqBp4MLfHFtX4m7LhE64MUbQrIIPJwhsoVur_PAklG-gflYRXURAEIjtNtSB2KZvdc0VKdvT7WCrLjF3vkQMlVsK0xs6-ZkLJrKgLhR4GioqyGRkVt541NJnri8BCgQrplKuoUuGrwgZmpCBhJyOXsQdfa1OAee8EejjCmFpCRi25uziPqAWmNOWrEkulXKXra1-kqFEOS_D3aLHCsVEwytRvvKRKKwpHmrM6wNqvlg4hAeNOhs4hSb25zOnPeTt-tfTjYn9sYY1fJcAClGiJuqOFW24QNsovlrZCGB4awmiXFZwjGJNiduOGDHPMME1lmaLfuYJNc5QRMmIzQDFHBQ80MdACGA9gIIb-pqi0lqHde7VfskM7SYDkMywyiq_jyLSCgOXwJkj5JsvyJ86MlT3HEf53KgO5uGadqlPOgOxKdZtBfDQLB_CzmHz6t63lodgCh4p7GEeaK10KVHp2hdsTutShmksXQ9SMDBuPbGV1N1eyZVhOeNH0cPnOQqW3JjZGoXYMdXrwg7VTRuzNUB9YTQi5TVScZr8tMyK1sn8Kt2_WXdKZbl-gA
-  name: Komeiji|瑞典|非代理·广播|01
-  network: xhttp
-  port: 443
-  server: 198.202.24.70
-  servername: api.sk33t.lol
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8e45bf00-1479-42fc-93b4-2afea7940557
-  xhttp-opts:
-    host: api.sk33t.lol
-    mode: packet-up
-    no-grpc-header: true
-    path: /assets/app.38a2f1.js
-    seq-placement: path
-    session-length: 24-32
-    session-placement: path
-    session-table: hex
-    uplink-http-method: GET
-    x-padding-bytes: 36-96
-    x-padding-header: X-Correlation-Id
-    x-padding-method: tokenish
-    x-padding-obfs-mode: true
-    x-padding-placement: header
-  xudp: true
 - name: Komeiji|法国|非代理·广播|02
   server: 169.58.46.72
   port: 8388
   type: ss
   cipher: aes-256-gcm
   password: rkNqU6U3TSbqsET81+XXz2omLJrPEStpZrO4+waMn2c=
-- name: Komeiji|荷兰|代理·广播|01
+- name: Komeiji|荷兰|非代理·广播|01
   type: vless
   server: 153.70.230.18
   port: 4433
@@ -640,85 +378,108 @@ proxies:
   reality-opts:
     public-key: OtEa6-ZalxucIadAE-t3oClLdRS-pIxSCGDsYpPWjS4
     short-id: 322ee1a4154b5187
-- name: Komeiji|土耳其|VPN·广播|01
-  client-fingerprint: chrome
-  encryption: none
-  network: xhttp
+- name: Komeiji|美国|非代理·广播|01
+  type: vless
+  server: 2.27.197.1
   port: 443
-  server: 185.132.55.139
-  sub_tag: B007-260618
+  uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
+  udp: true
+  tls: true
+  servername: 1.1.1.1
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+- client-fingerprint: chrome
+  name: Komeiji|波兰|代理·广播|01
+  network: xhttp
+  port: 2053
+  server: 179.253.95.106
+  servername: streamlive.portal-guard.com
   tls: true
   type: vless
   udp: true
-  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
+  uuid: 786a8581-f9a3-4511-826f-8de315de4e52
   xhttp-opts:
-    headers:
-      Accept: application/vnd.api+json,+application/json,+text/plain,+*/*
-      Accept-Language: ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7
-      Cache-Control: no-cache
-      Pragma: no-cache
-    host: 185.132.55.139
-    mode: packet-up
-    path: /api/v4/media/session/poll
-    reuse-settings:
-      c-max-reuse-times: 128-256
-      h-keep-alive-period: 30
-      h-max-request-times: 600-1000
-      h-max-reusable-secs: 1800-3600
-      max-concurrency: 8-16
-      max-connections: '0'
-    seq-key: offset
-    seq-placement: query
-    session-key: media_sid
-    session-placement: path
-    uplink-data-key: X-Playback-Token
-    uplink-data-placement: header
-    uplink-http-method: GET
-    x-padding-bytes: 48-320
-    x-padding-key: q
-    x-padding-method: tokenish
-    x-padding-obfs-mode: true
-    x-padding-placement: query
+    host: streamlive.portal-guard.com
+    mode: auto
+    path: /assets/stream-7e92c4/
   xudp: true
-  packet-encoding: xudp
-  servername: 185.132.55.139
-- name: Komeiji|德国|代理·广播|02
-  server: 47.87.185.136
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: Komeiji|波兰|代理·广播|02
+  network: xhttp
+  port: 2053
+  server: 179.253.95.179
+  servername: streamlive.portal-guard.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
+  xhttp-opts:
+    host: streamlive.portal-guard.com
+    mode: auto
+    path: /assets/stream-7e92c4/
+  xudp: true
+- type: vless
+  name: Komeiji|英国|非代理·广播|01
+  server: 194.147.173.117
   port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-- name: 4n0nymou3|🇳🇱 111 - NL - VMess/TLS - 11371
-  type: vmess
-  server: 95.155.131.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  udp: true
+  tls: true
+  servername: uk1.connectsuite.org
+  sni: uk1.connectsuite.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+- client-fingerprint: firefox
+  name: Komeiji|荷兰|代理·广播|01
+  network: tcp
+  port: 443
+  server: 153.70.230.18
+  servername: media11139cff.juivert.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: ad2a3c5f-689a-437a-beae-768e96757c3f
+  xudp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: Komeiji|爱沙尼亚|代理·广播|01
+  network: xhttp
+  port: 8443
+  server: 132.243.65.220
+  servername: ee3.relayhub.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+  xudp: true
+- name: '4n0nymou3|🇬🇧 #32'
+  type: vless
+  server: 141.0.187.228
+  port: 2083
+  uuid: 71b9b927-f2bd-4443-bd61-85518410be69
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 4n0nymou3|🇰🇷 966 - KR - VMess/TLS - 11371
-  type: vmess
-  server: 31.56.102.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: '4n0nymou3|🇫🇮 #3'
-  type: hysteria2
-  server: 95.85.251.241
-  port: 443
-  password: 8e45bf00-1479-42fc-93b4-2afea7940557
-  skip-cert-verify: true
-  sni: fi.sk33t.lol
-  alpn:
-  - h3
+  servername: speedtestmark.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 141.0.187.228
 - type: vmess
   server: 172.245.106.236
   port: 52080
@@ -734,16 +495,6 @@ proxies:
       Host:
       - down-cdn.dingtalk.com
   name: NodeToolbox|美国_纽约州_01
-- type: vmess
-  server: 31.56.102.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  name: NodeToolbox|美国_麻萨诸塞州_01
 - type: vless
   server: 2.27.197.1
   port: 443
@@ -757,20 +508,6 @@ proxies:
   client-fingerprint: firefox
   servername: 1.1.1.1
   name: NodeToolbox|美国_犹他州_01
-- type: vless
-  server: 47.251.172.5
-  port: 443
-  udp: true
-  uuid: d37e011f-9db7-4a80-ad00-7ebdaf07a04e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: mBXv6dcwQX-O7qOdDzP2Z5OIy84BDo_ssfQKGFKPVWs
-    short-id: 8c83497c
-  client-fingerprint: chrome
-  servername: www.intel.com
-  skip-cert-verify: true
-  name: NodeToolbox|美国_加州_13
 - type: vless
   server: 82.22.41.57
   port: 443
@@ -786,35 +523,18 @@ proxies:
   servername: usher.ttvnw.net
   name: NodeToolbox|波兰_Mazovia_01
 - type: vless
-  server: 82.148.239.211
-  port: 443
+  server: 95.155.131.115
+  port: 52014
   udp: true
-  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-  packet-encoding: xudp
-  tls: true
-  servername: de10-ru.node.aleque-cdn.net
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /entry/aleque/de10
-  name: NodeToolbox|俄罗斯_Moscow_01
-- type: vless
-  server: 82.41.162.99
-  port: 443
-  udp: true
-  uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
-  packet-encoding: none
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM
-    short-id: 466cbc3ae8aac71c
-  client-fingerprint: chrome
-  servername: 19636dx.pl15.hollins.pics
-  network: xhttp
-  xhttp-opts:
-    path: /b8781628721c
-    host: 19636dx.pl15.hollins.pics
-  name: NodeToolbox|瑞典_乌普萨拉省_02
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  servername: cloudflare.com
+  name: NodeToolbox|荷兰_北荷兰省_01
 - type: vmess
   server: 38.91.100.217
   port: 1270
@@ -827,78 +547,106 @@ proxies:
   name: NodeToolbox|美国_纽约州_02
 - alpn:
   - h2
-  client-fingerprint: chrome
-  encryption: mlkem768x25519plus.random.0rtt.GdOIY4aWLxkAK8IFF4mpehETCloYQkfBBkEFKuetTKyo41qDNiygh7CUFNc50doXUJu4hIyK-oWG-MgjMrQZRzkJBKqmGdK_QxiDSERyYYak8_usliZfy1Bs7nYYcaUgBPB2HoE_FXxjKmOdPHMSESh4XLcj49S5-3yCDIwn7wJQTxNixPPEsIGRlRVlayyeO2ebRXwCynSXmCCCAA2QN1cTN-tb7SKlVuexDDI_bHsgmjJkyOXCRrV6uQqtkgAFdPYn88IVnOU7xXqmu7V7U1ckw9uu9Zc3p7tgIYiRr6JF4napPskDVLlNIPrL-yMzmJjDlzgphHJTJaACGhF_fEKgzky5ipgavFsik3ynPjfMFjtwmIkPYlqN6qRPZmulaKkVjrOUFMK6hzQAI2l06NUec2Q8YixRUBopc-Vc5SCkakPCzCQg9ygkSfyV2IwQI6Gc-iZLw1sk7mRZyRhHVbFu0nyZgFiM8ZWujoR1SgYVQQJX_2VCtJjGG3C77YBx8KAcr-KAN9q-fEMiHSrOfJsG6mDN-bHOwOhpESA3-jhshQQW-GKGnecMQGibh0iE-qC3z9ugpdE3KeFpzYHH4lJ2zYelDntS53Wd9JI44RtptnOlHruC8YZ9bxKfSQqBwyoF9ve1EKJsuzaCydOVhKpm88lEyXdf4uC9hpRswwxCBCc87xqVAgdcB5SqSmSfUAwcbRCmeyq8oNYF8WaV9NEqisgbijlYrBOekpxIxdADf7E-m5ZMbRu8GMBWnkiWGQdOtpMlHpUnv8c8x3qlMDkspvY5TleN9bmHphOssxYDJgYfJ1EW5RLAWmYVXokPl1WuSahRxgyENyMFewPMl3m5slBZnXaY4Sa05QZbf5mMZxiSxPtYSmEJxOJE7tFCkoF_tXFMXkc3tTuzF1Ohs9QA6qjN5Rms_3dPd3V_OiEkhqIQoFW0PgZWy-VuxHt_jVI9q5muXjIxU8lJAzgBnhZlIjILqnNSRnETY3dY2Fol1cwtLht-r5CzFqw9FWcYJBvPA1ib_7pxYNRq9-yMM8XB0eeStxdvB-GMqOxGXQuvrKWamdcmCwSbo4dYxXiBAzqV6uwTIoSp44w2kpSMkQdiVoI6AoVLsHNf2Da-n6OiePG7fkJi8IVUR6S-r7lRtuVn-wpBNSJVPHtv1iSAWsNEeEwPRLcT71yv3gsBF9MQWbx_zDtP0FNajlQEPJGt-SsZqstxoJjOgXKxitUmHyDDegK7x_sB0Lw_AgUaD8Y102Cr4nulwIuPO4mxa2gI_ze-IxJ8JegG3vd__YK11merHfaBo-tfNvpmu2Mr6WArIaWxp2lJHwq74RyWJJOs1-o9IVWhdLYUgIclUZGC9gwxjDtzUiw7hfAK-BW0F0k7qlAYIDlRa5A9WVDNQfl7LqNGiSGrMGE-i7q7EuW5Vtc7YGy2MUoTbpiqc5McuWulFBsM_RIKyyZ1zSe10mC1xhAbc6I095IePfwhHdawsgS34ceCqzHOb9y066JYqFu6VbpccSAQlTkLcvMWxFud2ouHbw35PpciJEIdisdS8foRDTeBGUGRbhOnhcqZ0J4
-  fingerprint: cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e
-  name: NoMoreWalls|🇩🇪DE_1|2.5MB/s
+  client-fingerprint: ios
+  encryption: mlkem768x25519plus.native.0rtt.nFN0tR3H3nIOnnWJapWAc3PolHPJ3Jfj7vQJGBhy9Hw
+  fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
+  name: NoMoreWalls|🇩🇪DE_4|2.6MB/s
   network: xhttp
   port: 443
-  server: 90.98.13.151
-  servername: Www.office.net
+  server: 167.82.66.22
+  servername: cdn.akamai.steamstatic.com
   tls: true
   type: vless
   udp: true
-  uuid: 0a78f93f-2fd9-4e98-af61-1f5f4c08dc21
+  uuid: 86b7809e-f8ba-4d37-919a-b369e1db7fdb
   xhttp-opts:
-    host: myron.global.ssl.fastly.net
-    mode: packet-up
+    host: gage.global.ssl.fastly.net
+    mode: auto
+    path: /
   xudp: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: NoMoreWalls|🇪🇪EE_1|1.9MB/s
-  network: xhttp
-  port: 8443
-  server: 132.243.65.220
-  servername: ee3.relayhub.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
-  xudp: true
-- alterId: 0
+- alterId: '0'
   cipher: auto
-  name: NoMoreWalls|🇺🇸US_41|1.8MB/s
-  port: 11371
-  server: 31.56.102.33
+  name: NoMoreWalls|🇵🇹PT_1|1.5MB/s
+  network: tcp
+  port: 1270
+  server: 185.222.203.17
   servername: xmfhlpy.com
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  encryption: mlkem768x25519plus.native.0rtt.rbhFdIHGKXpkijBkGcCosIyruqVKBYienxI5cGKvsBHAvmJAWgE_uBcqwyqN_iJKWUaS5AoEHNoAFggnZzggC4W5P4O5W8N-X8goeILFI1AfyChoTMaJRJQ2IIsBDFlxH1SgtXEXmKUm8GiYJRB5ZLGIqHS3w0ZNJFY4CPahxlBljQK0jOpbzuAM0Kx8wlRrUgqglBkvAXxL9ph-hjt9xQJnbmaGoOcFRYvA6beh_cSZCltcMZGLcKhukvBt_YWT0fkLiOPH5ocKmrxvWmU8pNAPm4Mm-zkZWRW6hwqapsuNH8wrOikNsaG8zPiu8aOmSJV0iRSiCIFW8FalXDOd6XO0U4sg6qHCZOdauBGPYbsXftKeznEGkZnE0Wg37EgEd3tX_qCzbxuieMpiq0fHoTBUD_Oyf6uMHxEYJQMPr8rNhQcKG4mMjIWMfVZnBSmIbtg-E7WDFgZ4sGKsvmpN9PW1Ema8nyOhy3d1mUUknYwAiWuXndmuOAerMMl3zPEsjxZm3oNWCraJMHCpCVcbgJqzt9gSo4RhN_I7rdRbTotvGkoXmaVrEtsfO1l52qDGA1RqFUZa3zK6UqNyLpJE7rpBrHwyKXSzYkweEeSe1raeSnshtgsfsJbBByJEaUmQlHg7xgap23wtFKImdcSiakA6N6cO76qntoV74huuMLvJx6oVE4ZipDqPb7qFSIqcSAGtm4B637h9MUrMkFq9nsRl7bDPM8HB18e-pcmHvVY5qsmnqVcGa_GO6FsJGfmjKnd7pFwJquMGS4PAlfuxI8ly58uQaVl2SYkEs9UhvnbLt9HHyarKIMUtnDurvsGAHzVZPBEmDiezHPCLKhcKYbHBaUXIMVNieMeY39o7bCBgElEYSuRvhUPFpRqnVwZ7lmNGifqIavl3vEsUwvycb5KBTLuJYKZ6YaSUPXqUWTNe4oyUHvJtbfsErFa257HHx5jNxUczR4KEiygXw9LPiqWiRQKjDTucjwfCsTWqEAk9YXiYwFqBp4MLfHFtX4m7LhE64MUbQrIIPJwhsoVur_PAklG-gflYRXURAEIjtNtSB2KZvdc0VKdvT7WCrLjF3vkQMlVsK0xs6-ZkLJrKgLhR4GioqyGRkVt541NJnri8BCgQrplKuoUuGrwgZmpCBhJyOXsQdfa1OAee8EejjCmFpCRi25uziPqAWmNOWrEkulXKXra1-kqFEOS_D3aLHCsVEwytRvvKRKKwpHmrM6wNqvlg4hAeNOhs4hSb25zOnPeTt-tfTjYn9sYY1fJcAClGiJuqOFW24QNsovlrZCGB4awmiXFZwjGJNiduOGDHPMME1lmaLfuYJNc5QRMmIzQDFHBQ80MdACGA9gIIb-pqi0lqHde7VfskM7SYDkMywyiq_jyLSCgOXwJkj5JsvyJ86MlT3HEf53KgO5uGadqlPOgOxKdZtBfDQLB_CzmHz6t63lodgCh4p7GEeaK10KVHp2hdsTutShmksXQ9SMDBuPbGV1N1eyZVhOeNH0cPnOQqW3JjZGoXYMdXrwg7VTRuzNUB9YTQi5TVScZr8tMyK1sn8Kt2_WXdKZbl-gA
-  name: NoMoreWalls|🇸🇪SE_1|1.4MB/s
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: NoMoreWalls|🇳🇱NL_2|2.3MB/s
+  network: tcp
+  port: 11371
+  server: 95.155.131.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- client-fingerprint: chrome
+  name: NoMoreWalls|🇵🇱PL_3|1.2MB/s
   network: xhttp
-  port: 443
-  server: 198.202.24.70
-  servername: api.sk33t.lol
+  port: 2053
+  server: 179.253.95.106
+  servername: streamlive.portal-guard.com
   tls: true
   type: vless
   udp: true
-  uuid: 8e45bf00-1479-42fc-93b4-2afea7940557
+  uuid: 786a8581-f9a3-4511-826f-8de315de4e52
   xhttp-opts:
-    host: api.sk33t.lol
-    mode: packet-up
-    no-grpc-header: true
-    path: /assets/app.38a2f1.js
-    seq-placement: path
-    session-length: 24-32
-    session-placement: path
-    session-table: hex
-    uplink-http-method: GET
-    x-padding-bytes: 36-96
-    x-padding-header: X-Correlation-Id
-    x-padding-method: tokenish
-    x-padding-obfs-mode: true
-    x-padding-placement: header
+    host: streamlive.portal-guard.com
+    mode: auto
+    path: /assets/stream-7e92c4/
+  xudp: true
+- client-fingerprint: chrome
+  name: NoMoreWalls|🇵🇱PL_5|2.2MB/s
+  network: xhttp
+  port: 2053
+  server: 179.253.95.172
+  servername: streamlive.portal-guard.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f1e1ac72-7611-4438-acd3-e33454773620
+  xhttp-opts:
+    host: streamlive.portal-guard.com
+    mode: auto
+    path: /assets/stream-7e92c4/
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: NoMoreWalls|🇺🇸US_29|2.0MB/s
+  network: ws
+  port: 443
+  server: 146.75.41.242
+  servername: anecdotal-part.video-streams.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
+  ws-opts:
+    headers:
+      Host: anecdotal-part.video-streams.org
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/37.0.2062.120 Safari/537.36
+    path: /ws
+  xudp: true
+- client-fingerprint: firefox
+  name: NoMoreWalls|🇳🇱NL_16|1.7MB/s
+  network: tcp
+  port: 443
+  server: 153.70.230.18
+  servername: media11139cff.juivert.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: ad2a3c5f-689a-437a-beae-768e96757c3f
   xudp: true
 - alterId: 0
   cipher: auto
@@ -1058,67 +806,48 @@ proxies:
   skip-cert-verify: true
   up: 11 Mbps
   down: 55 Mbps
-- name: 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 5
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::5
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
-  skip-cert-verify: true
-  up: 11 Mbps
-  down: 55 Mbps
-- name: OpenProxyList|🇺🇸[openproxylist.com] vmess-US
-  type: vmess
-  server: 31.56.102.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: OpenProxyList|🇳🇱[openproxylist.com]
+  type: ss
+  server: 213.109.147.121
+  port: 21853
+  cipher: chacha20-ietf-poly1305
+  password: bAXUAxdMDugtgSGpm2JAzD
   udp: true
-  tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: Pawdroid|荷兰+V2CROSS.COM
-  type: vless
-  server: 95.155.131.124
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: Pawdroid|捷克+V2CROSS.COM
+  type: ss
+  server: 95.173.217.120
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
   skip-cert-verify: true
-  servername: cloudflare.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: Pawdroid|巴西+V2CROSS.COM
+- name: Pawdroid|新西兰+V2CROSS.COM
+  type: ss
+  server: 202.50.253.110
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: Pawdroid|英国+V2CROSS.COM
   type: vless
-  server: 177.202.71.170
+  server: 82.148.239.211
   port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: plcdn-a1.msemse.ru
-  flow: xtls-rprx-vision
+  servername: de10-ru.node.aleque-cdn.net
   client-fingerprint: firefox
-  reality-opts:
-    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
-    short-id: 58b281371fb21d07
-- name: ProxyPool|🇳🇱 荷兰 | NLD
-  server: 95.155.131.115
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
+  alpn:
+  - h2
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /entry/aleque/de10
+    headers:
+      Host: de10-ru.node.aleque-cdn.net
 - name: ProxyPool|🇵🇱 波兰 | POL
   server: 82.41.162.99
   port: 443
@@ -1135,168 +864,19 @@ proxies:
     path: /b8781628721c
     host: 19636dx.pl15.hollins.pics
   udp: true
-- name: ProxyPool|🇺🇸 美国 | USA 11
-  server: 38.91.100.217
+- alterId: 0
+  cipher: auto
+  name: Shaoyou|\U0001F1F5\U0001F1F9PT_1|1.3MB/s
   port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: Shaoyou|\U0001F1E9\U0001F1EADE_1|1.7MB/s
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: '443'
-  server: 47.245.177.97
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: Shaoyou|\U0001F1E9\U0001F1EADE_2|1.5MB/s
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: '443'
-  server: 47.87.185.136
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1F5\U0001F1F1PL_1|1.5MB/s
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
-    short-id: db6c5ea1b87e1f59
-  server: 82.22.41.57
-  servername: usher.ttvnw.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: Shaoyou|\U0001F1F3\U0001F1F1NL_1|1.2MB/s
-  network: ws
-  port: '2083'
-  server: 141.0.187.228
-  servername: speedtestmark.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 71b9b927-f2bd-4443-bd61-85518410be69
-  ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3 Build/HUAWEIFIG-LX3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /vless-ws
-  xudp: true
-- alpn:
-  - h2
-  client-fingerprint: ios
-  encryption: mlkem768x25519plus.native.0rtt.nFN0tR3H3nIOnnWJapWAc3PolHPJ3Jfj7vQJGBhy9Hw
-  fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
-  name: Shaoyou|\U0001F1E9\U0001F1EADE_4|2.6MB/s
-  network: xhttp
-  port: '443'
-  server: 167.82.66.22
-  servername: cdn.akamai.steamstatic.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 86b7809e-f8ba-4d37-919a-b369e1db7fdb
-  xhttp-opts:
-    host: gage.global.ssl.fastly.net
-    mode: auto
-    path: /
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: Shaoyou|\U0001F1F5\U0001F1F9PT_1|1.5MB/s
-  network: tcp
-  port: '1270'
   server: 185.222.203.17
   servername: xmfhlpy.com
-  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: '0'
-  cipher: auto
-  name: Shaoyou|\U0001F1F3\U0001F1F1NL_2|2.3MB/s
-  network: tcp
-  port: 11371
-  server: 95.155.131.78
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- client-fingerprint: firefox
-  name: Shaoyou|\U0001F1FA\U0001F1F8US_25|1.5MB/s
-  packet-encoding: xudp
-  port: 443
-  reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-    short-id: db04ce8bdb8900f1
-  server: 2.27.197.1
-  servername: 1.1.1.1
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
-- client-fingerprint: firefox
-  name: Shaoyou|\U0001F1F7\U0001F1F4RO_3|1.7MB/s
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 82.148.239.211
-  servername: de10-ru.node.aleque-cdn.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-  ws-opts:
-    path: /entry/aleque/de10
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1F3\U0001F1F1NL_9|1.7MB/s
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 95.155.131.115
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: ios
-  encryption: none
-  name: Shaoyou|\U0001F1F3\U0001F1F1NL_10|1.8MB/s
-  network: ws
-  port: '2083'
-  server: 153.76.190.31
-  servername: speedtestmark.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d6eb8a46-e6a4-4891-b22e-dfaa609c6afd
-  ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/64.0.3282.186 Safari/537.36
-    path: /vless-ws
-  xudp: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1F3\U0001F1F4NO_1|1.4MB/s
+  name: Shaoyou|\U0001F1F3\U0001F1F4NO_1|2.7MB/s
   network: tcp
   port: '52014'
   reality-opts:
@@ -1309,44 +889,27 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: none
-  name: Shaoyou|\U0001F1F5\U0001F1F1PL_2|2.2MB/s
-  network: xhttp
-  port: '2053'
-  server: 179.253.95.160
-  servername: streamlive.portal-guard.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 803f82ac-82e6-46e1-9eec-845324aa63c6
-  xhttp-opts:
-    host: streamlive.portal-guard.com
-    mode: auto
-    path: /assets/stream-7e92c4/
-  xudp: true
 - client-fingerprint: chrome
-  name: Shaoyou|\U0001F1F5\U0001F1F1PL_3|1.2MB/s
-  network: xhttp
-  port: '2053'
-  server: 179.253.95.106
-  servername: streamlive.portal-guard.com
+  encryption: none
+  flow: xtls-rprx-vision
+  name: Shaoyou|\U0001F1F8\U0001F1EASE_1|1.1MB/s
+  network: tcp
+  port: '52014'
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 62.93.166.144
+  servername: cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: 786a8581-f9a3-4511-826f-8de315de4e52
-  xhttp-opts:
-    host: streamlive.portal-guard.com
-    mode: auto
-    path: /assets/stream-7e92c4/
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
 - alpn:
   - h2
   client-fingerprint: chrome
   encryption: none
-  name: Shaoyou|\U0001F1F5\U0001F1F1PL_4|2.2MB/s
+  name: Shaoyou|\U0001F1F5\U0001F1F1PL_1|1009KB/s
   network: xhttp
   port: '2053'
   server: 179.253.95.179
@@ -1360,24 +923,8 @@ proxies:
     mode: auto
     path: /assets/stream-7e92c4/
   xudp: true
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1E9\U0001F1EADE_14|1.7MB/s
-  network: tcp
-  port: '52014'
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 87.86.210.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
 - client-fingerprint: chrome
-  name: Shaoyou|\U0001F1F5\U0001F1F1PL_5|2.2MB/s
+  name: Shaoyou|\U0001F1F5\U0001F1F1PL_2|1.2MB/s
   network: xhttp
   port: '2053'
   server: 179.253.95.172
@@ -1391,193 +938,19 @@ proxies:
     mode: auto
     path: /assets/stream-7e92c4/
   xudp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1F3\U0001F1F1NL_11|3.0MB/s
-  network: tcp
-  port: '52014'
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 95.155.131.124
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
 - alpn:
   - h2
   client-fingerprint: chrome
   encryption: none
-  name: Shaoyou|\U0001F1F5\U0001F1F1PL_7|2.2MB/s
+  name: Shaoyou|\U0001F1F5\U0001F1F1PL_4|3.1MB/s
   network: xhttp
   port: '2053'
-  server: 179.253.95.188
+  server: 179.253.95.154
   servername: streamlive.portal-guard.com
   tls: true
   type: vless
   udp: true
-  uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
-  xhttp-opts:
-    host: streamlive.portal-guard.com
-    mode: auto
-    path: /assets/stream-7e92c4/
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1F5\U0001F1F9PT_3|1.1MB/s
-  network: tcp
-  port: '52014'
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 185.222.203.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1E8\U0001F1EDCH_1|1.5MB/s
-  network: tcp
-  port: '52014'
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 178.83.209.88
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: Shaoyou|\U0001F1FA\U0001F1F8US_29|2.0MB/s
-  network: ws
-  port: '443'
-  server: 146.75.41.242
-  servername: anecdotal-part.video-streams.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
-  ws-opts:
-    headers:
-      Host: anecdotal-part.video-streams.org
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/37.0.2062.120 Safari/537.36
-    path: /ws
-  xudp: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: Shaoyou|\U0001F1E9\U0001F1EADE_15|1.5MB/s
-  network: xhttp
-  port: '443'
-  server: 45.147.159.56
-  servername: mama1a.baklajann.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: da4b7a34-2382-4d87-a37c-835fb9e4e3db
-  xhttp-opts:
-    host: mama1a.baklajann.ru
-    mode: auto
-    path: /
-    reuse-settings:
-      h-keep-alive-period: 30
-      h-max-request-times: 600-900
-      h-max-reusable-secs: 1800-3000
-      max-connections: '4'
-    sc-max-each-post-bytes: 524288
-  xudp: true
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  encryption: none
-  name: Shaoyou|\U0001F1F3\U0001F1F1NL_13|2.1MB/s
-  network: xhttp
-  port: '443'
-  server: 194.87.202.45
-  servername: nld.centermass.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: b3eb0a87-8944-45a9-89b2-6b412bda52d0
-  xhttp-opts:
-    mode: packet-up
-    path: /media/playback/v1/SessionGateway
-    reuse-settings:
-      c-max-reuse-times: '0'
-      h-keep-alive-period: 0
-      h-max-request-times: 600-900
-      h-max-reusable-secs: 1800-3000
-      max-connections: '3'
-    seq-key: part
-    seq-placement: query
-    session-key: upload_id
-    session-length: 20-24
-    session-placement: query
-    session-table: Base62
-    uplink-data-placement: body
-    uplink-http-method: POST
-    x-padding-bytes: 24-48
-    x-padding-header: X-Request-Id
-    x-padding-method: tokenish
-    x-padding-obfs-mode: true
-    x-padding-placement: header
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1E8\U0001F1EDCH_2|2.8MB/s
-  network: tcp
-  port: '52014'
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 178.94.213.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1F3\U0001F1F1NL_14|3.8MB/s
-  network: tcp
-  port: '8443'
-  reality-opts:
-    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
-    short-id: f28145401b4f633a
-  server: 144.31.173.85
-  servername: ligastavok.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 62850eab-7d07-4bba-a589-59a2007d67c9
-  xudp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: none
-  name: Shaoyou|\U0001F1F5\U0001F1F1PL_8|1.4MB/s
-  network: xhttp
-  port: '2053'
-  server: 179.253.95.142
-  servername: streamlive.portal-guard.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2b0d507b-34d0-456b-8de4-3a1eb314feb0
+  uuid: 786a8581-f9a3-4511-826f-8de315de4e52
   xhttp-opts:
     host: streamlive.portal-guard.com
     mode: auto
@@ -1586,7 +959,7 @@ proxies:
 - client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
-  name: Shaoyou|\U0001F1F3\U0001F1F1NL_15|1.9MB/s
+  name: Shaoyou|\U0001F1F3\U0001F1F1NL_2|2.1MB/s
   network: tcp
   port: '443'
   reality-opts:
@@ -1600,7 +973,7 @@ proxies:
   uuid: 8f3e293d-4462-46c5-b5f4-c263ca889d93
   xudp: true
 - client-fingerprint: firefox
-  name: Shaoyou|\U0001F1F3\U0001F1F1NL_16|1.7MB/s
+  name: Shaoyou|\U0001F1F3\U0001F1F1NL_3|2.1MB/s
   network: tcp
   port: '443'
   server: 153.70.230.18
@@ -1610,7 +983,7 @@ proxies:
   udp: true
   uuid: ad2a3c5f-689a-437a-beae-768e96757c3f
   xudp: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #185'
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #154'
   type: ss
   server: 2a10:c943:100::663
   port: 8444
@@ -1618,15 +991,7 @@ proxies:
   password: tunnel-astrovpn_official
   udp: true
   skip-cert-verify: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #93'
-  type: ss
-  server: 47.87.185.136
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
-  skip-cert-verify: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1226'
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1163'
   type: ss
   server: 169.58.46.72
   port: 8388
@@ -1634,11 +999,19 @@ proxies:
   password: rkNqU6U3TSbqsET81+XXz2omLJrPEStpZrO4+waMn2c=
   udp: true
   skip-cert-verify: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #589'
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #263'
+  type: ss
+  server: 213.109.147.121
+  port: 21853
+  cipher: chacha20-ietf-poly1305
+  password: bAXUAxdMDugtgSGpm2JAzD
+  udp: true
+  skip-cert-verify: true
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #650'
   type: vmess
   server: 172.245.106.236
-  port: 23567
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  port: 52080
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
   alterId: 0
   cipher: auto
   udp: true
@@ -1649,7 +1022,113 @@ proxies:
     headers:
       Host:
       - down-cdn.dingtalk.com
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #888'
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1207'
+  type: vmess
+  server: 95.155.131.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #434'
+  type: vmess
+  server: 107.175.76.215
+  port: 1288
+  uuid: 29a72eac-a4d1-4526-8fa0-d3ecc4e38b44
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: http
+  http-opts:
+    path:
+    - /QQqun-737805443
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #870'
+  type: vmess
+  server: 185.222.203.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 'Splatedk|🇳🇱 Нидерланды #4 | 127ms | 18.4 Mbps'
+  type: ss
+  server: 92.60.79.147
+  port: 1002
+  cipher: 2022-blake3-aes-256-gcm
+  password: +U/FFN/loJ3KrmpbILUUlETiCNqtV5LgeD/Bbhgd9mU=:/gHVpwT8A/MfbfRECgP/ZO1jboVUVViyFXOnNMDvZ9M=
+  udp: true
+- name: 'Splatedk|🇳🇱 Нидерланды #9 | 146ms | 25.5 Mbps'
+  type: vless
+  server: 31.177.111.173
+  port: 443
+  uuid: 98582180-51b5-4d51-88c7-a6b56ad9217c
+  udp: true
+  network: ws
+  tls: true
+  servername: sigmacaspi.com
+  client-fingerprint: qq
+  ws-opts:
+    path: /2deee175bc8715b3ws
+    headers:
+      Host: sigmacaspi.com
+- name: SubCrawler|巴西_010212188+L0
+  type: ss
+  server: 186.244.210.86
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 4sIdEb9TScUFhlEu3Dg-R99pqkcJ-iOVwp6tWffVkQc
+  udp: true
+  skip-cert-verify: true
+- name: SubCrawler|美国_0102126260+H74
+  type: ss
+  server: 169.197.141.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: SubCrawler|美国_010212992+H81
+  type: ss
+  server: 95.173.217.120
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: SubCrawler|法国_010212045+L33
+  type: ss
+  server: 172.99.189.26
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: SubCrawler|美国_0102126322+L13
+  type: ss
+  server: 169.58.46.72
+  port: 8388
+  cipher: aes-256-gcm
+  password: rkNqU6U3TSbqsET81+XXz2omLJrPEStpZrO4+waMn2c=
+  udp: true
+  skip-cert-verify: true
+- name: SubCrawler|美国_010212507+M43
+  type: ss
+  server: 167.17.64.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+  skip-cert-verify: true
+- name: 'TGParse|🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸 #24'
   type: vmess
   server: 38.91.100.217
   port: 1270
@@ -1659,133 +1138,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #423'
-  type: vmess
-  server: 149.34.243.244
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 'Splatedk|🇩🇪 Германия #6 | 124ms | 34.6 Mbps'
-  type: vless
-  server: 5.178.85.134
-  port: 443
-  uuid: b219ab9a-60c9-4a9f-8797-d062f4a5ef45
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: crank.kachow.ink
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ
-    short-id: 5c12900f3fc5d9ee
-- name: 'Splatedk|🇩🇪 Германия #11 | 129ms | 22.0 Mbps'
-  type: vless
-  server: 217.60.187.14
-  port: 443
-  uuid: fbc1ecbf-bebf-4c7e-aca4-e49eb9979be3
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ger.milas.click
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: pJpaRasoceUeRDJTXEZNnKT3yW5IocPXudB_B7_rBR0
-    short-id: 4fa44664f6a566d3
-- name: 'Splatedk|🇳🇱 Нидерланды #6 | 131ms | 20.8 Mbps'
-  type: ss
-  server: 208.67.106.248
-  port: 24443
-  cipher: chacha20-ietf-poly1305
-  password: gQDMDkMZEpldImjsKZi2cw-oS7m86Xgd
-  udp: true
-- name: 'Splatedk|🇫🇮 Финляндия #6 | 135ms | 20.3 Mbps'
-  type: vless
-  server: 159.194.244.131
-  port: 443
-  uuid: 421a2938-9450-0003-8631-8a9955f47138
-  udp: true
-  network: grpc
-  tls: true
-  servername: box.lotosvpn.com
-  client-fingerprint: edge
-  grpc-opts:
-    grpc-service-name: UpdateService
-- name: 'Splatedk|🇷🇴 Румыния #1 | 146ms | 17.2 Mbps'
-  type: vless
-  server: 82.41.119.247
-  port: 8443
-  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-  udp: true
-  network: ws
-  tls: true
-  servername: cdn-static.aleque-cdn.net
-  client-fingerprint: firefox
-  ws-opts:
-    path: /entry/aleque/xzone
-    headers:
-      Host: cdn-static.aleque-cdn.net
-- name: 'Splatedk|🇵🇱 Польша #4 | 170ms | 18.7 Mbps'
-  type: vless
-  server: 2.27.171.33
-  port: 443
-  uuid: 7d2778a5-f159-475f-aab3-8afa10c52823
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 5.dzen-pl-1.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 9F7JxyyP-TNLt0dY2xOB0_34I8W0xXIpFY7rZ7-L0Gg
-    short-id: 0a6ba2716a409da6
-- name: 'Splatedk|🇫🇷 Франция #2 | 194ms | 29.9 Mbps'
-  type: vless
-  server: 179.253.173.51
-  port: 10018
-  uuid: 5fdf3491-03cf-42fc-bee6-e01769ee3010
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: a.safepathh.uk
-  client-fingerprint: qq
-- name: 'Splatedk|🇯🇵 Япония #2 | 344ms | 7.5 Mbps'
-  type: vless
-  server: 141.11.138.36
-  port: 443
-  uuid: a06acf13-33f2-4c78-bb0d-78d054e8e223
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: gateway.icloud.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: ZRDHK8b7p9OY-9M3PsTeWQR4zdDVib0S7rMIpH4IPyU
-    short-id: b7f66c21
-- name: SubCrawler|巴西_010205183+L0
-  type: ss
-  server: 186.244.210.86
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 4sIdEb9TScUFhlEu3Dg-R99pqkcJ-iOVwp6tWffVkQc
-  udp: true
-  skip-cert-verify: true
-- name: SubCrawler|美国_0102056221+M40
-  type: ss
-  server: 169.197.141.136
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-  skip-cert-verify: true
-- name: 'TGParse|@V2rayNPVTConfig #49'
+- name: 'TGParse|@ConfigV2RayNG #106'
   type: vless
   server: 141.0.187.228
   port: 2083
@@ -1800,145 +1153,51 @@ proxies:
     path: /vless-ws
     headers:
       Host: 141.0.187.228
-- name: TGParse|@monix_shop8
-  type: ss
-  server: 47.87.185.136
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
-  skip-cert-verify: true
-- name: 'TGParse|برای #2'
-  type: ss
-  server: 47.245.177.97
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-  skip-cert-verify: true
-- name: 'TGParse|@VPsave #62'
+- name: 'TGParse|@ConfigV2RayNG #121'
   type: vless
-  server: 38.91.100.217
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: 153.76.190.31
+  port: 2083
+  uuid: d65fb384-5029-4edf-bdc7-0f5960600e3d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: cloudflare.com
+  servername: speedtestmark.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 153.76.190.31
+- name: 'TGParse|@ConfigV2RayNG #88'
+  type: vless
+  server: 82.22.41.57
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: usher.ttvnw.net
   flow: xtls-rprx-vision
   client-fingerprint: chrome
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: TGParse|🇫🇷01
-  type: ss
-  server: 169.58.46.72
-  port: 8388
-  cipher: aes-256-gcm
-  password: rkNqU6U3TSbqsET81+XXz2omLJrPEStpZrO4+waMn2c=
-  udp: true
-  skip-cert-verify: true
-- name: 'TGParse|🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸 #32'
-  type: vmess
-  server: 38.91.100.217
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+    public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
+    short-id: db6c5ea1b87e1f59
+- name: 'TGParse|@fastkanfig #65'
+  type: vless
+  server: 144.31.173.85
+  port: 17443
+  uuid: 6fb48f4d-e711-489d-8af8-bb6ced88fbf0
   udp: true
   tls: true
   skip-cert-verify: true
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '20'
-  name: XYFQZY|🇺🇸US - udptoos.com
-  obfs: ''
-  port: '20022'
-  protocol: udp
-  server: 137.175.82.42
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria
-  up: '20'
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '55'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #2'
-  obfs: ''
-  port: '25673'
-  protocol: ''
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria
-  up: '11'
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '55'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #3'
-  obfs: ''
-  port: '25671'
-  protocol: ''
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: '11'
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '20'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #5'
-  obfs: ''
-  port: '25674'
-  protocol: ''
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: '20'
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '55'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #8'
-  obfs: ''
-  port: '25672'
-  protocol: ''
-  server: 137.175.82.43
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: '11'
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '20'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #9'
-  obfs: ''
-  port: '25674'
-  protocol: ''
-  server: 38.174.184.195
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria
-  up: '20'
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '55'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #10'
-  obfs: ''
-  port: '45678'
-  protocol: ''
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria
-  up: '11'
+  servername: ligastavok.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
+    short-id: f28145401b4f633a
+  network: xhttp
 - cipher: chacha20-ietf-poly1305
   name: XYFQZY|🇳🇱NL - udptoos.com
   password: bAXUAxdMDugtgSGpm2JAzD
@@ -1946,60 +1205,6 @@ proxies:
   server: 213.109.147.121
   type: ss
   udp: true
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '55'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #13'
-  obfs: ''
-  port: '25671'
-  protocol: ''
-  server: 137.175.82.42
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria
-  up: '11'
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '100'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #14'
-  obfs: ''
-  port: '35678'
-  protocol: ''
-  server: 204.202.24.20
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria
-  up: '100'
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '55'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #15'
-  obfs: ''
-  port: '25673'
-  protocol: ''
-  server: 137.175.82.44
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: '11'
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    path:
-    - /api/v1/stream
-  name: XYFQZY|🇩🇪DE - udptoos.com
-  network: http
-  port: '80'
-  server: grs2.camellora1.ir
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-  xudp: true
 - alpn:
   - h2
   - http/1.1
@@ -2018,45 +1223,12 @@ proxies:
     mode: packet-up
     path: /connect
   xudp: true
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '20'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #18'
-  obfs: ''
-  port: '35678'
-  protocol: ''
-  server: 204.202.24.21
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria
-  up: '20'
 - cipher: aes-256-gcm
   name: 'XYFQZY|🇺🇸US - udptoos.com #20'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: '19999'
   server: 169.197.141.149
   type: ss
-  udp: true
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '55'
-  name: 'XYFQZY|🇺🇸US - udptoos.com #21'
-  obfs: ''
-  port: '25672'
-  protocol: ''
-  server: 137.175.82.41
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  up: '11'
-- name: Komeiji|香港|非代理·广播|01
-  type: ss
-  server: 189.24.64.89
-  port: 2083
-  cipher: chacha20-ietf-poly1305
-  password: BlVvk95dnon/ucoERBhqow==
   udp: true
 - name: 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.131
   type: hysteria
@@ -2103,26 +1275,24 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: Zhuhai|US - zhuhai.uk 06
+- name: Zhuhai|US - zhuhai.uk 03
   type: vless
-  server: 69.5.52.206
-  port: 2053
-  uuid: 980214a9-5ba0-4d61-841c-121cd46fab66
-  flow: xtls-rprx-vision
+  server: anecdotal-part.video-streams.org
+  port: 443
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
   tls: true
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: DAFtorn8bHNlC-bhoh_9lht6zx5jPRxDuJVXNFpQjGY
-    short-id: 758126c639af0a43
-- name: Zhuhai|JP - zhuhai.uk 03
-  type: anytls
-  server: 168.110.45.7
-  port: 8444
-  password: d97d007d55ba3d5ce8184c626c036550
-  udp: true
-  sni: www.bing.com
-  skip-cert-verify: true
+  servername: anecdotal-part.video-streams.org
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: anecdotal-part.video-streams.org
+- name: Zhuhai|DE - zhuhai.uk
+  type: ss
+  server: 47.245.133.61
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 proxy-groups:
 - name: FreeAirOut
   type: select
@@ -2130,67 +1300,52 @@ proxy-groups:
   - FreeAirPro
   - FreeAirAuto
   - FreeAirSecondary
-  - Ariyan|🇩🇪@v2ray_configs_pools🎖سرور3
-  - BarryFar|US 🇺🇸 | @jojo_config | 876D58
-  - BarryFar|🇳🇱NL-🚀@VPNine1
-  - Chengaopan|🇺🇸US_5|3.4MB/s
-  - Chengaopan|🇵🇹PT_1|1.7MB/s
+  - 'BarryFar|@FarazV2ray #14'
+  - BarryFar|🇫🇷01
+  - Chengaopan|🇺🇸 美国 | USA 11
   - ClashSubURL|美国_纽约州_01
   - ClashSubURL|美国_纽约州_02
   - ClashSubURL|美国_犹他州_01
-  - ClashSubURL|美国_纽约州_03
   - ClashSubURL|瑞典_乌普萨拉省_01
-  - ClashSubURL|荷兰_NorthHolland_01
   - ClashSubURL|波兰_Mazovia_01
   - ClashSubURL|美国_纽约州_05
-  - ClashSubURL|荷兰_北荷兰省_01
   - ClashSubURL|美国_加州_19
-  - Diversan|🇵🇹 [WL] Сервер 5
-  - Diversan|🇷🇺 [WL] Сервер 37
-  - Diversan|🇫🇮 [WL/AI] Сервер 53
-  - Diversan|🇷🇴 [BL] Сервер 185
-  - Diversan|🇩🇪 [BL/AI] Сервер 195
-  - Diversan|🇬🇧 [BL] Сервер 338
-  - Diversan|🇵🇪 [BL] Сервер 409
-  - Diversan|🇿🇦 [BL] Сервер 413
-  - Diversan|🇺🇸 [BL] Сервер 431
-  - Diversan|🇸🇬 [BL] Сервер 438
-  - Diversan|🇵🇱 [BL] Сервер 465
-  - Diversan|🇯🇵 [BL] Сервер 473
-  - Diversan|🇵🇱 [BL] Сервер 491
-  - Diversan|🇬🇧 [BL] Сервер 603
-  - Diversan|🇷🇴 [BL/AI] Сервер 611
-  - Diversan|🇫🇷 [BL/AI] Сервер 612
-  - Diversan|🇷🇴 [BL] Сервер 655
-  - Ermaozi|🇩🇪DE_1|2.5MB/s
-  - Ermaozi|🇺🇸US_41|1.8MB/s
-  - Ermaozi|🇸🇪SE_1|1.4MB/s
+  - Diversan|🇳🇱 [WL] Сервер 2
+  - Diversan|🇵🇹 [WL] Сервер 10
+  - Diversan|🇳🇱 [BL] Сервер 92
+  - Diversan|🇪🇪 [BL] Сервер 254
+  - Diversan|🇺🇸 [BL] Сервер 396
+  - Diversan|🇺🇸 [BL] Сервер 397
+  - Diversan|🇪🇪 [BL] Сервер 455
+  - Diversan|🇪🇪 [BL] Сервер 469
+  - Diversan|🇨🇿 [BL] Сервер 554
+  - Diversan|🇷🇴 [BL] Сервер 635
   - Ermaozi|🇺🇸 美国 | USA 11
   - Ermaozi|🇳🇱 荷兰 | NLD
+  - Ermaozi|🇵🇱 波兰 | POL
   - Hautuiye|🇺🇸 美国 | USA 11
-  - Hautuiye|🇺🇸US_41|1.8MB/s
-  - Komeiji|罗马尼亚|非代理·原生|01
-  - Komeiji|德国|非代理·原生|03
-  - Komeiji|瑞典|非代理·广播|01
+  - Komeiji|日本|非代理·广播|01
   - Komeiji|法国|非代理·广播|02
+  - Komeiji|荷兰|非代理·广播|01
+  - Komeiji|美国|非代理·广播|01
+  - Komeiji|波兰|代理·广播|01
+  - Komeiji|波兰|代理·广播|02
+  - Komeiji|英国|非代理·广播|01
   - Komeiji|荷兰|代理·广播|01
-  - Komeiji|土耳其|VPN·广播|01
-  - Komeiji|德国|代理·广播|02
-  - 4n0nymou3|🇳🇱 111 - NL - VMess/TLS - 11371
-  - 4n0nymou3|🇰🇷 966 - KR - VMess/TLS - 11371
-  - '4n0nymou3|🇫🇮 #3'
+  - Komeiji|爱沙尼亚|代理·广播|01
+  - '4n0nymou3|🇬🇧 #32'
   - NodeToolbox|美国_纽约州_01
-  - NodeToolbox|美国_麻萨诸塞州_01
   - NodeToolbox|美国_犹他州_01
-  - NodeToolbox|美国_加州_13
   - NodeToolbox|波兰_Mazovia_01
-  - NodeToolbox|俄罗斯_Moscow_01
-  - NodeToolbox|瑞典_乌普萨拉省_02
+  - NodeToolbox|荷兰_北荷兰省_01
   - NodeToolbox|美国_纽约州_02
-  - NoMoreWalls|🇩🇪DE_1|2.5MB/s
-  - NoMoreWalls|🇪🇪EE_1|1.9MB/s
-  - NoMoreWalls|🇺🇸US_41|1.8MB/s
-  - NoMoreWalls|🇸🇪SE_1|1.4MB/s
+  - NoMoreWalls|🇩🇪DE_4|2.6MB/s
+  - NoMoreWalls|🇵🇹PT_1|1.5MB/s
+  - NoMoreWalls|🇳🇱NL_2|2.3MB/s
+  - NoMoreWalls|🇵🇱PL_3|1.2MB/s
+  - NoMoreWalls|🇵🇱PL_5|2.2MB/s
+  - NoMoreWalls|🇺🇸US_29|2.0MB/s
+  - NoMoreWalls|🇳🇱NL_16|1.7MB/s
   - NoMoreWalls|🇺🇸 美国 | USA 11
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 20022 · 82.41
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25671 · 82.42
@@ -2204,87 +1359,48 @@ proxy-groups:
   - 官方|🇺🇸 美国 圣何塞 · ShadowQUIC · 25443 · 0.165
   - 官方|🇺🇸 美国 洛杉矶 · ShadowQUIC · 52889 · 37.83
   - 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 4
-  - 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 5
-  - OpenProxyList|🇺🇸[openproxylist.com] vmess-US
-  - Pawdroid|荷兰+V2CROSS.COM
-  - Pawdroid|巴西+V2CROSS.COM
-  - ProxyPool|🇳🇱 荷兰 | NLD
+  - OpenProxyList|🇳🇱[openproxylist.com]
+  - Pawdroid|捷克+V2CROSS.COM
+  - Pawdroid|新西兰+V2CROSS.COM
+  - Pawdroid|英国+V2CROSS.COM
   - ProxyPool|🇵🇱 波兰 | POL
-  - ProxyPool|🇺🇸 美国 | USA 11
-  - Shaoyou|\U0001F1E9\U0001F1EADE_1|1.7MB/s
-  - Shaoyou|\U0001F1E9\U0001F1EADE_2|1.5MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F1PL_1|1.5MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_1|1.2MB/s
-  - Shaoyou|\U0001F1E9\U0001F1EADE_4|2.6MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F9PT_1|1.5MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_2|2.3MB/s
-  - Shaoyou|\U0001F1FA\U0001F1F8US_25|1.5MB/s
-  - Shaoyou|\U0001F1F7\U0001F1F4RO_3|1.7MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_9|1.7MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_10|1.8MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F4NO_1|1.4MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F1PL_2|2.2MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F1PL_3|1.2MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F1PL_4|2.2MB/s
-  - Shaoyou|\U0001F1E9\U0001F1EADE_14|1.7MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F1PL_5|2.2MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_11|3.0MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F1PL_7|2.2MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F9PT_3|1.1MB/s
-  - Shaoyou|\U0001F1E8\U0001F1EDCH_1|1.5MB/s
-  - Shaoyou|\U0001F1FA\U0001F1F8US_29|2.0MB/s
-  - Shaoyou|\U0001F1E9\U0001F1EADE_15|1.5MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_13|2.1MB/s
-  - Shaoyou|\U0001F1E8\U0001F1EDCH_2|2.8MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_14|3.8MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F1PL_8|1.4MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_15|1.9MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_16|1.7MB/s
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #185'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #93'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1226'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #589'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #888'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #423'
-  - 'Splatedk|🇩🇪 Германия #6 | 124ms | 34.6 Mbps'
-  - 'Splatedk|🇩🇪 Германия #11 | 129ms | 22.0 Mbps'
-  - 'Splatedk|🇳🇱 Нидерланды #6 | 131ms | 20.8 Mbps'
-  - 'Splatedk|🇫🇮 Финляндия #6 | 135ms | 20.3 Mbps'
-  - 'Splatedk|🇷🇴 Румыния #1 | 146ms | 17.2 Mbps'
-  - 'Splatedk|🇵🇱 Польша #4 | 170ms | 18.7 Mbps'
-  - 'Splatedk|🇫🇷 Франция #2 | 194ms | 29.9 Mbps'
-  - 'Splatedk|🇯🇵 Япония #2 | 344ms | 7.5 Mbps'
-  - SubCrawler|巴西_010205183+L0
-  - SubCrawler|美国_0102056221+M40
-  - 'TGParse|@V2rayNPVTConfig #49'
-  - TGParse|@monix_shop8
-  - 'TGParse|برای #2'
-  - 'TGParse|@VPsave #62'
-  - TGParse|🇫🇷01
-  - 'TGParse|🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸 #32'
-  - XYFQZY|🇺🇸US - udptoos.com
-  - 'XYFQZY|🇺🇸US - udptoos.com #2'
-  - 'XYFQZY|🇺🇸US - udptoos.com #3'
-  - 'XYFQZY|🇺🇸US - udptoos.com #5'
-  - 'XYFQZY|🇺🇸US - udptoos.com #8'
-  - 'XYFQZY|🇺🇸US - udptoos.com #9'
-  - 'XYFQZY|🇺🇸US - udptoos.com #10'
+  - Shaoyou|\U0001F1F5\U0001F1F9PT_1|1.3MB/s
+  - Shaoyou|\U0001F1F3\U0001F1F4NO_1|2.7MB/s
+  - Shaoyou|\U0001F1F8\U0001F1EASE_1|1.1MB/s
+  - Shaoyou|\U0001F1F5\U0001F1F1PL_1|1009KB/s
+  - Shaoyou|\U0001F1F5\U0001F1F1PL_2|1.2MB/s
+  - Shaoyou|\U0001F1F5\U0001F1F1PL_4|3.1MB/s
+  - Shaoyou|\U0001F1F3\U0001F1F1NL_2|2.1MB/s
+  - Shaoyou|\U0001F1F3\U0001F1F1NL_3|2.1MB/s
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #154'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1163'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #263'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #650'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1207'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #434'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #870'
+  - 'Splatedk|🇳🇱 Нидерланды #4 | 127ms | 18.4 Mbps'
+  - 'Splatedk|🇳🇱 Нидерланды #9 | 146ms | 25.5 Mbps'
+  - SubCrawler|巴西_010212188+L0
+  - SubCrawler|美国_0102126260+H74
+  - SubCrawler|美国_010212992+H81
+  - SubCrawler|法国_010212045+L33
+  - SubCrawler|美国_0102126322+L13
+  - SubCrawler|美国_010212507+M43
+  - 'TGParse|🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸 #24'
+  - 'TGParse|@ConfigV2RayNG #106'
+  - 'TGParse|@ConfigV2RayNG #121'
+  - 'TGParse|@ConfigV2RayNG #88'
+  - 'TGParse|@fastkanfig #65'
   - XYFQZY|🇳🇱NL - udptoos.com
-  - 'XYFQZY|🇺🇸US - udptoos.com #13'
-  - 'XYFQZY|🇺🇸US - udptoos.com #14'
-  - 'XYFQZY|🇺🇸US - udptoos.com #15'
-  - XYFQZY|🇩🇪DE - udptoos.com
   - XYFQZY|🇪🇪EE - udptoos.com
-  - 'XYFQZY|🇺🇸US - udptoos.com #18'
   - 'XYFQZY|🇺🇸US - udptoos.com #20'
-  - 'XYFQZY|🇺🇸US - udptoos.com #21'
-  - Komeiji|香港|非代理·广播|01
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.131
   - 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 3
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.132
   - 官方|🇫🇷 法国 巴黎 · Hysteria · 33221 · 70.191
-  - Zhuhai|US - zhuhai.uk 06
-  - Zhuhai|JP - zhuhai.uk 03
+  - Zhuhai|US - zhuhai.uk 03
+  - Zhuhai|DE - zhuhai.uk
 - name: FreeAirAuto
   type: url-test
   url: https://www.google.com/generate_204
@@ -2295,67 +1411,52 @@ proxy-groups:
   lazy: true
   expected-status: 204
   proxies:
-  - Ariyan|🇩🇪@v2ray_configs_pools🎖سرور3
-  - BarryFar|US 🇺🇸 | @jojo_config | 876D58
-  - BarryFar|🇳🇱NL-🚀@VPNine1
-  - Chengaopan|🇺🇸US_5|3.4MB/s
-  - Chengaopan|🇵🇹PT_1|1.7MB/s
+  - 'BarryFar|@FarazV2ray #14'
+  - BarryFar|🇫🇷01
+  - Chengaopan|🇺🇸 美国 | USA 11
   - ClashSubURL|美国_纽约州_01
   - ClashSubURL|美国_纽约州_02
   - ClashSubURL|美国_犹他州_01
-  - ClashSubURL|美国_纽约州_03
   - ClashSubURL|瑞典_乌普萨拉省_01
-  - ClashSubURL|荷兰_NorthHolland_01
   - ClashSubURL|波兰_Mazovia_01
   - ClashSubURL|美国_纽约州_05
-  - ClashSubURL|荷兰_北荷兰省_01
   - ClashSubURL|美国_加州_19
-  - Diversan|🇵🇹 [WL] Сервер 5
-  - Diversan|🇷🇺 [WL] Сервер 37
-  - Diversan|🇫🇮 [WL/AI] Сервер 53
-  - Diversan|🇷🇴 [BL] Сервер 185
-  - Diversan|🇩🇪 [BL/AI] Сервер 195
-  - Diversan|🇬🇧 [BL] Сервер 338
-  - Diversan|🇵🇪 [BL] Сервер 409
-  - Diversan|🇿🇦 [BL] Сервер 413
-  - Diversan|🇺🇸 [BL] Сервер 431
-  - Diversan|🇸🇬 [BL] Сервер 438
-  - Diversan|🇵🇱 [BL] Сервер 465
-  - Diversan|🇯🇵 [BL] Сервер 473
-  - Diversan|🇵🇱 [BL] Сервер 491
-  - Diversan|🇬🇧 [BL] Сервер 603
-  - Diversan|🇷🇴 [BL/AI] Сервер 611
-  - Diversan|🇫🇷 [BL/AI] Сервер 612
-  - Diversan|🇷🇴 [BL] Сервер 655
-  - Ermaozi|🇩🇪DE_1|2.5MB/s
-  - Ermaozi|🇺🇸US_41|1.8MB/s
-  - Ermaozi|🇸🇪SE_1|1.4MB/s
+  - Diversan|🇳🇱 [WL] Сервер 2
+  - Diversan|🇵🇹 [WL] Сервер 10
+  - Diversan|🇳🇱 [BL] Сервер 92
+  - Diversan|🇪🇪 [BL] Сервер 254
+  - Diversan|🇺🇸 [BL] Сервер 396
+  - Diversan|🇺🇸 [BL] Сервер 397
+  - Diversan|🇪🇪 [BL] Сервер 455
+  - Diversan|🇪🇪 [BL] Сервер 469
+  - Diversan|🇨🇿 [BL] Сервер 554
+  - Diversan|🇷🇴 [BL] Сервер 635
   - Ermaozi|🇺🇸 美国 | USA 11
   - Ermaozi|🇳🇱 荷兰 | NLD
+  - Ermaozi|🇵🇱 波兰 | POL
   - Hautuiye|🇺🇸 美国 | USA 11
-  - Hautuiye|🇺🇸US_41|1.8MB/s
-  - Komeiji|罗马尼亚|非代理·原生|01
-  - Komeiji|德国|非代理·原生|03
-  - Komeiji|瑞典|非代理·广播|01
+  - Komeiji|日本|非代理·广播|01
   - Komeiji|法国|非代理·广播|02
+  - Komeiji|荷兰|非代理·广播|01
+  - Komeiji|美国|非代理·广播|01
+  - Komeiji|波兰|代理·广播|01
+  - Komeiji|波兰|代理·广播|02
+  - Komeiji|英国|非代理·广播|01
   - Komeiji|荷兰|代理·广播|01
-  - Komeiji|土耳其|VPN·广播|01
-  - Komeiji|德国|代理·广播|02
-  - 4n0nymou3|🇳🇱 111 - NL - VMess/TLS - 11371
-  - 4n0nymou3|🇰🇷 966 - KR - VMess/TLS - 11371
-  - '4n0nymou3|🇫🇮 #3'
+  - Komeiji|爱沙尼亚|代理·广播|01
+  - '4n0nymou3|🇬🇧 #32'
   - NodeToolbox|美国_纽约州_01
-  - NodeToolbox|美国_麻萨诸塞州_01
   - NodeToolbox|美国_犹他州_01
-  - NodeToolbox|美国_加州_13
   - NodeToolbox|波兰_Mazovia_01
-  - NodeToolbox|俄罗斯_Moscow_01
-  - NodeToolbox|瑞典_乌普萨拉省_02
+  - NodeToolbox|荷兰_北荷兰省_01
   - NodeToolbox|美国_纽约州_02
-  - NoMoreWalls|🇩🇪DE_1|2.5MB/s
-  - NoMoreWalls|🇪🇪EE_1|1.9MB/s
-  - NoMoreWalls|🇺🇸US_41|1.8MB/s
-  - NoMoreWalls|🇸🇪SE_1|1.4MB/s
+  - NoMoreWalls|🇩🇪DE_4|2.6MB/s
+  - NoMoreWalls|🇵🇹PT_1|1.5MB/s
+  - NoMoreWalls|🇳🇱NL_2|2.3MB/s
+  - NoMoreWalls|🇵🇱PL_3|1.2MB/s
+  - NoMoreWalls|🇵🇱PL_5|2.2MB/s
+  - NoMoreWalls|🇺🇸US_29|2.0MB/s
+  - NoMoreWalls|🇳🇱NL_16|1.7MB/s
   - NoMoreWalls|🇺🇸 美国 | USA 11
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 20022 · 82.41
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25671 · 82.42
@@ -2369,80 +1470,42 @@ proxy-groups:
   - 官方|🇺🇸 美国 圣何塞 · ShadowQUIC · 25443 · 0.165
   - 官方|🇺🇸 美国 洛杉矶 · ShadowQUIC · 52889 · 37.83
   - 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 4
-  - 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 5
-  - OpenProxyList|🇺🇸[openproxylist.com] vmess-US
-  - Pawdroid|荷兰+V2CROSS.COM
-  - Pawdroid|巴西+V2CROSS.COM
-  - ProxyPool|🇳🇱 荷兰 | NLD
+  - OpenProxyList|🇳🇱[openproxylist.com]
+  - Pawdroid|捷克+V2CROSS.COM
+  - Pawdroid|新西兰+V2CROSS.COM
+  - Pawdroid|英国+V2CROSS.COM
   - ProxyPool|🇵🇱 波兰 | POL
-  - ProxyPool|🇺🇸 美国 | USA 11
-  - Shaoyou|\U0001F1E9\U0001F1EADE_1|1.7MB/s
-  - Shaoyou|\U0001F1E9\U0001F1EADE_2|1.5MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F1PL_1|1.5MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_1|1.2MB/s
-  - Shaoyou|\U0001F1E9\U0001F1EADE_4|2.6MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F9PT_1|1.5MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_2|2.3MB/s
-  - Shaoyou|\U0001F1FA\U0001F1F8US_25|1.5MB/s
-  - Shaoyou|\U0001F1F7\U0001F1F4RO_3|1.7MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_9|1.7MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_10|1.8MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F4NO_1|1.4MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F1PL_2|2.2MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F1PL_3|1.2MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F1PL_4|2.2MB/s
-  - Shaoyou|\U0001F1E9\U0001F1EADE_14|1.7MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F1PL_5|2.2MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_11|3.0MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F1PL_7|2.2MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F9PT_3|1.1MB/s
-  - Shaoyou|\U0001F1E8\U0001F1EDCH_1|1.5MB/s
-  - Shaoyou|\U0001F1FA\U0001F1F8US_29|2.0MB/s
-  - Shaoyou|\U0001F1E9\U0001F1EADE_15|1.5MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_13|2.1MB/s
-  - Shaoyou|\U0001F1E8\U0001F1EDCH_2|2.8MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_14|3.8MB/s
-  - Shaoyou|\U0001F1F5\U0001F1F1PL_8|1.4MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_15|1.9MB/s
-  - Shaoyou|\U0001F1F3\U0001F1F1NL_16|1.7MB/s
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #185'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #93'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1226'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #589'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #888'
-  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #423'
-  - 'Splatedk|🇩🇪 Германия #6 | 124ms | 34.6 Mbps'
-  - 'Splatedk|🇩🇪 Германия #11 | 129ms | 22.0 Mbps'
-  - 'Splatedk|🇳🇱 Нидерланды #6 | 131ms | 20.8 Mbps'
-  - 'Splatedk|🇫🇮 Финляндия #6 | 135ms | 20.3 Mbps'
-  - 'Splatedk|🇷🇴 Румыния #1 | 146ms | 17.2 Mbps'
-  - 'Splatedk|🇵🇱 Польша #4 | 170ms | 18.7 Mbps'
-  - 'Splatedk|🇫🇷 Франция #2 | 194ms | 29.9 Mbps'
-  - 'Splatedk|🇯🇵 Япония #2 | 344ms | 7.5 Mbps'
-  - SubCrawler|巴西_010205183+L0
-  - SubCrawler|美国_0102056221+M40
-  - 'TGParse|@V2rayNPVTConfig #49'
-  - TGParse|@monix_shop8
-  - 'TGParse|برای #2'
-  - 'TGParse|@VPsave #62'
-  - TGParse|🇫🇷01
-  - 'TGParse|🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸 #32'
-  - XYFQZY|🇺🇸US - udptoos.com
-  - 'XYFQZY|🇺🇸US - udptoos.com #2'
-  - 'XYFQZY|🇺🇸US - udptoos.com #3'
-  - 'XYFQZY|🇺🇸US - udptoos.com #5'
-  - 'XYFQZY|🇺🇸US - udptoos.com #8'
-  - 'XYFQZY|🇺🇸US - udptoos.com #9'
-  - 'XYFQZY|🇺🇸US - udptoos.com #10'
+  - Shaoyou|\U0001F1F5\U0001F1F9PT_1|1.3MB/s
+  - Shaoyou|\U0001F1F3\U0001F1F4NO_1|2.7MB/s
+  - Shaoyou|\U0001F1F8\U0001F1EASE_1|1.1MB/s
+  - Shaoyou|\U0001F1F5\U0001F1F1PL_1|1009KB/s
+  - Shaoyou|\U0001F1F5\U0001F1F1PL_2|1.2MB/s
+  - Shaoyou|\U0001F1F5\U0001F1F1PL_4|3.1MB/s
+  - Shaoyou|\U0001F1F3\U0001F1F1NL_2|2.1MB/s
+  - Shaoyou|\U0001F1F3\U0001F1F1NL_3|2.1MB/s
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #154'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1163'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #263'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #650'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #1207'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #434'
+  - 'SoliSpirit|🔥Join+Telegram:@Farah_VPN🟣 #870'
+  - 'Splatedk|🇳🇱 Нидерланды #4 | 127ms | 18.4 Mbps'
+  - 'Splatedk|🇳🇱 Нидерланды #9 | 146ms | 25.5 Mbps'
+  - SubCrawler|巴西_010212188+L0
+  - SubCrawler|美国_0102126260+H74
+  - SubCrawler|美国_010212992+H81
+  - SubCrawler|法国_010212045+L33
+  - SubCrawler|美国_0102126322+L13
+  - SubCrawler|美国_010212507+M43
+  - 'TGParse|🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸 #24'
+  - 'TGParse|@ConfigV2RayNG #106'
+  - 'TGParse|@ConfigV2RayNG #121'
+  - 'TGParse|@ConfigV2RayNG #88'
+  - 'TGParse|@fastkanfig #65'
   - XYFQZY|🇳🇱NL - udptoos.com
-  - 'XYFQZY|🇺🇸US - udptoos.com #13'
-  - 'XYFQZY|🇺🇸US - udptoos.com #14'
-  - 'XYFQZY|🇺🇸US - udptoos.com #15'
-  - XYFQZY|🇩🇪DE - udptoos.com
   - XYFQZY|🇪🇪EE - udptoos.com
-  - 'XYFQZY|🇺🇸US - udptoos.com #18'
   - 'XYFQZY|🇺🇸US - udptoos.com #20'
-  - 'XYFQZY|🇺🇸US - udptoos.com #21'
 - name: FreeAirPro
   type: url-test
   url: https://www.google.com/generate_204
@@ -2464,7 +1527,6 @@ proxy-groups:
   - 官方|🇺🇸 美国 圣何塞 · ShadowQUIC · 25443 · 0.165
   - 官方|🇺🇸 美国 洛杉矶 · ShadowQUIC · 52889 · 37.83
   - 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 4
-  - 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 5
 - name: FreeAirSecondary
   type: url-test
   url: https://www.google.com/generate_204
@@ -2475,13 +1537,12 @@ proxy-groups:
   lazy: true
   expected-status: 204
   proxies:
-  - Komeiji|香港|非代理·广播|01
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.131
   - 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 3
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.132
   - 官方|🇫🇷 法国 巴黎 · Hysteria · 33221 · 70.191
-  - Zhuhai|US - zhuhai.uk 06
-  - Zhuhai|JP - zhuhai.uk 03
+  - Zhuhai|US - zhuhai.uk 03
+  - Zhuhai|DE - zhuhai.uk
 - name: GoogleUS
   type: url-test
   url: https://www.google.com/generate_204
@@ -2492,24 +1553,19 @@ proxy-groups:
   lazy: false
   expected-status: 204
   proxies:
-  - BarryFar|US 🇺🇸 | @jojo_config | 876D58
-  - Chengaopan|🇺🇸US_5|3.4MB/s
+  - Chengaopan|🇺🇸 美国 | USA 11
   - ClashSubURL|美国_纽约州_01
   - ClashSubURL|美国_纽约州_02
   - ClashSubURL|美国_犹他州_01
-  - ClashSubURL|美国_纽约州_03
   - ClashSubURL|美国_纽约州_05
   - ClashSubURL|美国_加州_19
-  - Ermaozi|🇺🇸US_41|1.8MB/s
   - Ermaozi|🇺🇸 美国 | USA 11
   - Hautuiye|🇺🇸 美国 | USA 11
-  - Hautuiye|🇺🇸US_41|1.8MB/s
+  - Komeiji|美国|非代理·广播|01
   - NodeToolbox|美国_纽约州_01
-  - NodeToolbox|美国_麻萨诸塞州_01
   - NodeToolbox|美国_犹他州_01
-  - NodeToolbox|美国_加州_13
   - NodeToolbox|美国_纽约州_02
-  - NoMoreWalls|🇺🇸US_41|1.8MB/s
+  - NoMoreWalls|🇺🇸US_29|2.0MB/s
   - NoMoreWalls|🇺🇸 美国 | USA 11
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 20022 · 82.41
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 25671 · 82.42
@@ -2520,24 +1576,11 @@ proxy-groups:
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.21
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 35678 · 24.22
   - 官方|🇺🇸 美国 圣何塞 · ShadowQUIC · 25443 · 0.165
-  - OpenProxyList|🇺🇸[openproxylist.com] vmess-US
-  - ProxyPool|🇺🇸 美国 | USA 11
-  - Shaoyou|\U0001F1FA\U0001F1F8US_25|1.5MB/s
-  - Shaoyou|\U0001F1FA\U0001F1F8US_29|2.0MB/s
-  - SubCrawler|美国_0102056221+M40
-  - XYFQZY|🇺🇸US - udptoos.com
-  - 'XYFQZY|🇺🇸US - udptoos.com #2'
-  - 'XYFQZY|🇺🇸US - udptoos.com #3'
-  - 'XYFQZY|🇺🇸US - udptoos.com #5'
-  - 'XYFQZY|🇺🇸US - udptoos.com #8'
-  - 'XYFQZY|🇺🇸US - udptoos.com #9'
-  - 'XYFQZY|🇺🇸US - udptoos.com #10'
-  - 'XYFQZY|🇺🇸US - udptoos.com #13'
-  - 'XYFQZY|🇺🇸US - udptoos.com #14'
-  - 'XYFQZY|🇺🇸US - udptoos.com #15'
-  - 'XYFQZY|🇺🇸US - udptoos.com #18'
+  - SubCrawler|美国_0102126260+H74
+  - SubCrawler|美国_010212992+H81
+  - SubCrawler|美国_0102126322+L13
+  - SubCrawler|美国_010212507+M43
   - 'XYFQZY|🇺🇸US - udptoos.com #20'
-  - 'XYFQZY|🇺🇸US - udptoos.com #21'
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.131
   - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.132
 rules:

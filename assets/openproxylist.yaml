@@ -1,12 +1,9 @@
 proxies:
-- name: OpenProxyList|🇺🇸[openproxylist.com] vmess-US
-  type: vmess
-  server: 31.56.102.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: OpenProxyList|🇳🇱[openproxylist.com]
+  type: ss
+  server: 213.109.147.121
+  port: 21853
+  cipher: chacha20-ietf-poly1305
+  password: bAXUAxdMDugtgSGpm2JAzD
   udp: true
-  tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com

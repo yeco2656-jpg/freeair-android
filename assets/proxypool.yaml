@@ -1,17 +1,4 @@
 proxies:
-- name: ProxyPool|🇳🇱 荷兰 | NLD
-  server: 95.155.131.115
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
 - name: ProxyPool|🇵🇱 波兰 | POL
   server: 82.41.162.99
   port: 443
@@ -27,15 +14,4 @@ proxies:
   xhttp-opts:
     path: /b8781628721c
     host: 19636dx.pl15.hollins.pics
-  udp: true
-- name: ProxyPool|🇺🇸 美国 | USA 11
-  server: 38.91.100.217
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
   udp: true
