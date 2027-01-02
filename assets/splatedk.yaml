@@ -1,56 +1,54 @@
 proxies:
-- name: 'Splatedk|🇩🇪 Германия #3 | 114ms | 20.9 Mbps'
+- name: 'Splatedk|🇩🇪 Германия #6 | 124ms | 34.6 Mbps'
   type: vless
-  server: 5.75.197.4
-  port: 2053
-  uuid: a57d28f4-108a-4aa3-9051-12486986aae8
-  udp: true
-  network: ws
-  tls: true
-  servername: arvancloud.ir.xn--djro27apvcpub0z0c72ao8tz0ap1qyn2b.com
-  client-fingerprint: firefox
-  ws-opts:
-    path: /live/2d6897b870
-    headers:
-      Host: arvancloud.ir.xn--djro27apvcpub0z0c72ao8tz0ap1qyn2b.com
-- name: 'Splatedk|🇳🇱 Нидерланды #3 | 124ms | 16.7 Mbps'
-  type: vless
-  server: 153.70.230.18
+  server: 5.178.85.134
   port: 443
-  uuid: ad2a3c5f-689a-437a-beae-768e96757c3f
-  udp: true
-  network: tcp
-  tls: true
-  servername: media11139cff.juivert.ir
-  client-fingerprint: firefox
-- name: 'Splatedk|🇳🇱 Нидерланды #4 | 126ms | 21.4 Mbps'
-  type: vless
-  server: 153.70.230.18
-  port: 4433
-  uuid: 610e8f09-898e-4c97-9751-e36a5617988e
+  uuid: b219ab9a-60c9-4a9f-8797-d062f4a5ef45
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  servername: media11139cff.juivert.ir
+  servername: crank.kachow.ink
   client-fingerprint: firefox
   reality-opts:
-    public-key: OtEa6-ZalxucIadAE-t3oClLdRS-pIxSCGDsYpPWjS4
-    short-id: 322ee1a4154b5187
-- name: 'Splatedk|🇩🇪 Германия #5 | 130ms | 21.8 Mbps'
+    public-key: Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ
+    short-id: 5c12900f3fc5d9ee
+- name: 'Splatedk|🇩🇪 Германия #11 | 129ms | 22.0 Mbps'
   type: vless
-  server: 5.75.197.4
-  port: 8443
-  uuid: 8c72a578-562a-4c83-b82b-b4b02b409a36
+  server: 217.60.187.14
+  port: 443
+  uuid: fbc1ecbf-bebf-4c7e-aca4-e49eb9979be3
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  servername: arvancloud.ir.xn--djro27apvcpub0z0c72ao8tz0ap1qyn2b.com
+  servername: ger.milas.click
   client-fingerprint: firefox
-- name: 'Splatedk|🇷🇴 Румыния #1 | 150ms | 17.9 Mbps'
+  reality-opts:
+    public-key: pJpaRasoceUeRDJTXEZNnKT3yW5IocPXudB_B7_rBR0
+    short-id: 4fa44664f6a566d3
+- name: 'Splatedk|🇳🇱 Нидерланды #6 | 131ms | 20.8 Mbps'
+  type: ss
+  server: 208.67.106.248
+  port: 24443
+  cipher: chacha20-ietf-poly1305
+  password: gQDMDkMZEpldImjsKZi2cw-oS7m86Xgd
+  udp: true
+- name: 'Splatedk|🇫🇮 Финляндия #6 | 135ms | 20.3 Mbps'
   type: vless
-  server: 82.41.119.157
+  server: 159.194.244.131
+  port: 443
+  uuid: 421a2938-9450-0003-8631-8a9955f47138
+  udp: true
+  network: grpc
+  tls: true
+  servername: box.lotosvpn.com
+  client-fingerprint: edge
+  grpc-opts:
+    grpc-service-name: UpdateService
+- name: 'Splatedk|🇷🇴 Румыния #1 | 146ms | 17.2 Mbps'
+  type: vless
+  server: 82.41.119.247
   port: 8443
   uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
   udp: true
@@ -62,30 +60,42 @@ proxies:
     path: /entry/aleque/xzone
     headers:
       Host: cdn-static.aleque-cdn.net
-- name: 'Splatedk|🇳🇱 Нидерланды #8 | 165ms | 19.8 Mbps'
-  type: ss
-  server: 208.67.106.248
-  port: 24443
-  cipher: chacha20-ietf-poly1305
-  password: gQDMDkMZEpldImjsKZi2cw-oS7m86Xgd
-  udp: true
-- name: 'Splatedk|🇺🇸 США #6 | 252ms | 9.3 Mbps'
-  type: vmess
-  server: 38.175.217.73
-  port: 8443
-  uuid: eff07cca-65bc-4606-a5f2-7c80f39813f6
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  ws-opts:
-    path: /vmess
-- name: 'Splatedk|🇩🇪 Германия #9 | 845ms | 16.0 Mbps'
-  type: vmess
-  server: 94.184.39.180
-  port: 8080
-  uuid: d60bc6a6-83f8-4ca2-921d-25c03150f34a
-  alterId: 0
-  cipher: auto
+- name: 'Splatedk|🇵🇱 Польша #4 | 170ms | 18.7 Mbps'
+  type: vless
+  server: 2.27.171.33
+  port: 443
+  uuid: 7d2778a5-f159-475f-aab3-8afa10c52823
   udp: true
   network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 5.dzen-pl-1.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 9F7JxyyP-TNLt0dY2xOB0_34I8W0xXIpFY7rZ7-L0Gg
+    short-id: 0a6ba2716a409da6
+- name: 'Splatedk|🇫🇷 Франция #2 | 194ms | 29.9 Mbps'
+  type: vless
+  server: 179.253.173.51
+  port: 10018
+  uuid: 5fdf3491-03cf-42fc-bee6-e01769ee3010
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: a.safepathh.uk
+  client-fingerprint: qq
+- name: 'Splatedk|🇯🇵 Япония #2 | 344ms | 7.5 Mbps'
+  type: vless
+  server: 141.11.138.36
+  port: 443
+  uuid: a06acf13-33f2-4c78-bb0d-78d054e8e223
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: gateway.icloud.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: ZRDHK8b7p9OY-9M3PsTeWQR4zdDVib0S7rMIpH4IPyU
+    short-id: b7f66c21

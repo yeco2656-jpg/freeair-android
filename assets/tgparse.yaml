@@ -1,23 +1,38 @@
 proxies:
-- name: 'TGParse|Channel #15'
+- name: 'TGParse|@V2rayNPVTConfig #49'
   type: vless
-  server: 82.24.145.119
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  server: 141.0.187.228
+  port: 2083
+  uuid: 71b9b927-f2bd-4443-bd61-85518410be69
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: a67a39g.us14.garnetvale.icu
+  servername: speedtestmark.com
   client-fingerprint: chrome
-  reality-opts:
-    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
-    short-id: 28b99a1914c6d218
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 27275890f08a
-- name: 'TGParse|@V2ray_confiig #47'
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 141.0.187.228
+- name: TGParse|@monix_shop8
+  type: ss
+  server: 47.87.185.136
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  udp: true
+  skip-cert-verify: true
+- name: 'TGParse|برای #2'
+  type: ss
+  server: 47.245.177.97
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+  skip-cert-verify: true
+- name: 'TGParse|@VPsave #62'
   type: vless
-  server: 185.164.175.134
+  server: 38.91.100.217
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -29,39 +44,21 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 'TGParse|@fastkanfig #31'
-  type: vless
-  server: 144.31.179.112
-  port: 2053
-  uuid: 3be8be9d-5afc-481b-966f-ab683914ce59
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: www.samsung.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
-    short-id: cc981b746a300649
-- name: TGParse|برای
+- name: TGParse|🇫🇷01
   type: ss
-  server: 47.245.177.97
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  server: 169.58.46.72
+  port: 8388
+  cipher: aes-256-gcm
+  password: rkNqU6U3TSbqsET81+XXz2omLJrPEStpZrO4+waMn2c=
   udp: true
   skip-cert-verify: true
-- name: 'TGParse|@FarazV2ray #18'
-  type: vless
-  server: 82.22.41.57
-  port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
+- name: 'TGParse|🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸 #32'
+  type: vmess
+  server: 38.91.100.217
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: usher.ttvnw.net
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
-    short-id: db6c5ea1b87e1f59

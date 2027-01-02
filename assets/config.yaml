@@ -167,9 +167,9 @@ proxy-providers:
       enable: false
       url: https://www.google.com/generate_204
       interval: 600
-  zxcursed:
+  xyfqzy:
     type: file
-    path: ./providers/zxcursed.yaml
+    path: ./providers/xyfqzy.yaml
     health-check:
       enable: false
       url: https://www.google.com/generate_204
@@ -475,7 +475,7 @@ proxy-groups:
   - splatedk
   - subcrawler
   - tgparse
-  - zxcursed
+  - xyfqzy
   proxies: []
 - name: GoogleUS
   type: url-test
@@ -510,7 +510,7 @@ proxy-groups:
   - splatedk
   - subcrawler
   - tgparse
-  - zxcursed
+  - xyfqzy
   - sec_alvinwiki
   - sec_amirvoid
   - sec_ariyan
