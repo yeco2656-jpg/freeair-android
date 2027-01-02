@@ -1299,7 +1299,6 @@ proxy-groups:
   proxies:
   - FreeAirPro
   - FreeAirAuto
-  - FreeAirSecondary
   - 'BarryFar|@FarazV2ray #14'
   - BarryFar|🇫🇷01
   - Chengaopan|🇺🇸 美国 | USA 11
@@ -1506,6 +1505,12 @@ proxy-groups:
   - XYFQZY|🇳🇱NL - udptoos.com
   - XYFQZY|🇪🇪EE - udptoos.com
   - 'XYFQZY|🇺🇸US - udptoos.com #20'
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.131
+  - 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 3
+  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.132
+  - 官方|🇫🇷 法国 巴黎 · Hysteria · 33221 · 70.191
+  - Zhuhai|US - zhuhai.uk 03
+  - Zhuhai|DE - zhuhai.uk
 - name: FreeAirPro
   type: url-test
   url: https://www.google.com/generate_204
@@ -1527,22 +1532,6 @@ proxy-groups:
   - 官方|🇺🇸 美国 圣何塞 · ShadowQUIC · 25443 · 0.165
   - 官方|🇺🇸 美国 洛杉矶 · ShadowQUIC · 52889 · 37.83
   - 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 4
-- name: FreeAirSecondary
-  type: url-test
-  url: https://www.google.com/generate_204
-  interval: 180
-  tolerance: 50
-  timeout: 8000
-  max-failed-times: 3
-  lazy: true
-  expected-status: 204
-  proxies:
-  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.131
-  - 官方|🇫🇷 法国 巴黎 · Hysteria2 · 22000 · 3
-  - 官方|🇺🇸 美国 圣何塞 · Hysteria · 11008 · 222.132
-  - 官方|🇫🇷 法国 巴黎 · Hysteria · 33221 · 70.191
-  - Zhuhai|US - zhuhai.uk 03
-  - Zhuhai|DE - zhuhai.uk
 - name: GoogleUS
   type: url-test
   url: https://www.google.com/generate_204
